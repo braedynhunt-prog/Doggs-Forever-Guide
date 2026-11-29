@@ -25,7 +25,7 @@ At [TAR715 Hemet Nesingwary], [QA196 Raptor Mastery] (2,450 XP: 10 Jungle Stalke
 East to Lake Nezferiti: click the Venture Co. Ledger in the Venture Co. camp, [QT95325] (2,350 XP) [G42.8,18.5 Stranglethorn Vale]
 From the same Venture Co. Ledger, [QA95326 The Big Payback] (3,000 XP: kill the Venture Co. Agent for Ruzzgot's Shipment) [G42.8,18.5 Stranglethorn Vale]
 [OC]The camp also holds the Workboss (36), Lumberjacks and Mechanics (34-35) and Shredders (37), all normal. The DB lists 19 Agent spawns, Wowhead's map four (43.3-43.6,20.2-21.6): if only four stand, wait on a respawn
-Kill [TAR260429 Venture Co. Agent] (level 39) for Ruzzgot's Shipment [QC95326] (~29% - budget ~4 kills) [G43.5,20.1 Stranglethorn Vale]
+Kill [TAR260429 Venture Co. Agent] (level 39) for Ruzzgot's Shipment [QC95326] (~45% - budget ~2 kills) [G43.5,20.1 Stranglethorn Vale]
 Kill 10 [TAR687 Jungle Stalker] (40-41, skin them) south-west of the camp, nearest band at 30.5-34.7,36.5-44.5; Young Jungle Stalkers do not count [QC196] [G30.9,42.5 Stranglethorn Vale]
 At [TAR715 Hemet Nesingwary], [QT196] (2,450 XP) [G35.7,10.8 Stranglethorn Vale]
 |cFFfff8a3Hearth to [H Booty Bay]|r (Astral Recall does the same; otherwise the road south) [G35.7,10.8 Stranglethorn Vale]

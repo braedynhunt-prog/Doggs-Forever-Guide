@@ -35,7 +35,7 @@ At [TAR255897 Friz Frazzlespark], [QA95288 Smuggler's Paradise] (3,600 XP: 8 Smu
 Kill [TAR260235 Trapclaw] for Trapclaw's Pincer [QC95254] (~91% - one kill; no pincer: wait for one respawn) [G82.8,51.7 Riverglades]
 [O]Still no pincer after the respawn: abandon WANTED: Trapclaw [QS95254] [G82.8,51.7 Riverglades]
 At [TAR259962 Fimbo Greasemitz], [QT95254] (3,450 XP + 30s) [G79.0,54.2 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95254):|r Undermine Clam Chowder is food (1,338 health over 30 sec, level 35): eat it
+[OC][A Shaman] |cffffcc00Gear (95254):|r Undermine Clam Chowder is food (1,338 health over 30 sec, level 35; Well Fed +15 Stamina and +5% kill XP for 15 min since the 23 Nov hotfix): eat it
 
 [OC]|cffffffffThe Eastsea pirates|r  -  north along the shore. Buccaneers and Musketeers camp at 81-89,29-45 (densest at 82-86,40-45); the Raiders (44-45) and the Bombardiers (43-44) hold the western camp round 76-82,30-35 with the Powder Kegs; Admiral Lamora (level 45, not elite) stands at the north end, 90.5,29.4. Buccaneers are 41-42 and Musketeers 42-43. Whizzbuzz releases his quests in steps, so this is three trips from the port: the Buccaneers and Musketeers first
 Kill [TAR257901 Eastsea Buccaneer] and [TAR257910 Eastsea Musketeer] (10 of each) on the pirate shore [QC95119] [G83.5,40.5 Riverglades]
@@ -60,7 +60,7 @@ At [TAR259961 Wharfmaster Whizzbuzz], [QT95124] (3,900 XP + 65s) [G79.3,52.8 Riv
 
 [OC]|cffffffffSleebo and the marsh gas|r  -  west of the port
 At [TAR263367 Sleebo Fizzlespout], [QA96063 Gaseous Gold] (2,850 XP: Marsh Gas Vials from the Marsh Gas Vents) [G69.5,50.3 Riverglades]
-Loot 8 Marsh Gas Vials from the Marsh Gas Vents south-west of Sleebo (the quest text says 5, its requirement 8; 18 vents on Wowhead's map, x59-64 y55-61) [QC96063] [G61.8,58.4 Riverglades]
+Loot 8 Marsh Gas Vials from the Marsh Gas Vents south-west of Sleebo (18 vents on Wowhead's map, x59-64 y55-61) [QC96063] [G61.8,58.4 Riverglades]
 At [TAR263367 Sleebo Fizzlespout], [QT96063] (2,850 XP) [QA96067 Rock 'em and Sock 'em] (2,350 XP: fight G45-B4G in a stress test of Sleebo's engine; he offers it only when Gaseous Gold is handed in) [G69.5,50.3 Riverglades]
 Fight [TAR263369 G45-B4G] (level 38) beside Sleebo (how the test starts is not in the data) [QC96067] [G69.0,50.1 Riverglades]
 At [TAR263367 Sleebo Fizzlespout], [QT96067] (2,350 XP) [G69.5,50.3 Riverglades]

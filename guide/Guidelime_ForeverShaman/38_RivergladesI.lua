@@ -55,7 +55,7 @@ Place the 3 Memorial Candles from the Bundle of Candles on graves in the chapel 
 [OC][A Shaman] |cffffcc00Gear (95615):|r take Verger Greaves (mail feet, +7 Str, +8 spell power): a small upgrade over your boots once you train Mail at 40, so carry them until then; the Sacristan Band (ring, +7 Sta) is weaker. The Warding Candle is fixed: keep it (5 charges, removes a Curse and a Disease)
 At [TAR262031 Sister Rowland], [QT95615] (2,150 XP) [G61.7,83.3 Riverglades]
 
-[OC]|cffffffffWheeler's Grange|r  -  Benjy's horse chain, the hay, Sootfur and the river murlocs, then back past the logging camp. The Tracks, Hay Bales and the Hollow Clam Shell are not in the DB: their points are from Wowhead's maps
+[OC]|cffffffffWheeler's Grange|r  -  Benjy's horse chain, the hay, Sootfur and the river murlocs, then back past the logging camp. The Tracks are not in the DB: their point is from Wowhead's map (the Hay Bales and the Hollow Clam Shell are in it since QuestieDB 1.1.7, at the points below)
 At [TAR258317 Benjy Wheeler], [QT94613] (285 XP) [QA94615 Foal Play] (1,450 XP: search near the stables for the missing horses' tracks) [G55.0,72.8 Riverglades]
 Search the Tracks south of the Grange for a Pawprint Tracing (3 tracks) [QC94615] [G54.6,78.1 Riverglades]
 Loot 3 Bundles of Hay from the Hay Bales round the Grange (9 bales) [QC95156] [G54.8,75.7 Riverglades]
@@ -70,7 +70,7 @@ Open the Hollow Clam Shell on the river for Robbie's Hat (one shell) [QC94923] [
 [O]|cffffcc00Fish to 200:|r fish the river toward 200 (cap 225 with the Expert book) while you are here [SK Fishing 200] [G49.2,78.7 Riverglades]
 At [TAR259049 Robbie Holmsby], [QT94923] (2,150 XP + 20s) [G43.4,82.6 Riverglades]
 
-[OC]|cffffffffBack past the logging camp|r  -  north along the river to Turner's camp, then east to Terral's Watch by way of the Foreman's Crate and Benjy. The Foreman's Crate is not in the DB: its point is from Wowhead's map
+[OC]|cffffffffBack past the logging camp|r  -  north along the river to Turner's camp, then east to Terral's Watch by way of the Foreman's Crate and Benjy. The Foreman's Crate is in the DB since QuestieDB 1.1.7, at the point below
 At [TAR256438 Halligan Turner], [QT95330] (285 XP) [QT94931] (2,850 XP) [G41.0,62.8 Riverglades]
 Take the Foreman's Crate on the river east of the camp (one crate) [QC95943] [G51.1,57.1 Riverglades]
 At [TAR258317 Benjy Wheeler] on the way east, [QT94614] (2,850 XP + 20s) [G55.0,72.8 Riverglades]

@@ -38,7 +38,7 @@ At [TAR2276 Magistrate Henry Maleb], [QT522] [QA523 Baron's Demise] (3,900 XP, r
 Kill 4 [TAR2318 Argus Shadow Mage] [QC537] and [TAR2306 Baron Vardus] for the Head of Baron Vardus [QC523] (~72% - budget one respawn) [G53.4,20.5 Alterac Mountains]
 
 [OC]|cffffffffThe Ruins of Alterac|r  -  west of Strahnbrad (x37-43, y13-22): Syndicate Assassins (38-39, 16 spawns) and Enforcers (39-40, 11). Lord Aliden Perenolde (41, not elite in the data) stands at 39.3,14.6 beside Nagaz and the chest: pull Nagaz away from him
-Kill [TAR2320 Nagaz] for the Head of Nagaz [QC537] (~61% - budget one respawn) [G39.2,14.3 Alterac Mountains]
+Kill [TAR2320 Nagaz] for the Head of Nagaz [QC537] (~56% - budget one respawn) [G39.2,14.3 Alterac Mountains]
 [O]No head after one respawn: abandon Dark Council [QS537] [G39.2,14.3 Alterac Mountains]
 Open the Worn Wooden Chest and right-click the Ensorcelled Parchment inside [QA551 The Ensorcelled Parchment] (780 XP, requires level 30: for Loremaster Dibbs in Southshore) [G39.2,14.7 Alterac Mountains]
 

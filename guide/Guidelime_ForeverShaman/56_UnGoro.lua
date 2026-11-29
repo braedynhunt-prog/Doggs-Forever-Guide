@@ -54,7 +54,7 @@ Loot a Piece of Threshadon Carcass from the Fresh Threshadon Carcass (one point;
 At [TAR9619 Torwa Pathfinder], [QT4290] (5,250 XP) [QA4291 The Scent of Lar'korwi] (5,250 XP: 2 Ravasaur Pheromone Glands) [G71.6,76.0 Un'Goro Crater]
 Kill [TAR9683 Lar'korwi Mate] (49-50, not elite; 12 points at x58-71 y59-80, most at 60-69,60-69) for 2 Ravasaur Pheromone Glands [QC4291] (~75% - budget ~3 kills) [G64.9,68.2 Un'Goro Crater]
 At [TAR9619 Torwa Pathfinder], [QT4291] (5,250 XP) [G71.6,76.0 Un'Goro Crater]
-[O]Only if a Crystal Infused Scale has dropped (Ravasaurs and Diemetradons, ~4%): use the [UI280459 Crystal Infused Scale] to start [QA87494 Microcrystal Contamination] (5,650 XP + 85s; how it starts is not in the data, unverified) [G71.6,76.0 Un'Goro Crater]
+[O]Only if a Crystal Infused Scale has dropped (Ravasaurs and Diemetradons, ~4%): use the [UI280459 Crystal Infused Scale] to start [QA87494 Microcrystal Contamination] (5,650 XP + 85s; the item's tooltip says it begins a quest) [G71.6,76.0 Un'Goro Crater]
 [O]Only with Microcrystal Contamination: at [TAR9619 Torwa Pathfinder], [QT87494] (5,650 XP + 85s) [G71.6,76.0 Un'Goro Crater]
 [OC][A Shaman] |cffffcc00Gear (87494, choice):|r take |cff66ff66Crystal-flecked Waistguard|r (mail waist +6 Str +15 Int, 29.8 on the weights) and wear it over the Vinehedge Cinch / Nightscale Girdle (28.0); the Crystal-flecked Cord scores 16.7
 
