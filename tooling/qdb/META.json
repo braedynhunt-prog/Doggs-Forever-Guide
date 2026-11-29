@@ -1,29 +1,29 @@
 {
  "source": "QuestieDB_Forever.toc",
  "flavor": "Forever",
- "version": "1.1.1",
- "contract": "4",
- "build_commit": "4dbb82440a27856f8dccf57094a5d792cdc7cc9b",
+ "version": "1.1.7",
+ "contract": "5",
+ "build_commit": "01902c6c35cc09efdc41f4e731f701e63f98f67d",
  "build_time": "2023-11-14T22:13:20Z",
  "counts": {
   "Quest": [
-   5914,
-   5914,
+   6087,
+   6087,
    0
   ],
   "Npc": [
-   15564,
-   15563,
-   1
+   15571,
+   15571,
+   0
   ],
   "Object": [
-   7289,
-   7289,
+   7485,
+   7485,
    0
   ],
   "Item": [
-   23862,
-   23862,
+   23978,
+   23978,
    0
   ]
  }

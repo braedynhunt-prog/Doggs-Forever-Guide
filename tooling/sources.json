@@ -120,15 +120,15 @@
     "python tooling/fetch_tooltips.py --from-file <single-dropper ids> for the items with one dropper (Drop Chance is on the tooltip)",
     "rebuild data/drop_rates.json from the raw TSVs (one ITEM<tab><id><tab><json> line per item) and the tooltip file; set \"pulled\" here"
    ],
-   "notes": "11 Nov 2026: 54 item pages (7 batches) + 52 tooltips = 106 items. count/outof counts every sampled kill, including players not on the quest, so it understates the on-quest rate; Wowhead Classic shows the same depressed figures for the same items (Bloodscalp Ear 21% vs 17%), so the numbers are a consistent yardstick for the 60/30 drop-quest rule. Class-quest items (Twisted Totems 274044-274047) read 4-15% because every player's kills are in the denominator; unusable. The bot check (\"Let's confirm you are human\") appeared after about 45 pages and cleared on its own in about 5 minutes. 11 Nov 2026 (late pull, Phase 3): +60 items = 166 (Riverglades and Powderfuse Port quest items, Badlands Power Stones and Reagent Run items, Sealed Folder, Alterac Signet Ring, Singed Note, Illegible Recipe). New entry shapes: \"objects\" (contained-in-object listview: the item is looted from a ground object, count/outof per object) and \"sold_by\" (vendor item, cost in copper). overall_pct is the sum over every listed dropper, so it understates a quest whose route kills only the good droppers (Mudfin Murloc Head 14.9% overall, 22% on the two Mudfin mobs; Saltwater Murloc Eye 28% overall, 35-36% on Oracle / Warrior): read the per-mob rows when applying the drop rule."
+   "notes": "11 Nov 2026: 54 item pages (7 batches) + 52 tooltips = 106 items. count/outof counts every sampled kill, including players not on the quest, so it understates the on-quest rate; Wowhead Classic shows the same depressed figures for the same items (Bloodscalp Ear 21% vs 17%), so the numbers are a consistent yardstick for the 60/30 drop-quest rule. Class-quest items (Twisted Totems 274044-274047) read 4-15% because every player's kills are in the denominator; unusable. The bot check (\"Let's confirm you are human\") appeared after about 45 pages and cleared on its own in about 5 minutes. 11 Nov 2026 (late pull, Phase 3): +60 items = 166 (Riverglades and Powderfuse Port quest items, Badlands Power Stones and Reagent Run items, Sealed Folder, Alterac Signet Ring, Singed Note, Illegible Recipe). New entry shapes: \"objects\" (contained-in-object listview: the item is looted from a ground object, count/outof per object) and \"sold_by\" (vendor item, cost in copper). overall_pct is the sum over every listed dropper, so it understates a quest whose route kills only the good droppers (Mudfin Murloc Head 14.9% overall, 22% on the two Mudfin mobs; Saltwater Murloc Eye 28% overall, 35-36% on Oracle / Warrior): read the per-mob rows when applying the drop rule. 29 Nov 2026: the 122 single-dropper rows (source \"nether ... (single dropper)\") were refreshed from weights/tooltips/2026-11-29.json and carry that date; 119 values moved, 62 of them by 3 points or more or across the 30% or 60% line (12 across; list in docs/audit-2026-11-29.md). The 199 item-page rows are still the 11-16 Nov browser pulls (no browser in that session), so \"pulled\" stays 2026-11-11 and the source stays STALE."
   },
   {
    "id": "foreverdb_stats",
    "path": "weights/enh_weights.py (_AGI_PER_CRIT, _INT_CRIT)",
    "source": "foreverdb.net/stats/shaman: per-level Agility-per-1%-crit and Intellect-per-1%-spell-crit for shamans from the Forever client's PlayerExpectedStat table, plus 2 AP per Str (ChrClasses); third-party extraction, cross-checked against Braedyn's character sheet at 21 on 8 Nov 2026",
    "local_read": "\"build\" below (the client build the tables were extracted from, as the page states it)",
-   "build": "1.60.1.70938",
-   "pulled": "2026-11-13",
+   "build": "1.60.1.71139",
+   "pulled": "2026-11-29",
    "upstream": {"method": "GET", "url": "https://foreverdb.net/stats/shaman", "read": "the page's \"build 1.60.1.NNNNN\" label; STALE when it is newer than \"build\""},
    "pull": [
     "read https://foreverdb.net/stats/shaman (levels 1-60 table) and put the 1/5/10/15/20/25/30/60 rows into _AGI_PER_CRIT and _INT_CRIT in weights/enh_weights.py",
@@ -141,8 +141,8 @@
    "path": "weights/enh_weights.py (EARTH_SHOCK, LIGHTNING_SHIELD, HEAL_HP_PER_MANA)",
    "source": "wowforever.wclbox.com shaman spell pages: per-rank Earth Shock, Lightning Shield and Healing Wave values from the Forever client, with a dated beta-update history; third-party",
    "local_read": "\"build\" below",
-   "build": "1.60.1.70938",
-   "pulled": "2026-11-13",
+   "build": "1.60.1.71139",
+   "pulled": "2026-11-29",
    "upstream": {"method": "GET", "url": "https://wowforever.wclbox.com/en/fashu/shaman/shaman-earth-shock", "read": "the header's \"Current build 1.60.1.NNNNN\"; STALE when it is newer than \"build\""},
    "pull": [
     "read the earth-shock, lightning-shield and healing-wave pages; update the rank tables in weights/enh_weights.py if a rank changed",
@@ -155,7 +155,7 @@
    "path": "data/spell_tooltips.json",
    "source": "Wowhead Forever spell tooltips for the Enhancement model (weights/enh_weights.py): Rockbiter 8017-16316, Windfury Weapon 8232/8235/10486/16362, Stormstrike 17364, Improved Stormstrike 1223031, Flurry 16256, Earth Shock 8042-10414, Lightning Shield 324-10432, Windfury Totem 8512/10613/10614; plus the Spell Details values of eight spell pages (imbue passives, Earth Shock R5 coefficient, Improved Stormstrike rank curve) read in Chrome",
    "local_read": "\"pulled\" in the file",
-   "pulled": "2026-11-13",
+   "pulled": "2026-11-29",
    "upstream": {"method": "GET", "url": "https://nether.wowhead.com/forever/tooltip/spell/<id>", "read": "stale when the newest wowf build's created_at date is after \"pulled\" (a proxy, as for item_tooltips)"},
    "pull": [
     "GET the endpoint for every id in the file with a Mozilla/5.0 User-Agent, one request per second; rewrite data/spell_tooltips.json (\"items\") and set \"pulled\" here and in the file",
@@ -163,7 +163,7 @@
     "talent rank values (Flurry 6% per rank, Elemental Weapons, Tidal Focus, Mindfulness): https://wowforever.wclbox.com/en/tianfu/shaman (covered by wclbox_spells' build check)",
     "update the tables in weights/enh_weights.py if a value changed and re-run the model into weights/weights_<date>.txt"
    ],
-   "notes": "11 Nov 2026: 28 tooltips. The cast tooltips show level-60 values; the passive auras on the spell pages give the value at the rank's level (Rockbiter 88 / 129 / 211, Windfury 46 / 119). Stormstrike's tooltip says Requires level 40 while the talent is tier 4 (15 points) on WCLBox and in wowsims/forever's tree. 13 Nov 2026: 31 tooltips, re-pulled after the class tuning that went live 12 Nov 10:45 PST (Blizzard hotfix notes, US forum topic 2403040): Stormstrike 100% / 8 sec, the Windfury Weapon tooltips no longer disable the Windfury Totem benefit. The 12 Nov pull predated the hotfix by hours and still checked OK by date: after a class-tuning blue post, re-pull this file whatever check_sources says. The spell_pages values (Chrome, 11 Nov) were not re-read."
+   "notes": "11 Nov 2026: 28 tooltips. The cast tooltips show level-60 values; the passive auras on the spell pages give the value at the rank's level (Rockbiter 88 / 129 / 211, Windfury 46 / 119). Stormstrike's tooltip says Requires level 40 while the talent is tier 4 (15 points) on WCLBox and in wowsims/forever's tree. 13 Nov 2026: 31 tooltips, re-pulled after the class tuning that went live 12 Nov 10:45 PST (Blizzard hotfix notes, US forum topic 2403040): Stormstrike 100% / 8 sec, the Windfury Weapon tooltips no longer disable the Windfury Totem benefit. The 12 Nov pull predated the hotfix by hours and still checked OK by date: after a class-tuning blue post, re-pull this file whatever check_sources says. The spell_pages values (Chrome, 11 Nov) were not re-read. 29 Nov 2026: all 31 tooltips re-pulled at build 1.60.1.71139 and identical to the 13 Nov text (compared with whitespace removed), so \"items\" was left as it is and only \"pulled\" moved; foreverdb.net/stats/shaman (every level's base mana and the crit rows the model uses) and the WCLBox Earth Shock, Lightning Shield, Healing Wave and talent pages read the same as the tables in weights/enh_weights.py, so the model was not re-run. The spell_pages values are still the 11 Nov Chrome read (no browser in the 29 Nov session)."
   },
   {
    "id": "wowhead_quest_links",

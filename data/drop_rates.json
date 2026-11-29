@@ -6,9 +6,9 @@
    "quests": [
     51
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Cursed Sycamore",
-   "overall_pct": 16.67
+   "overall_pct": 10.5
   },
   "1519": {
    "name": "Bloodscalp Ear",
@@ -201,9 +201,9 @@
    "quests": [
     212
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Cold Eye Basilisk",
-   "overall_pct": 3.06
+   "overall_pct": 2.69
   },
   "2633": {
    "name": "Jungle Remedy",
@@ -9357,9 +9357,9 @@
    "quests": [
     348
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Mokk the Savage",
-   "overall_pct": 100.0
+   "overall_pct": 97.99
   },
   "2799": {
    "name": "Gorilla Fang",
@@ -9712,9 +9712,9 @@
    "quests": [
     202
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Colonel Kurzen",
-   "overall_pct": 92.86
+   "overall_pct": 90.91
   },
   "3616": {
    "name": "Mind's Eye",
@@ -9722,9 +9722,9 @@
     206,
     591
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Mai'Zoth",
-   "overall_pct": 81.82
+   "overall_pct": 84.55
   },
   "3626": {
    "name": "Head of Baron Vardus",
@@ -9732,27 +9732,27 @@
     523,
     566
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Baron Vardus",
-   "overall_pct": 72.0
+   "overall_pct": 77.0
   },
   "3672": {
    "name": "Head of Nagaz",
    "quests": [
     537
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Nagaz",
-   "overall_pct": 60.53
+   "overall_pct": 56.4
   },
   "3684": {
    "name": "Perenolde Tiara",
    "quests": [
     543
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Grel'borg the Miser",
-   "overall_pct": 55.15
+   "overall_pct": 45.2
   },
   "3712": {
    "name": "Turtle Meat",
@@ -9966,36 +9966,36 @@
    "quests": [
     193
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Bhag'thera",
-   "overall_pct": 93.39
+   "overall_pct": 90.61
   },
   "3877": {
    "name": "Talon of Tethis",
    "quests": [
     197
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Tethis",
-   "overall_pct": 83.96
+   "overall_pct": 86.97
   },
   "3879": {
    "name": "Paw of Sin'Dall",
    "quests": [
     188
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Sin'Dall",
-   "overall_pct": 90.3
+   "overall_pct": 91.14
   },
   "3880": {
    "name": "Head of Bangalash",
    "quests": [
     208
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "King Bangalash",
-   "overall_pct": 80.3
+   "overall_pct": 86.86
   },
   "3897": {
    "name": "Dizzy's Eye",
@@ -10288,45 +10288,45 @@
    "quests": [
     606
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Elder Mistvale Gorilla",
-   "overall_pct": 25.76
+   "overall_pct": 25.83
   },
   "3923": {
    "name": "Water Elemental Bracers",
    "quests": [
     601
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lesser Water Elemental",
-   "overall_pct": 36.01
+   "overall_pct": 37.58
   },
   "3924": {
    "name": "Maury's Clubbed Foot",
    "quests": [
     609
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Maury \"Club Foot\" Wilkins",
-   "overall_pct": 70.37
+   "overall_pct": 65.28
   },
   "3925": {
    "name": "Jon-Jon's Golden Spyglass",
    "quests": [
     609
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Jon-Jon the Crow",
-   "overall_pct": 58.9
+   "overall_pct": 58.14
   },
   "3926": {
    "name": "Chucky's Huge Ring",
    "quests": [
     609
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Chucky \"Ten Thumbs\"",
-   "overall_pct": 59.35
+   "overall_pct": 60.2
   },
   "3930": {
    "name": "Maury's Key",
@@ -10386,9 +10386,9 @@
     614,
     8551
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gorlash",
-   "overall_pct": 81.2
+   "overall_pct": 85.73
   },
   "3935": {
    "name": "Smotts' Cutlass",
@@ -10396,9 +10396,9 @@
     618,
     8554
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Negolash",
-   "overall_pct": 71.43
+   "overall_pct": 96.59
   },
   "4016": {
    "name": "Zanzil's Mixture",
@@ -10470,9 +10470,9 @@
    "quests": [
     610
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "\"Pretty Boy\" Duncan",
-   "overall_pct": 37.74
+   "overall_pct": 32.54
   },
   "4029": {
    "name": "Akiris Reed",
@@ -10495,45 +10495,45 @@
    "quests": [
     611
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gazban",
-   "overall_pct": 100.0
+   "overall_pct": 93.38
   },
   "4103": {
    "name": "Shackle Key",
    "quests": [
     630
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "King Mukla",
-   "overall_pct": 96.43
+   "overall_pct": 88.6
   },
   "4104": {
    "name": "Snapjaw Crocolisk Skin",
    "quests": [
     577
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Snapjaw Crocolisk",
-   "overall_pct": 34.72
+   "overall_pct": 35.54
   },
   "4105": {
    "name": "Elder Crocolisk Skin",
    "quests": [
     628
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Elder Saltwater Crocolisk",
-   "overall_pct": 73.29
+   "overall_pct": 75.69
   },
   "4106": {
    "name": "Tumbled Crystal",
    "quests": [
     213
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Venture Co. Geologist",
-   "overall_pct": 31.63
+   "overall_pct": 31.86
   },
   "4435": {
    "name": "Mote of Myzrael",
@@ -10568,27 +10568,27 @@
    "quests": [
     652
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Fozruk",
-   "overall_pct": 87.65
+   "overall_pct": 88.43
   },
   "4473": {
    "name": "Eldritch Shackles",
    "quests": [
     656
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Myzrael",
-   "overall_pct": 90.34
+   "overall_pct": 92.5
   },
   "4482": {
    "name": "Sealed Folder",
    "quests": [
     658
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Forsaken Courier",
-   "overall_pct": 78.02
+   "overall_pct": 83.29
   },
   "4503": {
    "name": "Witherbark Tusk",
@@ -10687,81 +10687,81 @@
    "quests": [
     684
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Marez Cowl",
-   "overall_pct": 46.3
+   "overall_pct": 48.05
   },
   "4516": {
    "name": "Otto's Head",
    "quests": [
     685
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Otto",
-   "overall_pct": 76.92
+   "overall_pct": 90.05
   },
   "4517": {
    "name": "Falconcrest's Head",
    "quests": [
     685
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lord Falconcrest",
-   "overall_pct": 92.86
+   "overall_pct": 92.68
   },
   "4518": {
    "name": "Torn Scroll Fragment",
    "quests": [
     692
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Enraged Rock Elemental",
-   "overall_pct": 3.61
+   "overall_pct": 4.66
   },
   "4519": {
    "name": "Crumpled Scroll Fragment",
    "quests": [
     692
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Enraged Rock Elemental",
-   "overall_pct": 4.55
+   "overall_pct": 5.02
   },
   "4520": {
    "name": "Singed Scroll Fragment",
    "quests": [
     692
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Enraged Rock Elemental",
-   "overall_pct": 5.33
+   "overall_pct": 5.04
   },
   "4522": {
    "name": "Witherbark Medicine Pouch",
    "quests": [
     691
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Witherbark Witch Doctor",
-   "overall_pct": 11.97
+   "overall_pct": 13.96
   },
   "4525": {
    "name": "Trelane's Wand of Invocation",
    "quests": [
     693
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Kor'gresh Coldrage",
-   "overall_pct": 69.32
+   "overall_pct": 68.58
   },
   "4527": {
    "name": "Azure Agate",
    "quests": [
     694
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Boulderfist Shaman",
-   "overall_pct": 7.24
+   "overall_pct": 6.1
   },
   "4612": {
    "name": "Black Drake's Heart",
@@ -10800,9 +10800,9 @@
     717,
     793
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Blacklash",
-   "overall_pct": 77.78
+   "overall_pct": 95.33
   },
   "4616": {
    "name": "Ryedol's Lucky Pick",
@@ -10849,9 +10849,9 @@
    "quests": [
     762
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ambassador Infernus",
-   "overall_pct": 73.68
+   "overall_pct": 70.75
   },
   "4626": {
    "name": "Small Stone Shard",
@@ -10874,18 +10874,18 @@
    "quests": [
     711
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Rock Elemental",
-   "overall_pct": 18.84
+   "overall_pct": 18.53
   },
   "4628": {
    "name": "Bracers of Rock Binding",
    "quests": [
     712
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Greater Rock Elemental",
-   "overall_pct": 24.16
+   "overall_pct": 28.59
   },
   "4630": {
    "name": "Scrap Metal",
@@ -10957,9 +10957,9 @@
     732,
     782
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Boss Tho'grun",
-   "overall_pct": 93.55
+   "overall_pct": 86.98
   },
   "4641": {
    "name": "Hand of Dagun",
@@ -10967,9 +10967,9 @@
     735,
     736
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Dagun the Ravenous",
-   "overall_pct": 81.82
+   "overall_pct": 92.31
   },
   "4644": {
    "name": "The Legacy Heart",
@@ -10977,9 +10977,9 @@
     735,
     736
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Mogh the Undying",
-   "overall_pct": 68.75
+   "overall_pct": 75.54
   },
   "4645": {
    "name": "Chains of Hematus",
@@ -10987,9 +10987,9 @@
     717,
     793
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Hematus",
-   "overall_pct": 87.5
+   "overall_pct": 92.95
   },
   "4646": {
    "name": "Star of Xil'yeh",
@@ -10997,27 +10997,27 @@
     735,
     736
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Grel'borg the Miser",
-   "overall_pct": 7.35
+   "overall_pct": 18.75
   },
   "4847": {
    "name": "Lotwil's Shackles of Elemental Binding",
    "quests": [
     778
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Fam'retor Guardian",
-   "overall_pct": 86.79
+   "overall_pct": 85.44
   },
   "5040": {
    "name": "Shadow Hunter Knife",
    "quests": [
     691
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Witherbark Shadow Hunter",
-   "overall_pct": 8.64
+   "overall_pct": 9.98
   },
   "5794": {
    "name": "Salty Scorpid Venom",
@@ -11663,18 +11663,18 @@
    "quests": [
     1374
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Khan Jehn",
-   "overall_pct": 1.35
+   "overall_pct": 0.31
   },
   "6073": {
    "name": "Khan Shaka's Head",
    "quests": [
     1375
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Khan Shaka",
-   "overall_pct": 25.0
+   "overall_pct": 4.17
   },
   "6077": {
    "name": "Maraudine Key Fragment",
@@ -11683,9 +11683,9 @@
     1381,
     96222
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Khan Hratha",
-   "overall_pct": 100.0
+   "overall_pct": 94.86
   },
   "6079": {
    "name": "Crude Charm",
@@ -11750,9 +11750,9 @@
    "quests": [
     1373
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ongeku",
-   "overall_pct": 55.41
+   "overall_pct": 61.61
   },
   "6245": {
    "name": "Karnitol's Satchel",
@@ -12880,9 +12880,9 @@
     2201,
     2339
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Grimlok",
-   "overall_pct": 10.15
+   "overall_pct": 16.2
   },
   "7672": {
    "name": "Shattered Necklace Power Source",
@@ -12890,9 +12890,9 @@
     2204,
     2339
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Archaedas",
-   "overall_pct": 10.04
+   "overall_pct": 14.91
   },
   "7846": {
    "name": "Crag Coyote Fang",
@@ -13455,9 +13455,9 @@
     2848,
     2855
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Olaf",
-   "overall_pct": 6.35
+   "overall_pct": 3.44
   },
   "8244": {
    "name": "Flawless Draenethyst Sphere",
@@ -13631,9 +13631,9 @@
    "quests": [
     2605
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Thistleshrub Dew Collector",
-   "overall_pct": 10.81
+   "overall_pct": 10.95
   },
   "8483": {
    "name": "Wastewander Water Pouch",
@@ -13689,9 +13689,9 @@
    "quests": [
     2768
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Sergeant Bly",
-   "overall_pct": 36.92
+   "overall_pct": 35.62
   },
   "8587": {
    "name": "Centipaar Insect Parts",
@@ -13744,18 +13744,18 @@
    "quests": [
     2770
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gahz'rilla",
-   "overall_pct": 33.6
+   "overall_pct": 36.2
   },
   "8723": {
    "name": "Caliph Scorpidsting's Head",
    "quests": [
     2781
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Caliph Scorpidsting",
-   "overall_pct": 82.69
+   "overall_pct": 81.43
   },
   "8973": {
    "name": "Thick Yeti Hide",
@@ -13803,27 +13803,27 @@
    "quests": [
     2846
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Hydromancer Velratha",
-   "overall_pct": 43.09
+   "overall_pct": 39.83
   },
   "9238": {
    "name": "Uncracked Scarab Shell",
    "quests": [
     2865
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Scarab",
-   "overall_pct": 36.15
+   "overall_pct": 38.11
   },
   "9246": {
    "name": "Firebeard's Head",
    "quests": [
     2875
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Andre Firebeard",
-   "overall_pct": 58.89
+   "overall_pct": 59.99
   },
   "9247": {
    "name": "Hatecrest Naga Scale",
@@ -13894,9 +13894,9 @@
    "quests": [
     2870
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lord Shalzaru",
-   "overall_pct": 80.0
+   "overall_pct": 75.82
   },
   "9259": {
    "name": "Troll Tribal Necklace",
@@ -14104,9 +14104,9 @@
    "quests": [
     2991
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Nekrum Gutchewer",
-   "overall_pct": 11.68
+   "overall_pct": 13.53
   },
   "9523": {
    "name": "Troll Temper",
@@ -14234,18 +14234,18 @@
    "quests": [
     3566
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Obsidion",
-   "overall_pct": 50.0
+   "overall_pct": 82.28
   },
   "10447": {
    "name": "Head of Lathoric the Black",
    "quests": [
     3566
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lathoric the Black",
-   "overall_pct": 66.67
+   "overall_pct": 86.59
   },
   "10458": {
    "name": "Prayer to Elune",
@@ -14770,18 +14770,18 @@
    "quests": [
     3527
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Hydromancer Velratha",
-   "overall_pct": 34.73
+   "overall_pct": 33.35
   },
   "10999": {
    "name": "Ironfel",
    "quests": [
     3802
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Fineous Darkvire",
-   "overall_pct": 30.43
+   "overall_pct": 33.58
   },
   "11080": {
    "name": "Gor'tesh's Lopped Off Head",
@@ -14909,9 +14909,9 @@
    "quests": [
     4136
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ribbly Screwspigot",
-   "overall_pct": 25.0
+   "overall_pct": 37.3
   },
   "11316": {
    "name": "Bloodpetal",
@@ -15015,18 +15015,18 @@
    "quests": [
     4297
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Silvermane Stalker",
-   "overall_pct": 0.22
+   "overall_pct": 1.63
   },
   "11476": {
    "name": "U'cha's Pelt",
    "quests": [
     4301
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "U'cha",
-   "overall_pct": 90.91
+   "overall_pct": 82.81
   },
   "11478": {
    "name": "Un'Goro Gorilla Pelt",
@@ -15049,18 +15049,18 @@
    "quests": [
     4289
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Un'Goro Stomper",
-   "overall_pct": 25.0
+   "overall_pct": 36.37
   },
   "11480": {
    "name": "Un'Goro Thunderer Pelt",
    "quests": [
     4289
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Un'Goro Thunderer",
-   "overall_pct": 23.08
+   "overall_pct": 31.6
   },
   "11503": {
    "name": "Blood Amber",
@@ -15097,9 +15097,9 @@
    "quests": [
     4291
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lar'korwi Mate",
-   "overall_pct": 74.6
+   "overall_pct": 80.57
   },
   "11515": {
    "name": "Corrupted Soul Shard",
@@ -15500,18 +15500,18 @@
    "quests": [
     4450
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Jarquia",
-   "overall_pct": 25.0
+   "overall_pct": 59.74
   },
   "11725": {
    "name": "Solid Crystal Leg Shaft",
    "quests": [
     4450
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Glassweb Spider",
-   "overall_pct": 19.44
+   "overall_pct": 33.88
   },
   "11732": {
    "name": "Libram of Rumination",
@@ -18567,9 +18567,9 @@
    "quests": [
     4507
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gorishi Hive Queen",
-   "overall_pct": 100.0
+   "overall_pct": 88.76
   },
   "11837": {
    "name": "Gorishi Scent Gland",
@@ -19711,9 +19711,9 @@
     5216,
     5229
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Cauldron Lord Bilemaw",
-   "overall_pct": 100.0
+   "overall_pct": 96.43
   },
   "13195": {
    "name": "Dalson's Tears Cauldron Key",
@@ -19721,9 +19721,9 @@
     5219,
     5231
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Cauldron Lord Malvinious",
-   "overall_pct": 100.0
+   "overall_pct": 98.8
   },
   "13197": {
    "name": "Writhing Haunt Cauldron Key",
@@ -19731,9 +19731,9 @@
     5222,
     5233
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Cauldron Lord Razarch",
-   "overall_pct": 66.67
+   "overall_pct": 98.01
   },
   "13356": {
    "name": "Somatic Intensifier",
@@ -19950,34 +19950,34 @@
    "quests": [
     5741
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Burning Blade Seer",
-   "overall_pct": 90.4
+   "overall_pct": 88.2
   },
   "15785": {
    "name": "Zaeldarr's Head",
    "quests": [
     6021
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Zaeldarr the Outcast",
-   "overall_pct": 71.43
+   "overall_pct": 82.14
   },
   "15803": {
    "name": "Book of the Ancients",
    "quests": [
     6027
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lord Kragaru",
-   "overall_pct": 92.07
+   "overall_pct": 92.25
   },
   "15849": {
    "name": "Ghost-o-plasm",
    "quests": [
     6134
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Centaur Spectre",
    "overall_pct": 100.0
   },
@@ -20305,9 +20305,9 @@
    "quests": [
     7044
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lord Vyletongue",
-   "overall_pct": 37.9
+   "overall_pct": 47.51
   },
   "17756": {
    "name": "Shadowshard Fragment",
@@ -20339,7 +20339,7 @@
    "quests": [
     7701
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Overseer Maltorius",
    "overall_pct": 100.0
   },
@@ -20452,18 +20452,18 @@
    "quests": [
     7728
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Dark Iron Steamsmith",
-   "overall_pct": 12.42
+   "overall_pct": 15.24
   },
   "18960": {
    "name": "Lookout's Spyglass",
    "quests": [
     7728
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Dark Iron Lookout",
-   "overall_pct": 12.77
+   "overall_pct": 10.35
   },
   "20519": {
    "name": "Southsea Pirate Hat",
@@ -20673,18 +20673,18 @@
    "quests": [
     78830
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gharrik",
-   "overall_pct": 92.86
+   "overall_pct": 92.58
   },
   "213127": {
    "name": "Partial Mystical Notes",
    "quests": [
     95384
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Skullsplitter Mystic",
-   "overall_pct": 8.38
+   "overall_pct": 7.9
   },
   "213421": {
    "name": "Singed Note",
@@ -20824,9 +20824,9 @@
    "quests": [
     88813
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Warlord Krellian",
-   "overall_pct": 100.0
+   "overall_pct": 78.95
   },
   "238345": {
    "name": "Lady Sesspira's Key",
@@ -20847,9 +20847,9 @@
    "quests": [
     89037
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Razorgill",
-   "overall_pct": 100.0
+   "overall_pct": 87.6
   },
   "238463": {
    "name": "Mosshoof Hide",
@@ -20880,9 +20880,9 @@
     89013,
     91608
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Honey Wasp",
-   "overall_pct": 60.27
+   "overall_pct": 64.13
   },
   "254432": {
    "name": "Carved Centaur Totem",
@@ -21138,36 +21138,36 @@
    "quests": [
     92858
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ohk'zi",
-   "overall_pct": 57.14
+   "overall_pct": 58.3
   },
   "258530": {
    "name": "Lucky Lure",
    "quests": [
     93430
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lost One Fisherman",
-   "overall_pct": 17.1
+   "overall_pct": 18.93
   },
   "258774": {
    "name": "Gimashi's Findings",
    "quests": [
     93465
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gimashi",
-   "overall_pct": 100.0
+   "overall_pct": 95.79
   },
   "260237": {
    "name": "Virulent Blood of Agamaggan",
    "quests": [
     93604
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Virulent Blood of Agamaggan",
-   "overall_pct": 100.0
+   "overall_pct": 89.63
   },
   "265357": {
    "name": "Snargl's Snout",
@@ -21175,18 +21175,18 @@
     94533,
     94679
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Snargl",
-   "overall_pct": 87.75
+   "overall_pct": 92.16
   },
   "265738": {
    "name": "Sootfur's Pelt",
    "quests": [
     94617
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Sootfur",
-   "overall_pct": 76.34
+   "overall_pct": 78.09
   },
   "265750": {
    "name": "Chogg's Head",
@@ -21194,9 +21194,9 @@
     95427,
     95562
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Chogg'Zac",
-   "overall_pct": 81.32
+   "overall_pct": 85.52
   },
   "265751": {
    "name": "Zac's Head",
@@ -21204,9 +21204,9 @@
     95427,
     95562
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Chogg'Zac",
-   "overall_pct": 82.05
+   "overall_pct": 87.97
   },
   "265837": {
    "name": "Kilgar's Head",
@@ -21214,7 +21214,7 @@
     94768,
     94890
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Overlord Kilgar",
    "overall_pct": 100.0
   },
@@ -21239,9 +21239,9 @@
    "quests": [
     94842
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Jumbo Crawfish",
-   "overall_pct": 43.45
+   "overall_pct": 41.21
   },
   "266251": {
    "name": "Discarded Doll",
@@ -21264,9 +21264,9 @@
    "quests": [
     94858
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Converted Farmer",
-   "overall_pct": 75.0
+   "overall_pct": 70.55
   },
   "266424": {
    "name": "Twilight Page",
@@ -21451,9 +21451,9 @@
     94968,
     94982
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Overlord Mugg",
-   "overall_pct": 41.67
+   "overall_pct": 44.37
   },
   "267104": {
    "name": "Tome of Twilight",
@@ -21461,9 +21461,9 @@
     94972,
     94984
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Nar'gurk",
-   "overall_pct": 37.84
+   "overall_pct": 42.92
   },
   "267223": {
    "name": "Pawprint Tracing",
@@ -21566,9 +21566,9 @@
    "quests": [
     95120
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Old Rot-Chum",
-   "overall_pct": 93.43
+   "overall_pct": 93.64
   },
   "268344": {
    "name": "Saltwater Murloc Eye",
@@ -21673,9 +21673,9 @@
    "quests": [
     95254
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Trapclaw",
-   "overall_pct": 90.81
+   "overall_pct": 92.51
   },
   "268632": {
    "name": "Beast Entrails",
@@ -21807,9 +21807,9 @@
    "quests": [
     95267
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Monstrous Threshadon",
-   "overall_pct": 94.39
+   "overall_pct": 96.47
   },
   "268664": {
    "name": "Rotflesh Mushroom",
@@ -21854,18 +21854,18 @@
    "quests": [
     95326
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Venture Co. Agent",
-   "overall_pct": 29.29
+   "overall_pct": 45.31
   },
   "271425": {
    "name": "Blademaster's Banner",
    "quests": [
     95912
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Blademaster Kaijo",
-   "overall_pct": 88.31
+   "overall_pct": 82.91
   },
   "271431": {
    "name": "Fresh Apple",
@@ -21888,9 +21888,9 @@
    "quests": [
     95913
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Plains Coyote",
-   "overall_pct": 16.58
+   "overall_pct": 22.19
   },
   "271611": {
    "name": "Cubic Draconia",
@@ -21945,9 +21945,9 @@
    "quests": [
     95988
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Shore Crawler",
-   "overall_pct": 12.21
+   "overall_pct": 11.13
   },
   "271653": {
    "name": "Goblin Degreaser",
@@ -22009,9 +22009,9 @@
     95984,
     96104
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Roving Tallstrider",
-   "overall_pct": 15.56
+   "overall_pct": 15.04
   },
   "271823": {
    "name": "Wildflower",
@@ -22035,9 +22035,9 @@
     95991,
     95992
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ghostmaw",
-   "overall_pct": 81.95
+   "overall_pct": 85.54
   },
   "271877": {
    "name": "Wood Bundle",
@@ -22076,18 +22076,18 @@
    "quests": [
     96126
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026 (late pull)",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Gronok the Butcher",
-   "overall_pct": 91.3
+   "overall_pct": 91.5
   },
   "274029": {
    "name": "Ornate Shackle Key",
    "quests": [
     96335
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "The Questioner",
-   "overall_pct": 11.45
+   "overall_pct": 25.67
   },
   "274044": {
    "name": "Twisted Fire Totem",
@@ -22422,9 +22422,9 @@
    "quests": [
     96772
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Blazeroar",
-   "overall_pct": 8.57
+   "overall_pct": 15.75
   },
   "277112": {
    "name": "Zum'rah's Head",
@@ -22573,9 +22573,9 @@
    "quests": [
     97420
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 11 Nov 2026",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Venture Co. Mechanic",
-   "overall_pct": 1.58
+   "overall_pct": 4.14
   },
   "278186": {
    "name": "Brilliantly Polished Bangle",
@@ -22678,9 +22678,9 @@
    "quests": [
     98233
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Corrosive Swamp Ooze",
-   "overall_pct": 35.34
+   "overall_pct": 26.76
   },
   "280459": {
    "name": "Crystal Infused Scale",
@@ -22791,9 +22791,9 @@
    "quests": [
     88809
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Lord Sarthiss",
-   "overall_pct": 33.33
+   "overall_pct": 61.4
   },
   "281052": {
    "name": "Ombassa's Hide",
@@ -22801,9 +22801,9 @@
     95986,
     96105
    ],
-   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-12",
+   "source": "nether.wowhead.com/forever/tooltip (single dropper), 2026-11-29",
    "dropped_by": "Ombassa",
-   "overall_pct": 99.6
+   "overall_pct": 99.83
   },
   "8705": {
    "name": "OOX-22/FE Distress Beacon",

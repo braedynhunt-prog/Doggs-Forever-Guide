@@ -226,3 +226,17 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        3,559 rows built from QuestieTrace player traces). questiedb_baked.py does not read it. Compared once with
                        data\zone_*.json: of the shaman guide's 1,075 quests 955 are in both and 953 agree. It is not a source in
                        sources.json.
+
+29 Nov 2026 - QuestieDB 1.1.7, client build 1.60.1.71139
+  qdb\                 refreshed to QuestieDB Forever 1.1.7 (bundle v12.16.0+v1.1.7, published 28 Nov 09:49 UTC; contract 4 -> 5,
+                       which only adds pet food data; row layouts unchanged, 36 / 15 / 7 / 16 columns): nothing removed, +173 quests
+                       (6,087), 835 quest rows changed (265 required level [3], 177 zone [16], 137 finisher, 72 starter, 45 any-of
+                       prerequisite [12]); npc +8 (15,571), 2,904 rows changed (1,559 spawns, 1,149 rank [5]: dungeon mobs and bosses
+                       are now ranked elite); object +196 (7,485), 277 changed; item +116 (23,978), 728 changed. check_guide.py went
+                       from 25 to 26 problems (55:23 Sisters In Duty needs Eyes of the Sentinels 98067). verify.py --all went from
+                       85 to 71 findings: the 23 Ursolan lines of chapter 55 are checkable now and agree; 11 findings are not in
+                       the baseline (list and proposals in docs\audit-2026-11-29.md). 1.1.1 is in git history.
+  QuestXP              the bundle's xpDB-traces.lua (generated 27 Nov, 3,743 rows) compared again with data\zone_*.json: of the
+                       shaman guide's 1,061 quests 956 are in both and 954 agree (Seeking Caitlin 95737 and Lost Relic Carry 95810:
+                       Wowhead 630, traces 1,250); For Further Study 98313 has 255 XP in the traces and none on Wowhead.
+  client\1.60.1.71139\ the twelve tables for the 25 Nov build; diff in client\README.txt.

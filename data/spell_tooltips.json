@@ -1,5 +1,5 @@
 {
- "pulled": "2026-11-13",
+ "pulled": "2026-11-29",
  "endpoint": "https://nether.wowhead.com/forever/tooltip/spell/<id>",
  "note": "Cast tooltips are rendered for a level-60 viewer (Rockbiter 194 / 355, Windfury 104 / 221 are the level-60 values). 16281-16284 (Flurry ranks) return 404. 13 Nov 2026: re-pulled after the class tuning that went live 12 Nov - Stormstrike 17364 reads 100% weapon damage / 8 sec cooldown (was 150% / 6), the four Windfury Weapon tooltips lost the line about disabling the Windfury Totem benefit, Windfury Totem 8512 / 10613 / 10614 added; the other 23 are unchanged.",
  "spell_pages": {
