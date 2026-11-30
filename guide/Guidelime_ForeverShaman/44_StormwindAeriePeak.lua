@@ -5,7 +5,6 @@ Guidelime.registerGuide([[
 [OC]|cffffffffLevel check|r  -  this chapter wants level 42. The highest required level of its quests is 40 (Vital Supplies and Supplies for Nethergarde); the 42 is the ground: the dragonkin round the Pool of Tears are 41-45 and the Hinterlands mobs on the walk to Rhapsody 41-44. Nothing here has to be killed. Under 42: ride round the packs, come into the Pool's ring from the south, and on the Hinterlands walk keep to the road
 [OC]|cffffffffStormwind and Aerie Peak|r  -  you start in Ironforge after chapter 43 with the hearth at Farholde Keep. This chapter binds Stormwind: from the Pool of Tears the hearth (or Astral Recall) takes you straight back to Brohann. Every flight point it uses is known (Stormwind, Darkshire, Nethergarde Keep, Aerie Peak). 7 quests, 12,290 XP and 50s; no quest here has a reward choice
 [OC]|cffffcc00Carried in:|r Delivering Closure (94893, Marshal Ryan's Crest), only if you were given it: it is handed in in Stormwind. Friz Frazzlespark's errands (I Know a Guy 95295, From Port to Port 95219, Shipping and Handling 95296 if taken) ride on untouched
-[OC]|cffffcc00Training:|r the level 42 row was bought in Ironforge in chapter 43; Farseer Maret Firetend in Aerie Peak is the fallback if you skipped it. The level 44 row is chapter 48's
 
 [OC]|cffffffffStormwind|r  -  one sweep: the Dwarven District, the Keep and Cathedral Square if you carry their quests, the Mage Quarter, the Trade District, the gate
 Take the Deeprun Tram at the far east end of Tinker Town to Stormwind [G76,51 Ironforge]
@@ -38,8 +37,6 @@ At [TAR352 Dungar Longdrink], |cFFfff8a3Fly to [F Aerie Peak]|r (through Ironfor
 [OC]|cffffffffAerie Peak|r  -  the Wildhammer Sentries and the Trained Razorbeaks are friendly
 At [TAR5635 Falstad Wildhammer], [QT1449] (1,800 XP) [QA1450 Gryphon Master Talonaxe] (890 XP: inside the Aerie Peak Aviary) [G11.8,46.8 The Hinterlands]
 At [TAR5636 Gryphon Master Talonaxe] in the Aviary, [QT1450] (890 XP) [QA1451 Rhapsody Shindigger] (1,800 XP: seek out Rhapsody east of Aerie Peak) [G9.8,44.5 The Hinterlands]
-[O][A Shaman] Only if you did not buy the level 42 row in Ironforge in chapter 43: at [TAR270263 Farseer Maret Firetend], [T] train the sheet's level 42 row (Grace of Air Totem 1 - 1g 60s, Fire Nova 4 - 1g 89s 47c; later: Windfury Totem 2 - 1g 60s). She has no Ghost Wolf [G14.4,42.6 The Hinterlands]
-[O]At [TAR11097 Drakk Stonehand], [T] train Artisan Leatherworking (5g) - only if your Leatherworking is 200; his character-level gate is |cffffcc00unverified|r [G13.4,43.5 The Hinterlands]
 [OC]|cffffffffTo Rhapsody|r  -  east out of Aerie Peak along the road, about 15 units (the road is |cffffcc00unverified|r). On the way (none elite): Mangy Silvermanes 41-42 at 17-24,48-53, Vicious Owlbeasts 42-43 and Silvermane Wolves 43-44 at 24-28,49-53. Just east of Rhapsody stand the Highvale elves (43-47) and Vengeful Spirits (45) at 28-30,43-50: do not go east of x 28
 At [TAR5634 Rhapsody Shindigger], [QT1451] (1,800 XP) [QA1452 Rhapsody's Kalimdor Kocktail] (3,600 XP at Rhapsody in chapter 48: 3 Roc Gizzards in Tanaris, 3 Ironfur Livers and 3 Groddoc Livers in Feralas) [G26.9,48.6 The Hinterlands]
 Walk back west to the flight master, Guthrum Thunderfist; chapter 45 flies from him [G11.1,46.1 The Hinterlands]

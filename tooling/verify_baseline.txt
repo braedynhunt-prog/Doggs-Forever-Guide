@@ -16,12 +16,11 @@ questnpc  22_ExcavationSite.lua:45  [QT95647] Lost in the Thicket Things: DB lis
 questnpc  22_ExcavationSite.lua:45  [QA95809] Heartwoven: DB lists no starter at all; line has [TAR262681 Ardin Grassman]
 questnpc  22_ExcavationSite.lua:59  [QA95810] Lost Relic Carry: starter in the DB is item 270865; line has [TAR1077 Prospector Whelgar] (fine if the TAR is just the nearby NPC)
 questnpc  37_SwampOfSorrows.lua:24  [QA1392] Noboru the Cudgel: starter in the DB is item 6196; line has [TAR5477 Noboru the Cudgel] (fine if the TAR is just the nearby NPC)
-questnpc  39c_Alterac.lua:29  [QA522] Assassin's Contract: starter in the DB is item 3668; line has [TAR2434 Shadowy Assassin] (fine if the TAR is just the nearby NPC)
-questnpc  43_KroldokStronghold.lua:33  [QA94980] Krol'dok Moulding: starter in the DB is item 267138; line has [TAR259256 Tunk] (fine if the TAR is just the nearby NPC)
-questnpc  50_FeralasII.lua:36  [QA95555] ?: quest not in the Forever DB (not checkable)
-questnpc  52_SearingGorge.lua:74  [QA4451] The Key to Freedom: starter in the DB is item 11818; line has [TAR5844 Dark Iron Slaver] (fine if the TAR is just the nearby NPC)
-questnpc  56_UnGoro.lua:57  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
-questnpc  56_UnGoro.lua:86  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
+questnpc  39c_Alterac.lua:28  [QA522] Assassin's Contract: starter in the DB is item 3668; line has [TAR2434 Shadowy Assassin] (fine if the TAR is just the nearby NPC)
+questnpc  43_KroldokStronghold.lua:40  [QA94980] Krol'dok Moulding: starter in the DB is item 267138; line has [TAR259256 Tunk] (fine if the TAR is just the nearby NPC)
+questnpc  52_SearingGorge.lua:97  [QA4451] The Key to Freedom: starter in the DB is item 11818; line has [TAR5844 Dark Iron Slaver] (fine if the TAR is just the nearby NPC)
+questnpc  56_UnGoro.lua:56  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
+questnpc  56_UnGoro.lua:83  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
 tar  05_Westfall.lua:46  Defias Trapper [G44.0,33.0] is 4.6 from the nearest spawn 46.4,36.9
 tar  05_Westfall.lua:78  Odd Child [G41.2,79.0] is 6.4 from the nearest spawn 42.8,72.8
 tar  05_Westfall.lua:87  Murloc Oracle [G28.0,65.0] is 3.8 from the nearest spawn 27.7,68.8
@@ -44,10 +43,12 @@ tar  39b_RazorfenDowns.lua:23  Belnistrasz (8516) has no spawn in The Barrens (n
 tar  39b_RazorfenDowns.lua:24  Belnistrasz (8516) has no spawn in The Barrens (no spawn data in the DB at all)
 tar  39b_RazorfenDowns.lua:26  Belnistrasz (8516) has no spawn in The Barrens (no spawn data in the DB at all)
 tar  39b_RazorfenDowns.lua:34  Amnennar the Coldbringer (7358) has no spawn in The Barrens (no spawn data in the DB at all)
-tar  39c_Alterac.lua:54  Scarlet Commander Mograine (3976) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
-tar  39c_Alterac.lua:56  High Inquisitor Whitemane (3977) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
-tar  40_RivergladesII.lua:47  Farholde Scout [G29.3,45.7] is 21.1 from the nearest spawn 42.9,61.9
-tar  53_TanarisII.lua:47  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
+tar  39c_Alterac.lua:53  Scarlet Commander Mograine (3976) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
+tar  39c_Alterac.lua:55  High Inquisitor Whitemane (3977) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
+tar  40_RivergladesII.lua:42  Farholde Scout [G29.3,45.7] is 21.1 from the nearest spawn 42.9,61.9
+tar  52_SearingGorge.lua:60  Remains of a Paladin (6912) has no spawn in Badlands (no spawn data in the DB at all)
+tar  52_SearingGorge.lua:67  Archaedas (2748) has no spawn in Badlands (no spawn data in the DB at all)
+tar  53_TanarisII.lua:43  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
 gates  01b_DunMorogh.lua:15  Camping 101: Cooking needs Cooking 1 but the route has not learned Cooking yet
 gates  01b_DunMorogh.lua:16  Camping 101: Fishing needs Fishing 1 but the route has not learned Fishing yet
 gates  01b_DunMorogh.lua:16  Camping 101: First Aid needs First Aid 1 but the route has not learned First Aid yet

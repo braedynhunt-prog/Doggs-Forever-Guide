@@ -2,11 +2,10 @@ Guidelime.registerGuide([[
 [N 46-48 Azshara]
 [D Forever Shaman 30-60 (Braedyn)\\Darnassus and Rut'theran hand-ins, then Azshara from Talrendis Point (new flight path and bind): Loh'atu, Berdun and Truesong at 45, then at 47 Saria Fairmoon's chain through the Ruins of Eldarath, Ekkal, Kim'jael, Tymor's runes and Pilot Xiggs on his island. Ends at Talrendis Point's hippogryph master.]
 [GA Alliance]
-[OC]|cffffffffLevel check|r  -  this chapter wants level 47: nine Azshara quests need it (Making Contact, Saria Fairmoon's five, Kim'jael Indeed!, The Legashi Threat, Ill Tidings). Darnassus, Rut'theran and the level-45 Talrendis quests come first, but on quest XP alone you are about 7,300 XP short of 47 when the level-45 quests are done: do the conditional quests here that your level opens (Winter Frontier Fishery if the squid bites; Dragonscale Leatherworking only at Leatherworking 225 with its items), or kill Mosshoof Runners and the Spitelash of the open quests, until you turn 47; do not accept the level-47 quests before. Past Talrendis the mobs run 48-55: Warlord Krellian at the Ruins of Eldarath is 55, the giants on the south and east coasts are 52-55 elites
+[OC]|cffffffffLevel check|r  -  this chapter wants level 47: nine Azshara quests need it (Making Contact, Saria Fairmoon's five, Kim'jael Indeed!, The Legashi Threat, Ill Tidings). Darnassus, Rut'theran and the level-45 Talrendis quests come first, but on quest XP alone you are about 7,300 XP short of 47 when the level-45 quests are done: kill Mosshoof Runners and the Spitelash of the open quests until you turn 47; do not accept the level-47 quests before. Past Talrendis the mobs run 48-55: Warlord Krellian at the Ruins of Eldarath is 55, the giants on the south and east coasts are 52-55 elites
 [OC]|cffffffffDarnassus and Azshara|r  -  you start at Nijel's Point in Desolace (end of chapter 54), hearth = Gadgetzan; it moves to Talrendis Point in this chapter. About 84,300 quest XP from 22 required hand-ins and 5g 3s of quest money; the lines marked "only if" are not counted
 [OC]|cffffcc00Sources:|r givers, hand-ins, mobs and the runes come from the DB; the Rut'theran portal, the Astranaar - Talrendis road, the Wasp Nests, the staff's container, the three tablets and the Mark of the Queen are not in it. The Ursolan furbolg quests have givers and enders in the DB since QuestieDB 1.1.7; whether they are offered to Alliance is unverified (said on each line)
 [OC]|cffffcc00Carried in:|r Doling Justice (2972), Rise of the Silithid (4267) and In Search of Knowledge (2939) from chapter 50; Rise of the Silithid (162) and Handle With Care (3022, the crate) from chapter 53; Arcane Runes (3449) from chapter 52 with the Drawing Kit and the Standard Issue Flare Gun in the bags
-[OC]|cffffcc00Training:|r no shaman trainer on this route; the level 46 and 48 rows wait for Ironforge in chapter 57
 
 [OC]|cffffffffRut'theran Village|r  -  by flight from Nijel's Point
 At [TAR6706 Baritanas Skyriver], |cFFfff8a3Fly to [F Rut'theran Village]|r (the game routes it through Auberdine) [G64.7,10.5 Desolace]
@@ -31,7 +30,7 @@ At [TAR240482 Berdun Cliffbrew], the innkeeper, bind your Hearthstone to [S Talr
 [OC]|cffffffffTalrendis Point|r  -  the level-45 quests; every one of their mobs is 45-49 and within ~25 units north and east of the camp
 At [TAR239822 Commander Truesong], [QA88807 Slay the Spitelash] (4,400 XP: 8 Spitelash Warriors and 8 Spitelash Screamers) [G11.8,78.4 Azshara]
 At [TAR11548 Loh'atu], [QA5535 Spiritual Unrest] (4,200 XP + 50s: 6 Highborne Apparitions and 6 Highborne Lichlings) [QA5536 A Land Filled with Hatred] (4,200 XP + 70s: 6 Haldarr Satyrs, 2 Tricksters and 2 Felsworn) [G11.4,78.2 Azshara]
-At [TAR240482 Berdun Cliffbrew], [QA89001 Home on the Range] (4,400 XP: 5 Mosshoof Hides; he offers Gettin' Buzzed and Winter Frontier Fishery only when it is handed in) [G12.6,77.4 Azshara]
+At [TAR240482 Berdun Cliffbrew], [QA89001 Home on the Range] (4,400 XP: 5 Mosshoof Hides; he offers Gettin' Buzzed only when it is handed in) [G12.6,77.4 Azshara]
 
 [OC]|cffffffffNorth of Talrendis|r  -  the Highborne ruins and the Haldarr Encampment, mobs 45-49 (the wasps come after the hand-ins, when Berdun has given you Gettin' Buzzed). Mosshoof Runners (45-47) graze the whole west strip (x13-23 y47-75): kill them as you pass, and leave the Coursers (52-53) and Stags (51)
 Kill 6 [TAR6116 Highborne Apparition] and 6 [TAR6117 Highborne Lichling] in the ruins north of the camp (x13-18 y66-74) [QC5535] [G16.2,70.5 Azshara]
@@ -42,16 +41,11 @@ At [TAR222478 Sentinel Keldara Sunblade] in the encampment (target this one, lev
 
 [OC]|cffffffffThe Spitelash|r  -  east to the naga, Warriors 46-47 and Screamers 47-48 at x24-39 y43-63. Keep west of x35: the Ruins of Eldarath beyond hold Serpent Guards 48-49, Sirens 50-52 and Warlord Krellian (55)
 Kill 8 [TAR6190 Spitelash Warrior] and 8 [TAR6193 Spitelash Screamer] [QC88807] [G30.8,55.1 Azshara]
-[O]Only at Leatherworking 225 with 2 Tough Scorpid Breastplates, 2 Tough Scorpid Gloves and 10 Worn Dragonscale in your bags: at [TAR7866 Peter Galen] south-east of the Spitelash, among the Mosshoof Coursers (52-53), [QA5141 Dragonscale Leatherworking] [QT5141] (4,200 XP; it shuts Elemental and Tribal Leatherworking for good) [G37.6,65.4 Azshara]
 
 [OC]|cffffffffBack to Talrendis Point|r
 At [TAR11548 Loh'atu], [QT5535] (4,200 XP + 50s) [QT5536] (4,200 XP + 70s) [G11.4,78.2 Azshara]
 At [TAR239822 Commander Truesong], [QT88857] (4,200 XP + 50s) [QT88807] (4,400 XP + 70s) [G11.8,78.4 Azshara]
 At [TAR240482 Berdun Cliffbrew], [QT89001] (4,400 XP) [QA89013 Gettin' Buzzed] (4,400 XP: 5 Wild Honey; he gives you a Pellet Gun) [G12.6,77.4 Azshara]
-[O]Only if you can fish Raw Winter Squid at Talrendis Point (try a few casts first: in Classic it is fished only in the winter months; where it bites on Forever and the skill it needs are not in the data): at [TAR240482 Berdun Cliffbrew], [QA89228 Winter Frontier Fishery] (4,400 XP + 70s: 10 Raw Winter Squid) [G12.6,77.4 Azshara]
-[O]Only with Winter Frontier Fishery: fish 10 Raw Winter Squid in the water by Talrendis Point (unverified) [CI13755,10] [G12.6,77.4 Azshara]
-[O]Only with Winter Frontier Fishery and no Raw Winter Squid biting: abandon it [QS89228] [G12.6,77.4 Azshara]
-[O]Only with the 10 Raw Winter Squid: at [TAR240482 Berdun Cliffbrew], [QT89228] (4,400 XP + 70s) [G12.6,77.4 Azshara]
 Ride back north (about 24 units) to the wasps west of the Haldarr Encampment: shoot the Wasp Nests with the [UI238501 Pellet Gun] and kill the [TAR236028 Honey Wasp] (47-49) for 5 Wild Honey [QC89013] (~60% - budget ~9 kills; the nests are not in the data, and that they release the wasps is unverified). Under 47, kill the Mosshoof Runners on the way too [G19.3,54.8 Azshara]
 Back at Talrendis Point, at [TAR240482 Berdun Cliffbrew], [QT89013] (4,400 XP) [G12.6,77.4 Azshara]
 [OC][A Shaman] |cffffcc00Gear (89013):|r all three rewards are fixed: Berdun's Trusty Rifle is a gun (a shaman cannot use it: vendor it, 1g 53s 26c), the Recipe: Potion of Beast Slaying is Alchemy 280 (vendor it, 25s); drink the Potion of Beast Slaying
@@ -136,7 +130,7 @@ At Saria's Knapsack beside her, [QT89053] (5,650 XP) [QA89470 Ill Tidings] (2,80
 |cFFfff8a3Hearth to [H Talrendis Point]|r (on cooldown: Astral Recall uses the same bind) [G49.4,41.9 Azshara]
 At [TAR239822 Commander Truesong], [QT89470] (2,800 XP + 85s) [G11.8,78.4 Azshara]
 [O]Holding an Ursolan quest you cannot finish now: abandon it before you fly [QS86796] [QS86797] [QS86812] [QS86813] [QS86925] [QS86926] [QS86927] [G11.8,78.4 Azshara]
-[OC]|cffffcc00Gold check:|r this chapter's required quests pay 5g 3s, plus 70s for Winter Frontier Fishery and 1g for Korsa's quests if you did them
+[OC]|cffffcc00Gold check:|r this chapter's required quests pay 5g 3s, plus 1g for Korsa's quests if you did them
 [OC]|cffffcc00Check:|r handed in here: In Search of Knowledge (2939), Feralas: A History (2940), Handle With Care (3022), Doling Justice (2972), both Rise of the Silithid (4267, 162), Spiritual Unrest (5535), A Land Filled with Hatred (5536), Saving a Sentinel (88857), Slay the Spitelash (88807), Home on the Range (89001), Gettin' Buzzed (89013), Arcane Runes (3449), Making Contact (88821), Slithering Looters (88917), Highborne Tablets (88884), Kim'jael Indeed! (3601), The Legashi Threat (86746), Murloc Thieves (89037), A Monumental Task (89038), Your Final Reward (89053), Ill Tidings (89470); the "only if" quests you took, or abandoned above. In the log for later: The Borrower (2941, Curgle Cranklehop in Gadgetzan, chapter 56), Return to Tymor (3461, Ironforge, chapter 57), Return to Ironforge (2977, chapter 57, untouched here); for the next round, Into The Temple of Atal'Hakkar (1475), Cortello's Riddle (624) and, if you took it, 7066. Hearth = Talrendis Point; chapter 56 rebinds
 Walk to the hippogryph master [TAR12577 Jarrodenus]; chapter 56 starts here with the flight to Theramore and Gadgetzan [G11.9,77.6 Azshara]
 

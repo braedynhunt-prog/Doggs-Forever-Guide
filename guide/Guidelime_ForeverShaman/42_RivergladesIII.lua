@@ -5,7 +5,6 @@ Guidelime.registerGuide([[
 [OC]|cffffffffLevel check|r  -  this chapter wants level 42 (the highest required level among its pickups is 40: Eye of Mugg). There is no fight here: under 42, take the quests anyway and let chapter 43's level check decide the run
 [OC]|cffffffffFarholde Keep: the Stronghold pickup|r  -  a short stop where chapter 41's hearth put you: Eye of Mugg for chapter 43 and, if you have it, Delivering Closure. Nothing is handed in here. Hearth = Farholde Keep and it stays there
 [OC]|cffffcc00Carried in:|r Friz Frazzlespark's errands (I Know a Guy, From Port to Port and, if taken, Shipping and Handling) from the end of chapter 41. The hearth is on cooldown from chapter 41; chapter 43 hearths from the Dalaran crater (Astral Recall if it is not ready). Delivering Closure is yours only if you handed in Dying Wish in chapter 40
-[OC]|cffffcc00Training:|r none here; the level-42 shaman row is chapter 43's Ironforge stop
 
 [OC]|cffffffffFarholde Keep|r  -  the Stronghold quest; Demar Brant stands at 66.7,81.0
 At [TAR257558 Demar Brant], [QA94982 Eye of Mugg] (4,850 XP + 1g 30s: Overlord Mugg's eye, Krol'dok Stronghold, chapter 43) [G66.7,81.0 Riverglades]
