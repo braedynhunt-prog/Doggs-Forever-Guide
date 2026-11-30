@@ -1,0 +1,11 @@
+# Elwynn (category 12): 2 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+99366 An Epic Ride | L60 req60 | xp None money 0 | NOXP NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Swift Palomino [18776], Swift Brown Steed [18777], Swift White Steed [18778]
+
+99367 An Epic Ride | L60 req60 | xp None money 0 | NOXP NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Swift Palomino [18776], Swift Brown Steed [18777], Swift White Steed [18778]

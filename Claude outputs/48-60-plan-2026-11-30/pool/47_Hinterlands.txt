@@ -1,0 +1,47 @@
+# Hinterlands (category 47): 7 quests, 29,600 XP; clean (no drop / elite / group / dungeon / skill flag) 3 quests 14,250 XP
+
+2881 Troll Necklace Bounty | L45 req40 | xp None money 0 | NOXP DROP | mobs to 52
+   from: Fraggar Thundermantle [7884] L60 @ Hinterlands 14.8,44.6
+   to:   Fraggar Thundermantle [7884] L60 @ Hinterlands 14.8,44.6
+   pre:  2880 Troll Necklace Bounty (done 48)
+   items: Troll Tribal Necklace [9259] <- 28 mobs (Vilebranch Axe Thrower, Vilebranch Witch Doctor, Vilebranch Headhunter...) RATE 30.2%
+
+2993 Return to the Hinterlands | L47 req40 | xp 2100 money 0 | GROUP
+   from: Thadius Grimshade [8022] L50 @ Blasted Lands 66.9,19.5
+   to:   Gryphon Master Talonaxe [5636] L44 @ Hinterlands 9.8,44.5
+   pre:  2992 The Divination (done 52)
+   unlocks: 2994 Saving Sharpbeak (L51 xp 7350)
+   text: Speak with Gryphon Master Talonaxe.
+
+4787 The Ancient Egg | L50 req40 | xp 5900 money 10325 | GROUP
+   from: Yeh'kinya [8579] L41 @ Tanaris 67.0,22.4
+   to:   Yeh'kinya [8579] L41 @ Tanaris 67.0,22.4
+   pre:  3527 The Prophecy of Mosh'aru (done 51)
+   unlocks: 3528 The God Hakkar (L53 xp 7900)
+   items: Ancient Egg [12402] <- 1 objects (Ancient Egg)
+
+2994 Saving Sharpbeak | L51 req40 | xp 7350 money 22500 | GROUP
+   from: Gryphon Master Talonaxe [5636] L44 @ Hinterlands 9.8,44.5
+   to:   Gryphon Master Talonaxe [5636] L44 @ Hinterlands 9.8,44.5
+   pre:  2993 Return to the Hinterlands (L47 req40)
+   objects: obj Sharpbeak's Cage [144070] @ Hinterlands 53.4,67.1
+   rewards: Gryphon Rider's Stormhammer [9651], Gryphon Rider's Leggings [9652], Gryphon Rider's Crop [270112], Cleansed Vilebranch Icon [270276], Cleansed Vilebranch Medallion [270275]
+
+485 Find OOX-09/HL! | L48 req43 | xp 4400 money 6600 | -
+   from: item OOX-09/HL Distress Beacon [8704]
+   to:   Homing Robot OOX-09/HL [7806] L42 @ Hinterlands 49.4,37.7
+   unlocks: 836 Rescue OOX-09/HL! (L48 xp 5450)
+   text: Take the distress beacon to Oglethorpe's homing robot at the head of the river in the Hinterlands, near Skulk Rock.
+
+836 Rescue OOX-09/HL! | L48 req43 | xp 5450 money 0 | -
+   from: Homing Robot OOX-09/HL [7806] L42 @ Hinterlands 49.4,37.7
+   to:   Oglethorpe Obnoticus [7406] L50 @ Stranglethorn 28.4,76.3
+   pre:  485 Find OOX-09/HL! (L48 req43)
+   unlocks: 3721 An OOX of Your Own (L50 xp 7100)
+   text: Escort OOX-09/HL to the shoreline beyond Overlook Cliff, then report to Oglethorpe Obnoticus in Booty Bay.
+   rewards: Gnomish Inventor Boots [9645], Gnomish Water Sinking Device [9646], Gnomish Floatation Device [270101]
+
+86616 Repurposed Totems | L48 req45 | xp 4400 money 8350 | - | mobs to 47
+   from: Farseer Maret Firetend [270263] L45 @ Hinterlands 14.4,42.6
+   to:   Farseer Maret Firetend [270263] L45 @ Hinterlands 14.4,42.6
+   items: Vilebranch Totem [279225] <- 1 mobs (Vilebranch Soothsayer); 1 objects (Vilebranch Totem)

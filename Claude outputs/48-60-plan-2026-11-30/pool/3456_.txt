@@ -1,0 +1,393 @@
+# 3456 (category 3456): 56 quests, 36,350 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 9,950 XP
+
+9033 Echoes of War | L60 req60 | xp 6600 money 0 | RAID | mobs to 62
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9121 The Dread Citadel - Naxxramas (L60 req60) ; 9122 The Dread Citadel - Naxxramas (L60 req60) ; 9123 The Dread Citadel - Naxxramas (L60 req60)
+   unlocks: 9034 Dreadnaught Breastplate (L60 xp None), 9036 Dreadnaught Legplates (L60 xp None), 9037 Dreadnaught Helmet (L60 xp None), 9038 Dreadnaught Pauldrons (L60 xp None), 9039 Dreadnaught Sabatons (L60 xp None), 9040 Dreadnaught Gauntlets (L60 xp None)
+   kill: Deathknight Captain [16145] L61 ELITE @ 3456 -1.0,-1.0 ; Venom Stalker [15976] L61 ELITE @ 3456 -1.0,-1.0 ; Living Monstrosity [16021] L62 ELITE @ 3456 -1.0,-1.0 ; Stoneskin Gargoyle [16168] L61 ELITE @ 3456 -1.0,-1.0
+
+9043 Redemption Tunic | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Tunic [22350] <- no source in qdb ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22425] no tooltip
+
+9044 Redemption Legguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Legguards [22359] <- no source in qdb ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22427] no tooltip
+
+9045 Redemption Headpiece | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Headpiece [22360] <- no source in qdb ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22428] no tooltip
+
+9046 Redemption Spaulders | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Spaulders [22361] <- 3 mobs (Grobbulus, Gluth, Patchwerk) all-elite RATE ? ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22429] no tooltip
+
+9047 Redemption Boots | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Boots [22365] <- 3 mobs (Gluth, Gothik the Harvester, Instructor Razuvious) all-elite RATE ? ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22430] no tooltip
+
+9048 Redemption Handguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Handguards [22364] <- no source in qdb ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22426] no tooltip
+
+9049 Redemption Girdle | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Girdle [22363] <- 3 mobs (Gluth, Heigan the Unclean, Noth the Plaguebringer) all-elite RATE ? ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22431] no tooltip
+
+9050 Redemption Wristguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Commander Eligor Dawnbringer [16115] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Wristguards [22362] <- 3 mobs (Gluth, Grand Widow Faerlina, Anub'Rekhan) all-elite RATE ? ; Wartorn Plate Scrap [22375] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22424] no tooltip
+
+9054 Cryptstalker Tunic | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   to:   Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Tunic [22350] <- no source in qdb ; Wartorn Chain Scrap [22374] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22436] no tooltip
+
+9056 Cryptstalker Headpiece | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   to:   Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Headpiece [22360] <- no source in qdb ; Wartorn Chain Scrap [22374] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22438] no tooltip
+
+9077 Bonescythe Breastplate | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Breastplate [22349] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22476] no tooltip
+
+9078 Bonescythe Legplates | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Legplates [22352] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcanite Bar [12360] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22477] no tooltip
+
+9079 Bonescythe Helmet | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Helmet [22353] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22478] no tooltip
+
+9080 Bonescythe Pauldrons | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Pauldrons [22354] <- 3 mobs (Grobbulus, Gluth, Patchwerk) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22479] no tooltip
+
+9081 Bonescythe Sabatons | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Sabatons [22358] <- 3 mobs (Gluth, Gothik the Harvester, Instructor Razuvious) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22480] no tooltip
+
+9086 Dreamwalker Tunic | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Tunic [22350] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22488] no tooltip
+
+9087 Dreamwalker Legguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Legguards [22359] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22489] no tooltip
+
+9088 Dreamwalker Headpiece | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Headpiece [22360] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22490] no tooltip
+
+9089 Dreamwalker Spaulders | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Spaulders [22361] <- 3 mobs (Grobbulus, Gluth, Patchwerk) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22491] no tooltip
+
+9090 Dreamwalker Boots | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Boots [22365] <- 3 mobs (Gluth, Gothik the Harvester, Instructor Razuvious) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22492] no tooltip
+
+9091 Dreamwalker Handguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Handguards [22364] <- no source in qdb ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Cured Rugged Hide [15407] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22493] no tooltip
+
+9092 Dreamwalker Girdle | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Girdle [22363] <- 3 mobs (Gluth, Heigan the Unclean, Noth the Plaguebringer) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22494] no tooltip
+
+9093 Dreamwalker Wristguards | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Wristguards [22362] <- 3 mobs (Gluth, Grand Widow Faerlina, Anub'Rekhan) all-elite RATE ? ; Wartorn Leather Scrap [22373] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22495] no tooltip
+
+9095 Frostfire Robe | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Robe [22351] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22496] no tooltip
+
+9096 Frostfire Leggings | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Leggings [22366] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22497] no tooltip
+
+9098 Frostfire Shoulderpads | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Shoulderpads [22368] <- 3 mobs (Grobbulus, Gluth, Patchwerk) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22499] no tooltip
+
+9099 Frostfire Sandals | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Sandals [22372] <- 3 mobs (Gluth, Gothik the Harvester, Instructor Razuvious) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22500] no tooltip
+
+9100 Frostfire Gloves | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Gloves [22371] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb
+   rewards: [22501] no tooltip
+
+9101 Frostfire Belt | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Belt [22370] <- 3 mobs (Gluth, Heigan the Unclean, Noth the Plaguebringer) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Mooncloth [14342] <- no source in qdb
+   rewards: [22502] no tooltip
+
+9102 Frostfire Bindings | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Bindings [22369] <- 3 mobs (Gluth, Grand Widow Faerlina, Anub'Rekhan) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22503] no tooltip
+
+9103 Plagueheart Robe | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Robe [22351] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22504] no tooltip
+
+9104 Plagueheart Leggings | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Leggings [22366] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22505] no tooltip
+
+9105 Plagueheart Circlet | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Circlet [22367] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22506] no tooltip
+
+9108 Plagueheart Gloves | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Gloves [22371] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb
+   rewards: [22509] no tooltip
+
+9110 Plagueheart Bindings | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Bindings [22369] <- 3 mobs (Gluth, Grand Widow Faerlina, Anub'Rekhan) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22511] no tooltip
+
+9111 Robe of Faith | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Father Inigo Montoy [16113] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Father Inigo Montoy [16113] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Robe [22351] <- no source in qdb ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Nexus Crystal [20725] <- no source in qdb
+   rewards: [22512] no tooltip
+
+9115 Sandals of Faith | L60 req60 | xp None money 0 | NOXP RAID DROP REP[529, 9000] | mobs to 63
+   from: Father Inigo Montoy [16113] L60 ELITE @ E Plaguelands 71.7,48.6
+   to:   Father Inigo Montoy [16113] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9033 Echoes of War (L60 req60)
+   items: Desecrated Sandals [22372] <- 3 mobs (Gluth, Gothik the Harvester, Instructor Razuvious) all-elite RATE ? ; Wartorn Cloth Scrap [22376] <- 37 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) all-elite RATE ? ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22516] no tooltip
+
+9120 The Fall of Kel'Thuzad | L60 req60 | xp 9950 money 0 | -
+   from: item The Phylactery of Kel'Thuzad [22520]
+   to:   Father Inigo Montoy [16113] L60 ELITE @ E Plaguelands 71.7,48.6
+   pre:  9121 The Dread Citadel - Naxxramas (L60 req60) ; 9122 The Dread Citadel - Naxxramas (L60 req60) ; 9123 The Dread Citadel - Naxxramas (L60 req60)
+   text: Take the Phylactery of Kel'Thuzad to Light's Hope Chapel in the Eastern Plaguelands.
+   rewards: [23206] no tooltip, [23207] no tooltip
+
+9229 The Fate of Ramaladni | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   to:   Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   pre:  9033 Echoes of War (L60 req60)
+   unlocks: 9230 Ramaladni's Icy Grasp (L60 xp 6600)
+   items: Fate of Ramaladni [22708] <- 53 mobs (Dread Creeper, Carrion Spinner, Venom Stalker...) RATE ?
+
+9230 Ramaladni's Icy Grasp | L60 req60 | xp 6600 money 0 | RAID | mobs to 62
+   from: Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   to:   Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   pre:  9229 The Fate of Ramaladni (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Blue Sapphire [12361] <- 87 mobs (Skeletal Terror, Scarlet Worker, Vilebranch Witch Doctor...); 14 objects (Small Thorium Vein) ; Arcanite Bar [12360] <- no source in qdb
+   rewards: [22707] no tooltip
+
+9232 The Only Song I Know... | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9033 Echoes of War (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Blue Sapphire [12361] <- 87 mobs (Skeletal Terror, Scarlet Worker, Vilebranch Witch Doctor...); 14 objects (Small Thorium Vein)
+   rewards: [22700] no tooltip, [22699] no tooltip, [22702] no tooltip, [22701] no tooltip
+
+9233 Omarion's Handbook | L60 req60 | xp None money 0 | NOXP RAID REP[529, 21000]
+   from: item Omarion's Handbook [22719]
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9121 The Dread Citadel - Naxxramas (L60 req60) ; 9122 The Dread Citadel - Naxxramas (L60 req60) ; 9123 The Dread Citadel - Naxxramas (L60 req60)
+   unlocks: 9234 Icebane Gauntlets (L60 xp None), 9235 Icebane Bracers (L60 xp None), 9236 Icebane Breastplate (L60 xp None), 9237 Glacial Cloak (L60 xp None), 9238 Glacial Wrists (L60 xp None), 9239 Glacial Gloves (L60 xp None)
+   text: Take Omarion's Handbook to Craftsman Wilhelm at Light's Hope Chapel in the Eastern Plaguelands. 
+
+9234 Icebane Gauntlets | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Thorium Bar [12359] <- no source in qdb ; Arcanite Bar [12360] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ?
+   rewards: [22670] no tooltip
+
+9235 Icebane Bracers | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Thorium Bar [12359] <- no source in qdb ; Arcanite Bar [12360] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ?
+   rewards: [22671] no tooltip
+
+9236 Icebane Breastplate | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Thorium Bar [12359] <- no source in qdb ; Arcanite Bar [12360] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ?
+   rewards: [22669] no tooltip
+
+9237 Glacial Cloak | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Ironweb Spider Silk [14227] <- 31 mobs (Carrion Lurker, Venom Mist Lurker, Plague Lurker...) RATE 13.0%
+   rewards: [22658] no tooltip
+
+9238 Glacial Wrists | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Ironweb Spider Silk [14227] <- 31 mobs (Carrion Lurker, Venom Mist Lurker, Plague Lurker...) RATE 13.0%
+   rewards: [22655] no tooltip
+
+9239 Glacial Gloves | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Ironweb Spider Silk [14227] <- 31 mobs (Carrion Lurker, Venom Mist Lurker, Plague Lurker...) RATE 13.0%
+   rewards: [22654] no tooltip
+
+9240 Glacial Vest | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Ironweb Spider Silk [14227] <- 31 mobs (Carrion Lurker, Venom Mist Lurker, Plague Lurker...) RATE 13.0%
+   rewards: [22652] no tooltip
+
+9241 Polar Bracers | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Enchanted Leather [12810] <- vendor ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22663] no tooltip
+
+9242 Polar Gloves | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Enchanted Leather [12810] <- vendor ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22662] no tooltip
+
+9243 Polar Tunic | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Enchanted Leather [12810] <- vendor ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22661] no tooltip
+
+9244 Icy Scale Bracers | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Heavy Scorpid Scale [15408] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22665] no tooltip
+
+9245 Icy Scale Gauntlets | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Heavy Scorpid Scale [15408] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22666] no tooltip
+
+9246 Icy Scale Breastplate | L60 req60 | xp None money 0 | NOXP RAID DROP | mobs to 63
+   from: Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   to:   Craftsman Wilhelm [16376] L57 @ E Plaguelands 71.2,49.9
+   pre:  9233 Omarion's Handbook (L60 req60)
+   items: Frozen Rune [22682] <- 1 objects (Frozen Rune) ; Heavy Scorpid Scale [15408] <- no source in qdb ; Essence of Water [7080] <- 12 mobs (Toxic Horror, Blighted Surge, Plague Ravager...) RATE ? ; Cured Rugged Hide [15407] <- no source in qdb
+   rewards: [22664] no tooltip

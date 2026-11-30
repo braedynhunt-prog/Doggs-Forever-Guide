@@ -1,0 +1,12 @@
+# Dun Morogh (category 1): 2 quests, 3,300 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 3,300 XP
+
+99209 Swift as the Wind | L60 req60 | xp None money 0 | NOXP | mobs to 10
+   from: Ultham Ironhorn [4772] L10 @ Dun Morogh 63.8,50.1 (2)
+   to:   Veron Amberstill [1261] L10 @ Dun Morogh 63.5,50.6
+   kill: Ultham Ironhorn [4772] L10 @ Dun Morogh 63.8,50.1 (2)
+
+99210 An Epic Ride | L60 req60 | xp 3300 money 0 | - | mobs to 2
+   from: Veron Amberstill [1261] L10 @ Dun Morogh 63.5,50.6
+   to:   Veron Amberstill [1261] L10 @ Dun Morogh 63.5,50.6
+   kill: Swift Gray Ram [276737] L1-2 @ Dun Morogh 64.2,50.4 ; Swift Brown Ram [276779] L1-2 @ Dun Morogh 64.5,50.3 ; Swift White Ram [276783] L1-2 @ Dun Morogh 63.7,50.5
+   rewards: Swift White Ram [18785], Swift Brown Ram [18786], Swift Gray Ram [18787]

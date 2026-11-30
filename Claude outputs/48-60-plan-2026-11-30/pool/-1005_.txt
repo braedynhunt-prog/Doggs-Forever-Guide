@@ -1,0 +1,7 @@
+# -1005 (category -1005): 1 quests, 6,600 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 6,600 XP
+
+8149 Honoring a Hero | L60 req30 | xp 6600 money 0 | -
+   from: Wagner Hammerstrike [15011] L55 @ Dun Morogh 52.6,36.0
+   to:   Wagner Hammerstrike [15011] L55 @ Dun Morogh 52.6,36.0
+   text: Travel to Uther's Tomb in Western Plaguelands and use Uther's Tribute at his statue, and then return to Wagner Hammerstrike outside Ironforge before the Harvest Festival is over.
+   rewards: [20009] no tooltip

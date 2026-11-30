@@ -1,0 +1,39 @@
+# 2717 (category 2717): 7 quests, 14,900 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+7848 Attunement to the Core | L60 req55 | xp 6600 money 0 | DUNGEON
+   from: Lothos Riftwaker [14387] L60 ELITE @ Searing Gorge 32.1,94.7
+   to:   Lothos Riftwaker [14387] L60 ELITE @ Searing Gorge 32.1,94.7
+   items: Core Fragment [18412] <- 1 objects (Core Fragment)
+
+6642 Favor Amongst the Brotherhood, Dark Iron Ore | L60 req60 | xp None money 0 | NOXP DUNGEON REP[59, 1]
+   from: Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Dark Iron Ore [11370] <- 1 objects (Dark Iron Deposit)
+
+6643 Favor Amongst the Brotherhood, Fiery Core | L60 req60 | xp None money 0 | NOXP DUNGEON DROP REP[59, 1] | mobs to 63
+   from: Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Fiery Core [17010] <- 5 mobs (Molten Destroyer, Firewalker, Flameguard...) all-elite RATE ?
+
+6644 Favor Amongst the Brotherhood, Lava Core | L60 req60 | xp None money 0 | NOXP DUNGEON DROP REP[59, 1] | mobs to 63
+   from: Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Lava Core [17011] <- 7 mobs (Molten Destroyer, Lava Annihilator, Golemagg the Incinerator...) all-elite RATE ?
+
+6645 Favor Amongst the Brotherhood, Core Leather | L60 req60 | xp None money 0 | NOXP DUNGEON REP[59, 1]
+   from: Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Core Leather [17012] <- no source in qdb
+
+6646 Favor Amongst the Brotherhood, Blood of the Mountain | L60 req60 | xp None money 0 | NOXP DUNGEON REP[59, 1] | mobs to 63
+   from: Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Blood of the Mountain [11382] <- 17 mobs (Firegut Brute, War Reaver, Scalding Broodling...); 1 objects (Dark Iron Deposit)
+
+8578 Scrying Goggles? No Problem! | L60 req60 | xp 8300 money 0 | RAID DROP REP[910, 0] | mobs to 63
+   from: obj Inconspicuous Crate [180642] @ silverpine-forest 46.2,86.7
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8577 Stewvul, Ex-B.F.F. (L60 req60)
+   unlocks: 8728 The Good News and The Bad News (L60 xp 6600)
+   items: Narain's Scrying Goggles [20951] <- 18 mobs (Ragnaros, Flamewaker, Magmadar...) RATE ?
+   rewards: Major Rejuvenation Potion [18253]

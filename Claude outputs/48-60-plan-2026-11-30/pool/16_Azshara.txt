@@ -1,0 +1,205 @@
+# Azshara (category 16): 32 quests, 164,920 XP; clean (no drop / elite / group / dungeon / skill flag) 16 quests 63,870 XP
+
+98096 Sisters In Duty | L47 req45 | xp 420 money 0 | -
+   from: Sentinel Dalia Sunblade [8396] L44 @ Darnassus 39.6,89.5
+   to:   Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   pre:  98067 Eyes of the Sentinels (L11 req1)
+   text: Seek out Commander Truesong at Talrendis Point in Azshara for information about Keldara Sunblade's whereabouts.
+
+3381 A Meeting with the Master | L48 req45 | xp 2200 money 0 | SIDE? NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+
+89228 Winter Frontier Fishery | L48 req45 | xp 4400 money 8350 | -
+   from: Berdun Cliffbrew [240482] L45 @ Azshara 12.6,77.4
+   to:   Berdun Cliffbrew [240482] L45 @ Azshara 12.6,77.4
+   pre:  89001 Home on the Range (done 55) ; 91488 Home on the Range (HORDE)
+   exclusive to: [91610]
+   unlocks: 89015 Deadliest Catch (L56 xp 5800)
+   items: Winter Squid [13755] <- no source in qdb
+
+88809 Preserving Eldarath | L52 req45 | xp 5100 money 12700 | DROP | mobs to 52
+   from: Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   to:   Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   pre:  88807 Slay the Spitelash (done 55)
+   unlocks: 88813 The Head of the Serpent (L55 xp 5650)
+   items: Eldarath Relic [280608] <- 3 mobs (Spitelash Serpent Guard, Spitelash Siren, Spitelash Myrmidon) RATE 14.4% ; Lord Sarthiss' Head [280610] <- 1 mobs (Lord Sarthiss) RATE 61.4%
+
+3421 Return Trip | L55 req45 | xp None money 0 | NOXP
+   from: Nyrill [8399] L39 @ Azshara 26.5,46.3
+   to:   Nyrill [8399] L39 @ Azshara 26.5,46.3
+
+3503 Meeting with the Master | L55 req45 | xp None money 0 | NOXP
+   from: Sanath Lim-yo [8395] L50 @ Azshara 28.1,50.1
+   to:   Sanath Lim-yo [8395] L50 @ Azshara 28.1,50.1
+
+92345 Beneath Nordrassil | L55 req45 | xp 560 money 0 | -
+   from: Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   to:   Mathrengyl Bearwalker [4217] L60 @ Darnassus 35.4,8.4
+   exclusive to: [92346]
+   unlocks: 92344 Get to the Roots of It (L55 xp 5650)
+   text: Speak to Mathrengyl Bearwalker at the Cenarion Enclave in Darnassus.
+
+3141 Loramus | L57 req45 | xp 600 money 0 | - | mobs to 60
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   pre:  2744 The Demon Hunter (L60 req45)
+   unlocks: 3508 Breaking the Ward (L58 xp 3100)
+   kill: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+
+3508 Breaking the Ward | L58 req45 | xp 3100 money 0 | -
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   pre:  3141 Loramus (L57 req45)
+   unlocks: 3509 The Name of the Beast (L58 xp 6200)
+   text: Wait for Loramus to complete the enlightenment spell.
+
+3509 The Name of the Beast | L58 req45 | xp 6200 money 17050 | -
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Lord Arkkoroc [6134] L60 ELITE @ Azshara 77.1,42.8
+   pre:  3508 Breaking the Ward (L58 req45)
+   unlocks: 3510 The Name of the Beast (L58 xp 6200)
+   text: Speak with Lord Arkkoroc in Azshara. Begin your search at the waters edge to find the Temple of Arkkoran.
+
+3510 The Name of the Beast | L58 req45 | xp 6200 money 29196 | GROUP DROP ELITE | mobs to 55
+   from: Lord Arkkoroc [6134] L60 ELITE @ Azshara 77.1,42.8
+   to:   Lord Arkkoroc [6134] L60 ELITE @ Azshara 77.1,42.8
+   pre:  3509 The Name of the Beast (L58 req45)
+   unlocks: 3511 The Name of the Beast (L58 xp 3100)
+   items: Hetaera's Beaten Head [10599] <- 1 mobs (Hetaera) all-elite RATE 68.75% ; Hetaera's Bloodied Head [10598] <- 1 mobs (Hetaera) all-elite RATE 75.0% ; Hetaera's Bruised Head [10600] <- 1 mobs (Hetaera) all-elite RATE 75.0%
+
+3511 The Name of the Beast | L58 req45 | xp 3100 money 0 | -
+   from: Lord Arkkoroc [6134] L60 ELITE @ Azshara 77.1,42.8
+   to:   Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   pre:  3510 The Name of the Beast (L58 req45)
+   unlocks: 3602 Azsharite (L58 xp 7750)
+   text: Take the temper back to Loramus Thalipedes. 
+
+3602 Azsharite | L58 req45 | xp 7750 money 33458 | GROUP
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   pre:  3511 The Name of the Beast (L58 req45)
+   unlocks: 3621 The Formation of Felbane (L58 xp 4650)
+   items: Crystallized Azsharite [10714] <- 4 objects (Azsharite Formation)
+
+3621 The Formation of Felbane | L58 req45 | xp 4650 money 12788 | -
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Galvan the Ancient [7802] L60 @ Stranglethorn 50.6,20.5
+   pre:  3602 Azsharite (L58 req45)
+   unlocks: 3625 Enchanted Azsharite Fel Weaponry (L58 xp 620)
+   text: Take the Shipment to Galvan the Ancient in Stranglethorn Vale.
+
+5534 Kim'jael's "Missing" Equipment | L53 req47 | xp 6550 money 19585 | DROP | mobs to 55
+   from: Kim'jael [8420] L46 @ Azshara 53.5,21.8
+   to:   Kim'jael [8420] L46 @ Azshara 53.5,21.8
+   pre:  3601 Kim'jael Indeed! (done 55)
+   items: Some Rune [13815] <- 4 mobs (Spitelash Siren, Spitelash Myrmidon, Spitelash Battlemaster...) RATE 4.0%
+
+86747 Legashi Horns | L53 req47 | xp 530 money 0 | NOSTART
+   from: ?
+   to:   Ekkal [235903] L50 @ Azshara 42.0,38.9
+   pre:  86746 The Legashi Threat (done 55)
+
+86814 Blackmaw Counter-Offensive | L55 req47 | xp 7050 money 4000 | GROUP ELITE | mobs to 55
+   from: Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   to:   Gatekeeper Rageroar [236573] L55 @ Azshara 42.3,20.1
+   kill: Prince Halanox [235892] L55 ELITE @ Azshara 67.0,18.9 (7)
+   rewards: Sacred Bangle [260183], Cliff Walker's Cinch [260184], Hippogryph Hide Boots [260185]
+
+87346 Chieftain Bloodmaw | L55 req47 | xp 5650 money 13419 | SIDE? DROP | mobs to 56
+   from: Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   to:   Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   items: Bloodmaw's Basher [236631] <- 1 mobs (Chieftain Bloodmaw) RATE 12.07%
+
+88812 Reclaiming Ravencrest | L55 req47 | xp 5650 money 16783 | -
+   from: Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   to:   Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   pre:  88807 Slay the Spitelash (done 55)
+   unlocks: 88813 The Head of the Serpent (L55 xp 5650)
+   text: Kill 5 Spitelash Battlemasters, 5 Spitelash Enchantresses, and nullify the 3 Naga Power Stones near Ravencrest Monument for Commander Truesong in Azshara.
+
+88813 The Head of the Serpent | L55 req47 | xp 5650 money 0 | DROP | mobs to 55
+   from: Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   to:   Commander Truesong [239822] L45 @ Azshara 11.8,78.4
+   pre:  88809 Preserving Eldarath (L52 req45) ; 88812 Reclaiming Ravencrest (L55 req47)
+   items: Krellian's Head [238057] <- 1 mobs (Warlord Krellian) RATE 78.95%
+   rewards: Prelate's Orb [260208], Truesong's Hammer [260209]
+
+3382 A Crew Under Fire | L57 req48 | xp 6000 money 15750 | -
+   from: Captain Vanessa Beltis [8380] L50 @ Azshara 53.1,87.8
+   to:   Captain Vanessa Beltis [8380] L50 @ Azshara 53.1,87.8
+   text: Defend Captain Vanessa Beltis, her crew and the Horizon Scout's passengers against the naga attack. Captain Vanessa Beltis must survive.
+
+90813 Pay Dirt! | L53 req50 | xp 6550 money 0 | NOSTART DROP ELITE | mobs to 55
+   from: ?
+   to:   Berdun Cliffbrew [240482] L45 @ Azshara 12.6,77.4
+   items: Humongous Crystal [243203] <- 3 mobs (Cliff Breaker, Cliff Thunderer, Cliff Walker) all-elite RATE 6.4%
+   rewards: Big Bag o' Gold [243299]
+
+89015 Deadliest Catch | L56 req50 | xp 5800 money 0 | GROUP DROP ELITE | mobs to 63
+   from: Berdun Cliffbrew [240482] L45 @ Azshara 12.6,77.4
+   to:   Berdun Cliffbrew [240482] L45 @ Azshara 12.6,77.4
+   pre:  89228 Winter Frontier Fishery (L48 req45) ; 91610 Winter Frontier Fishery (HORDE)
+   items: Mammoth Shark Steak [238507] <- 2 mobs (Mammoth Shark, Ravenous Shark) all-elite RATE 93.5%
+   rewards: A Bigger Shield [260210], Panic Hands [260211], Bad Hat [260212]
+
+91877 Demon Hunter's Hunter | L55 req55 | xp 560 money 0 | -
+   from: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   to:   Maerion Thaelemaches [267097] L60 ELITE @ Hyjal 63.4,26.1
+   text: Find Maerion Thaelemaches somewhere on Mount Hyjal.
+
+6805 Stormers and Rumblers | L57 req55 | xp 6000 money 0 | - | mobs to 58
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   unlocks: 6821 Eye of the Emberseer (L60 xp 8300)
+   kill: Dust Stormer [11744] L55-57 @ Silithus 24.4,22.0 (150) ; Desert Rumbler [11746] L56-58 @ Silithus 23.3,13.7 (75)
+
+6821 Eye of the Emberseer | L60 req55 | xp 8300 money 0 | RAID DROP | mobs to 60
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   pre:  6804 Poisoned Water (no Wowhead row) ; 6805 Stormers and Rumblers (L57 req55)
+   unlocks: 6822 The Molten Core (L60 xp 9950)
+   items: Eye of the Emberseer [17322] <- 1 mobs (Pyroguard Emberseer) all-elite RATE ?
+
+6822 The Molten Core | L60 req55 | xp 9950 money 0 | RAID | mobs to 62
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   pre:  6821 Eye of the Emberseer (L60 req55)
+   unlocks: 6823 Agent of Hydraxis (L60 xp 9950)
+   kill: Molten Giant [11658] L62 ELITE @ 2717 -1.0,-1.0 ; Firelord [11668] L61-62 ELITE @ 2717 -1.0,-1.0 ; Ancient Core Hound [11673] L62 ELITE @ 2717 -1.0,-1.0 ; Lava Surger [12101] L61-62 ELITE @ 2717 -1.0,-1.0
+
+6823 Agent of Hydraxis | L60 req55 | xp 9950 money 0 | -
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   pre:  6822 The Molten Core (L60 req55)
+   unlocks: 6824 Hands of the Enemy (L60 xp 9950)
+   text: Earn an Honored faction with the Hydraxian Waterlords, then talk to Duke Hydraxis in Azshara.
+
+6824 Hands of the Enemy | L60 req55 | xp 9950 money 0 | RAID DROP | mobs to 63
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   pre:  6823 Agent of Hydraxis (L60 req55)
+   unlocks: 7486 A Hero's Reward (L60 xp 9950)
+   items: Hand of Shazzrah [17332] <- 1 mobs (Shazzrah) all-elite RATE ? ; Hand of Lucifron [17329] <- 2 mobs (Lucifron, Lucifriend) all-elite RATE ? ; Hand of Gehennas [17331] <- 1 mobs (Gehennas) all-elite RATE ? ; Hand of Sulfuron [17330] <- 1 mobs (Sulfuron Harbinger) all-elite RATE ?
+
+7486 A Hero's Reward | L60 req55 | xp 9950 money 0 | -
+   from: Duke Hydraxis [13278] L60 ELITE @ Azshara 79.3,73.7
+   to:   obj Hydraxis' Coffer [179551] @ Azshara 79.2,74.9
+   pre:  6824 Hands of the Enemy (L60 req55)
+   text: Claim your reward from Hydraxis' Coffer.
+   rewards: Ocean's Breeze [18399], Tidal Loop [18398]
+
+8575 Azuregos's Magical Ledger | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Spirit of Azuregos [15481] L63 BOSS @ Azshara 53.0,81.7
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8555 The Charge of the Dragonflights (L60 req60)
+   unlocks: 8576 Translating the Ledger (L60 xp 660)
+   text: Deliver Azuregos's Magical Ledger to Narain Soothfancy in Tanaris.
+
+8729 The Wrath of Neptulon | L60 req60 | xp 9950 money 0 | RAID DROP REP[910, 0] | mobs to 63
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8728 The Good News and The Bad News (L60 req60)
+   unlocks: 8742 The Might of Kalimdor (L60 xp 9950)
+   items: Blue Scepter Shard [21137] <- 1 mobs (Maws) all-elite RATE ?
+   rewards: [21526] no tooltip, [21527] no tooltip

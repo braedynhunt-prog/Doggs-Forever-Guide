@@ -1,0 +1,11 @@
+# Barrens (category 17): 2 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+96339 Legacy Reward: Replica Ironforge Air Rifle | L60 req0 | xp None money 0 | NOXP
+   from: Innkeeper Wiley [6791] L35 @ Barrens 62.0,39.4
+   to:   Innkeeper Wiley [6791] L35 @ Barrens 62.0,39.4
+   rewards: Holstered Replica Ironforge Air Rifle [276236]
+
+96383 Legacy Reward: Spectral Bear Cub | L60 req0 | xp None money 0 | NOXP
+   from: Innkeeper Wiley [6791] L35 @ Barrens 62.0,39.4
+   to:   Innkeeper Wiley [6791] L35 @ Barrens 62.0,39.4
+   rewards: Spectral Bear Cub [277714]

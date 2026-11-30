@@ -1,0 +1,336 @@
+# Winterspring (category 618): 52 quests, 167,510 XP; clean (no drop / elite / group / dungeon / skill flag) 26 quests 110,260 XP
+
+6028 The Everlook Report | L52 req50 | xp 2550 money 4000 | -
+   from: Gregor Greystone [10431] L55 @ Winterspring 61.4,39.0
+   to:   Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   text: Deliver the Everlook Report to Argent Officer Pureheart at Chillwind Camp, Western Plaguelands.
+
+6030 Duke Nicholas Zverenhoff | L52 req50 | xp 2550 money 4000 | -
+   from: Gregor Greystone [10431] L55 @ Winterspring 61.4,39.0
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   text: Deliver the book, "Studies in Spirit Speaking", to Duke Nicholas Zverenhoff at Light's Hope Chapel, Eastern Plaguelands.
+
+4809 Chillwind Horns | L54 req50 | xp 5450 money 12263 | DROP | mobs to 59
+   from: Felnok Steelspring [10468] L54 @ Winterspring 61.6,38.6
+   to:   Felnok Steelspring [10468] L54 @ Winterspring 61.6,38.6
+   pre:  4808 Felnok Steelspring (L54 req50)
+   unlocks: 4810 Return to Tinkee (L54 xp 2700)
+   items: Uncracked Chillwind Horn [12444] <- 3 mobs (Fledgling Chillwind, Chillwind Chimaera, Chillwind Ravager) RATE 27.1%
+
+4810 Return to Tinkee | L54 req50 | xp 2700 money 0 | -
+   from: Felnok Steelspring [10468] L54 @ Winterspring 61.6,38.6
+   to:   Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   pre:  4809 Chillwind Horns (L54 req50)
+   unlocks: 4734 Egg Freezing (L60 xp 8300), 4907 Tinkee Steamboil (L60 xp 660)
+   text: Bring Felnok's Package to Tinkee Steamboil in the Burning Steppes.
+   rewards: Blitzcleaver [15862], Grave Scepter [15863]
+
+8471 Winterfall Ritual Totem | L56 req50 | xp 5800 money 17000 | SIDE?
+   from: item Winterfall Ritual Totem [20742]
+   to:   Kernda [11558] L55 @ Felwood 65.5,3.5
+   text: Take the Winterfall Ritual Totem inside Timbermaw Hold and see if one of the furbolgs there will find a use for the item. The Timbermaw will not speak with you unless you are of Neutral reputation or greater with them.
+   rewards: Major Healing Potion [13446], Major Mana Potion [13444]
+
+4842 Strange Sources | L56 req51 | xp 5800 money 0 | -
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  980 The New Springs (L55 req51)
+   text: Follow Donova Snowden's instructions, then report back.
+   rewards: Deep River Cloak [15789]
+
+3783 Are We There, Yeti? | L56 req52 | xp 4350 money 14417 | DROP | mobs to 56
+   from: Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   to:   Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   unlocks: 977 Are We There, Yeti? (L58 xp 4650)
+   items: Thick Yeti Fur [12366] <- 2 mobs (Rogue Ice Thistle, Ice Thistle Yeti) RATE 23.0%
+
+5082 Threat of the Winterfall | L56 req52 | xp 5800 money 18042 | - | mobs to 56
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   kill: Winterfall Pathfinder [7442] L53-54 @ Winterspring 36.5,39.6 (19) ; Winterfall Den Watcher [7440] L55-56 @ Winterspring 58.1,35.9 (15) ; Winterfall Totemic [7441] L54-55 @ Winterspring 36.2,40.4 (15)
+
+5083 Winterfall Firewater | L56 req52 | xp 2900 money 0 | -
+   from: item Empty Firewater Flask [12771]
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   unlocks: 5084 Falling to Corruption (L56 xp 4350)
+   text: Bring the Empty Firewater Flask to Donova Snowden in Winterspring.
+
+5084 Falling to Corruption | L56 req52 | xp 4350 money 10875 | -
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   obj Deadwood Cauldron [176091] @ Felwood 60.2,5.8
+   pre:  5083 Winterfall Firewater (L56 req52)
+   unlocks: 5085 Mystery Goo (L56 xp 4350)
+   text: Search the Deadwood furbolg camp in northern Felwood for a clue.
+
+5085 Mystery Goo | L56 req52 | xp 4350 money 10875 | -
+   from: obj Deadwood Cauldron [176091] @ Felwood 60.2,5.8
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  5084 Falling to Corruption (L56 req52)
+   unlocks: 5086 Toxic Horrors (L56 xp 5800)
+   text: Report back to Donova Snowden with your findings.
+
+5086 Toxic Horrors | L56 req52 | xp 5800 money 14500 | DROP | mobs to 54
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  5085 Mystery Goo (L56 req52)
+   unlocks: 5087 Winterfall Runners (L57 xp 6000)
+   items: Toxic Horror Droplet [12822] <- 1 mobs (Toxic Horror) RATE 39.71%
+
+6603 Trouble in Winterspring! | L56 req52 | xp 580 money 0 | -
+   from: Meggi Peppinrocker [11754] L60 @ Winterspring 60.7,38.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   text: Find Donova Snowden near the hot springs in Winterspring.
+
+4902 Wildkin of Elune | L57 req52 | xp 6000 money 0 | -
+   from: Erelas Ambersky [7916] L30 @ Teldrassil 55.5,92.0
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   pre:  4901 Guardians of the Altar (L59 req52)
+   text: Speak with Arch Druid Fandral Staghelm in Darnassus.
+   rewards: Thornflinger [16622], Opaline Medallion [16623]
+
+5087 Winterfall Runners | L57 req52 | xp 6000 money 15750 | DROP | mobs to 57
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  5086 Toxic Horrors (L56 req52)
+   unlocks: 5121 High Chief Winterfall (L59 xp 6400), 5123 The Final Piece (L59 xp 3200)
+   items: Winterfall Crate [12829] <- 1 mobs (Winterfall Runner) RATE 27.25%
+
+977 Are We There, Yeti? | L58 req52 | xp 4650 money 16913 | DROP | mobs to 58
+   from: Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   to:   Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   pre:  3783 Are We There, Yeti? (L56 req52)
+   unlocks: 5163 Are We There, Yeti? (L58 xp 7750)
+   items: Pristine Yeti Horn [12367] <- 2 mobs (Ice Thistle Matriarch, Ice Thistle Patriarch) RATE 6.0%
+
+5163 Are We There, Yeti? | L58 req52 | xp 7750 money 9000 | - | mobs to 57
+   from: Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   to:   Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   pre:  977 Are We There, Yeti? (L58 req52)
+   unlocks: 8798 A Yeti of Your Own (L60 xp None)
+   kill: Legacki [10978] L57 @ Winterspring 61.5,38.6 ; Sprinkle [7583] L30 @ Tanaris 51.1,26.9 ; Quixxil [10977] L53 @ Un'Goro 43.7,9.4
+   rewards: Mechanical Yeti [15778]
+
+4901 Guardians of the Altar | L59 req52 | xp 4800 money 13800 | -
+   from: Ranshalla [10300] L58 @ Winterspring 63.1,59.5
+   to:   Erelas Ambersky [7916] L30 @ Teldrassil 55.5,92.0
+   pre:  979 Find Ranshalla (L57 req52)
+   unlocks: 4902 Wildkin of Elune (L57 xp 6000)
+   text: Protect Ranshalla while she attempts to reactivate the Altar of Elune. Report your findings to Erelas Ambersky in Rut'theran Village.
+
+5121 High Chief Winterfall | L59 req52 | xp 6400 money 0 | GROUP ELITE | mobs to 59
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  5087 Winterfall Runners (L57 req52)
+   kill: High Chief Winterfall [10738] L59 ELITE @ Winterspring 69.6,38.3
+   rewards: Crystal Breeze Mantle [15784], Fernpulse Jerkin [15786], Willow Band Hauberk [15787]
+
+5123 The Final Piece | L59 req52 | xp 3200 money 0 | -
+   from: item Crudely-written Log [12842]
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  5087 Winterfall Runners (L57 req52)
+   unlocks: 5128 Words of the High Chief (L59 xp 6400)
+   text: Bring the Crudely-written Log to Donova Snowden in Winterspring.
+
+5128 Words of the High Chief | L59 req52 | xp 6400 money 18400 | -
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Kelek Skykeeper [10920] L57 @ Felwood 51.1,81.8
+   pre:  5123 The Final Piece (L59 req52)
+   text: Take the Crudely-written Log to Kelek Skykeeper in southern Felwood.
+
+5244 The Ruins of Kel'Theril | L56 req53 | xp 580 money 0 | -
+   from: Wynd Nightchaser [11079] L62 @ Winterspring 52.0,30.4
+   to:   Jaron Stoneshaper [10301] L55 @ Winterspring 52.1,30.4
+   unlocks: 5245 Troubled Spirits of Kel'Theril (L56 xp 5800)
+   text: Speak with Jaron Stoneshaper in Starfall Village.
+
+5245 Troubled Spirits of Kel'Theril | L56 req53 | xp 5800 money 14500 | -
+   from: Jaron Stoneshaper [10301] L55 @ Winterspring 52.1,30.4
+   to:   Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   pre:  5244 The Ruins of Kel'Theril (L56 req53)
+   unlocks: 5246 Fragments of the Past (L56 xp 5800)
+   items: First Relic Fragment [12896] <- 1 objects (Highborne Relic Fragment) ; Second Relic Fragment [12897] <- 1 objects (Highborne Relic Fragment) ; Third Relic Fragment [12898] <- 1 objects (Highborne Relic Fragment) ; Fourth Relic Fragment [12899] <- 1 objects (Highborne Relic Fragment)
+
+5252 Remorseful Highborne | L58 req53 | xp 4650 money 12788 | -
+   from: Remorseful Highborne [10684] L56 @ Winterspring 56.1,44.4
+   to:   Wynd Nightchaser [11079] L62 @ Winterspring 52.0,30.4
+   pre:  5248 Tormented By the Past (L58 req53)
+   unlocks: 5253 The Crystal of Zin-Malor (L58 xp 6200)
+   text: Speak with Wynd Nightchaser in Starfall Village, and ask about the proper place for the Crystal of Zin-Malor.
+
+5253 The Crystal of Zin-Malor | L58 req53 | xp 6200 money 0 | -
+   from: Wynd Nightchaser [11079] L62 @ Winterspring 52.0,30.4
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   pre:  5252 Remorseful Highborne (L58 req53)
+   text: Deliver the Crystal of Zin-Malor to Arch Druid Fandral Staghelm in Darnassus.
+   rewards: Turquoise Sash [15791], Plow Wood Spaulders [15792], Emerald Mist Gauntlets [15795]
+
+4861 Enraged Wildkin | L59 req53 | xp 3200 money 0 | -
+   from: Jaron Stoneshaper [10301] L55 @ Winterspring 52.1,30.4
+   to:   obj Damaged Crate [175587] @ Winterspring 59.0,59.8
+   unlocks: 4863 Enraged Wildkin (L59 xp 3200)
+   text: Locate Jaron Stoneshaper's wrecked camp and supplies in southern Winterspring.
+
+4863 Enraged Wildkin | L59 req53 | xp 3200 money 0 | -
+   from: obj Damaged Crate [175587] @ Winterspring 59.0,59.8
+   to:   obj Jaron's Wagon [175586] @ Winterspring 61.4,60.7
+   pre:  4861 Enraged Wildkin (L59 req53)
+   unlocks: 4864 Enraged Wildkin (L59 xp 6400)
+   text: Find Jaron Stoneshaper's wrecked wagon.
+
+4864 Enraged Wildkin | L59 req53 | xp 6400 money 22713 | DROP | mobs to 60
+   from: obj Jaron's Wagon [175586] @ Winterspring 61.4,60.7
+   to:   Jaron Stoneshaper [10301] L55 @ Winterspring 52.1,30.4
+   pre:  4863 Enraged Wildkin (L59 req53)
+   items: Jaron's Supplies [12525] <- 2 objects (Jaron's Supplies) ; Blue-feathered Amulet [12524] <- 4 mobs (Crazed Owlbeast, Moontouched Owlbeast, Berserk Owlbeast...) RATE 3.1%
+
+6604 Enraged Wildkin | L59 req53 | xp 640 money 0 | -
+   from: Harlo Wigglesworth [11755] L54 @ Winterspring 61.1,38.4
+   to:   Jaron Stoneshaper [10301] L55 @ Winterspring 52.1,30.4
+   text: Speak with Jaron Stoneshaper at Starfall Village.
+
+969 Luck Be With You | L60 req55 | xp 6600 money 24300 | GROUP ELITE | mobs to 60
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   unlocks: 975 Cache of Mau'ari (L60 xp None)
+   items: Frostmaul Shards [12334] <- 4 mobs (Frostmaul Giant, Frostmaul Preserver, Kashoch the Reaver...) all-elite; 1 objects (Frostmaul Shards)
+
+975 Cache of Mau'ari | L60 req55 | xp None money 0 | NOXP
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  969 Luck Be With You (L60 req55)
+   unlocks: 4801 Frostsaber E'ko (L60 xp None), 4802 Winterfall E'ko (L60 xp None), 4803 Shardtooth E'ko (L60 xp None), 4804 Chillwind E'ko (L60 xp None), 4805 Ice Thistle E'ko (L60 xp None), 4806 Frostmaul E'ko (L60 xp None)
+   text: Speak to Witch Doctor Mau'ari again in a moment to receive the lucky charm.
+   rewards: Cache of Mau'ari [12384]
+
+4801 Frostsaber E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 60
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Frostsaber E'ko [12430] <- 5 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE 2.8%
+   rewards: Juju Flurry [12450]
+
+4802 Winterfall E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 59
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Winterfall E'ko [12431] <- 7 mobs (Winterfall Ursa, Winterfall Shaman, Winterfall Den Watcher...) RATE 1.2%
+   rewards: Juju Power [12451]
+
+4803 Shardtooth E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 60
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Shardtooth E'ko [12432] <- 4 mobs (Shardtooth Mauler, Shardtooth Bear, Elder Shardtooth...) RATE 1.6%
+   rewards: Juju Ember [12455]
+
+4804 Chillwind E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 59
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Chillwind E'ko [12434] <- 3 mobs (Fledgling Chillwind, Chillwind Chimaera, Chillwind Ravager) RATE 1.8%
+   rewards: Juju Chill [12457]
+
+4805 Ice Thistle E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 58
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Ice Thistle E'ko [12435] <- 4 mobs (Rogue Ice Thistle, Ice Thistle Yeti, Ice Thistle Matriarch...) RATE 1.4%
+   rewards: Juju Escape [12459]
+
+4806 Frostmaul E'ko | L60 req55 | xp None money 0 | NOXP DROP ELITE | mobs to 60
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Frostmaul E'ko [12436] <- 2 mobs (Frostmaul Giant, Frostmaul Preserver) all-elite RATE 1.8%
+   rewards: Juju Might [12460]
+
+4807 Wildkin E'ko | L60 req55 | xp None money 0 | NOXP DROP | mobs to 59
+   from: Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   to:   Witch Doctor Mau'ari [10307] L55 @ Winterspring 61.9,38.3
+   pre:  975 Cache of Mau'ari (L60 req55)
+   items: Wildkin E'ko [12433] <- 5 mobs (Ragged Owlbeast, Raging Owlbeast, Crazed Owlbeast...) RATE 0.7%
+   rewards: Juju Guile [12458]
+
+5124 Fiery Plate Gauntlets | L60 req55 | xp 8300 money 0 | GROUP DROP SKILL[164, 275] | mobs to 63
+   from: Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   to:   Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   pre:  5103 Hot Fiery Death (L60 req55)
+   items: Unfired Plate Gauntlets [12812] <- 1 objects (Unfired Plate Gauntlets) ; Enchanted Thorium Bar [12655] <- no source in qdb ; Essence of Fire [7078] <- 33 mobs (Scorching Elemental, Living Blaze, Fireguard...) RATE 37.9% ; Star Ruby [7910] <- 34 objects (Small Thorium Vein)
+   rewards: Plans: Fiery Plate Gauntlets [12699], Fiery Plate Gauntlets [12631]
+
+8798 A Yeti of Your Own | L60 req55 | xp None money 0 | NOXP SKILL[202, 250]
+   from: Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   to:   Umi Rumplesnicker [10305] L57 @ Winterspring 60.9,37.6
+   pre:  5163 Are We There, Yeti? (L58 req52)
+
+84146 Red Bag Blues | L60 req55 | xp 6600 money 0 | -
+   from: Nami [228216] L60 @ Hyjal 60.1,61.2
+   to:   Red Bag [218236] L60 @ Burning Steppes 53.0,24.4 / obj Red Bag [457056] @ Burning Steppes 53.0,24.2
+   text: Locate the Red Bag that Nami in Everlook lost in a zeppelin mishap over Burning Steppes.
+   rewards: Red Bag [226697]
+
+92859 Shroud of the Winter Wilds | L60 req55 | xp 3300 money 0 | DROP | mobs to 59
+   from: Evie Whirlbrew [11188] L58 @ Winterspring 60.8,37.8
+   to:   Evie Whirlbrew [11188] L58 @ Winterspring 60.8,37.8
+   unlocks: 98462 Shroud of the Winter Wilds (L60 xp None)
+   items: Chillwind Chimaera Fur [281241] <- 3 mobs (Fledgling Chillwind, Chillwind Chimaera, Chillwind Ravager) RATE 27.4% ; Winterspring Owl Feather [281242] <- 2 mobs (Winterspring Owl, Winterspring Screecher) RATE 42.4%
+   rewards: Potion of Winterspring Shrouding [281234]
+
+98462 Shroud of the Winter Wilds | L60 req55 | xp None money 0 | NOXP DROP | mobs to 59
+   from: Evie Whirlbrew [11188] L58 @ Winterspring 60.8,37.8
+   to:   Evie Whirlbrew [11188] L58 @ Winterspring 60.8,37.8
+   pre:  92859 Shroud of the Winter Wilds (L60 req55)
+   items: Chillwind Chimaera Fur [281241] <- 3 mobs (Fledgling Chillwind, Chillwind Chimaera, Chillwind Ravager) RATE 27.4% ; Winterspring Owl Feather [281242] <- 2 mobs (Winterspring Owl, Winterspring Screecher) RATE 42.4%
+   rewards: Potion of Winterspring Shrouding [281234]
+
+5063 Cap of the Scarlet Savant | L60 req57 | xp None money 0 | NOXP GROUP DROP ELITE | mobs to 61
+   from: obj Malyfous's Catalogue [175927] @ Winterspring 61.0,38.8
+   to:   Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   pre:  5047 Pip Quickwit, At Your Service! (L60 req57)
+   items: Pristine Hide of the Beast [12731] <- no source in qdb ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2% ; Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Enchanted Scarlet Thread [12734] <- 1 objects (Enchanted Scarlet Thread)
+   rewards: [12752] no tooltip
+
+5067 Leggings of Arcana | L60 req57 | xp None money 0 | NOXP GROUP DROP ELITE | mobs to 61
+   from: obj Malyfous's Catalogue [175927] @ Winterspring 61.0,38.8
+   to:   Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   pre:  5047 Pip Quickwit, At Your Service! (L60 req57)
+   items: Pristine Hide of the Beast [12731] <- no source in qdb ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2% ; Arcanite Bar [12360] <- no source in qdb ; Frostwhisper's Embalming Fluid [12736] <- 1 objects (Frostwhisper's Embalming Fluid)
+   rewards: [12756] no tooltip
+
+5068 Breastplate of Bloodthirst | L60 req57 | xp None money 0 | NOXP GROUP DROP ELITE | mobs to 61
+   from: obj Malyfous's Catalogue [175927] @ Winterspring 61.0,38.8
+   to:   Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   pre:  5047 Pip Quickwit, At Your Service! (L60 req57)
+   items: Pristine Hide of the Beast [12731] <- no source in qdb ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2% ; Arcanite Bar [12360] <- no source in qdb ; Skin of Shadow [12753] <- 6 mobs (Risen Construct, Risen Bonewarder, Lady Illucia Barov...) all-elite; 1 objects (Skin of Shadow)
+   rewards: [12757] no tooltip
+
+5161 Wrath of the Blue Flight | L60 req57 | xp 660 money 0 | -
+   from: Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   to:   Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   pre:  5160 The Matron Protectorate (L60 req57)
+   unlocks: 5162 Wrath of the Blue Flight (L60 xp 6600)
+   text: Speak with Haleh if you wish to continue.
+
+4970 Frostsaber Provisions | L60 req58 | xp None money 0 | NOXP DROP | mobs to 60
+   from: Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   to:   Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   items: Shardtooth Meat [12622] <- 6 mobs (Shardtooth Mauler, Shardtooth Bear, Elder Shardtooth...) RATE 1.9% ; Chillwind Meat [12623] <- 3 mobs (Fledgling Chillwind, Chillwind Chimaera, Chillwind Ravager) RATE 1.7%
+
+5201 Winterfall Intrusion | L60 req58 | xp None money 0 | NOXP REP[589, 1500] | mobs to 58
+   from: Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   to:   Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   kill: Winterfall Shaman [7439] L56-57 @ Winterspring 68.0,37.3 (6) ; Winterfall Ursa [7438] L57-58 @ Winterspring 66.8,38.0 (12)
+
+5981 Rampaging Giants | L60 req58 | xp None money 0 | NOXP GROUP ELITE REP[589, 9000] | mobs to 60
+   from: Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   to:   Rivern Frostwind [10618] L62 @ Winterspring 49.9,9.8
+   kill: Frostmaul Giant [7428] L59-60 ELITE @ Winterspring 61.8,68.6 (13) ; Frostmaul Preserver [7429] L59-60 ELITE @ Winterspring 61.9,69.1 (14)
+
+84212 Bookin' it Back | L60 req58 | xp 6600 money 0 | -
+   from: Nami [228216] L60 @ Hyjal 60.1,61.2
+   to:   Sebastian Jurgens [228956] L61 ELITE @ Tanaris 55.3,95.5
+   text: Return to the D.E.L.T.A lab with the book Jurgens was looking for.
+
+96265 Secret of the Barrow Deeps | L60 req60 | xp 6600 money 24300 | SIDE? NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?

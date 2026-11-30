@@ -1,0 +1,33 @@
+# -344 (category -344): 5 quests, 33,100 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 9,950 XP
+
+7785 Examine the Vessel | L60 req60 | xp None money 0 | NOXP
+   from: item Vessel of Rebirth [19016]
+   to:   Highlord Demitrian [14347] L62 ELITE @ Silithus 21.7,8.6
+   unlocks: 7786 Thunderaan the Windseeker (L60 xp 9950)
+   text: Examine the Vessel of Rebirth and return it to Highlord Demitrian.
+
+7786 Thunderaan the Windseeker | L60 req60 | xp 9950 money 0 | RAID DROP | mobs to 63
+   from: Highlord Demitrian [14347] L62 ELITE @ Silithus 21.7,8.6
+   to:   Highlord Demitrian [14347] L62 ELITE @ Silithus 21.7,8.6
+   pre:  7785 Examine the Vessel (L60 req60)
+   unlocks: 7787 Rise, Thunderfury! (L60 xp 9950)
+   items: Elementium Bar [17771] <- no source in qdb ; Essence of the Firelord [19017] <- 3 mobs (Ragnaros, Hydraxian Firefighter, ?) RATE ? ; Bindings of the Windseeker [18563] <- 1 mobs (Baron Geddon) all-elite RATE ? ; Bindings of the Windseeker [18564] <- 1 mobs (Garr) all-elite RATE ?
+
+7787 Rise, Thunderfury! | L60 req60 | xp 9950 money 0 | -
+   from: item Dormant Wind Kissed Blade [19018]
+   to:   Highlord Demitrian [14347] L62 ELITE @ Silithus 21.7,8.6
+   pre:  7786 Thunderaan the Windseeker (L60 req60)
+   text: Present the Dormant Wind Kissed Blade to Highlord Demitrian.
+   rewards: [19019] no tooltip
+
+9250 Frame of Atiesh | L60 req60 | xp 6600 money 19800 | SIDE? RAID
+   from: item Frame of Atiesh [22727]
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   unlocks: 9251 Atiesh, the Befouled Greatstaff (L60 xp 6600)
+   text: Find someone that will help you in recovering the last two pieces of the staff and ridding it of evil.
+
+9251 Atiesh, the Befouled Greatstaff | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  9250 Frame of Atiesh (L60 req60)
+   items: Staff Head of Atiesh [22733] <- 1 mobs (Kel'Thuzad) all-elite RATE ? ; Base of Atiesh [22734] <- 1 mobs (C'Thun) all-elite RATE ?

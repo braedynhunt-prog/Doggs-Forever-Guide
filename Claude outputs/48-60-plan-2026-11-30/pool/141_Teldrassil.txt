@@ -1,0 +1,8 @@
+# Teldrassil (category 141): 1 quests, 1,650 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8734 Tyrande and Remulos | L60 req60 | xp 1650 money 0 | REP[910, 0]
+   from: Forest Wisp [15624] L8 @ Teldrassil 37.5,47.9
+   to:   Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   pre:  8733 Eranikus, Tyrant of the Dream (L60 req60)
+   unlocks: 8735 The Nightmare's Corruption (L60 xp 6600)
+   text: Travel to the Moonglade and speak to Keeper Remulos.

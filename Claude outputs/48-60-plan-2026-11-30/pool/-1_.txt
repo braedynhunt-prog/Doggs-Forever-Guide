@@ -1,0 +1,14 @@
+# -1 (category -1): 2 quests, 9,950 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 9,950 XP
+
+8446 Shrouded in Nightmare | L60 req60 | xp 9950 money 29850 | -
+   from: item Nightmare Engulfed Object [20644]
+   to:   Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   unlocks: 8447 Waking Legends (L60 xp None)
+   text: Find someone capable of deciphering the meaning behind the Nightmare Engulfed Object.  Perhaps a druid of great power could assist you.
+
+8447 Waking Legends | L60 req60 | xp None money 0 | NOXP
+   from: Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   to:   Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   pre:  8446 Shrouded in Nightmare (L60 req60)
+   text: Wait for Keeper Remulos at the Moonglade to cleanse the Nightmare Engulfed Object.
+   rewards: Malfurion's Signet Ring [20600]

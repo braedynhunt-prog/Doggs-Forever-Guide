@@ -1,0 +1,19 @@
+# 16985 (category 16985): 3 quests, 19,800 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+95790 Digestible Research | L60 req55 | xp 6600 money 0 | DUNGEON NOSTART DROP
+   from: ?
+   to:   Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   items: Partially Digested Journal Page [271972] <- 6 mobs (Ravasaur Hunter, Ravasaur Matriarch, Ironhide Ravasaur...) RATE 32.4%
+   rewards: Lost Researcher's Hood [279931], Expeditionary Legplates [279901]
+
+95924 Panic at the Digsite | L60 req55 | xp 6600 money 9000 | DUNGEON
+   from: Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   to:   Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   kill: Venomridge [261813] LNone ELITE @ no spawn ; Ravasaur Matriarch [253215] LNone ELITE @ no spawn ; Ironhide Ravasaur [261786] LNone ELITE @ no spawn
+   rewards: Diemetradon Scale Spaulders [279903], Ravasaur Hide Footpads [279905]
+
+95925 Mapping the Way Forward | L60 req55 | xp 6600 money 0 | DUNGEON
+   from: Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   to:   Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   text: Find Interesting Landmarks in Shaper's Terrace and fill out the explorer's map at each.
+   rewards: Crystal-Infused Cleaver [279908], Beastslayer's Trident [279910], Faintly Glowing Orb [279912]

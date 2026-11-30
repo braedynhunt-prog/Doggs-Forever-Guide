@@ -1,0 +1,97 @@
+# Stratholme (category 2017): 14 quests, 101,050 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+5848 Of Love and Family | L60 req52 | xp 6600 money 19800 | DUNGEON
+   from: Artist Renfray [11936] L12 @ W Plaguelands 65.8,75.4
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   pre:  5846 Of Love and Family (L58 req52)
+   unlocks: 5861 Find Myranda (L60 xp 4950)
+   items: Of Love and Family [14679] <- 1 objects (Unfinished Painting)
+
+5122 The Medallion of Faith | L60 req55 | xp None money 0 | NOXP DUNGEON
+   from: Aurius [10917] L60 @ Stratholme -1.0,-1.0
+   to:   Aurius [10917] L60 @ Stratholme -1.0,-1.0
+   unlocks: 5125 Aurius' Reckoning (L60 xp 9950)
+   items: Medallion of Faith [12845] <- 1 objects (Malor's Strongbox)
+
+5125 Aurius' Reckoning | L60 req55 | xp 9950 money 0 | DUNGEON
+   from: Aurius [10917] L60 @ Stratholme -1.0,-1.0
+   to:   Aurius [10917] L60 @ Stratholme -1.0,-1.0
+   pre:  5122 The Medallion of Faith (L60 req55)
+   rewards: Will of the Martyr [17044], Blood of the Martyr [17045]
+
+5212 The Flesh Does Not Lie | L60 req55 | xp 6600 money 28800 | DUNGEON DROP | mobs to 62
+   from: Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   unlocks: 5213 The Active Agent (L60 xp 6600)
+   items: Plagued Flesh Sample [13174] <- 21 mobs (Ravaged Cadaver, Mangled Cadaver, Plague Ghoul...) RATE 7.1%
+
+5213 The Active Agent | L60 req55 | xp 6600 money 0 | DUNGEON
+   from: Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   pre:  5212 The Flesh Does Not Lie (L60 req55)
+   items: Scourge Data [13176] <- 1 objects (Scourge Data)
+   rewards: Seal of the Dawn [13209], Rune of the Dawn [19812]
+
+5214 The Great Ezra Grimm | L60 req55 | xp 8300 money 0 | DUNGEON DROP | mobs to 61
+   from: Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   to:   Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   items: Grimm's Premium Tobacco [13172] <- 1 mobs (Ezra Grimm) all-elite RATE 25.27%
+   rewards: Smokey's Lighter [13171]
+
+5243 Houses of the Holy | L60 req55 | xp 6600 money 18000 | DUNGEON
+   from: Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   to:   Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   items: Stratholme Holy Water [13180] <- 2 objects (Supply Crate)
+   rewards: Crown of the Penitent [13216], Band of the Penitent [13217], Superior Healing Potion [3928], Greater Mana Potion [6149]
+
+5251 The Archivist | L60 req55 | xp 8300 money 33900 | DUNGEON | mobs to 60
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   unlocks: 5262 The Truth Comes Crashing Down (L60 xp 8300)
+   kill: Archivist Galford [10811] L60 ELITE @ Stratholme -1.0,-1.0
+   objects: obj Scarlet Archive [176245] @ Stratholme -1.0,-1.0
+
+5262 The Truth Comes Crashing Down | L60 req55 | xp 8300 money 24900 | DUNGEON
+   from: item Head of Balnazzar [13250]
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   pre:  5251 The Archivist (L60 req55)
+   unlocks: 5263 Above and Beyond (L60 xp 8300)
+   text: Take the Head of Balnazzar to Duke Nicholas Zverenhoff in the Eastern Plaguelands.
+
+5263 Above and Beyond | L60 req55 | xp 8300 money 24900 | DUNGEON DROP | mobs to 62
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   pre:  5262 The Truth Comes Crashing Down (L60 req55)
+   unlocks: 5264 Lord Maxwell Tyrosus (L60 xp 6600)
+   items: Head of Baron Rivendare [13251] <- 1 mobs (Baron Rivendare) all-elite RATE 6.62%
+
+5282 The Restless Souls | L60 req55 | xp 8300 money 18000 | DUNGEON | mobs to 1
+   from: Egan [11140] L59 @ E Plaguelands 11.4,26.6
+   to:   Egan [11140] L59 @ E Plaguelands 11.4,26.6
+   pre:  5281 The Restless Souls (L60 req55)
+   kill: Restless Soul [11122] L1 @ Stratholme -1.0,-1.0
+   rewards: Testament of Hope [13315]
+
+5463 Menethil's Gift | L60 req57 | xp 6600 money 19800 | DUNGEON
+   from: Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   to:   obj Menethil's Gift [176631] @ Stratholme -1.0,-1.0
+   pre:  5462 The Dying, Ras Frostwhisper (L60 req57)
+   unlocks: 5464 Menethil's Gift (L60 xp 8300)
+   text: Travel to Stratholme and find Menethil's Gift. Place the Keepsake of Remembrance upon the unholy ground.
+
+8945 Dead Man's Plea | L60 req58 | xp 8300 money 0 | DUNGEON | mobs to 60
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Ysida Harmon [16031] L60 @ Stratholme -1.0,-1.0
+   pre:  8929 In Search of Anthion (L60 req58) ; 8930 In Search of Anthion (HORDE)
+   unlocks: 8946 Proof of Life (L60 xp 6600)
+   kill: Ysida Harmon [16031] L60 @ Stratholme -1.0,-1.0
+   rewards: Ysida's Satchel [22137]
+
+8991 The Right Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | DUNGEON | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8985 More Components of Importance (L60 req58) ; 8986 More Components of Importance (L60 req58) ; 8987 More Components of Importance (L60 req58) ; 8988 More Components of Importance (L60 req58)
+   exclusive to: [8989, 8990, 8992]
+   unlocks: 8994 Final Preparations (L60 xp 6600)
+   kill: Jarien [16101] L59-60 ELITE @ Stratholme -1.0,-1.0 ; Sothos [16102] L60 ELITE @ Stratholme -1.0,-1.0
+   items: Lord Valthalak's Amulet [22048] <- no source in qdb

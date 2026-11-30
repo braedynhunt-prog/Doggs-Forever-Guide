@@ -1,0 +1,51 @@
+# -369 (category -369): 8 quests, 27,060 XP; clean (no drop / elite / group / dungeon / skill flag) 7 quests 27,060 XP
+
+9322 Wild Fires in Kalimdor | L60 req1 | xp 3300 money 0 | -
+   from: Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   to:   Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   objects: obj Flame of Azshara [181342] @ Azshara 41.4,43.2 ; obj Flame of Silithus [181339] @ Silithus 77.9,18.8 ; obj Flame of Un'Goro [181343] @ Un'Goro 70.3,75.9 ; obj Flame of Winterspring [181340] @ Winterspring 30.7,43.1
+   rewards: [23379] no tooltip, [23247] no tooltip
+
+9323 Wild Fires in the Eastern Kingdoms | L60 req1 | xp 3300 money 0 | -
+   from: Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   to:   Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   objects: obj Flame of the Blasted Lands [181344] @ Blasted Lands 54.1,31.1 ; obj Flame of the Plaguelands [181338] @ E Plaguelands 50.1,61.4 ; obj Flame of the Hinterlands [181345] @ Hinterlands 62.1,53.3 ; obj Flame of Searing Gorge [181341] @ Searing Gorge 32.8,73.0
+   rewards: [23324] no tooltip, [23247] no tooltip
+
+9367 The Festival of Fire | L60 req1 | xp 660 money 0 | -
+   from: Festival Loremaster [16817] L60 ELITE @ Teldrassil 56.5,92.2
+   to:   Festival Loremaster [16817] L60 ELITE @ Teldrassil 56.5,92.2
+   objects: obj Flame of Stormwind [181332] @ Stormwind 49.7,72.3 ; obj Flame of Ironforge [181333] @ Ironforge 64.6,24.8 ; obj Flame of Darnassus [181334] @ Teldrassil 56.6,92.1
+   rewards: [23247] no tooltip, [23246] no tooltip
+
+9319 A Light in Dark Places | L60 req50 | xp 4950 money 0 | -
+   from: Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   to:   Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   unlocks: 9386 A Light in Dark Places (L60 xp None)
+   objects: obj Flame of Dire Maul [181346] @ 10022 -1.0,-1.0 ; obj Flame of Blackrock Spire [181347] @ Blackrock Spire -1.0,-1.0 ; obj Flame of Stratholme [181348] @ Stratholme -1.0,-1.0 ; obj Flame of the Scholomance [181349] @ Scholomance -1.0,-1.0
+   rewards: [23083] no tooltip, [23247] no tooltip
+
+9324 Stealing Orgrimmar's Flame | L60 req50 | xp 4950 money 7000 | -
+   from: item Flame of Orgrimmar [23179]
+   to:   Festival Loremaster [16817] L60 ELITE @ Teldrassil 56.5,92.2
+   text: Return the Flame of Orgrimmar to the Festival Loremaster.
+   rewards: [23247] no tooltip, [23247] no tooltip
+
+9325 Stealing Thunder Bluff's Flame | L60 req50 | xp 4950 money 7000 | -
+   from: item Flame of Thunder Bluff [23180]
+   to:   Festival Loremaster [16817] L60 ELITE @ Teldrassil 56.5,92.2
+   text: Return the Flame of Thunder Bluff to the Festival Loremaster.
+   rewards: [23246] no tooltip, [23247] no tooltip
+
+9326 Stealing the Undercity's Flame | L60 req50 | xp 4950 money 7000 | -
+   from: item Flame of the Undercity [23181]
+   to:   Festival Loremaster [16817] L60 ELITE @ Teldrassil 56.5,92.2
+   text: Return the Flame of the Undercity to the Festival Loremaster.
+   rewards: [23435] no tooltip, [23327] no tooltip, [23326] no tooltip, [23211] no tooltip, [23247] no tooltip
+
+9386 A Light in Dark Places | L60 req50 | xp None money 0 | NOXP
+   from: Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   to:   Festival Flamekeeper [16788] L60 ELITE @ Teldrassil 56.6,91.9
+   pre:  9319 A Light in Dark Places (L60 req50)
+   objects: obj Flame of Dire Maul [181346] @ 10022 -1.0,-1.0 ; obj Flame of Blackrock Spire [181347] @ Blackrock Spire -1.0,-1.0 ; obj Flame of Stratholme [181348] @ Stratholme -1.0,-1.0 ; obj Flame of the Scholomance [181349] @ Scholomance -1.0,-1.0
+   rewards: [23247] no tooltip

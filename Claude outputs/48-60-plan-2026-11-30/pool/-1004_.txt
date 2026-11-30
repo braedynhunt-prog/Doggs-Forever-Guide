@@ -1,0 +1,68 @@
+# -1004 (category -1004): 10 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8897 Dearest Colara, | L60 req1 | xp None money 0 | NOXP
+   from: Lieutenant Jocryn Heldric [16005] L5 @ Stormwind 63.8,70.5
+   to:   Colara Dean [16002] L5 @ Stormwind 61.7,75.5
+   exclusive to: [8898, 8899]
+   text: Deliver Lieutenant Heldric's Carefully Penned Note to Colara Dean outside the bank in Stormwind.
+
+8898 Dearest Colara, | L60 req1 | xp None money 0 | NOXP
+   from: Tormek Stoneriver [16009] L5 @ Ironforge 32.6,66.2
+   to:   Colara Dean [16002] L5 @ Stormwind 61.7,75.5
+   exclusive to: [8897, 8899]
+   text: Deliver the Creased Letter to Colara Dean outside the bank in Stormwind.
+
+8899 Dearest Colara, | L60 req1 | xp None money 0 | NOXP
+   from: Aldris Fourclouds [16001] L5 @ Darnassus 42.0,42.3
+   to:   Colara Dean [16002] L5 @ Stormwind 61.7,75.5
+   exclusive to: [8897, 8898]
+   text: Deliver the Immaculate Letter to Colara Dean outside the bank in Stormwind.
+
+8903 Dangerous Love | L60 req1 | xp None money 0 | NOXP
+   from: Aristan Mottar [16105] L5 @ Stormwind 61.9,75.0
+   to:   Aristan Mottar [16105] L5 @ Stormwind 61.9,75.0
+   unlocks: 9024 Aristan's Hunch (L60 xp None)
+   items: Stormwind Guard's Card [22143] <- no source in qdb
+
+8993 Gift Giving | L60 req1 | xp None money 0 | NOXP
+   from: Kwee Q. Peddlefeet [16075] L1 @ 1497 55.2,90.0
+   to:   Kwee Q. Peddlefeet [16075] L1 @ 1497 55.2,90.0
+   items: Alliance Gift Collection [22262] <- no source in qdb
+   rewards: [22218] no tooltip, [22200] no tooltip, [21812] no tooltip
+
+9024 Aristan's Hunch | L60 req1 | xp None money 0 | NOXP
+   from: Aristan Mottar [16105] L5 @ Stormwind 61.9,75.0
+   to:   Morgan Pestle [279] L30 @ Stormwind 63.2,74.4
+   pre:  8903 Dangerous Love (L60 req1)
+   unlocks: 9025 Morgan's Discovery (L60 xp None)
+   items: Cologne Bottle [21833] <- vendor ; Perfume Bottle [21829] <- vendor
+
+9025 Morgan's Discovery | L60 req1 | xp None money 0 | NOXP
+   from: Morgan Pestle [279] L30 @ Stormwind 63.2,74.4
+   to:   Aristan Mottar [16105] L5 @ Stormwind 61.9,75.0
+   pre:  9024 Aristan's Hunch (L60 req1)
+   unlocks: 9026 Tracing the Source (L60 xp None)
+   text: Return to Aristan Mottar outside the bank in Stormwind's Trade District.
+   rewards: [21812] no tooltip, [22218] no tooltip
+
+9026 Tracing the Source | L60 req1 | xp None money 0 | NOXP
+   from: Aristan Mottar [16105] L5 @ Stormwind 61.9,75.0
+   to:   Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   pre:  9025 Morgan's Discovery (L60 req1)
+   unlocks: 9027 Tracing the Source (L60 xp None)
+   text: Speak with Innkeeper Allison at The Gilded Rose in Stormwind's Trade District.
+
+9027 Tracing the Source | L60 req1 | xp None money 0 | NOXP
+   from: Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   to:   Evert Sorisam [16106] L5 @ Stormwind 50.5,60.8
+   pre:  9026 Tracing the Source (L60 req1)
+   unlocks: 9028 The Source Revealed (L60 xp None)
+   text: Speak with Evert Sorisam at The Finest Thread along Stormwind's Canals.
+
+9028 The Source Revealed | L60 req1 | xp None money 0 | NOXP
+   from: Evert Sorisam [16106] L5 @ Stormwind 50.5,60.8
+   to:   Apothecary Staffron Lerent [16107] L5 @ Alterac 89.4,74.9
+   pre:  9027 Tracing the Source (L60 req1)
+   exclusive to: [8984]
+   unlocks: 9029 A Bubbling Cauldron (L60 xp None)
+   text: Find Apothecary Staffron Lerent in the Hillsbrad Foothills behind Ravenholdt Manor.

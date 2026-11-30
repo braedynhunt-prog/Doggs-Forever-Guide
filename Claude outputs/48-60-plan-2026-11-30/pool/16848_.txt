@@ -1,0 +1,7 @@
+# 16848 (category 16848): 1 quests, 2,900 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 2,900 XP
+
+96674 Ewe Wandered Off | L56 req54 | xp 2900 money 0 | - | mobs to 5
+   from: Mirt [248419] L1-3 @ Hyjal 15.9,52.7
+   to:   Mirt [248419] L1-3 @ Hyjal 15.9,52.7
+   kill: Escaped Sheep [265962] L5 @ Hyjal 13.0,50.7 (29)
+   rewards: Wool-Stitched Waistband [275827]

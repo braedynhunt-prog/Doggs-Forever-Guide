@@ -1,0 +1,7 @@
+# 987 (category 987): 1 quests, 1,650 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 1,650 XP
+
+84135 Beach Bot | L60 req55 | xp 1650 money 0 | -
+   from: obj Half-Buried Mech [456682] @ Tanaris 59.2,91.5
+   to:   obj Access Hatch [456685] @ Tanaris 59.3,91.6
+   text: Use a rock or something to dislodge parts of the mech.
+   rewards: Guided Buoyancy Accelerant [226856]

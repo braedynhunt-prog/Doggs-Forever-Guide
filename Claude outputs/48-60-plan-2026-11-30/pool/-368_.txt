@@ -1,0 +1,68 @@
+# -368 (category -368): 12 quests, 20,460 XP; clean (no drop / elite / group / dungeon / skill flag) 7 quests 20,460 XP
+
+9247 The Keeper's Call | L60 req1 | xp 660 money 0 | -
+   from: item A Letter from the Keeper of the Rolls [22723]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Letter from the Keeper of the Rolls to him at Light's Hope Chapel in the Eastern Plaguelands.
+   rewards: [23123] no tooltip, [23122] no tooltip
+
+9292 Cracked Necrotic Crystal | L60 req1 | xp None money 0 | NOXP
+   from: Cracked Necrotic Crystal [16431] L60 @ no spawn
+   to:   Lieutenant Orrin [16478] L10 @ Stormwind 69.0,82.9
+   text: Bring the Cracked Necrotic Crystal to Lieutenant Orrin outside the gates of Stormwind.
+   rewards: [23123] no tooltip, [23122] no tooltip
+
+9295 Letter from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Torn Letter [22977]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Torn Letter to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9299 Note from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Careworn Note [22972]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Careworn Note to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9300 Page from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Ragged Page [22974]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Ragged Page to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9301 Envelope from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Bloodstained Envelope [22970]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Bloodstained Envelope to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9302 Missive from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Crumpled Missive [22973]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Crumpled Missive to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9304 Document from the Front | L60 req45 | xp 3300 money 0 | -
+   from: item A Smudged Document [22975]
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Take the Smudged Document to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9085 Shadows of Doom | L60 req50 | xp None money 0 | NOXP ELITE | mobs to 60
+   from: Commander Thomas Helleran [16361] L55 @ E Plaguelands 71.2,50.6
+   to:   Commander Thomas Helleran [16361] L55 @ E Plaguelands 71.2,50.6
+   kill: Shadow of Doom [16143] L60 ELITE @ Tanaris 45.9,47.9 (9)
+   rewards: [23123] no tooltip, [23122] no tooltip
+
+9153 Under the Shadow | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Commander Thomas Helleran [16361] L55 @ E Plaguelands 71.2,50.6
+   to:   Commander Thomas Helleran [16361] L55 @ E Plaguelands 71.2,50.6
+   unlocks: 9094 Argent Dawn Gloves (L60 xp None), 9317 Consecrated Sharpening Stones (L60 xp None), 9318 Blessed Wizard Oil (L60 xp None), 9321 Major Healing Potion (L60 xp None), 9337 Major Mana Potion (L60 xp None), 9341 Tabard of the Argent Dawn (L60 xp None)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: [23123] no tooltip, [23122] no tooltip
+
+9154 Light's Hope Chapel | L60 req50 | xp None money 0 | NOXP
+   from: Argent Recruiter [16241] L1 @ Ironforge 31.9,64.9 (2) / Argent Scout [16255] L55 @ 1497 66.2,47.0
+   to:   Keeper of the Rolls [16281] L1 @ E Plaguelands 71.2,50.5
+   text: Deliver the Call to Arms Announcement to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.
+
+9341 Tabard of the Argent Dawn | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: [22999] no tooltip

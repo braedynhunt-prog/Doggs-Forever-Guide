@@ -1,0 +1,522 @@
+# Ironforge (category 1537): 80 quests, 457,440 XP; clean (no drop / elite / group / dungeon / skill flag) 20 quests 55,540 XP
+
+95817 Rotgath Stonebeard | L60 req1 | xp 660 money 900 | SIDE? NOSTART NOEND
+   from: ?
+   to:   ?
+   text: Meet Rotgath Stonebeard near the Great Forge in Ironforge.
+
+95818 A Quick Craft | L60 req1 | xp 6600 money 9000 | SIDE? NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Alchemy Sign [270877], Blacksmithing Sign [270878], Enchanting Sign [270880], Engineering Sign [270881], Leatherworking Sign [270882], Tailoring Sign [270883], Dwarven Tradeskill Signpost [270868]
+
+7905 The Darkmoon Faire | L60 req6 | xp 660 money 0 | -
+   from: Melnan Darkstone [14842] L30 @ Ironforge 29.6,75.2
+   to:   Gelvas Grimegate [14828] L25 @ Elwynn 41.5,68.9
+   text: Deliver the Free Ticket Voucher to Gelvas Grimgate, located inside the Darkmoon Faire carnival.
+
+7802 A Donation of Wool | L60 req12 | xp 660 money 0 | -
+   from: Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   to:   Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   unlocks: 7805 A Donation of Runecloth (L60 xp 6600)
+   items: Wool Cloth [2592] <- 16 objects (Alterac Granite)
+
+7807 A Donation of Wool | L60 req12 | xp 660 money 0 | -
+   from: Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   to:   Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   unlocks: 7811 A Donation of Runecloth (L60 xp 6600)
+   items: Wool Cloth [2592] <- 16 objects (Alterac Granite)
+
+7803 A Donation of Silk | L60 req26 | xp 1650 money 0 | -
+   from: Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   to:   Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   unlocks: 7805 A Donation of Runecloth (L60 xp 6600)
+   items: Silk Cloth [4306] <- 36 objects (Alterac Granite)
+
+7808 A Donation of Silk | L60 req26 | xp 1650 money 0 | -
+   from: Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   to:   Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   unlocks: 7811 A Donation of Runecloth (L60 xp 6600)
+   items: Silk Cloth [4306] <- 36 objects (Alterac Granite)
+
+3201 At Last! | L48 req40 | xp 4400 money 0 | GROUP
+   from: Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   to:   Mountaineer Pebblebitty [3836] L44 @ Loch Modan 18.2,84.0
+   pre:  3182 Proof of Deed (L48 req40)
+   text: Take the Proof of Deed back to Mountaineer Pebblebitty.
+   rewards: Key to Searing Gorge [5396]
+
+3371 Dwarven Justice | L55 req40 | xp 5650 money 13419 | -
+   from: Curator Thorius [8256] L45 @ Ironforge 71.5,15.7
+   to:   Dying Archaeologist [8417] L46 @ Searing Gorge 41.1,25.6
+   pre:  3368 Suntara Stones (done 52)
+   unlocks: 3372 Release Them (L52 xp 5100)
+   text: Return to the Searing Gorge and find Dorius's archaeology unit.
+
+7804 A Donation of Mageweave | L60 req40 | xp 3300 money 0 | -
+   from: Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   to:   Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   unlocks: 7805 A Donation of Runecloth (L60 xp 6600)
+   items: Mageweave Cloth [4338] <- 19 objects (Alterac Granite)
+
+7809 A Donation of Mageweave | L60 req40 | xp 3300 money 0 | -
+   from: Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   to:   Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   unlocks: 7811 A Donation of Runecloth (L60 xp 6600)
+   items: Mageweave Cloth [4338] <- 19 objects (Alterac Granite)
+
+3483 Signal for Pickup | L52 req45 | xp None money 0 | NOXP
+   from: Xiggs Fuselighter [8517] L45 @ Ironforge 70.9,94.6
+   to:   Xiggs Fuselighter [8517] L45 @ Ironforge 70.9,94.6
+   pre:  3451 Signal for Pickup (done 52)
+   rewards: Standard Issue Flare Gun [10444]
+
+3790 Assisting Arch Druid Staghelm | L50 req47 | xp 470 money 0 | -
+   from: Innkeeper Firebrew [5111] L30 @ Ironforge 18.1,51.5
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   exclusive to: [3763, 3789]
+   text: Speak with Arch Druid Fandral Staghelm in Darnassus.
+
+4512 A Little Slime Goes a Long Way | L52 req48 | xp 6350 money 15200 | DROP | mobs to 52
+   from: Laris Geardawdle [9616] L50 @ Ironforge 75.8,23.4
+   to:   Laris Geardawdle [9616] L50 @ Ironforge 75.8,23.4
+   unlocks: 4513 A Little Slime Goes a Long Way (L54 xp 6800)
+   items: Filled Cursed Ooze Jar [11947] <- 1 mobs (Cursed Ooze) RATE ? ; Filled Tainted Ooze Jar [11949] <- 1 mobs (Tainted Ooze) RATE ?
+
+4513 A Little Slime Goes a Long Way | L54 req48 | xp 6800 money 4000 | DROP | mobs to 54
+   from: Laris Geardawdle [9616] L50 @ Ironforge 75.8,23.4
+   to:   Laris Geardawdle [9616] L50 @ Ironforge 75.8,23.4
+   pre:  4512 A Little Slime Goes a Long Way (L52 req48)
+   items: Filled Pure Sample Jar [11954] <- 3 mobs (Muculent Ooze, Primal Ooze, Glutinous Ooze) RATE ?
+   rewards: Hazecover Boots [12050], Brazen Gauntlets [12051]
+
+5090 A Call to Arms: The Plaguelands! | L50 req50 | xp 470 money 0 | -
+   from: Courier Hammerfall [10877] L3 @ Ironforge 55.9,81.4
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   exclusive to: [5066, 5091]
+   text: Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.
+
+3701 The Smoldering Ruins of Thaurissan | L54 req50 | xp 5450 money 16500 | -
+   from: Royal Historian Archesonus [8879] L50 @ Ironforge 38.4,55.3
+   to:   Royal Historian Archesonus [8879] L50 @ Ironforge 38.4,55.3
+   pre:  3702 The Smoldering Ruins of Thaurissan (L54 req50)
+   unlocks: 4341 Kharan Mighthammer (L59 xp 6400)
+   objects: obj Thaurissan Relic [153556] @ Burning Steppes 61.7,38.9 (28)
+   rewards: Ring of the Aristocrat [12102]
+
+3702 The Smoldering Ruins of Thaurissan | L54 req50 | xp 540 money 0 | - | mobs to 50
+   from: Royal Historian Archesonus [8879] L50 @ Ironforge 38.4,55.3
+   to:   Royal Historian Archesonus [8879] L50 @ Ironforge 38.4,55.3
+   unlocks: 3701 The Smoldering Ruins of Thaurissan (L54 xp 5450)
+   kill: Royal Historian Archesonus [8879] L50 @ Ironforge 38.4,55.3
+
+7805 A Donation of Runecloth | L60 req50 | xp 6600 money 19800 | -
+   from: Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   to:   Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   pre:  7802 A Donation of Wool (L60 req12) ; 7803 A Donation of Silk (L60 req26) ; 7804 A Donation of Mageweave (L60 req40)
+   unlocks: 7806 Additional Runecloth (L60 xp None)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+7806 Additional Runecloth | L60 req50 | xp None money 0 | NOXP
+   from: Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   to:   Mistina Steelshield [14723] L35 @ Ironforge 43.2,31.6
+   pre:  7805 A Donation of Runecloth (L60 req50)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+7811 A Donation of Runecloth | L60 req50 | xp 6600 money 19800 | -
+   from: Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   to:   Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   pre:  7807 A Donation of Wool (L60 req12) ; 7808 A Donation of Silk (L60 req26) ; 7809 A Donation of Mageweave (L60 req40)
+   unlocks: 7812 Additional Runecloth (L60 xp None)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+7812 Additional Runecloth | L60 req50 | xp None money 0 | NOXP
+   from: Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   to:   Bubulo Acerbus [14724] L35 @ Ironforge 74.1,48.2
+   pre:  7811 A Donation of Runecloth (L60 req50)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+8385 Concerted Efforts | L60 req51 | xp 6600 money 0 | PVP
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   pre:  8371 Concerted Efforts (L60 req51)
+   items: Alterac Valley Mark of Honor [20560] <- no source in qdb ; Arathi Basin Mark of Honor [20559] <- no source in qdb ; Warsong Gulch Mark of Honor [20558] <- no source in qdb
+
+7342 Arrows Are For Sissies | L60 req52 | xp None money 0 | NOXP
+   from: Artilleryman Sheldonore [14183] L60 @ Ironforge 19.6,51.8
+   to:   Artilleryman Sheldonore [14183] L60 @ Ironforge 19.6,51.8
+   items: Thorium Shells [15997] <- no source in qdb
+   rewards: Thorium Headed Arrow [18042]
+
+1019 The New Frontier | L55 req54 | xp 560 money 0 | -
+   from: Courier Hammerfall [10877] L3 @ Ironforge 55.9,81.4
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   exclusive to: [1015, 1047]
+   unlocks: 6761 The New Frontier (L55 xp 560)
+   text: Speak with Arch Druid Fandral Staghelm at the Cenarion Enclave of Darnassus about the Cenarion Circle's call to explore the frontiers of Kalimdor.
+
+8275 Taking Back Silithus | L55 req54 | xp 2800 money 0 | -
+   from: Cenarion Emissary Jademoon [15187] L55 @ Ironforge 58.5,47.3
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   text: Talk to Windcaller Proudhorn at Cenarion Hold in Silithus.
+
+8926 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Wildheart Belt [16716] <- 8 mobs (Scarshield Raider, Bloodaxe Raider, Bile Spewer...) all-elite RATE ? ; Wildheart Gloves [16717] <- 8 mobs (Rage Talon Dragonspawn, Scarshield Raider, Firebrand Invoker...) all-elite RATE ?
+   rewards: Feralheart Belt [22106], Feralheart Gloves [22110]
+
+8931 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Beaststalker's Belt [16680] <- 6 mobs (Smolderthorn Headhunter, Scarshield Raider, Firebrand Grunt...) all-elite RATE ? ; Beaststalker's Gloves [16676] <- 1 mobs (War Master Voone) all-elite RATE 15.31%
+   rewards: Beastmaster's Belt [22010], Beastmaster's Gloves [22015]
+
+8932 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Magister's Belt [16685] <- 7 mobs (Smolderthorn Mystic, Thuzadin Shadowcaster, Thuzadin Necromancer...) all-elite RATE ? ; Magister's Gloves [16684] <- 2 mobs (Scholomance Adept, Doctor Theolen Krastinov) all-elite RATE ?
+   rewards: Sorcerer's Belt [22062], Sorcerer's Gloves [22066]
+
+8933 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Lightforge Belt [16723] <- 5 mobs (Rockwing Gargoyle, Rockwing Screecher, Crimson Guardsman...) all-elite RATE ? ; Lightforge Gauntlets [16724] <- 1 mobs (Timmy the Cruel) all-elite RATE 17.22%
+   rewards: Soulforge Belt [22086], Soulforge Gauntlets [22090]
+
+8934 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Devout Belt [16696] <- 6 mobs (Scarshield Spellbinder, Smolderthorn Shadow Priest, Firebrand Darkweaver...) all-elite RATE ? ; Devout Gloves [16692] <- 1 mobs (Archivist Galford) all-elite RATE 19.09%
+   rewards: Virtuous Belt [22078], Virtuous Gloves [22081]
+
+8936 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8977 Return to Deliana (L60 req58)
+   unlocks: 8929 In Search of Anthion (L60 xp 6600)
+   items: Dreadmist Belt [16702] <- 5 mobs (Thuzadin Shadowcaster, Thuzadin Necromancer, Crimson Conjuror...) all-elite RATE ? ; Dreadmist Wraps [16705] <- 2 mobs (Scholomance Necromancer, Lorekeeper Polkelt) all-elite RATE ?
+   rewards: Deathmist Belt [22070], Deathmist Wraps [22077]
+
+8951 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Wildheart Boots [16715] <- 1 mobs (Mother Smolderweb) all-elite RATE 14.73% ; Wildheart Kilt [16719] <- 1 mobs (Baron Rivendare) all-elite RATE 9.04% ; Wildheart Spaulders [16718] <- 1 mobs (Gizrul the Slavener) all-elite RATE 18.75%
+   rewards: Feralheart Boots [22107], Feralheart Kilt [22111], Feralheart Spaulders [22112]
+
+8952 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Beaststalker's Boots [16675] <- 1 mobs (Nerub'enkan) all-elite RATE 17.23% ; Beaststalker's Pants [16678] <- 1 mobs (Baron Rivendare) all-elite RATE 9.74% ; Beaststalker's Mantle [16679] <- 1 mobs (Overlord Wyrmthalak) all-elite RATE 12.8%
+   rewards: Beastmaster's Boots [22061], Beastmaster's Pants [22017], Beastmaster's Mantle [22016]
+
+8953 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Magister's Boots [16682] <- 1 mobs (Hearthsinger Forresten) all-elite RATE 19.7% ; Magister's Leggings [16687] <- 1 mobs (Baron Rivendare) all-elite RATE 10.6% ; Magister's Mantle [16689] <- no source in qdb
+   rewards: Sorcerer's Boots [22064], Sorcerer's Leggings [22067], Sorcerer's Mantle [22068]
+
+8954 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Lightforge Boots [16725] <- 1 mobs (Balnazzar) all-elite RATE ? ; Lightforge Legplates [16728] <- 1 mobs (Baron Rivendare) all-elite RATE 8.8% ; Lightforge Spaulders [16729] <- 1 mobs (The Beast) all-elite RATE 18.5%
+   rewards: Soulforge Boots [22087], Soulforge Legplates [22092], Soulforge Spaulders [22093]
+
+8955 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Devout Sandals [16691] <- 1 mobs (Maleki the Pallid) all-elite RATE 18.59% ; Devout Skirt [16694] <- 1 mobs (Baron Rivendare) all-elite RATE 9.18% ; Devout Mantle [16695] <- 1 mobs (Solakar Flamewreath) all-elite RATE 17.73%
+   rewards: Virtuous Sandals [22084], Virtuous Skirt [22085], Virtuous Mantle [22082]
+
+8956 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Shadowcraft Boots [16711] <- 1 mobs (Rattlegore) all-elite RATE 16.68% ; Shadowcraft Pants [16709] <- 1 mobs (Baron Rivendare) all-elite RATE 9.08% ; Shadowcraft Spaulders [16708] <- 1 mobs (Cannon Master Willey) all-elite RATE 16.1%
+   rewards: Darkmantle Boots [22003], Darkmantle Pants [22007], Darkmantle Spaulders [22008]
+
+8958 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Dreadmist Sandals [16704] <- 1 mobs (Baroness Anastari) all-elite RATE 16.8% ; Dreadmist Leggings [16699] <- 1 mobs (Baron Rivendare) all-elite RATE 10.31% ; Dreadmist Mantle [16701] <- 1 mobs (Jandice Barov) all-elite RATE 18.14%
+   rewards: Deathmist Sandals [22076], Deathmist Leggings [22072], Deathmist Mantle [22073]
+
+8959 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  9015 The Challenge (L60 req58)
+   unlocks: 8960 Bodley's Unfortunate Fate (L60 xp 1650)
+   items: Boots of Valor [16734] <- 1 mobs (Kirtonos the Herald) all-elite RATE 22.46% ; Legplates of Valor [16732] <- 1 mobs (Baron Rivendare) all-elite RATE 9.22% ; Spaulders of Valor [16733] <- 1 mobs (Warchief Rend Blackhand) all-elite RATE 18.67%
+   rewards: Boots of Heroism [21995], Legplates of Heroism [22000], Spaulders of Heroism [22001]
+
+8977 Return to Deliana | L60 req58 | xp 6600 money 19800 | -
+   from: Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6 / Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   pre:  8928 A Shifty Merchant (L60 req58)
+   unlocks: 8926 Just Compensation (L60 xp 9950), 8931 Just Compensation (L60 xp 9950), 8932 Just Compensation (L60 xp 9950), 8933 Just Compensation (L60 xp 9950), 8934 Just Compensation (L60 xp 9950), 8935 Just Compensation (L60 xp 9950)
+   text: Bring the Extra-Dimensional Ghost Revealer to Deliana in Ironforge.
+
+8997 Back to the Beginning | L60 req58 | xp 660 money 0 | -
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6 / Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   pre:  8996 Return to Bodley (L60 req58)
+   unlocks: 8999 Saving the Best for Last (L60 xp 1650), 9000 Saving the Best for Last (L60 xp 1650), 9001 Saving the Best for Last (L60 xp 1650), 9002 Saving the Best for Last (L60 xp 1650), 9003 Saving the Best for Last (L60 xp 1650), 9004 Saving the Best for Last (L60 xp 1650)
+   text: Speak with Deliana at The High Seat in Ironforge.
+
+8999 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Wildheart Cowl [16720] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.21% ; Wildheart Vest [16706] <- 1 mobs (General Drakkisath) all-elite RATE 10.19%
+   rewards: Feralheart Cowl [22109], Feralheart Vest [22113]
+
+9000 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Beaststalker's Cap [16677] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.64% ; Beaststalker's Tunic [16674] <- 1 mobs (General Drakkisath) all-elite RATE 10.56%
+   rewards: Beastmaster's Cap [22013], Beastmaster's Tunic [22060]
+
+9001 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Magister's Crown [16686] <- 1 mobs (Darkmaster Gandling) all-elite RATE 10.74% ; Magister's Robes [16688] <- 1 mobs (General Drakkisath) all-elite RATE 10.11%
+   rewards: Sorcerer's Crown [22065], Sorcerer's Robes [22069]
+
+9002 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Lightforge Helm [16727] <- 1 mobs (Darkmaster Gandling) all-elite RATE 8.97% ; Lightforge Breastplate [16726] <- 1 mobs (General Drakkisath) all-elite RATE 9.82%
+   rewards: Soulforge Helm [22091], Soulforge Breastplate [22089]
+
+9003 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Devout Crown [16693] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.74% ; Devout Robe [16690] <- 1 mobs (General Drakkisath) all-elite RATE 10.92%
+   rewards: Virtuous Crown [22080], Virtuous Robe [22083]
+
+9004 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Shadowcraft Cap [16707] <- 1 mobs (Darkmaster Gandling) all-elite RATE 10.41% ; Shadowcraft Tunic [16721] <- 1 mobs (General Drakkisath) all-elite RATE 9.98%
+   rewards: Darkmantle Cap [22005], Darkmantle Tunic [22009]
+
+9005 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Dreadmist Mask [16698] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.78% ; Dreadmist Robe [16700] <- 1 mobs (General Drakkisath) all-elite RATE 9.41%
+   rewards: Deathmist Mask [22074], Deathmist Robe [22075]
+
+9006 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6
+   to:   Deliana [16013] L60 @ Ironforge 43.5,52.6
+   pre:  8997 Back to the Beginning (L60 req58)
+   items: Helm of Valor [16731] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.4% ; Breastplate of Valor [16730] <- 1 mobs (General Drakkisath) all-elite RATE 10.47%
+   rewards: Helm of Heroism [21999], Breastplate of Heroism [21997]
+
+84148 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Beaststalker's Bindings [16681] <- 4 mobs (Rage Talon Dragonspawn, Ghoul Ravener, Fleshflayer Ghoul...) all-elite RATE ?
+   rewards: Beastmaster's Bindings [226885], [226889] no tooltip, Beastmaster's Bindings [226885]
+
+84149 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Magister's Bindings [16683] <- 5 mobs (Scarshield Spellbinder, Firebrand Invoker, Firebrand Pyromancer...) all-elite RATE ?
+   rewards: Sorcerer's Bindings [226929], Sorcerer's Bindings [226929]
+
+84151 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Devout Bracers [16697] <- 5 mobs (Thuzadin Shadowcaster, Thuzadin Necromancer, Crimson Conjuror...) all-elite RATE ?
+   rewards: Virtuous Wraps [226953], Virtuous Bracers [226949]
+
+84152 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Shadowcraft Bracers [16710] <- 6 mobs (Smolderthorn Shadow Hunter, Plague Ghoul, Scholomance Occultist...) all-elite RATE ?
+   rewards: Darkmantle Bracers [226830], [226835] no tooltip, Darkmantle Bracers [226830]
+
+84153 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Dreadmist Bracers [16703] <- 7 mobs (Scarshield Warlock, Firebrand Darkweaver, Firebrand Dreadweaver...) all-elite RATE ?
+   rewards: Deathmist Bracers [226907], [226913] no tooltip, Deathmist Bracers [226907]
+
+84154 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Bracers of Valor [16735] <- 6 mobs (Scarshield Legionnaire, Firebrand Grunt, Firebrand Legionnaire...) all-elite RATE ?
+   rewards: Wristguards of Heroism [226865], Bracers of Heroism [226863]
+
+84163 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Wildheart Belt [16716] <- 8 mobs (Scarshield Raider, Bloodaxe Raider, Bile Spewer...) all-elite RATE ? ; Wildheart Gloves [16717] <- 8 mobs (Rage Talon Dragonspawn, Scarshield Raider, Firebrand Invoker...) all-elite RATE ?
+   rewards: Feline Gloves and Belt Set [227337], Astral Gloves and Belt Set [227338], Guardian's Gloves and Belt Set [227339], Mender's Gloves and Belt Set [227340]
+
+84164 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Beaststalker's Belt [16680] <- 6 mobs (Smolderthorn Headhunter, Scarshield Raider, Firebrand Grunt...) all-elite RATE ? ; Beaststalker's Gloves [16676] <- 1 mobs (War Master Voone) all-elite RATE 15.31%
+   rewards: Pursuer's Gloves and Belt Set [227341], [227342] no tooltip, Beastmaster's Gauntlets [226883], Beastmaster's Belt [226888] [226888]
+
+84165 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Magister's Belt [16685] <- 7 mobs (Smolderthorn Mystic, Thuzadin Shadowcaster, Thuzadin Necromancer...) all-elite RATE ? ; Magister's Gloves [16684] <- 2 mobs (Scholomance Adept, Doctor Theolen Krastinov) all-elite RATE ?
+   rewards: Sorcerer's Belt [226934] [226934], Sorcerer's Gauntlets [226930]
+
+84166 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Lightforge Belt [16723] <- 5 mobs (Rockwing Gargoyle, Rockwing Screecher, Crimson Guardsman...) all-elite RATE ? ; Lightforge Gauntlets [16724] <- 1 mobs (Timmy the Cruel) all-elite RATE 17.22%
+   rewards: Merciful Gloves and Belt Set [227343], Radiant Gloves and Belt Set [227344], Divine Will Gloves and Belt Set [227345]
+
+84167 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Devout Belt [16696] <- 6 mobs (Scarshield Spellbinder, Smolderthorn Shadow Priest, Firebrand Darkweaver...) all-elite RATE ? ; Devout Gloves [16692] <- 1 mobs (Archivist Galford) all-elite RATE 19.09%
+   rewards: Dawn Gloves and Belt Set [227346], Twilight Gloves and Belt Set [227347]
+
+84168 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Shadowcraft Belt [16713] <- 7 mobs (Scarshield Quartermaster, Scarshield Legionnaire, Firebrand Grunt...) all-elite RATE ? ; Shadowcraft Gloves [16712] <- 1 mobs (Shadow Hunter Vosh'gajin) all-elite RATE 17.14%
+   rewards: Thrill's Gloves and Belt Set [227348], [227349] no tooltip, Darkmantle Grips [226828], Darkmantle Belt [226832]
+
+84169 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Dreadmist Belt [16702] <- 5 mobs (Thuzadin Shadowcaster, Thuzadin Necromancer, Crimson Conjuror...) all-elite RATE ? ; Dreadmist Wraps [16705] <- 2 mobs (Scholomance Necromancer, Lorekeeper Polkelt) all-elite RATE ?
+   rewards: Corrupted Gloves and Belt Set [227354], [227355] no tooltip, Deathmist Wraps [226911] [226911], Deathmist Belt [226905] [226905]
+
+84170 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 61
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Belt of Valor [16736] <- 4 mobs (Smolderthorn Berserker, Patchwork Horror, Bile Spewer...) all-elite RATE ? ; Gauntlets of Valor [16737] <- 1 mobs (Ramstein the Gorger) all-elite RATE 15.48%
+   rewards: Immoveable Gloves and Belt Set [227356], Unstoppable Gloves and Belt Set [227357]
+
+84179 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Wildheart Boots [16715] <- 1 mobs (Mother Smolderweb) all-elite RATE 14.73% ; Wildheart Kilt [16719] <- 1 mobs (Baron Rivendare) all-elite RATE 9.04% ; Wildheart Spaulders [16718] <- 1 mobs (Gizrul the Slavener) all-elite RATE 18.75%
+   rewards: Feline Boots, Legs, and Shoulders Set [227359], Astral Boots, Legs, and Shoulders Set [227360], Guardian's Boots, Legs, and Shoulders Set [227361], Mender's Boots, Legs, and Shoulders Set [227365]
+
+84180 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Beaststalker's Boots [16675] <- 1 mobs (Nerub'enkan) all-elite RATE 17.23% ; Beaststalker's Pants [16678] <- 1 mobs (Baron Rivendare) all-elite RATE 9.74% ; Beaststalker's Mantle [16679] <- 1 mobs (Overlord Wyrmthalak) all-elite RATE 12.8%
+   rewards: Pursuer's Boots, Legs, and Shoulders Set [227366], [227367] no tooltip, Beastmaster's Treads [226881], Beastmaster's Pants [226882] [226882], Beastmaster's Mantle [226884] [226884]
+
+84181 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Magister's Boots [16682] <- 1 mobs (Hearthsinger Forresten) all-elite RATE 19.7% ; Magister's Leggings [16687] <- 1 mobs (Baron Rivendare) all-elite RATE 10.6% ; Magister's Mantle [16689] <- no source in qdb
+   rewards: Sorcerer's Sandals [226931], Sorcerer's Leggings [226933] [226933], Sorcerer's Mantle [226936] [226936]
+
+84182 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Lightforge Boots [16725] <- 1 mobs (Balnazzar) all-elite RATE ? ; Lightforge Legplates [16728] <- 1 mobs (Baron Rivendare) all-elite RATE 8.8% ; Lightforge Spaulders [16729] <- 1 mobs (The Beast) all-elite RATE 18.5%
+   rewards: Merciful Boots, Legs, and Shoulders Set [227368], Radiant Boots, Legs, and Shoulders Set [227369], Divine Will Boots, Legs, and Shoulders Set [227370]
+
+84183 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Devout Sandals [16691] <- 1 mobs (Maleki the Pallid) all-elite RATE 18.59% ; Devout Skirt [16694] <- 1 mobs (Baron Rivendare) all-elite RATE 9.18% ; Devout Mantle [16695] <- 1 mobs (Solakar Flamewreath) all-elite RATE 17.73%
+   rewards: Dawn Boots, Legs, and Shoulders Set [227371], Twilight Boots, Legs, and Shoulders Set [227372]
+
+84184 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Shadowcraft Boots [16711] <- 1 mobs (Rattlegore) all-elite RATE 16.68% ; Shadowcraft Pants [16709] <- 1 mobs (Baron Rivendare) all-elite RATE 9.08% ; Shadowcraft Spaulders [16708] <- 1 mobs (Cannon Master Willey) all-elite RATE 16.1%
+   rewards: Thrill's Boots, Legs, and Shoulders Set [227373], [227374] no tooltip, Darkmantle Footpads [226831], Darkmantle Pants [226827] [226827], Darkmantle Spaulders [226826] [226826]
+
+84186 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Boots of Valor [16734] <- 1 mobs (Kirtonos the Herald) all-elite RATE 22.46% ; Legplates of Valor [16732] <- 1 mobs (Baron Rivendare) all-elite RATE 9.22% ; Spaulders of Valor [16733] <- 1 mobs (Warchief Rend Blackhand) all-elite RATE 18.67%
+   rewards: Immoveable Boots, Legs, and Shoulders Set [227381], Unstoppable Boots, Legs, and Shoulders Set [227382]
+
+84195 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Wildheart Cowl [16720] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.21% ; Wildheart Vest [16706] <- 1 mobs (General Drakkisath) all-elite RATE 10.19%
+   rewards: Feline Helm and Chestpiece Set [227383], Astral Helm and Chestpiece Set [227384], Guardian's Helm and Chestpiece Set [227385], Mender's Helm and Chestpiece Set [227387]
+
+84196 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Beaststalker's Cap [16677] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.64% ; Beaststalker's Tunic [16674] <- 1 mobs (General Drakkisath) all-elite RATE 10.56%
+   rewards: Pursuer's Helm and Chestpiece Set [227388], [227389] no tooltip, Beastmaster's Cap [226887] [226887], Beastmaster's Tunic [226886] [226886]
+
+84198 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5 (Wowhead)
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5 (Wowhead)
+   items: Lightforge Helm [16727] <- 1 mobs (Darkmaster Gandling) all-elite RATE 8.97% ; Lightforge Breastplate [16726] <- 1 mobs (General Drakkisath) all-elite RATE 9.82%
+   rewards: Merciful Helm and Chestpiece Set [227390], Radiant Helm and Chestpiece Set [227391], Divine Will Helm and Chestpiece Set [227392]
+
+84200 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Shadowcraft Cap [16707] <- 1 mobs (Darkmaster Gandling) all-elite RATE 10.41% ; Shadowcraft Tunic [16721] <- 1 mobs (General Drakkisath) all-elite RATE 9.98%
+   rewards: Thrill's Helm and Chestpiece Set [227395], [227396] no tooltip, Darkmantle Cap [226829] [226829], Darkmantle Tunic [226825] [226825]
+
+84202 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON DROP | mobs to 62
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Helm of Valor [16731] <- 1 mobs (Darkmaster Gandling) all-elite RATE 9.4% ; Breastplate of Valor [16730] <- 1 mobs (General Drakkisath) all-elite RATE 10.47%
+   rewards: Immoveable Helm and Chestpiece Set [227403], Unstoppable Helm and Chestpiece Set [227404]
+
+97447 An Earnest Proposition | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Winterspring Blood Sample [21928] <- 11 mobs (Frostsaber Cub, Frostsaber, Frostsaber Stalker...) RATE ? ; Bindings of Elements [16671] <- 4 mobs (Crypt Crawler, Crypt Beast, Splintered Skeleton...) all-elite RATE ?
+   rewards: Bindings of The Five Thunders [227001], Bracers of The Five Thunders [227009], Bands of The Five Thunders [227017]
+
+97448 Just Compensation | L60 req58 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   items: Cord of Elements [16673] <- 7 mobs (Scarshield Quartermaster, Scarshield Warlock, Firebrand Invoker...) all-elite RATE ? ; Gauntlets of Elements [16672] <- 1 mobs (Pyroguard Emberseer) all-elite RATE 18.96%
+   rewards: Relief's Gloves and Belt Set [227350], Eruption's Gloves and Belt Set [227351], Impact's Gloves and Belt Set [227352]
+
+97449 Anthion's Parting Words | L60 req58 | xp 9950 money 0 | DUNGEON NOSTART NOEND DROP | mobs to 62
+   from: ?
+   to:   ?
+   items: Boots of Elements [16670] <- 1 mobs (Highlord Omokk) all-elite RATE 16.2% ; Kilt of Elements [16668] <- 1 mobs (Baron Rivendare) all-elite RATE 10.31% ; Pauldrons of Elements [16669] <- 1 mobs (Gyth) all-elite RATE 18.93%
+   rewards: Relief's Boots, Legs, and Shoulders Set [227375], Eruption's Boots, Legs, and Shoulders Set [227376], Impact's Boots, Legs, and Shoulders Set [227377]
+
+97450 Saving the Best for Last | L60 req58 | xp 1650 money 0 | DUNGEON NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Relief's Helm and Chestpiece Set [227397], Eruption's Helm and Chestpiece Set [227398], Impact's Helm and Chestpiece Set [227399]

@@ -1,0 +1,10 @@
+# Maraudon (category 2100): 1 quests, 5,700 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+93404 Rot and Regret | L49 req35 | xp 5700 money 0 | DUNGEON | mobs to 60
+   from: Woodwyrd [254674] L60 ELITE @ Shen'dralas 69.7,71.8
+   to:   Woodwyrd [254674] L60 ELITE @ Shen'dralas 69.7,71.8
+   pre:  93594 Word of the Woods (L43 req35)
+   unlocks: 93601 Passing the Blame (L45 xp 390)
+   kill: Woodwyrd [254674] L60 ELITE @ Shen'dralas 69.7,71.8
+   items: Vial of Earth Song Water [258296] <- 1 objects (Earth Song Splash)
+   rewards: Overgrown Cuffs [272186], Thornplated Cord [272187]

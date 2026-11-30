@@ -1,0 +1,13 @@
+# 2839 (category 2839): 2 quests, 11,600 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8375 Remember Alterac Valley! | L60 req51 | xp 8300 money 33900 | PVP
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   unlocks: 8383 Remember Alterac Valley! (L60 xp 3300)
+   items: Alterac Valley Mark of Honor [20560] <- no source in qdb
+
+8383 Remember Alterac Valley! | L60 req51 | xp 3300 money 0 | PVP
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   pre:  8375 Remember Alterac Valley! (L60 req51)
+   items: Alterac Valley Mark of Honor [20560] <- no source in qdb

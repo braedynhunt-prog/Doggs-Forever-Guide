@@ -1,0 +1,8 @@
+# RFD (category 722): 1 quests, 3,900 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+93604 Agamaggan's Blood | L45 req35 | xp 3900 money 6500 | SIDE? GROUP DROP ELITE | mobs to 42
+   from: Kog'thug the Brave [253527] L43 ELITE @ Shen'dralas 72.7,31.2
+   to:   Kog'thug the Brave [253527] L43 ELITE @ Shen'dralas 72.7,31.2
+   pre:  93601 Passing the Blame (L45 req35)
+   unlocks: 93606 Not on Squealing Terms (L45 xp 3900)
+   items: Virulent Blood of Agamaggan [260237] <- 1 mobs (Virulent Blood of Agamaggan) all-elite RATE 89.63%

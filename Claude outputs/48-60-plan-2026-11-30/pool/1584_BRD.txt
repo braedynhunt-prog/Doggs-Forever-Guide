@@ -1,0 +1,169 @@
+# BRD (category 1584): 26 quests, 139,520 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 7,300 XP
+
+4083 The Spectral Chalice | L55 req40 | xp 5650 money 13419 | DUNGEON SKILL[186, 230]
+   from: obj Spectral Chalice [164869] @ 1585 -1.0,-1.0
+   to:   obj Spectral Chalice [164869] @ 1585 -1.0,-1.0
+   items: Star Ruby [7910] <- 34 objects (Small Thorium Vein) ; Gold Bar [3577] <- 15 objects (Battered Chest) ; Truesilver Bar [6037] <- 8 objects (Solid Chest)
+
+3801 Dark Iron Legacy | L52 req48 | xp 510 money 0 | DUNGEON
+   from: Franclorn Forgewright [8888] L60 @ Burning Steppes 29.0,28.9
+   to:   Franclorn Forgewright [8888] L60 @ Burning Steppes 29.0,28.9
+   unlocks: 3802 Dark Iron Legacy (L52 xp 5100)
+   text: Speak with Franclorn Forgewright if you are interested in obtaining a key to the city major.
+
+3802 Dark Iron Legacy | L52 req48 | xp 5100 money 23000 | DUNGEON DROP | mobs to 54
+   from: Franclorn Forgewright [8888] L60 @ Burning Steppes 29.0,28.9
+   to:   obj Monument of Franclorn Forgewright [164689] @ 1585 -1.0,-1.0
+   pre:  3801 Dark Iron Legacy (L52 req48)
+   items: Ironfel [10999] <- 1 mobs (Fineous Darkvire) all-elite RATE 33.58%
+   rewards: Shadowforge Key [11000]
+
+4136 Ribbly Screwspigot | L53 req48 | xp 2650 money 6000 | DUNGEON DROP | mobs to 53
+   from: Yuka Screwspigot [9544] L51 @ Burning Steppes 66.1,21.9
+   to:   Yuka Screwspigot [9544] L51 @ Burning Steppes 66.1,21.9
+   items: Ribbly's Head [11313] <- 1 mobs (Ribbly Screwspigot) all-elite RATE 37.3%
+   rewards: Rancor Boots [11865], Penance Spaulders [11963], Splintsteel Armor [12049]
+
+4324 Yuka Screwspigot | L53 req48 | xp None money 0 | NOXP DUNGEON
+   from: Yorba Screwspigot [9706] L53 @ Tanaris 67.0,24.0
+   to:   Yuka Screwspigot [9544] L51 @ Burning Steppes 66.1,21.9
+   text: Speak with Yuka Screwspigot in the Burning Steppes.
+
+3911 The Last Element | L54 req48 | xp 5450 money 24500 | SIDE? GROUP NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Lagrave's Seal [12038]
+
+4241 Marshal Windsor | L54 req48 | xp 5450 money 12263 | DUNGEON
+   from: Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   to:   Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   pre:  4224 The True Masters (L54 req48)
+   unlocks: 4242 Abandoned Hope (L54 xp 5450)
+   text: Travel to Blackrock Mountain in the northwest and enter Blackrock Depths. Find out what became of Marshal Windsor.  You recall Ragged John talking about Windsor being dragged off to a prison.
+
+4242 Abandoned Hope | L54 req48 | xp 5450 money 0 | DUNGEON
+   from: Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   pre:  4241 Marshal Windsor (L54 req48)
+   unlocks: 4264 A Crumpled Up Note (L58 xp 6200)
+   text: Give Marshal Maxwell the bad news.
+   rewards: Conservator Helm [12018], Shieldplate Sabatons [12021], Windshear Leggings [12041], Cindercloth Gown [270118]
+
+4263 Incendius! | L56 req48 | xp 5800 money 8500 | DUNGEON | mobs to 55
+   from: Jalinda Sprig [9561] L57 @ Burning Steppes 85.4,70.1
+   to:   Jalinda Sprig [9561] L57 @ Burning Steppes 85.4,70.1
+   pre:  4262 Overmaster Pyron (L52 req48)
+   kill: Lord Incendius [9017] L55 ELITE @ 1585 -1.0,-1.0
+   rewards: Sunborne Cape [12113], Nightfall Gloves [12114], Crypt Demon Bracers [12112], Stalwart Clutch [12115]
+
+82062 Ever After | L56 req48 | xp 7300 money 8500 | NOSTART
+   from: ?
+   to:   Rugged Traveler [222530] L51 ELITE @ Burning Steppes 35.9,19.5 (2)
+   text: Speak with the Rugged Traveler.
+   rewards: Premo's Poise-Demanding Uniform [221316], Student Fodder [216619], Traveler's Symbols [221315]
+
+4201 The Love Potion | L54 req50 | xp 5450 money 8000 | DUNGEON DROP | mobs to 55
+   from: Mistress Nagmara [9500] L54 ELITE @ 1585 -1.0,-1.0
+   to:   Mistress Nagmara [9500] L54 ELITE @ 1585 -1.0,-1.0
+   items: Gromsblood [8846] <- 1 mobs (Razorlash) all-elite; 2 objects (Gromsblood); vendor ; Giant Silver Vein [11405] <- 3 mobs (Cliff Breaker, Cliff Thunderer, Cliff Walker) all-elite RATE 71.4% ; Nagmara's Filled Vial [11413] <- 1 objects (Golakka Crater)
+   rewards: Manacle Cuffs [11962], Nagmara's Whipping Belt [11866], Boots of Requite [270120], Private Rocknot's Spare Bracers [270121]
+
+4123 The Heart of the Mountain | L55 req50 | xp 5650 money 16783 | DUNGEON
+   from: Maxwort Uberglint [9536] L42 @ Burning Steppes 65.2,23.9
+   to:   Maxwort Uberglint [9536] L42 @ Burning Steppes 65.2,23.9
+   items: The Heart of the Mountain [11309] <- 1 objects (Heart of the Mountain)
+
+4126 Hurley Blackbreath | L55 req50 | xp 7050 money 16500 | DUNGEON DROP | mobs to 55
+   from: Ragnar Thunderbrew [1267] L30 @ Dun Morogh 46.8,52.4
+   to:   Ragnar Thunderbrew [1267] L30 @ Dun Morogh 46.8,52.4
+   items: Lost Thunderbrew Recipe [11312] <- 2 mobs (Hurley Blackbreath, Blackbreath Crony) all-elite RATE 23.5%
+   rewards: Swiftstrike Cudgel [11964], Limb Cleaver [12000], Ragnar's Favorite Hat [270123], Dark Dwarven Lager [12003]
+
+4128 Ragnar Thunderbrew | L55 req50 | xp 560 money 0 | DUNGEON
+   from: Enohar Thunderbrew [9540] L50 @ Blasted Lands 63.6,20.6
+   to:   Ragnar Thunderbrew [1267] L30 @ Dun Morogh 46.8,52.4
+   text: Speak with Ragnar Thunderbrew.
+
+4286 The Good Stuff | L56 req50 | xp 5800 money 8500 | DUNGEON DROP | mobs to 59
+   from: Oralius [9177] L55 @ Burning Steppes 84.6,68.7
+   to:   Oralius [9177] L55 @ Burning Steppes 84.6,68.7
+   items: Dark Iron Fanny Pack [11468] <- 40 mobs (Anvilrage Overseer, Anvilrage Warden, Anvilrage Guardsman...) RATE 5.4%
+   rewards: A Dingy Fanny Pack [11883]
+
+4264 A Crumpled Up Note | L58 req50 | xp 6200 money 17050 | DUNGEON
+   from: item A Crumpled Up Note [11446]
+   to:   Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   pre:  4242 Abandoned Hope (L54 req48)
+   unlocks: 4282 A Shred of Hope (L58 xp 6200)
+   text: You may have just stumbled on to something that Marshal Windsor would be interested in seeing. There may be hope, after all.
+
+4282 A Shred of Hope | L58 req50 | xp 6200 money 21175 | DUNGEON DROP | mobs to 57
+   from: Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   to:   Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   pre:  4264 A Crumpled Up Note (L58 req50)
+   unlocks: 4322 Jail Break! (L58 xp 7750)
+   items: Marshal Windsor's Lost Information [11464] <- 1 mobs (General Angerforge) all-elite RATE ? ; Marshal Windsor's Lost Information [11465] <- 1 mobs (Golem Lord Argelmach) all-elite RATE 10.1%
+
+4322 Jail Break! | L58 req50 | xp 7750 money 17500 | DUNGEON
+   from: Marshal Windsor [9023] L52 ELITE @ 1585 -1.0,-1.0
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   pre:  4282 A Shred of Hope (L58 req50)
+   unlocks: 6402 Stormwind Rendezvous (L60 xp 660)
+   text: Help Marshal Windsor get his gear back and free his friends. Return to Marshal Maxwell if you succeed.
+   rewards: Blade of Reckoning [12061], Skilled Fighting Blade [12062], Ward of the Elements [12065]
+
+4341 Kharan Mighthammer | L59 req50 | xp 6400 money 18400 | DUNGEON
+   from: King Magni Bronzebeard [2784] L63 BOSS @ Ironforge 39.1,56.2
+   to:   Kharan Mighthammer [9021] L52 ELITE @ 1585 -1.0,-1.0
+   pre:  3701 The Smoldering Ruins of Thaurissan (L54 req50)
+   unlocks: 4342 Kharan's Tale (L59 xp 1600)
+   text: Travel to Blackrock Depths and find Kharan Mighthammer.  The King mentioned that Kharan was being held prisoner there - perhaps you should try looking for a prison.
+
+4342 Kharan's Tale | L59 req50 | xp 1600 money 0 | DUNGEON | mobs to 52
+   from: Kharan Mighthammer [9021] L52 ELITE @ 1585 -1.0,-1.0
+   to:   Kharan Mighthammer [9021] L52 ELITE @ 1585 -1.0,-1.0
+   pre:  4341 Kharan Mighthammer (L59 req50)
+   unlocks: 4361 The Bearer of Bad News (L59 xp 6400)
+   kill: Kharan Mighthammer [9021] L52 ELITE @ 1585 -1.0,-1.0
+
+4361 The Bearer of Bad News | L59 req50 | xp 6400 money 18400 | DUNGEON
+   from: Kharan Mighthammer [9021] L52 ELITE @ 1585 -1.0,-1.0
+   to:   King Magni Bronzebeard [2784] L63 BOSS @ Ironforge 39.1,56.2
+   pre:  4342 Kharan's Tale (L59 req50)
+   unlocks: 4362 The Fate of the Kingdom (L59 xp 8050)
+   text: Return to Ironforge and deliver the bad news to King Magni Bronzebeard.
+
+4362 The Fate of the Kingdom | L59 req50 | xp 8050 money 23144 | DUNGEON | mobs to 59
+   from: King Magni Bronzebeard [2784] L63 BOSS @ Ironforge 39.1,56.2
+   to:   Princess Moira Bronzebeard [8929] L58 ELITE @ 1585 -1.0,-1.0
+   pre:  4361 The Bearer of Bad News (L59 req50)
+   unlocks: 4363 The Princess's Surprise (L59 xp 9650)
+   kill: Emperor Dagran Thaurissan [9019] L59 ELITE @ 1585 -1.0,-1.0
+
+4363 The Princess's Surprise | L59 req50 | xp 9650 money 26500 | DUNGEON
+   from: Princess Moira Bronzebeard [8929] L58 ELITE @ 1585 -1.0,-1.0
+   to:   King Magni Bronzebeard [2784] L63 BOSS @ Ironforge 39.1,56.2
+   pre:  4362 The Fate of the Kingdom (L59 req50)
+   text: Return to Ironforge and speak with King Magni Bronzebeard.
+   rewards: Magni's Will [12548], Songstone of Ironforge [12543]
+
+4024 A Taste of Flame | L58 req52 | xp 6200 money 26500 | DUNGEON DROP | mobs to 54
+   from: Cyrus Therepentous [9459] L55 ELITE @ Burning Steppes 95.1,31.6
+   to:   Cyrus Therepentous [9459] L55 ELITE @ Burning Steppes 95.1,31.6
+   pre:  4022 A Taste of Flame (L54 req52) ; 4023 A Taste of Flame (L54 req52)
+   items: Encased Fiery Essence [11230] <- 1 mobs (Bael'Gar) all-elite RATE ?
+   rewards: Shaleskin Cape [12066], Wyrmhide Spaulders [12082], Valconian Sash [12083]
+
+9015 The Challenge | L60 req58 | xp 6600 money 19800 | DUNGEON DROP | mobs to 60
+   from: Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   to:   Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   pre:  8950 The Instigator's Enchantment (L60 req58)
+   unlocks: 8951 Anthion's Parting Words (L60 xp 9950), 8952 Anthion's Parting Words (L60 xp 9950), 8953 Anthion's Parting Words (L60 xp 9950), 8954 Anthion's Parting Words (L60 xp 9950), 8955 Anthion's Parting Words (L60 xp 9950), 8956 Anthion's Parting Words (L60 xp 9950)
+   kill: Theldren [16059] L60 ELITE @ BRD -1.0,-1.0
+   items: Top Piece of Lord Valthalak's Amulet [22047] <- 1 mobs (Theldren) all-elite RATE 100.0%
+
+7604 A Binding Contract | L60 req60 | xp 6600 money 0 | DUNGEON DROP | mobs to 63
+   from: item Thorium Brotherhood Contract [18628]
+   to:   Lokhtos Darkbargainer [12944] L60 @ 1585 -1.0,-1.0
+   items: Sulfuron Ingot [17203] <- 1 mobs (Golemagg the Incinerator) all-elite RATE 33.09%
+   rewards: Plans: Sulfuron Hammer [18592]

@@ -1,0 +1,11 @@
+# 2317 (category 2317): 2 quests, 9,900 XP; clean (no drop / elite / group / dungeon / skill flag) 2 quests 9,900 XP
+
+84137 Mechanical Romance | L60 req55 | xp 4950 money 0 | -
+   from: obj Half-Buried Mech [456682] @ Tanaris 59.2,91.5 / obj Access Hatch [456685] @ Tanaris 59.3,91.6
+   to:   Sebastian Jurgens [228956] L61 ELITE @ Tanaris 55.3,95.5
+   text: Find a use for the Guided Buoyancy Accelerant
+
+84138 Frosty Favors | L60 req55 | xp 4950 money 0 | -
+   from: Sebastian Jurgens [228956] L61 ELITE @ Tanaris 55.3,95.5
+   to:   Nami [228216] L60 @ Hyjal 60.1,61.2
+   text: Explain the book situation to Doctor Jurgens' colleague, Nami, in Winterspring.

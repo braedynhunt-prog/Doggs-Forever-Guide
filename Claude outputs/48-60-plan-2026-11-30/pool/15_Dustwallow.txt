@@ -1,0 +1,44 @@
+# Dustwallow (category 15): 7 quests, 21,750 XP; clean (no drop / elite / group / dungeon / skill flag) 6 quests 15,150 XP
+
+98205 Whelps are the Worst! | L44 req39 | xp 3750 money 0 | - | mobs to 43
+   from: Drazzit Dripvalve [270723] L40 @ Dustwallow 41.0,75.7
+   to:   Drazzit Dripvalve [270723] L40 @ Dustwallow 41.0,75.7
+   kill: Searing Hatchling [4323] L41-42 @ Dustwallow 46.2,73.3 (253) ; Searing Whelp [4324] L42-43 @ Dustwallow 45.7,73.7 (131)
+   rewards: Whelpscale Necklace [281302], Bleached Scale Vest [281303]
+
+98215 Dragon Scales, Post Burnt Tails | L44 req39 | xp 3750 money 6500 | - | mobs to 43
+   from: Drazzit Dripvalve [270723] L40 @ Dustwallow 41.0,75.7
+   to:   Drazzit Dripvalve [270723] L40 @ Dustwallow 41.0,75.7
+   items: Shed Dark Dragonscale [279934] <- 4 mobs (Searing Hatchling, Searing Whelp, Firemane Scout...); 1 objects (Shed Dark Dragonscale)
+
+98231 Active Ingredient | L44 req39 | xp 3750 money 6500 | -
+   from: Gizzix Grimegurgle [270727] L40 @ Dustwallow 41.0,75.7
+   to:   Gizzix Grimegurgle [270727] L40 @ Dustwallow 41.0,75.7
+   items: Wyrmtail [280092] <- 1 objects (Wyrmtail)
+
+95194 Our Man in Theramore | L53 req48 | xp 1300 money 0 | -
+   from: Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   to:   Sully McCleary [260146] L50 @ Dustwallow 66.2,45.1
+   unlocks: 95196 Watch Yer Back (L53 xp 1300)
+   text: Seek out the SI:7 agent stationed on Theramore Isle.
+
+95196 Watch Yer Back | L53 req48 | xp 1300 money 0 | -
+   from: Sully McCleary [260146] L50 @ Dustwallow 66.2,45.1
+   to:   Sully McCleary [260271] L50 @ Dustwallow 63.5,42.3
+   pre:  95194 Our Man in Theramore (L53 req48)
+   unlocks: 95198 The Return of the King? (L53 xp 1300)
+   text: Meet Sully McCleary in Dustwallow Marsh and learn more about your mission.
+
+95198 The Return of the King? | L53 req48 | xp 1300 money 0 | -
+   from: Sully McCleary [260271] L50 @ Dustwallow 63.5,42.3
+   to:   Sully McCleary [260271] L50 @ Dustwallow 63.5,42.3
+   pre:  95196 Watch Yer Back (L53 req48)
+   unlocks: 95262 The Secret Prison (L53 xp 6550), 96381 A Bit of Wet Work (L53 xp 5250)
+   text: Use the SI:7 Disguise Kit to eavesdrop on Jaina and her inner circle at the Theramore Mage Tower.
+
+8970 I See Alcaz Island In Your Future... | L60 req58 | xp 6600 money 19800 | GROUP ELITE | mobs to 62
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8966 The Left Piece of Lord Valthalak's Amulet (L60 req58) ; 8967 The Left Piece of Lord Valthalak's Amulet (L60 req58) ; 8968 The Left Piece of Lord Valthalak's Amulet (L60 req58) ; 8969 The Left Piece of Lord Valthalak's Amulet (L60 req58)
+   unlocks: 8985 More Components of Importance (L60 xp 6600), 8986 More Components of Importance (L60 xp 6600), 8987 More Components of Importance (L60 xp 6600), 8988 More Components of Importance (L60 xp 6600)
+   items: Bloodkelp [22094] <- 6 mobs (Strashaz Warrior, Strashaz Serpent Guard, Strashaz Myrmidon...) all-elite; 1 objects (Basket of Bloodkelp)

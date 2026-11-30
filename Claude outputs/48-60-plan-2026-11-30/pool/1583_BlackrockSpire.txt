@@ -1,0 +1,174 @@
+# Blackrock Spire (category 1583): 26 quests, 185,220 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 6,600 XP
+
+4788 The Final Tablets | L58 req40 | xp 7750 money 21313 | DUNGEON
+   from: Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   to:   Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   pre:  5065 The Lost Tablets of Mosh'aru (L58 req40)
+   unlocks: 8181 Confront Yeh'kinya (L58 xp 6200)
+   items: Fifth Mosh'aru Tablet [12740] <- 1 objects (Fifth Mosh'aru Tablet) ; Sixth Mosh'aru Tablet [12741] <- 1 objects (Sixth Mosh'aru Tablet)
+
+6502 Drakefire Amulet | L60 req50 | xp 8300 money 0 | DUNGEON DROP | mobs to 62
+   from: Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   to:   Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   pre:  6501 The Dragon's Eye (L60 req50)
+   unlocks: 7495 Victory for the Alliance (L60 xp 9950)
+   items: Blood of the Black Dragon Champion [16663] <- 1 mobs (General Drakkisath) all-elite RATE 4.99%
+   rewards: Drakefire Amulet [16309]
+
+4701 Put Her Down | L59 req55 | xp 6400 money 18000 | DUNGEON | mobs to 59
+   from: Helendis Riverhorn [9562] L55 @ Burning Steppes 85.8,69.0
+   to:   Helendis Riverhorn [9562] L55 @ Burning Steppes 85.8,69.0
+   kill: Halycon [10220] L59 ELITE @ Blackrock Spire -1.0,-1.0
+   rewards: Astoria Robes [15824], Traphook Jerkin [15825], Jadescale Breastplate [15827]
+
+4729 Kibler's Exotic Pets | L59 req55 | xp 6400 money 9000 | DUNGEON
+   from: Kibler [10260] L56 @ Burning Steppes 65.9,21.9
+   to:   Kibler [10260] L56 @ Burning Steppes 65.9,21.9
+   items: Caged Worg Pup [12263] <- no source in qdb
+   rewards: Worg Carrier [12264]
+
+4862 En-Ay-Es-Tee-Why | L59 req55 | xp 6400 money 9000 | DUNGEON
+   from: Kibler [10260] L56 @ Burning Steppes 65.9,21.9
+   to:   Kibler [10260] L56 @ Burning Steppes 65.9,21.9
+   items: Spire Spider Egg [12530] <- 2 objects (Spire Spider Egg)
+   rewards: Smolderweb Carrier [12529]
+
+5001 Bijou's Belongings | L59 req55 | xp 6400 money 18400 | DUNGEON
+   from: Bijou [10257] L58 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Bijou [10257] L58 ELITE @ Blackrock Spire -1.0,-1.0
+   unlocks: 5002 Message to Maxwell (L59 xp 6400)
+   items: Bijou's Belongings [12345] <- 1 objects (Bijou's Belongings)
+
+5002 Message to Maxwell | L59 req55 | xp 6400 money 27025 | DUNGEON
+   from: Bijou [10257] L58 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   pre:  5001 Bijou's Belongings (L59 req55)
+   unlocks: 5081 Maxwell's Mission (L60 xp 8300)
+   text: Travel to the Burning Steppes and give Bijou's Information to Marshal Maxwell.
+
+4866 Mother's Milk | L60 req55 | xp 9950 money 18000 | DUNGEON | mobs to 57
+   from: Ragged John [9563] L57 @ Burning Steppes 65.0,23.8
+   to:   Ragged John [9563] L57 @ Burning Steppes 65.0,23.8
+   kill: Ragged John [9563] L57 @ Burning Steppes 65.0,23.8
+   rewards: Ragged John's Neverending Cup [15873]
+
+4867 Urok Doomhowl | L60 req55 | xp 9950 money 0 | DUNGEON DROP | mobs to 60
+   from: Warosh [10799] L60 @ Blackrock Spire -1.0,-1.0
+   to:   Warosh [10799] L60 @ Blackrock Spire -1.0,-1.0
+   items: Warosh's Mojo [12712] <- 1 mobs (Urok Doomhowl) all-elite RATE 22.39%
+   rewards: Prismcharm [15867]
+
+5081 Maxwell's Mission | L60 req55 | xp 8300 money 18000 | DUNGEON | mobs to 60
+   from: Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   pre:  5002 Message to Maxwell (L59 req55)
+   kill: War Master Voone [9237] L58 ELITE @ Blackrock Spire -1.0,-1.0 ; Highlord Omokk [9196] L59 ELITE @ Blackrock Spire -1.0,-1.0 ; Overlord Wyrmthalak [9568] L60 ELITE @ Blackrock Spire -1.0,-1.0
+   rewards: Wyrmthalak's Shackles [13958], Omokk's Girth Restrainer [13959], Halycon's Muzzle [13961], Vosh'gajin's Strand [13962], Voone's Vice Grips [13963]
+
+5089 General Drakkisath's Command | L60 req55 | xp 6600 money 19800 | DUNGEON
+   from: item General Drakkisath's Command [12780]
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   unlocks: 5102 General Drakkisath's Demise (L60 xp 9950)
+   text: Take General Drakkisath's Command to Marshal Maxwell in Burning Steppes.
+
+5102 General Drakkisath's Demise | L60 req55 | xp 9950 money 27000 | DUNGEON | mobs to 62
+   from: Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   to:   Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   pre:  5089 General Drakkisath's Command (L60 req55)
+   kill: General Drakkisath [10363] L62 BOSS @ Blackrock Spire -1.0,-1.0
+   rewards: Mark of Tyranny [13966], Eye of the Beast [13968], Blackhand's Breadth [13965]
+
+7761 Blackhand's Command | L60 req55 | xp 6600 money 19800 | DUNGEON
+   from: item Blackhand's Command [18987]
+   to:   obj Drakkisath's Brand [179880] @ Blackrock Spire -1.0,-1.0
+   text: That is one stupid orc. It would appear as if you need to find this brand and gain the Mark of Drakkisath in order to access the Orb of Command.  The letter indicates that General Drakkisath guards the brand. Perhaps you should in
+
+4734 Egg Freezing | L60 req57 | xp 8300 money 18000 | DUNGEON
+   from: Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   to:   Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   pre:  4810 Return to Tinkee (L54 req50)
+   unlocks: 4735 Egg Collection (L60 xp 9950)
+   objects: obj Rookery Egg [175124] @ Blackrock Spire -1.0,-1.0
+   rewards: Eggscilloscope [12144]
+
+4735 Egg Collection | L60 req57 | xp 9950 money 43350 | DUNGEON
+   from: Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   to:   Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   pre:  4734 Egg Freezing (L60 req57)
+   unlocks: 5522 Leonid Barthalomew (L60 xp 4950)
+   objects: obj Rookery Egg [175124] @ Blackrock Spire -1.0,-1.0
+
+4742 Seal of Ascension | L60 req57 | xp 8300 money 24900 | DUNGEON DROP | mobs to 60
+   from: Scarshield Infiltrator [10299] L54 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Scarshield Infiltrator [10299] L54 ELITE @ Blackrock Spire -1.0,-1.0
+   unlocks: 4743 Seal of Ascension (L60 xp 9950)
+   items: Gemstone of Spirestone [12336] <- 1 mobs (Highlord Omokk) all-elite RATE 32.95% ; Gemstone of Smolderthorn [12335] <- 1 mobs (War Master Voone) all-elite RATE 33.02% ; Gemstone of Bloodaxe [12337] <- 1 mobs (Overlord Wyrmthalak) all-elite RATE 36.17% ; Unadorned Seal of Ascension [12219] <- 44 mobs (Scarshield Grunt, Scarshield Sentry, Scarshield Acolyte...) all-elite RATE 16.7%
+
+4743 Seal of Ascension | L60 req57 | xp 9950 money 0 | DUNGEON
+   from: Scarshield Infiltrator [10299] L54 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Scarshield Infiltrator [10299] L54 ELITE @ Blackrock Spire -1.0,-1.0
+   pre:  4742 Seal of Ascension (L60 req57)
+   items: Forged Seal of Ascension [12324] <- 1 objects (Forged Seal of Ascension)
+   rewards: Seal of Ascension [12344]
+
+4764 Doomrigger's Clasp | L60 req57 | xp 1650 money 0 | DUNGEON
+   from: Mayara Brightwing [9565] L57 @ Burning Steppes 84.8,69.1
+   to:   Mayara Brightwing [9565] L57 @ Burning Steppes 84.8,69.1
+   unlocks: 4765 Delivery to Ridgewell (L60 xp 6600)
+   items: Doomrigger's Clasp [12352] <- 1 objects (Doomrigger's Coffer)
+
+4765 Delivery to Ridgewell | L60 req57 | xp 6600 money 27000 | -
+   from: Mayara Brightwing [9565] L57 @ Burning Steppes 84.8,69.1
+   to:   Count Remington Ridgewell [2285] L40 @ Stormwind 76.9,47.8
+   pre:  4764 Doomrigger's Clasp (L60 req57)
+   text: Bring Ridgewell's Crate to Remington Ridgewell in Stormwind.
+   rewards: Swiftfoot Treads [15861], Blinkstrike Armguards [15860]
+
+4766 Mayara Brightwing | L60 req57 | xp 660 money 0 | DUNGEON
+   from: Count Remington Ridgewell [2285] L40 @ Stormwind 76.9,47.8
+   to:   Mayara Brightwing [9565] L57 @ Burning Steppes 84.8,69.1
+   text: Speak with Mayara Brightwing in the Burning Steppes.
+
+4907 Tinkee Steamboil | L60 req57 | xp 660 money 0 | DUNGEON
+   from: Felnok Steelspring [10468] L54 @ Winterspring 61.6,38.6
+   to:   Tinkee Steamboil [10267] L53 @ Burning Steppes 65.2,24.0
+   pre:  4810 Return to Tinkee (L54 req50)
+   text: Speak with Tinkee Steamboil.
+
+5047 Pip Quickwit, At Your Service! | L60 req57 | xp 6600 money 19800 | DUNGEON
+   from: Pip Quickwit [10776] L60 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Malyfous Darkhammer [10637] L59 @ Winterspring 61.0,38.8
+   unlocks: 5063 Cap of the Scarlet Savant (L60 xp None), 5067 Leggings of Arcana (L60 xp None), 5068 Breastplate of Bloodthirst (L60 xp None)
+   text: Talk to Malyfous Darkhammer in Everlook.
+
+5160 The Matron Protectorate | L60 req57 | xp 6600 money 19800 | DUNGEON
+   from: Awbee [10740] L57 ELITE @ Blackrock Spire -1.0,-1.0
+   to:   Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   unlocks: 5161 Wrath of the Blue Flight (L60 xp 660)
+   text: Travel to Winterspring and find Haleh. Give her Awbee's scale.
+
+8966 The Left Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | DUNGEON DROP | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8962 Components of Importance (L60 req58) ; 8963 Components of Importance (L60 req58) ; 8964 Components of Importance (L60 req58) ; 8965 Components of Importance (L60 req58)
+   exclusive to: [8967, 8968, 8969]
+   unlocks: 8970 I See Alcaz Island In Your Future... (L60 xp 6600)
+   kill: Mor Grayhoof [16080] L60 ELITE @ Blackrock Spire -1.0,-1.0
+   items: Left Piece of Lord Valthalak's Amulet [21984] <- 5 mobs (Mor Grayhoof, Isalien, Jarien...) all-elite RATE ?
+
+8989 The Right Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | SHAMAN DUNGEON | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8985 More Components of Importance (L60 req58) ; 8986 More Components of Importance (L60 req58) ; 8987 More Components of Importance (L60 req58) ; 8988 More Components of Importance (L60 req58)
+   exclusive to: [8990, 8991, 8992]
+   unlocks: 8994 Final Preparations (L60 xp 6600)
+   kill: Mor Grayhoof [16080] L60 ELITE @ Blackrock Spire -1.0,-1.0
+   items: Lord Valthalak's Amulet [22048] <- no source in qdb
+
+8995 Mea Culpa, Lord Valthalak | L60 req58 | xp 9950 money 29850 | DUNGEON | mobs to 63
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Spirit of Lord Valthalak [16073] L63 ELITE @ Blackrock Spire -1.0,-1.0
+   pre:  8994 Final Preparations (L60 req58)
+   unlocks: 8996 Return to Bodley (L60 xp 660)
+   kill: Lord Valthalak [16042] L63 BOSS @ Blackrock Spire -1.0,-1.0
+   items: Lord Valthalak's Amulet [22048] <- no source in qdb

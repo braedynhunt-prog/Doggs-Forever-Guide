@@ -1,0 +1,79 @@
+# Thousand Needles (category 400): 11 quests, 19,140 XP; clean (no drop / elite / group / dungeon / skill flag) 10 quests 15,640 XP
+
+1111 Wharfmaster Dizzywig | L36 req30 | xp 1400 money 0 | PRECHAIN
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Wharfmaster Dizzywig [3453] L15 @ Barrens 63.4,38.5
+   unlocks: 1112 Parts for Kravel (L36 xp 1400)
+   text: Bring Kravel's Parts Order to Wharfmaster Dizzywig in Ratchet.
+
+1112 Parts for Kravel | L36 req30 | xp 1400 money 2000 | PRECHAIN
+   from: Wharfmaster Dizzywig [3453] L15 @ Barrens 63.4,38.5
+   to:   Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   pre:  1111 Wharfmaster Dizzywig (L36 req30)
+   unlocks: 1114 Delivery to the Gnomes (L36 xp 700)
+   text: Bring Kravel's Parts to Kravel Koalbeard in the Shimmering Flats.
+
+1114 Delivery to the Gnomes | L36 req30 | xp 700 money 1000 | PRECHAIN
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Fizzle Brassbolts [4454] L30 @ Thousand Needles 78.1,77.1
+   pre:  1112 Parts for Kravel (L36 req30)
+   unlocks: 1115 The Rumormonger (L36 xp 1400)
+   text: Bring the Delicate Car Parts to Fizzle Brassbolts in Shimmering Flats.
+
+1115 The Rumormonger | L36 req30 | xp 1400 money 0 | PRECHAIN
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Krazek [773] L35 @ Stranglethorn 26.9,77.2
+   pre:  1114 Delivery to the Gnomes (L36 req30)
+   unlocks: 1116 Dream Dust in the Swamp (L36 xp 3500)
+   text: Talk to Krazek in Booty Bay.
+
+1116 Dream Dust in the Swamp | L36 req30 | xp 3500 money 0 | PRECHAIN DROP | mobs to 45
+   from: Krazek [773] L35 @ Stranglethorn 26.9,77.2
+   to:   Krazek [773] L35 @ Stranglethorn 26.9,77.2
+   pre:  1115 The Rumormonger (L36 req30)
+   unlocks: 1117 Rumors for Kravel (L36 xp 3500)
+   items: Speck of Dream Dust [5803] <- 7 mobs (Adolescent Whelp, Dreaming Whelp, Green Wyrmkin...) RATE 30.4%
+
+1117 Rumors for Kravel | L36 req30 | xp 3500 money 7500 | PRECHAIN
+   from: Krazek [773] L35 @ Stranglethorn 26.9,77.2
+   to:   Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   pre:  1116 Dream Dust in the Swamp (L36 req30)
+   unlocks: 1118 Back to Booty Bay (L43 xp 890)
+   text: Bring the Goblin Rumors to Kravel Koalbeard in the Shimmering Flats.
+
+1118 Back to Booty Bay | L43 req35 | xp 890 money 0 | PRECHAIN
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Crank Fizzlebub [2498] L34 @ Stranglethorn 27.1,77.2
+   pre:  1117 Rumors for Kravel (L36 req30)
+   unlocks: 1119 Zanzil's Mixture and a Fool's Stout (L44 xp 3750)
+   text: Bring Kravel's Scheme to Crank Fizzlebub in Booty Bay.
+
+1119 Zanzil's Mixture and a Fool's Stout | L44 req35 | xp 3750 money 0 | -
+   from: Crank Fizzlebub [2498] L34 @ Stranglethorn 27.1,77.2
+   to:   Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   pre:  621 Zanzil's Secret (L44 req35) ; 1118 Back to Booty Bay (L43 req35)
+   unlocks: 1120 Get the Gnomes Drunk (L44 xp 375), 1121 Get the Goblins Drunk (L44 xp 375)
+   text: Bring the Fool's Stout back to Kravel in the Shimmering Flats.
+
+1120 Get the Gnomes Drunk | L44 req35 | xp 375 money 0 | -
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Gnome Pit Boss [4495] L35 @ Thousand Needles 77.6,76.9
+   pre:  1119 Zanzil's Mixture and a Fool's Stout (L44 req35)
+   exclusive to: [1121]
+   unlocks: 1122 Report Back to Fizzlebub (L44 xp 1850)
+   text: Bring the Fool's Stout to the Gnome Pit Boss.
+
+1121 Get the Goblins Drunk | L44 req35 | xp 375 money 0 | -
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Goblin Pit Boss [4496] L30 @ Thousand Needles 79.9,76.7
+   pre:  1119 Zanzil's Mixture and a Fool's Stout (L44 req35)
+   exclusive to: [1120]
+   unlocks: 1122 Report Back to Fizzlebub (L44 xp 1850)
+   text: Bring the Fool's Stout to the Goblin Pit Boss.
+
+1122 Report Back to Fizzlebub | L44 req35 | xp 1850 money 0 | -
+   from: Kravel Koalbeard [4452] L29 @ Thousand Needles 77.8,77.3
+   to:   Crank Fizzlebub [2498] L34 @ Stranglethorn 27.1,77.2
+   pre:  1120 Get the Gnomes Drunk (L44 req35) ; 1121 Get the Goblins Drunk (L44 req35)
+   unlocks: 1127 Fool's Stout (L44 xp None)
+   text: Bring the Fool's Stout report to Crank Fizzlebub in Booty Bay.

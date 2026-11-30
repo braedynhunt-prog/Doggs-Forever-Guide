@@ -1,0 +1,223 @@
+# Dire Maul (category 2557): 36 quests, 187,430 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+98830 The Broken Glaive | L60 req52 | xp 6600 money 19800 | SIDE? DUNGEON NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+
+7488 Lethtendris's Web | L57 req54 | xp 7550 money 17000 | DUNGEON DROP | mobs to 57
+   from: Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   to:   Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   items: Lethtendris's Web [18426] <- 1 mobs (Lethtendris) all-elite RATE 35.29%
+   rewards: Lorespinner [18491], Warpwood Bracers [270124], Satyrhide Armbands [270125]
+
+7494 Feathermoon Stronghold | L57 req54 | xp 1500 money 0 | DUNGEON
+   from: Crier Goodman [2198] L3 @ Stormwind 56.4,74.1 / Courier Hammerfall [10877] L3 @ Ironforge 55.9,81.4 / Herald Moonstalker [10878] L3 @ Darnassus 47.8,82.0
+   to:   Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   text: Speak with Latronicus Moonspear at the Feathermoon Stronghold in Feralas.
+
+7441 Pusillin and the Elder Azj'Tordin | L58 req54 | xp 7750 money 17500 | DUNGEON DROP | mobs to 57
+   from: Azj'Tordin [14355] L60 @ Feralas 76.9,37.4
+   to:   Azj'Tordin [14355] L60 @ Feralas 76.9,37.4
+   items: Book of Incantations [18261] <- 1 mobs (Pusillin) all-elite RATE 40.79%
+   rewards: Spry Boots [18411], Sprinter's Sword [18410], Incanter's Pantaloons [270127]
+
+7482 Elven Legends | L60 req54 | xp 8300 money 33900 | DUNGEON
+   from: Scholar Runethorn [14374] L59 @ Feralas 31.6,43.5
+   to:   Scholar Runethorn [14374] L59 @ Feralas 31.6,43.5
+   unlocks: 7483 Libram of Rapidity (L60 xp 1650), 7484 Libram of Focus (L60 xp 1650), 7485 Libram of Protection (L60 xp 1650)
+   objects: obj Skeletal Remains of Telmius Dreamseeker [179544] @ 10022 -1.0,-1.0
+
+7483 Libram of Rapidity | L60 req54 | xp 1650 money 0 | DUNGEON DROP | mobs to 63
+   from: Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   pre:  7481 Elven Legends (HORDE) ; 7482 Elven Legends (L60 req54)
+   items: Libram of Rapidity [18332] <- 46 mobs (Gordok Brute, Gordok Mage-Lord, Gordok Captain...) all-elite RATE 1.6% ; Pristine Black Diamond [18335] <- 211 mobs (Skeletal Warlord, Flesh Golem, Scarlet Magus...) RATE 0.4% ; Large Brilliant Shard [14344] <- no source in qdb ; Blood of Heroes [12938] <- 1 objects (Blood of Heroes)
+   rewards: Arcanum of Rapidity [18329]
+
+7484 Libram of Focus | L60 req54 | xp 1650 money 0 | DUNGEON DROP | mobs to 63
+   from: Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   pre:  7481 Elven Legends (HORDE) ; 7482 Elven Legends (L60 req54)
+   items: Libram of Focus [18333] <- 46 mobs (Gordok Brute, Gordok Mage-Lord, Gordok Captain...) all-elite RATE 0.6% ; Pristine Black Diamond [18335] <- 211 mobs (Skeletal Warlord, Flesh Golem, Scarlet Magus...) RATE 0.4% ; Large Brilliant Shard [14344] <- no source in qdb ; Skin of Shadow [12753] <- 6 mobs (Risen Construct, Risen Bonewarder, Lady Illucia Barov...) all-elite; 1 objects (Skin of Shadow)
+   rewards: Arcanum of Focus [18330]
+
+7485 Libram of Protection | L60 req54 | xp 1650 money 0 | DUNGEON DROP | mobs to 63
+   from: Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   pre:  7481 Elven Legends (HORDE) ; 7482 Elven Legends (L60 req54)
+   items: Libram of Protection [18334] <- 31 mobs (Gordok Brute, Gordok Mage-Lord, Gordok Captain...) all-elite RATE 1.1% ; Pristine Black Diamond [18335] <- 211 mobs (Skeletal Warlord, Flesh Golem, Scarlet Magus...) RATE 0.4% ; Large Brilliant Shard [14344] <- no source in qdb ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2%
+   rewards: Arcanum of Protection [18331]
+
+7498 Garona: A Study on Stealth and Treachery | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item Garona: A Study on Stealth and Treachery [18356]
+   to:   Lorekeeper Kildrath [14383] L58 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18465]
+
+7499 Codex of Defense | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item Codex of Defense [18357]
+   to:   Lorekeeper Kildrath [14383] L58 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18466] [18466]
+
+7500 The Arcanist's Cookbook | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item The Arcanist's Cookbook [18358]
+   to:   Lorekeeper Kildrath [14383] L58 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18468] [18468]
+
+7501 The Light and How To Swing It | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item The Light and How to Swing It [18359]
+   to:   Lorekeeper Mykos [14382] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18472] [18472]
+
+7502 Harnessing Shadows | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item Harnessing Shadows [18360]
+   to:   Lorekeeper Mykos [14382] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18467] [18467]
+
+7503 The Greatest Race of Hunters | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item The Greatest Race of Hunters [18361]
+   to:   Lorekeeper Mykos [14382] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18473] [18473]
+
+7504 Holy Bologna: What the Light Won't Tell You | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item Holy Bologna: What the Light Won't Tell You [18362]
+   to:   Lorekeeper Javon [14381] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18469] [18469]
+
+7506 The Emerald Dream... | L60 req54 | xp 6600 money 0 | DUNGEON
+   from: item The Emerald Dream [18364]
+   to:   Lorekeeper Javon [14381] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return the book to its rightful owners.
+   rewards: Royal Seal of Eldre'Thalas [18470] [18470]
+
+98685 Libram of Binding | L60 req54 | xp 1650 money 0 | SIDE? DUNGEON NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+   rewards: Arcanum of Binding [282707]
+
+1193 A Broken Trap | L60 req56 | xp None money 0 | NOXP DUNGEON DROP | mobs to 61
+   from: obj Broken Trap [179485] @ 10022 -1.0,-1.0
+   to:   obj Broken Trap [179485] @ 10022 -1.0,-1.0
+   items: Thorium Widget [15994] <- 6 mobs (Anvilrage Marshal, Rage Talon Dragonspawn, Blackhand Iron Guard...) all-elite RATE ? ; Frost Oil [3829] <- no source in qdb
+
+1318 Unfinished Gordok Business | L60 req56 | xp 8300 money 0 | SIDE? DUNGEON NOSTART NOEND
+   from: ?
+   to:   ?
+   items: Gauntlet of Gordok Might [18336] <- 1 objects (The Prince's Chest)
+   rewards: Gordok's Handguards [18366], Gordok's Gauntlets [18367], Gordok's Gloves [18368], Gordok's Handwraps [18369]
+
+5518 The Gordok Ogre Suit | L60 req56 | xp 6600 money 0 | DUNGEON
+   from: Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   to:   Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   unlocks: 5519 The Gordok Ogre Suit (L60 xp None)
+   items: Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Rugged Leather [8170] <- vendor ; Rune Thread [14341] <- vendor ; Ogre Tannin [18240] <- 2 objects (Ogre Tannin Basket)
+   rewards: Gordok Ogre Suit [18258]
+
+5519 The Gordok Ogre Suit | L60 req56 | xp None money 0 | NOXP DUNGEON
+   from: Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   to:   Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   pre:  5518 The Gordok Ogre Suit (L60 req56)
+   items: Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Rugged Leather [8170] <- vendor ; Rune Thread [14341] <- vendor ; Ogre Tannin [18240] <- 2 objects (Ogre Tannin Basket)
+   rewards: Gordok Ogre Suit [18258]
+
+5525 Free Knot! | L60 req56 | xp 6600 money 19800 | DUNGEON DROP | mobs to 61
+   from: Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   to:   Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   unlocks: 7429 Free Knot! (L60 xp 660)
+   items: Gordok Shackle Key [18250] <- 10 mobs (Gordok Brute, Gordok Mage-Lord, Gordok Captain...) all-elite RATE 10.4%
+
+5528 The Gordok Taste Test | L60 req56 | xp None money 0 | NOXP DUNGEON
+   from: Stomper Kreeg [14322] L59 ELITE @ 10022 -1.0,-1.0
+   to:   Stomper Kreeg [14322] L59 ELITE @ 10022 -1.0,-1.0
+   rewards: Gordok Green Grog [18269], Kreeg's Stout Beatdown [18284]
+
+7429 Free Knot! | L60 req56 | xp 660 money 0 | DUNGEON DROP | mobs to 61
+   from: Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   to:   Knot Thimblejack [14338] L50 @ 10022 -1.0,-1.0
+   pre:  5525 Free Knot! (L60 req56)
+   items: Gordok Shackle Key [18250] <- 10 mobs (Gordok Brute, Gordok Mage-Lord, Gordok Captain...) all-elite RATE 10.4%
+
+7461 The Madness Within | L60 req56 | xp 9950 money 29850 | DUNGEON | mobs to 61
+   from: Shen'dralar Ancient [14358] L60 ELITE @ 10023 -1.0,-1.0
+   to:   Shen'dralar Ancient [14358] L60 ELITE @ 10023 -1.0,-1.0
+   unlocks: 7462 The Treasure of the Shen'dralar (L60 xp 660), 7877 The Treasure of the Shen'dralar (L60 xp 660)
+   kill: Immol'thar [11496] L61 ELITE @ 10025 -1.0,-1.0 ; Prince Tortheldrin [11486] L60-61 ELITE @ 10022 -1.0,-1.0
+
+7462 The Treasure of the Shen'dralar | L60 req56 | xp 660 money 27000 | SIDE? DUNGEON
+   from: Shen'dralar Ancient [14358] L60 ELITE @ 10023 -1.0,-1.0
+   to:   obj Treasure of the Shen'dralar [179517] @ 10022 -1.0,-1.0
+   pre:  7461 The Madness Within (L60 req56)
+   text: Return to the Athenaeum and find the Treasure of the Shen'dralar. Claim your reward!
+   rewards: Bonecrusher [18420], Backwood Helm [18421], Sedge Boots [18424]
+
+7703 Unfinished Gordok Business | L60 req56 | xp 8300 money 0 | SIDE? DUNGEON
+   from: Captain Kromcrush [14325] L61 ELITE @ 10022 -1.0,-1.0
+   to:   Captain Kromcrush [14325] L61 ELITE @ 10022 -1.0,-1.0
+   items: Gauntlet of Gordok Might [18336] <- 1 objects (The Prince's Chest)
+   rewards: Gordok's Handguards [18366], Gordok's Gauntlets [18367], Gordok's Gloves [18368], Gordok's Handwraps [18369]
+
+7877 The Treasure of the Shen'dralar | L60 req56 | xp 660 money 27000 | DUNGEON
+   from: Shen'dralar Ancient [14358] L60 ELITE @ 10023 -1.0,-1.0
+   to:   obj Treasure of the Shen'dralar [179517] @ 10022 -1.0,-1.0
+   pre:  7461 The Madness Within (L60 req56)
+   text: Return to the Athenaeum and find the Treasure of the Shen'dralar. Claim your reward!
+   rewards: Bonecrusher [18420], Backwood Helm [18421], Sedge Boots [18424]
+
+8948 Anthion's Old Friend | L60 req58 | xp 6600 money 19800 | DUNGEON
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   pre:  8947 Anthion's Strange Request (L60 req58)
+   unlocks: 8949 Falrin's Vendetta (L60 xp 6600)
+   text: Take the incomplete Banner of Provocation to Falrin Treeshaper at the library in Dire Maul.
+
+8949 Falrin's Vendetta | L60 req58 | xp 6600 money 0 | DUNGEON DROP | mobs to 62
+   from: Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   to:   Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   pre:  8948 Anthion's Old Friend (L60 req58)
+   unlocks: 8950 The Instigator's Enchantment (L60 xp 6600)
+   items: Ogre Warbeads [21982] <- 24 mobs (Highlord Omokk, Spirestone Battle Mage, Spirestone Mystic...) all-elite RATE ?
+   rewards: Beads of Ogre Might [22150], Beads of Ogre Mojo [22149]
+
+8950 The Instigator's Enchantment | L60 req58 | xp 6600 money 19800 | DUNGEON DROP | mobs to 60
+   from: Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   to:   Falrin Treeshaper [16032] L60 @ 10022 -1.0,-1.0
+   pre:  8949 Falrin's Vendetta (L60 req58)
+   unlocks: 9015 The Challenge (L60 xp 6600)
+   items: Jeering Spectre's Essence [22224] <- 7 mobs (Eldreth Sorcerer, Eldreth Apparition, Eldreth Spirit...) all-elite RATE ? ; Dark Rune [20520] <- 6 mobs (Scholomance Necromancer, Lady Illucia Barov, Instructor Malicia...) all-elite RATE ? ; Large Brilliant Shard [14344] <- no source in qdb
+
+8967 The Left Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | DUNGEON DROP | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8962 Components of Importance (L60 req58) ; 8963 Components of Importance (L60 req58) ; 8964 Components of Importance (L60 req58) ; 8965 Components of Importance (L60 req58)
+   exclusive to: [8966, 8968, 8969]
+   unlocks: 8970 I See Alcaz Island In Your Future... (L60 xp 6600)
+   kill: Isalien [16097] L60 ELITE @ 10027 -1.0,-1.0
+   items: Left Piece of Lord Valthalak's Amulet [21984] <- 5 mobs (Mor Grayhoof, Isalien, Jarien...) all-elite RATE ?
+
+9030 Anthion's Parting Words | L60 req58 | xp 6600 money 19800 | DUNGEON NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+
+7507 Nostro's Compendium | L60 req60 | xp 9950 money 29850 | DUNGEON
+   from: item Nostro's Compendium of Dragon Slaying [18401]
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   unlocks: 7508 The Forging of Quel'Serrar (L60 xp None)
+   text: Return Nostro's Compendium of Dragon Slaying to the Athenaeum.
+
+7508 The Forging of Quel'Serrar | L60 req60 | xp None money 0 | NOXP DUNGEON
+   from: item A Dull and Flat Elven Blade [18513]
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   pre:  7507 Nostro's Compendium (L60 req60)
+   unlocks: 7509 The Forging of Quel'Serrar (L60 xp 9950)
+   text: Give the Dull and Flat Elven Blade to Lorekeeper Lydros.
+
+84555 Nostro's Compendium | L60 req60 | xp 9950 money 29850 | DUNGEON NOSTART
+   from: ?
+   to:   Lorekeeper Lydros [14368] L60 ELITE @ 10022 -1.0,-1.0
+   text: Return Nostro's Compendium of Dragon Slaying to the Athenaeum.

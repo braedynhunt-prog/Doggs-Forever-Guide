@@ -1,0 +1,169 @@
+# Feralas (category 357): 25 quests, 81,360 XP; clean (no drop / elite / group / dungeon / skill flag) 13 quests 43,690 XP
+
+4298 Becoming a Parent | L48 req37 | xp 440 money 0 | -
+   from: Agnar Beastamer [9660] L47 @ Hinterlands 14.2,43.6
+   to:   Agnar Beastamer [9660] L47 @ Hinterlands 14.2,43.6
+   pre:  4297 Food for Baby (L47 req38)
+   text: Speak to Agnar Beastamer in the Hinterlands.
+   rewards: Sprite Darter Egg [11474]
+
+3841 An Orphan Looking For a Home | L47 req38 | xp 1050 money 0 | -
+   from: Kindal Moonweaver [7956] L42 @ Feralas 65.9,45.6
+   to:   Quentin [9238] L40 @ Thousand Needles 78.3,74.7
+   pre:  2972 Doling Justice (done 50)
+   unlocks: 3842 A Short Incubation (L47 xp 2100)
+   text: Speak to Quentin in Thousand Needles.
+
+3842 A Short Incubation | L47 req38 | xp 2100 money 0 | -
+   from: Quentin [9238] L40 @ Thousand Needles 78.3,74.7
+   to:   Quentin [9238] L40 @ Thousand Needles 78.3,74.7
+   pre:  3841 An Orphan Looking For a Home (L47 req38)
+   unlocks: 3843 The Newest Member of the Family (L47 xp 4200)
+   items: Elixir of Lesser Fortitude [3825] <- no source in qdb
+
+3843 The Newest Member of the Family | L47 req38 | xp 4200 money 0 | -
+   from: Quentin [9238] L40 @ Thousand Needles 78.3,74.7
+   to:   Agnar Beastamer [9660] L47 @ Hinterlands 14.2,43.6
+   pre:  3842 A Short Incubation (L47 req38)
+   unlocks: 4297 Food for Baby (L47 xp 4200)
+   text: Take your Fragile Sprite Darter Egg to the Hinterlands and speak to Agnar Beastamer, but hurry, you only have 1 hour to find him before the hatchling within the egg dies.
+
+4297 Food for Baby | L47 req38 | xp 4200 money 0 | DROP | mobs to 48
+   from: Agnar Beastamer [9660] L47 @ Hinterlands 14.2,43.6
+   to:   Agnar Beastamer [9660] L47 @ Hinterlands 14.2,43.6
+   pre:  3843 The Newest Member of the Family (L47 req38)
+   unlocks: 4298 Becoming a Parent (L48 xp 440)
+   items: Silvermane Stalker Flank [11472] <- 1 mobs (Silvermane Stalker) RATE 1.63%
+
+2869 Against the Hatecrest | L43 req40 | xp 2700 money 4500 | PRECHAIN DROP | mobs to 47
+   from: Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   to:   Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   pre:  3130 Against the Hatecrest (done 47)
+   unlocks: 2870 Against Lord Shalzaru (L45 xp 2900)
+   items: Hatecrest Naga Scale [9247] <- 9 mobs (Hatecrest Warrior, Hatecrest Wave Rider, Hatecrest Serpent Guard...) RATE 13.3%
+
+2766 Find OOX-22/FE! | L45 req40 | xp 3900 money 0 | -
+   from: item OOX-22/FE Distress Beacon [8705]
+   to:   Homing Robot OOX-22/FE [7807] L42 @ Feralas 53.4,55.7
+   unlocks: 2767 Rescue OOX-22/FE! (L45 xp 4850)
+   text: Take the distress beacon to Oglethorpe's homing robot in a cave near Feral Scar Vale.
+
+2767 Rescue OOX-22/FE! | L45 req40 | xp 4850 money 0 | -
+   from: Homing Robot OOX-22/FE [7807] L42 @ Feralas 53.4,55.7
+   to:   Oglethorpe Obnoticus [7406] L50 @ Stranglethorn 28.4,76.3
+   pre:  2766 Find OOX-22/FE! (L45 req40)
+   unlocks: 3721 An OOX of Your Own (L50 xp 7100)
+   text: Escort OOX-22/FE to the dock along the Forgotten Coast, then report to Oglethorpe Obnoticus in Booty Bay.
+   rewards: Failed Flying Experiment [9647], Chainlink Towel [9648]
+
+2870 Against Lord Shalzaru | L45 req40 | xp 2900 money 5000 | DROP | mobs to 47
+   from: Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   to:   Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   pre:  2869 Against the Hatecrest (L43 req40)
+   unlocks: 2871 Delivering the Relic (L45 xp 3900)
+   items: Mysterious Relic [9248] <- 1 mobs (Lord Shalzaru) RATE 75.82%
+
+2871 Delivering the Relic | L45 req40 | xp 3900 money 0 | -
+   from: Latronicus Moonspear [7877] L57 @ Feralas 30.4,46.2
+   to:   Vestia Moonspear [7878] L55 @ Feralas 30.1,45.1
+   pre:  2870 Against Lord Shalzaru (L45 req40)
+   text: Deliver the Mysterious Relic to Vestia Moonspear in Feathermoon Stronghold.
+   rewards: Dawnrider's Chestpiece [9663], Sentinel's Guard [9664]
+
+2821 The Mark of Quality | L46 req40 | xp 4050 money 0 | DROP | mobs to 48
+   from: Pratt McGrubben [7852] L55 @ Feralas 30.6,42.7
+   to:   Pratt McGrubben [7852] L55 @ Feralas 30.6,42.7
+   unlocks: 7733 Improved Quality (L48 xp 4400), 7735 Pristine Yeti Hide (L48 xp 2200)
+   items: Thick Yeti Hide [8973] <- 5 mobs (Feral Scar Yeti, Hulking Feral Scar, Enraged Feral Scar...) RATE 25.5%
+   rewards: Pratt's Handcrafted Boots [9630], Pratt's Handcrafted Gloves [9631]
+
+7733 Improved Quality | L48 req40 | xp 4400 money 7000 | DROP | mobs to 49
+   from: Pratt McGrubben [7852] L55 @ Feralas 30.6,42.7
+   to:   Pratt McGrubben [7852] L55 @ Feralas 30.6,42.7
+   pre:  2821 The Mark of Quality (L46 req40)
+   items: Rage Scar Yeti Hide [18947] <- 4 mobs (Rage Scar Yeti, Elder Rage Scar, Ferocious Rage Scar...) RATE 24.4%
+   rewards: Pratt's Handcrafted Tunic [19041]
+
+7735 Pristine Yeti Hide | L48 req40 | xp 2200 money 7000 | -
+   from: item Pristine Yeti Hide [18969]
+   to:   Pratt McGrubben [7852] L55 @ Feralas 30.6,42.7
+   pre:  2821 The Mark of Quality (L46 req40)
+   text: Bring the Pristine Yeti Hide to Pratt McGrubben at the Feathermoon Stronghold, Feralas.
+
+95555 Corrupted Nature | L50 req40 | xp 4700 money 10413 | SIDE? NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+
+2943 Return to Troyas | L48 req42 | xp 3300 money 4950 | -
+   from: Daryn Lightwind [7907] L30 @ Teldrassil 55.4,92.2
+   to:   Troyas Moonbreeze [7764] L50 @ Feralas 31.8,45.5
+   pre:  2944 The Super Snapper FX (L48 req42)
+   unlocks: 2879 The Stave of Equinex (L50 xp 4700)
+   text: Deliver the book to Troyas Moonbreeze in Feathermoon Stronghold.
+
+2944 The Super Snapper FX | L48 req42 | xp 4400 money 6600 | GROUP DROP ELITE | mobs to 48
+   from: Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   to:   Daryn Lightwind [7907] L30 @ Teldrassil 55.4,92.2
+   pre:  2941 The Borrower (done 55)
+   unlocks: 2943 Return to Troyas (L48 xp 3300)
+   items: Snapshot of Gammerita [9330] <- 1 mobs (Gammerita) all-elite RATE ?
+
+2879 The Stave of Equinex | L50 req42 | xp 4700 money 0 | -
+   from: Troyas Moonbreeze [7764] L50 @ Feralas 31.8,45.5
+   to:   obj Equinex Monolith [144063] @ Feralas 38.8,13.2
+   pre:  2943 Return to Troyas (L48 req42)
+   unlocks: 2942 The Morrow Stone (L50 xp 4700)
+   items: Stave of Equinex [9306] <- 1 objects (Equinex Monolith)
+   rewards: A Sparkling Stone [9307]
+
+2942 The Morrow Stone | L50 req42 | xp 4700 money 0 | -
+   from: obj Equinex Monolith [144063] @ Feralas 38.8,13.2
+   to:   Troyas Moonbreeze [7764] L50 @ Feralas 31.8,45.5
+   pre:  2879 The Stave of Equinex (L50 req42)
+   items: A Sparkling Stone [9307] <- no source in qdb
+   rewards: Cairnstone Sliver [9654], Seedtime Hoop [9655]
+
+7003 Zapped Giants | L48 req45 | xp 4400 money 7000 | DROP | mobs to 50
+   from: Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   to:   Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   unlocks: 7725 Again With the Zapped Giants (L55 xp 560)
+   items: Miniaturization Residue [18956] <- 10 mobs (Land Walker, Cliff Giant, Shore Strider...) RATE 74.9%
+   rewards: Zorbin's Mega-Slicer [19040]
+
+7721 Fuel for the Zapping | L48 req45 | xp 4400 money 7000 | DROP | mobs to 49
+   from: Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   to:   Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   unlocks: 7726 Refuel for the Zapping (L55 xp 560)
+   items: Water Elemental Core [18958] <- 2 mobs (Sea Elemental, Sea Spray) RATE 55.5%
+   rewards: Zorbin's Water Resistant Hat [19039]
+
+7725 Again With the Zapped Giants | L55 req45 | xp 560 money 2100 | DROP | mobs to 50
+   from: Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   to:   Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   pre:  7003 Zapped Giants (L48 req45)
+   items: Miniaturization Residue [18956] <- 10 mobs (Land Walker, Cliff Giant, Shore Strider...) RATE 74.9%
+
+7726 Refuel for the Zapping | L55 req45 | xp 560 money 2100 | DROP | mobs to 49
+   from: Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   to:   Zorbin Fandazzle [14637] L40 @ Feralas 44.8,43.4
+   pre:  7721 Fuel for the Zapping (L48 req45)
+   items: Water Elemental Core [18958] <- 2 mobs (Sea Elemental, Sea Spray) RATE 55.5%
+
+3445 The Sunken Temple | L51 req46 | xp 3650 money 6844 | -
+   from: Angelas Moonbreeze [7900] L50 @ Feralas 31.8,45.6
+   to:   Marvon Rivetseeker [7771] L40 @ Tanaris 52.7,45.9
+   unlocks: 3444 The Stone Circle (L51 xp 4900)
+   text: Find Marvon Rivetseeker in Tanaris.
+
+3909 The Videre Elixir | L52 req47 | xp 5100 money 10200 | DROP | mobs to 45
+   from: Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   to:   Donova Snowden [9298] L50 @ Winterspring 31.3,45.2
+   pre:  3908 It's a Secret to Everybody (done 56)
+   unlocks: 3912 Meet at the Grave (L52 xp 5100)
+   items: Videre Elixir [11243] <- 1 mobs (Gregan Brewspewer) RATE ?
+
+4041 The Videre Elixir | L52 req47 | xp None money 0 | NOXP
+   from: Gregan Brewspewer [7775] L45 @ Feralas 45.1,25.6
+   to:   Gregan Brewspewer [7775] L45 @ Feralas 45.1,25.6
+   items: Evoroot [11242] <- 1 objects (Evoroot)
+   rewards: Videre Elixir [11243]

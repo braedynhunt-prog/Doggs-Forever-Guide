@@ -1,0 +1,12 @@
+# Redridge (category 44): 2 quests, 1,320 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 660 XP
+
+95816 Sign Me Up! | L60 req1 | xp 660 money 900 | SIDE? REP[2586, 9000]
+   from: item Advertising License Application [270888]
+   to:   Elaine Compton [256391] L30 @ Redridge 10.2,70.9
+   items: Massive Pile of Completed Forms [270897] <- no source in qdb
+
+98247 Shipping Label | L60 req10 | xp 660 money 0 | -
+   from: item Shipping Label [280179]
+   to:   Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   exclusive to: [98248]
+   items: Shipping Label [280179] <- no source in qdb

@@ -1,0 +1,433 @@
+# Tanaris (category 440): 60 quests, 278,280 XP; clean (no drop / elite / group / dungeon / skill flag) 11 quests 43,300 XP
+
+1878 Water Pouch Bounty | L44 req40 | xp None money 0 | NOXP DROP | mobs to 45
+   from: Spigot Operator Luglunket [7408] L40 @ Tanaris 52.5,28.4
+   to:   Spigot Operator Luglunket [7408] L40 @ Tanaris 52.5,28.4
+   pre:  1707 Water Pouch Bounty (done 46)
+   items: Wastewander Water Pouch [8483] <- 7 mobs (Wastewander Rogue, Wastewander Thief, Wastewander Shadow Mage...) RATE 34.3%
+   rewards: Gadgetzan Water Co. Care Package [8484]
+
+2876 Ship Schedules | L45 req40 | xp 4850 money 13000 | -
+   from: item Ship Schedule [9250]
+   to:   Security Chief Bilgewhizzle [7882] L51 @ Tanaris 67.1,23.9
+   text: Report the Ship Schedules to an authority in Steamwheedle Port.
+
+8365 Pirate Hats Ahoy! | L45 req40 | xp 3900 money 6500 | DROP | mobs to 47
+   from: Haughty Modiste [15165] L51 @ Tanaris 66.6,22.3
+   to:   Haughty Modiste [15165] L51 @ Tanaris 66.6,22.3
+   items: Southsea Pirate Hat [20519] <- 6 mobs (Southsea Pirate, Southsea Freebooter, Southsea Dock Worker...) RATE 22.4%
+
+97530 Dunemaul Dues | L47 req40 | xp 4200 money 3500 | DROP | mobs to 48
+   from: Security Chief Bilgewhizzle [7882] L51 @ Tanaris 67.1,23.9
+   to:   Security Chief Bilgewhizzle [7882] L51 @ Tanaris 67.1,23.9
+   items: Brilliantly Polished Bangle [278186] <- 5 mobs (Dunemaul Ogre, Dunemaul Enforcer, Dunemaul Ogre Mage...) RATE 4.3%
+   rewards: A Little Somethin' [281282]
+
+8182 The Hand of Rastakhan | L58 req40 | xp 9300 money 25575 | RAID
+   from: Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   to:   Molthor [14875] L60 ELITE @ Stranglethorn 15.0,15.1
+   pre:  8181 Confront Yeh'kinya (L58 req40)
+   text: Speak with Molthor in Stranglethorn.
+
+8893 The Super Egg-O-Matic | L47 req42 | xp None money 0 | NOXP
+   from: obj Egg-O-Matic [142071] @ Tanaris 52.4,27.0
+   to:   obj Egg-O-Matic [142071] @ Tanaris 52.4,27.0
+   pre:  2741 The Super Egg-O-Matic (done 46)
+   items: Hippogryph Egg [8564] <- 1 objects (Hippogryph Egg)
+   rewards: Egg Crate [8647]
+
+2747 An Extraordinary Egg | L60 req42 | xp None money 0 | NOXP
+   from: Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   to:   Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   pre:  2741 The Super Egg-O-Matic (done 46)
+   items: Extraordinary Egg [8643] <- no source in qdb
+   rewards: Box of Goodies [9541]
+
+2748 A Fine Egg | L60 req42 | xp None money 0 | NOXP
+   from: Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   to:   Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   pre:  2741 The Super Egg-O-Matic (done 46)
+   items: Fine Egg [8644] <- no source in qdb
+   rewards: Box of Spells [9540]
+
+2749 An Ordinary Egg | L60 req42 | xp None money 0 | NOXP
+   from: Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   to:   Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   pre:  2741 The Super Egg-O-Matic (done 46)
+   items: Ordinary Egg [8645] <- no source in qdb
+   rewards: Box of Rations [9539]
+
+2750 A Bad Egg | L60 req42 | xp None money 900 | NOXP
+   from: Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   to:   Curgle Cranklehop [7763] L48 @ Tanaris 52.4,26.9
+   pre:  2741 The Super Egg-O-Matic (done 46)
+   items: Bad Egg [8646] <- no source in qdb
+
+351 Find OOX-17/TN! | L48 req43 | xp 4400 money 6600 | -
+   from: item OOX-17/TN Distress Beacon [8623]
+   to:   Homing Robot OOX-17/TN [7784] L42 @ Tanaris 60.2,64.7
+   unlocks: 648 Rescue OOX-17/TN! (L48 xp 5450)
+   text: Bring the distress beacon to Oglethorpe's homing robot.
+
+648 Rescue OOX-17/TN! | L48 req43 | xp 5450 money 0 | -
+   from: Homing Robot OOX-17/TN [7784] L42 @ Tanaris 60.2,64.7
+   to:   Oglethorpe Obnoticus [7406] L50 @ Stranglethorn 28.4,76.3
+   pre:  351 Find OOX-17/TN! (L48 req43)
+   unlocks: 3721 An OOX of Your Own (L50 xp 7100)
+   text: Escort OOX-17/TN to Steamwheedle Port, then report to Oglethorpe Obnoticus in Booty Bay.
+   rewards: Optomatic Deflector [9643], Thermotastic Egg Timer [9644], Projectile Redirectors [270102], Reloading Assist Armbands [270103]
+
+2605 The Thirsty Goblin | L49 req44 | xp 4550 money 9290 | DROP | mobs to 48
+   from: Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   to:   Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   unlocks: 2606 In Good Taste (L49 xp 455)
+   items: Laden Dew Gland [8428] <- 1 mobs (Thistleshrub Dew Collector) RATE 10.95%
+
+2606 In Good Taste | L49 req44 | xp 455 money 0 | -
+   from: Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   to:   Sprinkle [7583] L30 @ Tanaris 51.1,26.9
+   pre:  2605 The Thirsty Goblin (L49 req44)
+   unlocks: 2641 Sprinkle's Secret Ingredient (L49 xp 4550)
+   text: Marin Noggenfogger wants you to speak with Sprinkle in Gadgetzan.
+
+2641 Sprinkle's Secret Ingredient | L49 req44 | xp 4550 money 7394 | -
+   from: Sprinkle [7583] L30 @ Tanaris 51.1,26.9
+   to:   Sprinkle [7583] L30 @ Tanaris 51.1,26.9
+   pre:  2606 In Good Taste (L49 req44)
+   unlocks: 2661 Delivery for Marin (L49 xp 455)
+   items: Violet Tragan [8526] <- 1 objects (Violet Tragan)
+
+2661 Delivery for Marin | L49 req44 | xp 455 money 0 | -
+   from: Sprinkle [7583] L30 @ Tanaris 51.1,26.9
+   to:   Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   pre:  2641 Sprinkle's Secret Ingredient (L49 req44)
+   unlocks: 2662 Noggenfogger Elixir (L49 xp None)
+   text: Sprinkle wants to you take the Violet Powder to Marin Noggenfogger in Gadgetzan.
+
+2662 Noggenfogger Elixir | L49 req44 | xp None money 7000 | NOXP
+   from: Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   to:   Marin Noggenfogger [7564] L40 @ Tanaris 51.8,28.7
+   pre:  2661 Delivery for Marin (L49 req44)
+   text: Marin Noggenfogger wants you to speak to him again after he creates his elixir.
+   rewards: Noggenfogger Elixir [8529]
+
+3444 The Stone Circle | L51 req46 | xp 4900 money 9188 | -
+   from: Marvon Rivetseeker [7771] L40 @ Tanaris 52.7,45.9
+   to:   Marvon Rivetseeker [7771] L40 @ Tanaris 52.7,45.9
+   pre:  3380 The Sunken Temple (HORDE) ; 3445 The Sunken Temple (L51 req46)
+   unlocks: 3446 Into the Depths (L51 xp 4900), 3447 Secret of the Circle (L51 xp 6100)
+   items: Stone Circle [10556] <- 1 objects (Marvon's Chest)
+
+4504 Super Sticky | L54 req48 | xp 5450 money 18450 | DROP | mobs to 54
+   from: Tran'rek [7876] L45 @ Tanaris 51.6,26.8
+   to:   Tran'rek [7876] L45 @ Tanaris 51.6,26.8
+   items: Super Sticky Tar [11834] <- 4 mobs (Tar Beast, Tar Lurker, Tar Lord...) RATE 32.9%
+
+4496 Bungle in the Jungle | L53 req50 | xp 5250 money 11156 | DROP | mobs to 56
+   from: Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   to:   Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   pre:  4493 March of the Silithid (L53 req50) ; 4494 March of the Silithid (HORDE)
+   unlocks: 4507 Pawn Captures Queen (L54 xp 5450)
+   items: Gorishi Scent Gland [11837] <- 7 mobs (Gorishi Wasp, Gorishi Worker, Gorishi Reaver...) RATE 5.0% ; Un'Goro Soil [11018] <- 1 objects (Un'Goro Dirt Pile)
+
+4507 Pawn Captures Queen | L54 req50 | xp 5450 money 12263 | DROP | mobs to 56
+   from: Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   to:   Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   pre:  4496 Bungle in the Jungle (L53 req50)
+   unlocks: 4508 Calm Before the Storm (L54 xp 540)
+   items: Gorishi Queen Brain [11835] <- 1 mobs (Gorishi Hive Queen) RATE 88.76%
+
+4508 Calm Before the Storm | L54 req50 | xp 540 money 0 | -
+   from: Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   to:   Gracina Spiritmight [7740] L55 @ Darnassus 41.8,85.6
+   pre:  4507 Pawn Captures Queen (L54 req50)
+   unlocks: 4510 Calm Before the Storm (L54 xp 8150)
+   text: Bring Pestlezugg's Un'Goro Report to Gracina Spiritmight in Darnassus.
+
+5801 Fire Plume Forged | L57 req55 | xp 4500 money 11813 | -
+   from: Krinkle Goodsteel [5411] L40 @ Tanaris 51.5,28.8
+   to:   Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   pre:  5538 Mold Rhymes With... (L57 req55)
+   unlocks: 5803 Araj's Scarab (L60 xp 4950)
+   items: Unfinished Skeleton Key [14645] <- 1 objects (Fire Plume Ridge Lava Lake)
+
+8921 The Ectoplasmic Distiller | L60 req58 | xp 6600 money 0 | -
+   from: Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   to:   Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   pre:  8922 A Supernatural Device (L60 req58) ; 8923 A Supernatural Device (HORDE)
+   unlocks: 8924 Hunting for Ectoplasm (L60 xp 6600)
+   items: Delicate Arcanite Converter [16006] <- no source in qdb ; Greater Eternal Essence [16203] <- no source in qdb ; Stonescale Oil [13423] <- no source in qdb ; Volcanic Ash [22338] <- 1 objects (Volcanic Ash)
+   rewards: Mux's Quality Goods [22320]
+
+8922 A Supernatural Device | L60 req58 | xp 6600 money 19800 | -
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6 / Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   pre:  8905 An Earnest Proposition (L60 req58) ; 8906 An Earnest Proposition (L60 req58) ; 8907 An Earnest Proposition (L60 req58) ; 8908 An Earnest Proposition (L60 req58) ; 8909 An Earnest Proposition (L60 req58) ; 8910 An Earnest Proposition (L60 req58) ; 8911 An Earnest Proposition (L60 req58) ; 8912 An Earnest Proposition (L60 req58)
+   unlocks: 8921 The Ectoplasmic Distiller (L60 xp 6600)
+   text: Bring the Sealed Blood Container to Mux Manascrambler inside Gadgetzan in Tanaris.
+
+8924 Hunting for Ectoplasm | L60 req58 | xp 6600 money 24300 | DROP | mobs to 59
+   from: Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   to:   Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   pre:  8921 The Ectoplasmic Distiller (L60 req58)
+   unlocks: 8925 A Portable Power Source (L60 xp 6600)
+   items: Scorched Ectoplasm [21937] <- 2 mobs (Tortured Druid, Tortured Sentinel) RATE ? ; Frozen Ectoplasm [21936] <- 2 mobs (Suffering Highborne, Anguished Highborne) RATE ? ; Stable Ectoplasm [21935] <- 5 mobs (Unseen Servant, Eyeless Watcher, Torn Screamer...) RATE ?
+
+8925 A Portable Power Source | L60 req58 | xp 6600 money 24300 | DROP | mobs to 60
+   from: Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   to:   Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   pre:  8924 Hunting for Ectoplasm (L60 req58)
+   unlocks: 8928 A Shifty Merchant (L60 xp 3300)
+   items: Magma Core [21938] <- 1 mobs (Magma Lord Bokk) RATE 100.0%
+
+8928 A Shifty Merchant | L60 req58 | xp 3300 money 0 | GROUP
+   from: Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   to:   Mux Manascrambler [16014] L60 @ Tanaris 52.5,27.2
+   pre:  8925 A Portable Power Source (L60 req58)
+   unlocks: 8977 Return to Deliana (L60 xp 6600)
+   items: Fel Elemental Rod [21939] <- vendor
+
+8555 The Charge of the Dragonflights | L60 req60 | xp 660 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8519 A Pawn on the Eternal Board (L60 req60)
+   unlocks: 8575 Azuregos's Magical Ledger (L60 xp 6600), 8730 Nefarius's Corruption (L60 xp 9950), 8733 Eranikus, Tyrant of the Dream (L60 xp 6600)
+
+8576 Translating the Ledger | L60 req60 | xp 660 money 0 | REP[910, 0]
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8575 Azuregos's Magical Ledger (L60 req60)
+   unlocks: 8577 Stewvul, Ex-B.F.F. (L60 xp 6600), 8584 Never Ask Me About My Business (L60 xp 660), 8597 Draconic for Dummies (L60 xp 6600)
+
+8577 Stewvul, Ex-B.F.F. | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   obj Inconspicuous Crate [180642] @ silverpine-forest 46.2,86.7
+   pre:  8576 Translating the Ledger (L60 req60)
+   unlocks: 8578 Scrying Goggles? No Problem! (L60 xp 8300)
+   text: Narain Soothfancy wants you to find his ex-best friend forever (BFF), Stewvul, and take back the scrying goggles that Stewvul stole from him.
+
+8584 Never Ask Me About My Business | L60 req60 | xp 660 money 0 | REP[910, 0]
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   pre:  8576 Translating the Ledger (L60 req60)
+   unlocks: 8585 The Isle of Dread! (L60 xp 6600)
+   text: Narain Soothfancy in Tanaris wants you to speak with Dirge Quikcleave in Gadgetzan.
+
+8585 The Isle of Dread! | L60 req60 | xp 6600 money 0 | RAID DROP REP[910, 0] | mobs to 62
+   from: Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   to:   Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   pre:  8584 Never Ask Me About My Business (L60 req60)
+   unlocks: 8586 Dirge's Kickin' Chimaerok Chops (L60 xp 6600)
+   items: Lakmaeran's Carcass [21027] <- 1 mobs (Lord Lakmaeran) all-elite RATE ? ; Chimaerok Tenderloin [21024] <- 4 mobs (Chimaerok, Arcane Chimaerok, Chimaerok Devourer...) all-elite RATE ?
+
+8586 Dirge's Kickin' Chimaerok Chops | L60 req60 | xp 6600 money 27000 | DROP REP[910, 0] | mobs to 9999
+   from: Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   to:   Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   pre:  8585 The Isle of Dread! (L60 req60)
+   unlocks: 8587 Return to Narain (L60 xp 6600)
+   items: Goblin Rocket Fuel [9061] <- 6 mobs (Clunk, Spirestone Ogre Magus, Tortured Druid...) RATE 2.0% ; Deeprock Salt [8150] <- 82 mobs (Rock Elemental, Felhunter, Stone Fury...) RATE 8.8%
+   rewards: Recipe: Dirge's Kickin' Chimaerok Chops [21025], Dirge's Kickin' Chimaerok Chops [21023]
+
+8587 Return to Narain | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Dirge Quikcleave [8125] L43 @ Tanaris 52.6,28.1
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8586 Dirge's Kickin' Chimaerok Chops (L60 req60)
+   unlocks: 8728 The Good News and The Bad News (L60 xp 6600)
+   text: Deliver the 500 Pound Chicken to Narain Soothfancy in Tanaris.
+
+8597 Draconic for Dummies | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   obj Freshly Dug Dirt [180652] @ 10089 30.0,89.2
+   pre:  8576 Translating the Ledger (L60 req60)
+   unlocks: 8598 rAnS0m (L60 xp 3300)
+   text: Find Narain Soothfancy's book, buried on an island in the South Seas.
+
+8598 rAnS0m | L60 req60 | xp 3300 money 0 | REP[910, 0]
+   from: obj Freshly Dug Dirt [180652] @ 10089 30.0,89.2
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8597 Draconic for Dummies (L60 req60)
+   unlocks: 8606 Decoy! (L60 xp 6600)
+   text: Return the Ransom Letter to Narain Soothfancy in Tanaris. 
+
+8599 Love Song for Narain | L60 req60 | xp 3300 money 0 | REP[910, 0]
+   from: Meridith the Mermaiden [15526] L60 @ Tanaris 59.4,96.0
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   text: Take Meridith's Love Letter to Narain Soothfancy in Tanaris.
+
+8606 Decoy! | L60 req60 | xp 6600 money 0 | GROUP ELITE REP[910, 0] | mobs to 61
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8598 rAnS0m (L60 req60)
+   unlocks: 8620 The Only Prescription (L60 xp 6600)
+   kill: Number Two [15554] L61 ELITE @ Winterspring 67.2,72.6
+
+8620 The Only Prescription | L60 req60 | xp 6600 money 0 | RAID REP[910, 0]
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8606 Decoy! (L60 req60)
+   unlocks: 8728 The Good News and The Bad News (L60 xp 6600)
+   items: Draconic For Dummies: Volume II [21111] <- no source in qdb
+   rewards: [21517] no tooltip
+
+8728 The Good News and The Bad News | L60 req60 | xp 6600 money 0 | DROP ELITE REP[910, 0] | mobs to 62
+   from: Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   to:   Narain Soothfancy [11811] L45 @ Tanaris 65.2,18.6
+   pre:  8578 Scrying Goggles? No Problem! (L60 req60) ; 8587 Return to Narain (L60 req60) ; 8620 The Only Prescription (L60 req60)
+   unlocks: 8729 The Wrath of Neptulon (L60 xp 9950)
+   items: Arcanite Bar [12360] <- no source in qdb ; Elementium Ore [18562] <- 1 mobs (Blackwing Technician) all-elite RATE 33.4% ; Azerothian Diamond [12800] <- 2 mobs (Cliff Breaker, Anubisath Guardian) all-elite; 14 objects (Small Thorium Vein) ; Blue Sapphire [12361] <- 87 mobs (Skeletal Terror, Scarlet Worker, Vilebranch Witch Doctor...); 14 objects (Small Thorium Vein)
+
+8742 The Might of Kalimdor | L60 req60 | xp 9950 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8729 The Wrath of Neptulon (L60 req60) ; 8730 Nefarius's Corruption (L60 req60) ; 8741 The Champion Returns (L60 req60)
+   unlocks: 8743 Bang a Gong! (L60 xp None), 8745 Treasure of the Timeless One (L60 xp 6600)
+
+8747 The Path of the Protector | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   exclusive to: [8752, 8757]
+   unlocks: 8748 The Path of the Protector (L60 xp 6600)
+   rewards: Signet Ring of the Bronze Dragonflight [21196]
+
+8748 The Path of the Protector | L60 req60 | xp 6600 money 0 | REP[910, 3000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8747 The Path of the Protector (L60 req60)
+   exclusive to: [8752, 8757]
+   unlocks: 8749 The Path of the Protector (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21196] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21197] [21197]
+
+8749 The Path of the Protector | L60 req60 | xp 6600 money 0 | REP[910, 9000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8748 The Path of the Protector (L60 req60)
+   exclusive to: [8752, 8757]
+   unlocks: 8750 The Path of the Protector (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21197] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21198] [21198]
+
+8750 The Path of the Protector | L60 req60 | xp 6600 money 0 | REP[910, 21000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8749 The Path of the Protector (L60 req60)
+   exclusive to: [8752, 8757]
+   unlocks: 8751 The Protector of Kalimdor (L60 xp 9950)
+   items: Signet Ring of the Bronze Dragonflight [21198] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21199] [21199]
+
+8751 The Protector of Kalimdor | L60 req60 | xp 9950 money 0 | REP[910, 42000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8750 The Path of the Protector (L60 req60)
+   exclusive to: [8752, 8757]
+   unlocks: 8764 The Changing of Paths - Protector No More (L60 xp None)
+   items: Signet Ring of the Bronze Dragonflight [21199] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21200] [21200]
+
+8752 The Path of the Conqueror | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   exclusive to: [8747, 8757]
+   unlocks: 8753 The Path of the Conqueror (L60 xp 6600)
+   rewards: Signet Ring of the Bronze Dragonflight [21201] [21201]
+
+8753 The Path of the Conqueror | L60 req60 | xp 6600 money 0 | REP[910, 3000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8752 The Path of the Conqueror (L60 req60)
+   exclusive to: [8747, 8757]
+   unlocks: 8754 The Path of the Conqueror (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21201] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21202] [21202]
+
+8754 The Path of the Conqueror | L60 req60 | xp 6600 money 0 | REP[910, 9000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8753 The Path of the Conqueror (L60 req60)
+   exclusive to: [8747, 8757]
+   unlocks: 8755 The Path of the Conqueror (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21202] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21203] [21203]
+
+8755 The Path of the Conqueror | L60 req60 | xp 6600 money 0 | REP[910, 21000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8754 The Path of the Conqueror (L60 req60)
+   exclusive to: [8747, 8757]
+   unlocks: 8756 The Qiraji Conqueror (L60 xp 9950)
+   items: Signet Ring of the Bronze Dragonflight [21203] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21204] [21204]
+
+8756 The Qiraji Conqueror | L60 req60 | xp 9950 money 0 | REP[910, 42000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8755 The Path of the Conqueror (L60 req60)
+   exclusive to: [8747, 8757]
+   unlocks: 8766 The Changing of Paths - Conqueror No More (L60 xp None)
+   items: Signet Ring of the Bronze Dragonflight [21204] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21205] [21205]
+
+8757 The Path of the Invoker | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   exclusive to: [8747, 8752]
+   unlocks: 8758 The Path of the Invoker (L60 xp 6600)
+   rewards: Signet Ring of the Bronze Dragonflight [21206] [21206]
+
+8758 The Path of the Invoker | L60 req60 | xp 6600 money 0 | REP[910, 3000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8757 The Path of the Invoker (L60 req60)
+   exclusive to: [8747, 8752]
+   unlocks: 8759 The Path of the Invoker (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21206] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21207] [21207]
+
+8759 The Path of the Invoker | L60 req60 | xp 6600 money 0 | REP[910, 9000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8758 The Path of the Invoker (L60 req60)
+   exclusive to: [8747, 8752]
+   unlocks: 8760 The Path of the Invoker (L60 xp 6600)
+   items: Signet Ring of the Bronze Dragonflight [21207] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21208] [21208]
+
+8760 The Path of the Invoker | L60 req60 | xp 6600 money 0 | REP[910, 21000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8759 The Path of the Invoker (L60 req60)
+   exclusive to: [8747, 8752]
+   unlocks: 8761 The Grand Invoker (L60 xp 9950)
+   items: Signet Ring of the Bronze Dragonflight [21208] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21209] [21209]
+
+8761 The Grand Invoker | L60 req60 | xp 9950 money 0 | REP[910, 42000]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8760 The Path of the Invoker (L60 req60)
+   exclusive to: [8747, 8752]
+   unlocks: 8765 The Changing of Paths - Invoker No More (L60 xp None)
+   items: Signet Ring of the Bronze Dragonflight [21209] <- no source in qdb
+   rewards: Signet Ring of the Bronze Dragonflight [21210] [21210]
+
+8764 The Changing of Paths - Protector No More | L60 req60 | xp None money 0 | NOXP DROP REP[910, 42000] | mobs to 63
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8751 The Protector of Kalimdor (L60 req60)
+   items: Signet Ring of the Bronze Dragonflight [21200] <- no source in qdb ; Stone Scarab [20858] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Gold Scarab [20859] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Silver Scarab [20860] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ?
+   rewards: Signet Ring of the Bronze Dragonflight [21210] [21210], Signet Ring of the Bronze Dragonflight [21205] [21205]
+
+8765 The Changing of Paths - Invoker No More | L60 req60 | xp None money 0 | NOXP DROP REP[910, 42000] | mobs to 63
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8761 The Grand Invoker (L60 req60)
+   items: Signet Ring of the Bronze Dragonflight [21210] <- no source in qdb ; Bronze Scarab [20861] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Crystal Scarab [20862] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Clay Scarab [20863] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ?
+   rewards: Signet Ring of the Bronze Dragonflight [21200] [21200], Signet Ring of the Bronze Dragonflight [21205] [21205]
+
+8766 The Changing of Paths - Conqueror No More | L60 req60 | xp None money 0 | NOXP DROP REP[910, 42000] | mobs to 63
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8756 The Qiraji Conqueror (L60 req60)
+   items: Signet Ring of the Bronze Dragonflight [21205] <- no source in qdb ; Bone Scarab [20864] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Ivory Scarab [20865] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Stone Scarab [20858] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ?
+   rewards: Signet Ring of the Bronze Dragonflight [21200] [21200], Signet Ring of the Bronze Dragonflight [21210] [21210]

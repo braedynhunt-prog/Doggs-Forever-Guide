@@ -1,0 +1,245 @@
+# Blasted Lands (category 4): 36 quests, 157,410 XP; clean (no drop / elite / group / dungeon / skill flag) 14 quests 58,260 XP
+
+2581 Snickerfang Jowls | L50 req45 | xp 4700 money 0 | DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   unlocks: 2582 Rage of Ages (L50 xp None)
+   items: Snickerfang Jowl [8391] <- 3 mobs (Starving Snickerfang, Snickerfang Hyena, Ravage) RATE 35.3% ; Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0% ; Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8%
+   rewards: R.O.I.D.S. [8410]
+
+2582 Rage of Ages | L50 req45 | xp None money 0 | NOXP DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   pre:  2581 Snickerfang Jowls (L50 req45)
+   items: Snickerfang Jowl [8391] <- 3 mobs (Starving Snickerfang, Snickerfang Hyena, Ravage) RATE 35.3% ; Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0% ; Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8%
+   rewards: R.O.I.D.S. [8410]
+
+2583 A Boar's Vitality | L50 req45 | xp 4700 money 0 | DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   unlocks: 2584 Spirit of the Boar (L50 xp None)
+   items: Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0% ; Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8% ; Basilisk Brain [8394] <- 3 mobs (Redstone Basilisk, Redstone Crystalhide, Deatheye) RATE 35.7%
+   rewards: Lung Juice Cocktail [8411]
+
+2584 Spirit of the Boar | L50 req45 | xp None money 0 | NOXP DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   pre:  2583 A Boar's Vitality (L50 req45)
+   items: Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0% ; Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8% ; Basilisk Brain [8394] <- 3 mobs (Redstone Basilisk, Redstone Crystalhide, Deatheye) RATE 35.7%
+   rewards: Lung Juice Cocktail [8411]
+
+2585 The Decisive Striker | L50 req45 | xp 4700 money 0 | DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   unlocks: 2586 Salt of the Scorpok (L50 xp None)
+   items: Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8% ; Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2% ; Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0%
+   rewards: Ground Scorpok Assay [8412]
+
+2586 Salt of the Scorpok | L50 req45 | xp None money 0 | NOXP DROP | mobs to 53
+   from: Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   to:   Bloodmage Drazial [7505] L50 @ Blasted Lands 50.5,14.2
+   pre:  2585 The Decisive Striker (L50 req45)
+   items: Scorpok Pincer [8393] <- 2 mobs (Scorpok Stinger, Clack the Reaver) RATE 30.8% ; Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2% ; Blasted Boar Lung [8392] <- 3 mobs (Ashmane Boar, Helboar, Grunter) RATE 38.0%
+   rewards: Ground Scorpok Assay [8412]
+
+2601 The Basilisk's Bite | L50 req45 | xp 4700 money 0 | DROP | mobs to 52
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   unlocks: 2602 Infallible Mind (L50 xp None)
+   items: Basilisk Brain [8394] <- 3 mobs (Redstone Basilisk, Redstone Crystalhide, Deatheye) RATE 35.7% ; Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2%
+   rewards: Cerebral Cortex Compound [8423]
+
+2602 Infallible Mind | L50 req45 | xp None money 0 | NOXP DROP | mobs to 52
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   pre:  2601 The Basilisk's Bite (L50 req45)
+   items: Basilisk Brain [8394] <- 3 mobs (Redstone Basilisk, Redstone Crystalhide, Deatheye) RATE 35.7% ; Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2%
+   rewards: Cerebral Cortex Compound [8423]
+
+2603 Vulture's Vigor | L50 req45 | xp 4700 money 0 | DROP | mobs to 51
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   unlocks: 2604 Spiritual Domination (L50 xp None)
+   items: Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2% ; Snickerfang Jowl [8391] <- 3 mobs (Starving Snickerfang, Snickerfang Hyena, Ravage) RATE 35.3%
+   rewards: Gizzard Gum [8424]
+
+2604 Spiritual Domination | L50 req45 | xp None money 0 | NOXP DROP | mobs to 51
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   pre:  2603 Vulture's Vigor (L50 req45)
+   items: Vulture Gizzard [8396] <- 2 mobs (Black Slayer, Bonepicker) RATE 30.2% ; Snickerfang Jowl [8391] <- 3 mobs (Starving Snickerfang, Snickerfang Hyena, Ravage) RATE 35.3%
+   rewards: Gizzard Gum [8424]
+
+81917 Chains That Bind | L54 req45 | xp 5450 money 15263 | DROP | mobs to 55
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   pre:  81900 The Burning Beast (L54 req45)
+   items: Infernal Chain Link [220214] <- 6 mobs (Shadowsworn Cultist, Shadowsworn Thug, Shadowsworn Adept...) RATE 2.4%
+
+81919 Brought to Heel | L54 req45 | xp 6800 money 16500 | GROUP DROP ELITE | mobs to 50
+   from: Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   items: Fel Lifeblood [220213] <- 1 mobs (Calefactus the Unleashed) all-elite RATE 76.47%
+   rewards: Infernal Lasso [219345], Rune of the Ravenous [220217]
+
+96797 The Orphan | L54 req45 | xp 4100 money 12225 | -
+   from: Orphan Matron Aria [34365] L45 @ Alterac 21.6,73.2
+   to:   Lieutenant Connar [266524] L55 @ Blasted Lands 66.1,19.4
+   unlocks: 96798 Into the Darkness (L54 xp 5450)
+   text: Travel to Nethergarde Keep in the Blasted Lands and locate Sergeant Danneth.
+
+96798 Into the Darkness | L54 req45 | xp 5450 money 15263 | -
+   from: Lieutenant Connar [266524] L55 @ Blasted Lands 66.1,19.4
+   to:   Sergeant Danneth [266508] L52 @ Blasted Lands 66.7,31.7
+   pre:  96797 The Orphan (L54 req45)
+   unlocks: 96811 Escaping the Shadows (L54 xp 5450)
+   text: Find Sergeant Danneth somewhere in the Serpent's Coil caverns southeast of Nethergarde Keep.
+
+96799 A Heavy Responsibility | L54 req45 | xp 2700 money 4000 | -
+   from: Lieutenant Connar [266524] L55 @ Blasted Lands 66.1,19.4
+   to:   Sergeant Danneth [266593] L52 @ Blasted Lands 65.2,15.3
+   pre:  96811 Escaping the Shadows (L54 req45)
+   unlocks: 96812 Thicker Than Water (L54 xp 5450)
+   text: Speak with Sergeant Danneth at Nethergarde Keep.
+
+96811 Escaping the Shadows | L54 req45 | xp 5450 money 15263 | -
+   from: Sergeant Danneth [266508] L52 @ Blasted Lands 66.7,31.7
+   to:   Lieutenant Connar [266524] L55 @ Blasted Lands 66.1,19.4
+   pre:  96798 Into the Darkness (L54 req45)
+   unlocks: 96799 A Heavy Responsibility (L54 xp 2700)
+   text: Escort Sergeant Danneth out of the Serpent's Coil caves and back to Nethergarde Keep.
+
+2521 To Serve Kum'isha | L55 req45 | xp 8450 money 0 | DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   unlocks: 2522 Kum'isha's Endeavors (L55 xp 5650)
+   items: Flawless Draenethyst Sphere [8244] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 96.2%
+   rewards: Emerald Encrusted Chest [10752]
+
+2522 Kum'isha's Endeavors | L55 req45 | xp 5650 money 0 | DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   pre:  2521 To Serve Kum'isha (L55 req45)
+   items: Flawless Draenethyst Sphere [8244] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 96.2%
+   rewards: Emerald Encrusted Chest [10752]
+
+3501 Everything Counts In Large Amounts | L55 req45 | xp 5650 money 0 | DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   unlocks: 3502 One Draenei's Junk... (L55 xp None)
+   items: Imperfect Draenethyst Fragment [10593] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 1.5%
+   rewards: Kum'isha's Junk [12122]
+
+3502 One Draenei's Junk... | L55 req45 | xp None money 0 | NOXP DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   pre:  3501 Everything Counts In Large Amounts (L55 req45)
+   items: Imperfect Draenethyst Fragment [10593] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 1.5%
+   rewards: Kum'isha's Junk [12122]
+
+93572 To Serve The Draenei | L55 req45 | xp 5650 money 0 | SIDE?
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   pre:  93685 To Serve Kum'isha (L55 req45)
+   text: Protect the draenei refugees as they pass through Kum'isha's rift to Outland. None of the refugees may die.
+   rewards: Emerald Encrusted Chest [10752]
+
+93684 The Found One | L55 req45 | xp 2800 money 0 | -
+   from: Magtoor [1776] L42 @ Swamp of Sorrows 26.0,31.4
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   pre:  93679 Visions of Another (L55 req45)
+   unlocks: 93685 To Serve Kum'isha (L55 xp 8450)
+   text: Find the draenei searching for draenethyst in the Blasted Lands.
+
+93685 To Serve Kum'isha | L55 req45 | xp 8450 money 29965 | DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   pre:  93684 The Found One (L55 req45)
+   unlocks: 93572 To Serve The Draenei (L55 xp 5650)
+   items: Flawless Draenethyst Sphere [8244] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 96.2%
+
+93686 Kum'isha's Endeavors | L55 req45 | xp 5650 money 0 | NOEND DROP | mobs to 60
+   from: Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   to:   ?
+   items: Flawless Draenethyst Sphere [8244] <- 44 mobs (Dreadmaul Ogre, Dreadmaul Ogre Mage, Dreadmaul Brute...) RATE 96.2%
+   rewards: Emerald Encrusted Chest [10752]
+
+2681 The Stones That Bind Us | L57 req45 | xp 7550 money 19819 | - | mobs to 57
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   pre:  2801 A Tale of Sorrow (L57 req45)
+   unlocks: 2702 Heroes of Old (L57 xp 3000)
+   kill: Servant of Razelikh [7668] L57 @ Blasted Lands 57.4,54.4 (7) ; Servant of Grol [7669] L53-54 @ Blasted Lands 44.3,22.7 (3) ; Servant of Allistarj [7670] L54-55 @ Blasted Lands 64.0,40.6 (3) ; Servant of Sevine [7671] L55-56 @ Blasted Lands 40.8,38.2 (3)
+
+2701 Heroes of Old | L57 req45 | xp 6000 money 0 | -
+   from: Corporal Thund Splithoof [7750] L55 @ Swamp of Sorrows 33.5,66.0
+   to:   obj Spectral Lockbox [141980] @ Swamp of Sorrows 33.3,66.2
+   pre:  2702 Heroes of Old (L57 req45)
+   unlocks: 2721 Kirith (L58 xp 6200)
+   text: Open the chest and claim your reward.
+   rewards: Shard of the Splithooves [10659]
+
+2702 Heroes of Old | L57 req45 | xp 3000 money 0 | -
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Corporal Thund Splithoof [7750] L55 @ Swamp of Sorrows 33.5,66.0
+   pre:  2681 The Stones That Bind Us (L57 req45)
+   unlocks: 2701 Heroes of Old (L57 xp 6000)
+   text: Speak to Corporal Thund Splithoof.
+
+2801 A Tale of Sorrow | L57 req45 | xp 600 money 0 | - | mobs to 60
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   pre:  2623 The Swamp Talker (HORDE) ; 2783 Petty Squabbles (L57 req50)
+   unlocks: 2681 The Stones That Bind Us (L57 xp 7550)
+   kill: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+
+2721 Kirith | L58 req45 | xp 6200 money 17050 | GROUP
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Spirit of Kirith [7729] L55 @ Blasted Lands 68.8,31.1
+   pre:  2701 Heroes of Old (L57 req45)
+   unlocks: 2743 The Cover of Darkness (L60 xp 3300)
+   text: Find out what became of Lieutenant Kirith.
+
+2743 The Cover of Darkness | L60 req45 | xp 3300 money 0 | -
+   from: Spirit of Kirith [7729] L55 @ Blasted Lands 68.8,31.1
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   pre:  2721 Kirith (L58 req45)
+   unlocks: 2744 The Demon Hunter (L60 xp 6600)
+   text: Return to the Fallen Hero of the Horde with your findings.
+
+2744 The Demon Hunter | L60 req45 | xp 6600 money 19800 | - | mobs to 60
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+   pre:  2743 The Cover of Darkness (L60 req45)
+   unlocks: 3141 Loramus (L57 xp 600)
+   kill: Loramus Thalipedes [7783] L60 @ Azshara 60.8,66.3
+
+3627 Uniting the Shattered Amulet | L60 req45 | xp 8300 money 24900 | GROUP DROP ELITE | mobs to 59
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   pre:  3626 Return to the Blasted Lands (L58 req45)
+   unlocks: 3628 You Are Rakh'likh, Demon (L60 xp 9950)
+   items: Amulet of Allistarj [10755] <- 1 mobs (Archmage Allistarj) all-elite RATE 100.0% ; Amulet of Grol [10753] <- 1 mobs (Grol the Destroyer) all-elite RATE 75.0% ; Amulet of Sevine [10754] <- 1 mobs (Lady Sevine) all-elite RATE 33.33%
+
+3628 You Are Rakh'likh, Demon | L60 req45 | xp 9950 money 27000 | GROUP DROP ELITE | mobs to 60
+   from: Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   pre:  3627 Uniting the Shattered Amulet (L60 req45)
+   items: Severed Horn of the Defiler [10759] <- 1 mobs (Razelikh the Defiler) all-elite RATE 100.0%
+   rewards: Necklace of Sanctuary [10778], Demon's Blood [10779], Demon Hide Sack [10959]
+
+87295 Deflective Surface | L52 req46 | xp 5100 money 10200 | DROP | mobs to 52
+   from: Bernie Heisten [3546] L45 @ Blasted Lands 63.5,17.0
+   to:   Bernie Heisten [3546] L45 @ Blasted Lands 63.5,17.0
+   items: Redstone Basilisk Scale [280181] <- 2 mobs (Redstone Basilisk, Redstone Crystalhide) RATE 9.5%
+
+2783 Petty Squabbles | L57 req50 | xp 4500 money 11813 | -
+   from: Ambassador Ardalan [7826] L55 @ Blasted Lands 67.6,19.3
+   to:   Fallen Hero of the Horde [7572] L60 @ Swamp of Sorrows 34.3,66.1
+   unlocks: 2801 A Tale of Sorrow (L57 xp 600)
+   text: Speak with the Fallen Hero of the Horde at the border of the Blasted Lands and the swamp.
+
+91882 The Grand Alliance | L55 req55 | xp 560 money 0 | -
+   from: Ambassador Ardalan [7826] L55 @ Blasted Lands 67.6,19.3
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   text: Search Mount Hyjal for remnants of the Grand Alliance.

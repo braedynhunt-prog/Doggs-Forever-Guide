@@ -1,0 +1,16 @@
+# 2677 (category 2677): 2 quests, 16,550 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8288 Only One May Rise | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   to:   Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   pre:  8286 What Tomorrow Brings (L60 req60)
+   unlocks: 8301 The Path of the Righteous (L60 xp 6600)
+   items: Head of the Broodlord Lashlayer [20383] <- 1 mobs (Broodlord Lashlayer) all-elite RATE ?
+
+8730 Nefarius's Corruption | L60 req60 | xp 9950 money 0 | RAID DROP REP[910, 0] | mobs to 63
+   from: Vaelastrasz the Corrupt [13020] L63 BOSS @ 2677 -1.0,-1.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8555 The Charge of the Dragonflights (L60 req60)
+   unlocks: 8742 The Might of Kalimdor (L60 xp 9950)
+   items: Red Scepter Shard [21138] <- 1 mobs (Nefarian) all-elite RATE ?
+   rewards: [21530] no tooltip, [21529] no tooltip

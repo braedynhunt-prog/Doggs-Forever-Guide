@@ -1,0 +1,20 @@
+# 3428 (category 3428): 3 quests, 26,500 XP; clean (no drop / elite / group / dungeon / skill flag) 2 quests 19,900 XP
+
+8695 Cape of Eternal Justice | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Keyl Swiftclaw [15500] L60 ELITE @ Silithus 51.8,39.5
+   to:   Keyl Swiftclaw [15500] L60 ELITE @ Silithus 51.8,39.5
+   items: Qiraji Regal Drape [20889] <- 4 mobs (General Rajaxx, Kurinnaxx, Ayamiss the Hunter...) all-elite RATE ? ; Obsidian Idol [20871] <- 22 mobs (Hive'Zara Drone, Hive'Zara Collector, Hive'Zara Soldier...); 1 objects (Scarab Coffer) ; Gold Scarab [20859] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ? ; Clay Scarab [20863] <- 38 mobs (Vekniss Soldier, Vekniss Warrior, Vekniss Guardian...) RATE ?
+   rewards: [21397] no tooltip
+
+8801 C'Thun's Legacy | L60 req60 | xp 9950 money 29850 | -
+   from: item Eye of C'Thun [21221]
+   to:   Caelestrasz [15379] L63 BOSS @ 3428 -1.0,-1.0
+   unlocks: 8802 The Savior of Kalimdor (L60 xp 9950)
+   text: Take the Eye of C'Thun to Caelastrasz in the Temple of Ahn'Qiraj.
+
+8802 The Savior of Kalimdor | L60 req60 | xp 9950 money 0 | -
+   from: Caelestrasz [15379] L63 BOSS @ 3428 -1.0,-1.0
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8801 C'Thun's Legacy (L60 req60)
+   text: Take the Eye of C'Thun to Anachronos at the Caverns of Time.
+   rewards: [21712] no tooltip, [21710] no tooltip, [21709] no tooltip

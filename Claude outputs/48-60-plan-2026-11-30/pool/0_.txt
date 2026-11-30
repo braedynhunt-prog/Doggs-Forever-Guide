@@ -1,0 +1,121 @@
+# 0 (category 0): 22 quests, 3,300 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 3,300 XP
+
+7838 Arena Grandmaster | L55 req0 | xp None money 0 | NOXP
+   from: Short John Mithril [14508] L47 @ Stranglethorn 29.6,47.4
+   to:   Short John Mithril [14508] L47 @ Stranglethorn 29.6,47.4
+   pre:  7810 Arena Master (L55 req1)
+   items: Arena Master [18706] <- 1 objects (Arena Treasure Chest)
+   rewards: Arena Grand Master [19024]
+
+91902 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+
+91903 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+
+91904 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   items: Sealed Apprentice Crate [248770] <- no source in qdb
+
+91905 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   items: Sealed Journeyman Crate [248771] <- no source in qdb
+
+91906 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+
+91907 A Sealed Crate | L60 req0 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+
+9029 A Bubbling Cauldron | L60 req1 | xp None money 0 | NOXP
+   from: obj Fragrant Cauldron [181073] @ Alterac 89.4,75.1
+   to:   obj Fragrant Cauldron [181073] @ Alterac 89.4,75.1
+   pre:  8984 The Source Revealed (HORDE) ; 9028 The Source Revealed (L60 req1)
+   rewards: [22281] no tooltip, [22282] no tooltip, [22277] no tooltip, [22278] no tooltip, [22280] no tooltip, [22276] no tooltip
+
+91899 A Sealed Crate | L60 req1 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   items: Sealed Apprentice Crate [248765] <- no source in qdb
+
+91900 A Sealed Crate | L60 req1 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   items: Sealed Journeyman Crate [248766] <- no source in qdb
+
+91901 A Sealed Crate | L60 req1 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+
+93862 Crate Return | L60 req1 | xp None money 0 | NOXP
+   from: Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   to:   Dokimi [256386] L30 @ Barrens 50.1,29.4 / Marcy Baker [256390] L30 @ Redridge 9.7,70.9
+   items: Notarized Shipping Container [262917] <- no source in qdb
+
+98372 An Unfortunate End | L60 req1 | xp None money 0 | NOXP
+   from: Night Watch Guard [271866] L25 @ Duskwood 38.0,56.1 (9)
+   to:   Night Watch Guard [271866] L25 @ Duskwood 38.0,56.1 (9)
+   rewards: [280612] no tooltip
+
+99267 An Unfortunate End | L60 req1 | xp None money 0 | NOXP
+   from: Night Watch Guard [271866] L25 @ Duskwood 38.0,56.1 (9)
+   to:   Night Watch Guard [271866] L25 @ Duskwood 38.0,56.1 (9)
+   rewards: [280612] no tooltip
+
+8229 Could I get a Fishing Flier? | L60 req35 | xp None money 0 | NOXP SKILL[356, 175]
+   from: Barrus [15119] L50 @ Ironforge 28.2,75.0
+   to:   Barrus [15119] L50 @ Ironforge 28.2,75.0
+   rewards: [19978] no tooltip
+
+8406 Fight for Warsong Gulch | L49 req40 | xp None money 0 | NOXP
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   pre:  8372 Fight for Warsong Gulch (L19 req10) ; 8399 Fight for Warsong Gulch (L29 req20) ; 8400 Fight for Warsong Gulch (L39 req30) ; 8401 Fight for Warsong Gulch (L49 req40)
+   items: Warsong Gulch Mark of Honor [20558] <- no source in qdb
+
+9094 Argent Dawn Gloves | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: [23084] no tooltip, [23081] no tooltip, [23082] no tooltip, [23078] no tooltip
+
+9317 Consecrated Sharpening Stones | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: [23122] no tooltip
+
+9318 Blessed Wizard Oil | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: [23123] no tooltip
+
+9321 Major Healing Potion | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: Major Healing Potion [13446]
+
+9337 Major Mana Potion | L60 req50 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   to:   Argent Quartermaster [16786] L1 @ Ironforge 31.0,63.1 (3)
+   pre:  9153 Under the Shadow (L60 req50)
+   items: Necrotic Rune [22484] <- 8 mobs (Lumbering Horror, Ghoul Berserker, Shadow of Doom...) RATE ?
+   rewards: Major Mana Potion [13444]
+
+8408 Fight for Warsong Gulch | L60 req60 | xp 3300 money 0 | -
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   pre:  8372 Fight for Warsong Gulch (L19 req10) ; 8399 Fight for Warsong Gulch (L29 req20) ; 8400 Fight for Warsong Gulch (L39 req30) ; 8401 Fight for Warsong Gulch (L49 req40) ; 8402 Fight for Warsong Gulch (L59 req50) ; 8403 Fight for Warsong Gulch (L60 req60)
+   items: Warsong Gulch Mark of Honor [20558] <- no source in qdb

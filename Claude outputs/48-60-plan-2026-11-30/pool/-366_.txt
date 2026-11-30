@@ -1,0 +1,314 @@
+# -366 (category -366): 59 quests, 7,260 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 660 XP
+
+8619 Morndeep the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Morndeep [15549] L60 @ 1585 -1.0,-1.0
+   to:   Elder Morndeep [15549] L60 @ 1585 -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8635 Splitrock the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Splitrock [15556] L60 @ Maraudon -1.0,-1.0
+   to:   Elder Splitrock [15556] L60 @ Maraudon -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8636 Rumblerock the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Rumblerock [15557] L60 @ Burning Steppes 82.2,46.5
+   to:   Elder Rumblerock [15557] L60 @ Burning Steppes 82.2,46.5
+   rewards: [21100] no tooltip
+
+8642 Silvervein the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Silvervein [15558] L60 @ Loch Modan 33.3,46.5
+   to:   Elder Silvervein [15558] L60 @ Loch Modan 33.3,46.5
+   rewards: [21100] no tooltip
+
+8643 Highpeak the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Highpeak [15559] L60 @ Hinterlands 50.0,48.0
+   to:   Elder Highpeak [15559] L60 @ Hinterlands 50.0,48.0
+   rewards: [21100] no tooltip
+
+8644 Stonefort the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Stonefort [15560] L60 @ Blackrock Spire -1.0,-1.0
+   to:   Elder Stonefort [15560] L60 @ Blackrock Spire -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8645 Obsidian the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Obsidian [15561] L60 @ silverpine-forest 45.0,41.1
+   to:   Elder Obsidian [15561] L60 @ silverpine-forest 45.0,41.1
+   rewards: [21100] no tooltip
+
+8646 Hammershout the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Hammershout [15562] L60 @ Stormwind 36.3,66.1
+   to:   Elder Hammershout [15562] L60 @ Stormwind 36.3,66.1
+   rewards: [21100] no tooltip
+
+8647 Bellowrage the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Bellowrage [15563] L60 @ Blasted Lands 58.8,51.7
+   to:   Elder Bellowrage [15563] L60 @ Blasted Lands 58.8,51.7
+   rewards: [21100] no tooltip
+
+8649 Stormbrow the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Stormbrow [15565] L60 @ Elwynn 39.8,63.7
+   to:   Elder Stormbrow [15565] L60 @ Elwynn 39.8,63.7
+   rewards: [21100] no tooltip
+
+8650 Snowcrown the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Snowcrown [15566] L60 @ E Plaguelands 71.7,50.7
+   to:   Elder Snowcrown [15566] L60 @ E Plaguelands 71.7,50.7
+   rewards: [21100] no tooltip
+
+8651 Ironband the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Ironband [15567] L60 @ Searing Gorge 21.5,79.0
+   to:   Elder Ironband [15567] L60 @ Searing Gorge 21.5,79.0
+   rewards: [21100] no tooltip
+
+8653 Goldwell the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Goldwell [15569] L60 @ Dun Morogh 46.8,51.6
+   to:   Elder Goldwell [15569] L60 @ Dun Morogh 46.8,51.6
+   rewards: [21100] no tooltip
+
+8654 Primestone the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Primestone [15570] L60 @ Silithus 23.1,11.8
+   to:   Elder Primestone [15570] L60 @ Silithus 23.1,11.8
+   rewards: [21100] no tooltip
+
+8671 Ragetotem the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Ragetotem [15573] L60 @ Tanaris 36.3,80.5
+   to:   Elder Ragetotem [15573] L60 @ Tanaris 36.3,80.5
+   rewards: [21100] no tooltip
+
+8672 Stonespire the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Stonespire [15574] L60 @ Winterspring 61.5,37.8
+   to:   Elder Stonespire [15574] L60 @ Winterspring 61.5,37.8
+   rewards: [21100] no tooltip
+
+8674 Winterhoof the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Winterhoof [15576] L60 @ Stranglethorn 27.6,74.3
+   to:   Elder Winterhoof [15576] L60 @ Stranglethorn 27.6,74.3
+   rewards: [21100] no tooltip
+
+8675 Skychaser the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Skychaser [15577] L60 @ Westfall 56.6,47.1
+   to:   Elder Skychaser [15577] L60 @ Westfall 56.6,47.1
+   rewards: [21100] no tooltip
+
+8676 Wildmane the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Wildmane [15578] L60 @ Zul'Farrak -1.0,-1.0
+   to:   Elder Wildmane [15578] L60 @ Zul'Farrak -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8679 Grimtotem the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Grimtotem [15581] L60 @ Feralas 76.7,37.9
+   to:   Elder Grimtotem [15581] L60 @ Feralas 76.7,37.9
+   rewards: [21100] no tooltip
+
+8680 Windtotem the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Windtotem [15582] L60 @ Barrens 62.7,36.7
+   to:   Elder Windtotem [15582] L60 @ Barrens 62.7,36.7
+   rewards: [21100] no tooltip
+
+8681 Thunderhorn the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Thunderhorn [15583] L60 @ Un'Goro 50.4,76.1
+   to:   Elder Thunderhorn [15583] L60 @ Un'Goro 50.4,76.1
+   rewards: [21100] no tooltip
+
+8682 Skyseer the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Skyseer [15584] L60 @ Thousand Needles 45.3,50.0
+   to:   Elder Skyseer [15584] L60 @ Thousand Needles 45.3,50.0
+   rewards: [21100] no tooltip
+
+8683 Dawnstrider the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Dawnstrider [15585] L60 @ Burning Steppes 64.5,23.9
+   to:   Elder Dawnstrider [15585] L60 @ Burning Steppes 64.5,23.9
+   rewards: [21100] no tooltip
+
+8684 Dreamseer the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Dreamseer [15586] L60 @ Tanaris 51.5,27.9
+   to:   Elder Dreamseer [15586] L60 @ Tanaris 51.5,27.9
+   rewards: [21100] no tooltip
+
+8686 High Mountain the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder High Mountain [15588] L60 @ Barrens 45.1,57.9
+   to:   Elder High Mountain [15588] L60 @ Barrens 45.1,57.9
+   rewards: [21100] no tooltip
+
+8688 Windrun the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Windrun [15592] L60 @ E Plaguelands 34.1,64.1
+   to:   Elder Windrun [15592] L60 @ E Plaguelands 34.1,64.1
+   rewards: [21100] no tooltip
+
+8713 Starsong the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Starsong [15593] L60 @ Sunken Temple -1.0,-1.0
+   to:   Elder Starsong [15593] L60 @ Sunken Temple -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8715 Bladeleaf the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Bladeleaf [15595] L60 @ Teldrassil 57.3,60.8
+   to:   Elder Bladeleaf [15595] L60 @ Teldrassil 57.3,60.8
+   rewards: [21100] no tooltip
+
+8716 Starglade the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Starglade [15596] L60 @ Stranglethorn 53.1,18.4
+   to:   Elder Starglade [15596] L60 @ Stranglethorn 53.1,18.4
+   rewards: [21100] no tooltip
+
+8717 Moonwarden the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Moonwarden [15597] L60 @ Barrens 51.4,30.7
+   to:   Elder Moonwarden [15597] L60 @ Barrens 51.4,30.7
+   rewards: [21100] no tooltip
+
+8718 Bladeswift the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Bladeswift [15598] L60 @ Darnassus 33.5,14.3
+   to:   Elder Bladeswift [15598] L60 @ Darnassus 33.5,14.3
+   rewards: [21100] no tooltip
+
+8719 Bladesing the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Bladesing [15599] L60 @ Silithus 49.0,37.7
+   to:   Elder Bladesing [15599] L60 @ Silithus 49.0,37.7
+   rewards: [21100] no tooltip
+
+8720 Skygleam the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Skygleam [15600] L60 @ Azshara 72.5,85.2
+   to:   Elder Skygleam [15600] L60 @ Azshara 72.5,85.2
+   rewards: [21100] no tooltip
+
+8721 Starweave the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Starweave [15601] L60 @ Darkshore 36.8,46.8
+   to:   Elder Starweave [15601] L60 @ Darkshore 36.8,46.8
+   rewards: [21100] no tooltip
+
+8722 Meadowrun the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Meadowrun [15602] L60 @ W Plaguelands 66.0,47.8
+   to:   Elder Meadowrun [15602] L60 @ W Plaguelands 66.0,47.8
+   rewards: [21100] no tooltip
+
+8723 Nightwind the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Nightwind [15603] L60 @ Felwood 37.6,53.0
+   to:   Elder Nightwind [15603] L60 @ Felwood 37.6,53.0
+   rewards: [21100] no tooltip
+
+8724 Morningdew the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Morningdew [15604] L60 @ Thousand Needles 79.2,77.0
+   to:   Elder Morningdew [15604] L60 @ Thousand Needles 79.2,77.0
+   rewards: [21100] no tooltip
+
+8725 Riversong the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Riversong [15605] L60 @ Ashenvale 35.6,48.8
+   to:   Elder Riversong [15605] L60 @ Ashenvale 35.6,48.8
+   rewards: [21100] no tooltip
+
+8726 Brightspear the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Brightspear [15606] L60 @ Winterspring 55.6,43.6
+   to:   Elder Brightspear [15606] L60 @ Winterspring 55.6,43.6
+   rewards: [21100] no tooltip
+
+8727 Farwhisper the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Farwhisper [15607] L60 @ Stratholme -1.0,-1.0
+   to:   Elder Farwhisper [15607] L60 @ Stratholme -1.0,-1.0
+   rewards: [21100] no tooltip
+
+8863 Festival Dumplings | L60 req1 | xp None money 0 | NOXP
+   from: Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21537] no tooltip
+
+8864 Festive Lunar Dresses | L60 req1 | xp None money 0 | NOXP
+   from: Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21157] no tooltip, [21538] no tooltip, [21539] no tooltip, [21640] no tooltip
+
+8865 Festive Lunar Pant Suits | L60 req1 | xp None money 0 | NOXP
+   from: Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21541] no tooltip, [21544] no tooltip, [21543] no tooltip, [21640] no tooltip
+
+8866 Bronzebeard the Elder | L60 req1 | xp None money 0 | NOXP
+   from: Elder Bronzebeard [15871] L60 @ Ironforge 29.2,17.1
+   to:   Elder Bronzebeard [15871] L60 @ Ironforge 29.2,17.1
+   rewards: [21100] no tooltip
+
+8867 Lunar Fireworks | L60 req1 | xp None money 0 | NOXP
+   from: Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   to:   Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   unlocks: 8883 Valadar Starsong (L60 xp 660)
+   objects: obj Firework Launcher [180771] @ Moonglade 41.7,50.0 (31) ; obj Cluster Launcher [180772] @ Moonglade 41.9,50.5 (19)
+   rewards: [21711] no tooltip
+
+8870 The Lunar Festival | L60 req1 | xp None money 0 | NOXP
+   from: Lunar Festival Emissary [15892] L55 @ Stormwind 61.7,75.7
+   to:   Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   exclusive to: [8871, 8872]
+   text: Talk to the Lunar Festival Harbinger in the Mystic Ward of Ironforge. You can also talk to Lunar Festival Harbingers in other capital cities.
+
+8871 The Lunar Festival | L60 req1 | xp None money 0 | NOXP NOSTART
+   from: ?
+   to:   Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   exclusive to: [8870, 8872]
+   text: Talk to the Lunar Festival Harbinger in the Park District in Stormwind. You can also talk to Lunar Festival Harbingers in other capital cities.
+
+8872 The Lunar Festival | L60 req1 | xp None money 0 | NOXP NOSTART
+   from: ?
+   to:   Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   exclusive to: [8870, 8871]
+   text: Talk to the Lunar Festival Harbinger at the Cenarion Enclave in Darnassus. You can also talk to Lunar Festival Harbingers in other capital cities.
+
+8883 Valadar Starsong | L60 req1 | xp 660 money 0 | -
+   from: Lunar Festival Harbinger [15895] L55 @ 1497 65.6,36.0
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   pre:  8867 Lunar Fireworks (L60 req1)
+   text: Use your Lunar Festival Invitation in the moonlight to travel to Moonglade. Speak with Valadar Starsong in Nighthaven when you arrive.
+
+8862 Elune's Candle | L60 req10 | xp None money 0 | NOXP
+   from: Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21713] no tooltip, [21640] no tooltip
+
+8876 Small Rockets | L60 req25 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21740] no tooltip, [21640] no tooltip
+
+8879 Large Rockets | L60 req35 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21742] no tooltip, [21640] no tooltip
+
+8868 Elune's Blessing | L60 req40 | xp 6600 money 9000 | RAID
+   from: Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   to:   Valadar Starsong [15864] L55 @ Moonglade 53.6,35.3
+   text: Summon Omen, defeat him and gain Elune's Blessing. Return to Valadar Starsong in Nighthaven
+   rewards: [21540] no tooltip, [21640] no tooltip, [7912] no tooltip
+
+8877 Firework Launcher | L60 req45 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21738] no tooltip, [21640] no tooltip
+
+8880 Cluster Rockets | L60 req45 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21741] no tooltip, [21640] no tooltip
+
+8878 Festive Recipes | L60 req50 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21722] no tooltip, [21723] no tooltip, [21640] no tooltip
+
+8881 Large Cluster Rockets | L60 req55 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21743] no tooltip, [21640] no tooltip
+
+8882 Cluster Launcher | L60 req55 | xp None money 0 | NOXP
+   from: Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   to:   Fariel Starsong [15909] L60 @ Moonglade 53.8,35.3
+   items: Coin of Ancestry [21100] <- no source in qdb
+   rewards: [21737] no tooltip, [21640] no tooltip

@@ -1,0 +1,300 @@
+# 1977 (category 1977): 43 quests, 246,540 XP; clean (no drop / elite / group / dungeon / skill flag) 2 quests 16,550 XP
+
+8181 Confront Yeh'kinya | L58 req40 | xp 6200 money 0 | RAID
+   from: Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   to:   Yeh'kinya [8579] L41 @ Tanaris 67.0,22.4
+   pre:  4788 The Final Tablets (L58 req40)
+   unlocks: 8182 The Hand of Rastakhan (L58 xp 9300)
+   text: Speak with Yeh'kinya.
+   rewards: [20218] no tooltip, [20219] no tooltip
+
+8041 Strength of Mount Mugamba | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   unlocks: 8042 Strength of Mount Mugamba (L60 xp 6600)
+   rewards: [19574] no tooltip
+
+8042 Strength of Mount Mugamba | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8041 Strength of Mount Mugamba (L60 req58)
+   unlocks: 8043 Strength of Mount Mugamba (L60 xp 6600)
+   items: Strength of Mugamba [19574] <- no source in qdb
+   rewards: [19575] no tooltip
+
+8043 Strength of Mount Mugamba | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8042 Strength of Mount Mugamba (L60 req58)
+   unlocks: 8044 The Rage of Mugamba (L60 xp 6600)
+   items: Strength of Mugamba [19575] <- no source in qdb
+   rewards: [19576] no tooltip
+
+8044 The Rage of Mugamba | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8043 Strength of Mount Mugamba (L60 req58)
+   items: Strength of Mugamba [19576] <- no source in qdb
+   rewards: [19577] no tooltip
+
+8045 The Heathen's Brand | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   unlocks: 8046 The Heathen's Brand (L60 xp 6600)
+   rewards: [19579] no tooltip
+
+8046 The Heathen's Brand | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8045 The Heathen's Brand (L60 req58)
+   unlocks: 8047 The Heathen's Brand (L60 xp 6600)
+   items: Heathen's Brand [19579] <- no source in qdb
+   rewards: [19585] no tooltip
+
+8047 The Heathen's Brand | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8046 The Heathen's Brand (L60 req58)
+   unlocks: 8048 The Hero's Brand (L60 xp 6600)
+   items: Heathen's Brand [19585] <- no source in qdb
+   rewards: [19586] no tooltip
+
+8048 The Hero's Brand | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   to:   Jin'rokh the Breaker [14902] L60 ELITE @ Stranglethorn 15.3,14.4
+   pre:  8047 The Heathen's Brand (L60 req58)
+   items: Heathen's Brand [19586] <- no source in qdb
+   rewards: [19588] no tooltip
+
+8049 The Eye of Zuldazar | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   unlocks: 8050 The Eye of Zuldazar (L60 xp 6600)
+   rewards: [19591] no tooltip
+
+8050 The Eye of Zuldazar | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8049 The Eye of Zuldazar (L60 req58)
+   unlocks: 8051 The Eye of Zuldazar (L60 xp 6600)
+   items: The Eye of Zuldazar [19591] <- no source in qdb
+   rewards: [19592] no tooltip
+
+8051 The Eye of Zuldazar | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8050 The Eye of Zuldazar (L60 req58)
+   unlocks: 8052 The All-Seeing Eye of Zuldazar (L60 xp 6600)
+   items: The Eye of Zuldazar [19592] <- no source in qdb
+   rewards: [19593] no tooltip
+
+8052 The All-Seeing Eye of Zuldazar | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8051 The Eye of Zuldazar (L60 req58)
+   items: The Eye of Zuldazar [19593] <- no source in qdb
+   rewards: [19594] no tooltip
+
+8101 The Pebble of Kajaro | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   unlocks: 8102 The Pebble of Kajaro (L60 xp 6600)
+   rewards: [19598] no tooltip
+
+8102 The Pebble of Kajaro | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8101 The Pebble of Kajaro (L60 req58)
+   unlocks: 8103 The Pebble of Kajaro (L60 xp 6600)
+   items: Pebble of Kajaro [19598] <- no source in qdb
+   rewards: [19599] no tooltip
+
+8103 The Pebble of Kajaro | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8102 The Pebble of Kajaro (L60 req58)
+   unlocks: 8104 The Jewel of Kajaro (L60 xp 6600)
+   items: Pebble of Kajaro [19599] <- no source in qdb
+   rewards: [19600] no tooltip
+
+8104 The Jewel of Kajaro | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8103 The Pebble of Kajaro (L60 req58)
+   items: Pebble of Kajaro [19600] <- no source in qdb
+   rewards: [19601] no tooltip
+
+8106 Kezan's Taint | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   unlocks: 8107 Kezan's Taint (L60 xp 6600)
+   rewards: [19602] no tooltip
+
+8107 Kezan's Taint | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8106 Kezan's Taint (L60 req58)
+   unlocks: 8108 Kezan's Taint (L60 xp 6600)
+   items: Kezan's Taint [19602] <- no source in qdb
+   rewards: [19603] no tooltip
+
+8108 Kezan's Taint | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8107 Kezan's Taint (L60 req58)
+   unlocks: 8109 Kezan's Unstoppable Taint (L60 xp 6600)
+   items: Kezan's Taint [19603] <- no source in qdb
+   rewards: [19604] no tooltip
+
+8109 Kezan's Unstoppable Taint | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   to:   Al'tabim the All-Seeing [14903] L60 ELITE @ Stranglethorn 15.3,16.1
+   pre:  8108 Kezan's Taint (L60 req58)
+   items: Kezan's Taint [19604] <- no source in qdb
+   rewards: [19605] no tooltip
+
+8110 Enchanted South Seas Kelp | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   to:   Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   unlocks: 8111 Enchanted South Seas Kelp (L60 xp 6600)
+   rewards: [19610] no tooltip
+
+8111 Enchanted South Seas Kelp | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   to:   Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   pre:  8110 Enchanted South Seas Kelp (L60 req58)
+   unlocks: 8112 Enchanted South Seas Kelp (L60 xp 6600)
+   items: Enchanted South Seas Kelp [19610] <- no source in qdb
+   rewards: [19611] no tooltip
+
+8112 Enchanted South Seas Kelp | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   to:   Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   pre:  8111 Enchanted South Seas Kelp (L60 req58)
+   unlocks: 8113 Pristine Enchanted South Seas Kelp (L60 xp 6600)
+   items: Enchanted South Seas Kelp [19611] <- no source in qdb
+   rewards: [19612] no tooltip
+
+8113 Pristine Enchanted South Seas Kelp | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   to:   Maywiki of Zuldazar [14904] L60 ELITE @ Stranglethorn 15.3,16.0
+   pre:  8112 Enchanted South Seas Kelp (L60 req58)
+   items: Enchanted South Seas Kelp [19612] <- no source in qdb
+   rewards: [19613] no tooltip
+
+8141 Zandalarian Shadow Talisman | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   unlocks: 8142 Zandalarian Shadow Talisman (L60 xp 6600)
+   rewards: [19614] no tooltip
+
+8142 Zandalarian Shadow Talisman | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8141 Zandalarian Shadow Talisman (L60 req58)
+   unlocks: 8143 Zandalarian Shadow Talisman (L60 xp 6600)
+   items: Zandalarian Shadow Talisman [19614] <- no source in qdb
+   rewards: [19615] no tooltip
+
+8143 Zandalarian Shadow Talisman | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8142 Zandalarian Shadow Talisman (L60 req58)
+   unlocks: 8144 Zandalarian Shadow Mastery Talisman (L60 xp 6600)
+   items: Zandalarian Shadow Talisman [19615] <- no source in qdb
+   rewards: [19616] no tooltip
+
+8144 Zandalarian Shadow Mastery Talisman | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8143 Zandalarian Shadow Talisman (L60 req58)
+   items: Zandalarian Shadow Talisman [19616] <- no source in qdb
+   rewards: [19617] no tooltip
+
+8145 The Maelstrom's Tendril | L60 req58 | xp 6600 money 0 | RAID REP[270, 3000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   unlocks: 8146 The Maelstrom's Tendril (L60 xp 6600)
+   rewards: [19618] no tooltip
+
+8146 The Maelstrom's Tendril | L60 req58 | xp 6600 money 0 | RAID REP[270, 9000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8145 The Maelstrom's Tendril (L60 req58)
+   unlocks: 8147 The Maelstrom's Tendril (L60 xp 6600)
+   items: Maelstrom's Tendril [19618] <- no source in qdb
+   rewards: [19619] no tooltip
+
+8147 The Maelstrom's Tendril | L60 req58 | xp 6600 money 0 | RAID REP[270, 21000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8146 The Maelstrom's Tendril (L60 req58)
+   unlocks: 8148 Maelstrom's Wrath (L60 xp 6600)
+   items: Maelstrom's Tendril [19619] <- no source in qdb
+   rewards: [19620] no tooltip
+
+8148 Maelstrom's Wrath | L60 req58 | xp 6600 money 0 | RAID REP[270, 42000]
+   from: Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   to:   Falthir the Sightless [14905] L60 ELITE @ Stranglethorn 14.1,13.7
+   pre:  8147 The Maelstrom's Tendril (L60 req58)
+   items: Maelstrom's Tendril [19620] <- no source in qdb
+   rewards: [19621] no tooltip
+
+8183 The Heart of Hakkar | L60 req58 | xp 9950 money 0 | -
+   from: item Heart of Hakkar [19802]
+   to:   Molthor [14875] L60 ELITE @ Stranglethorn 15.0,15.1
+   text: Bring the Heart of Hakkar to Molthor on Yojamba Isle.
+   rewards: [19948] no tooltip, [19950] no tooltip, [19949] no tooltip
+
+8195 Zulian, Razzashi, and Hakkari Coins | L60 req58 | xp 660 money 0 | DROP | mobs to 62
+   from: Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   to:   Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   items: Zulian Coin [19698] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Razzashi Coin [19699] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Hakkari Coin [19700] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ?
+   rewards: [19858] no tooltip
+
+8196 Essence Mangoes | L60 req58 | xp None money 0 | NOXP REP[270, 9000]
+   from: Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   to:   Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   items: Zandalar Honor Token [19858] <- no source in qdb
+   rewards: [20031] no tooltip
+
+8201 A Collection of Heads | L60 req58 | xp 9950 money 27000 | RAID
+   from: Exzhal [14910] L60 ELITE @ Stranglethorn 15.3,15.5
+   to:   Exzhal [14910] L60 ELITE @ Stranglethorn 15.3,15.5
+   items: Gurubashi Head Collection [19880] <- no source in qdb
+   rewards: [20213] no tooltip, [20215] no tooltip, [20216] no tooltip, [20217] no tooltip
+
+8227 Nat's Measuring Tape | L60 req58 | xp 660 money 0 | RAID
+   from: obj Battered Tackle Box [180366] @ 1977 -1.0,-1.0 / item Nat's Measuring Tape [19973]
+   to:   Nat Pagle [12919] L45 @ Dustwallow 58.6,60.1
+   text: Return Nat's Measuring Tape to Nat Pagle in Dustwallow Marsh.
+
+8238 Gurubashi, Vilebranch, and Witherbark Coins | L60 req58 | xp 660 money 0 | DROP | mobs to 62
+   from: Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   to:   Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   items: Gurubashi Coin [19701] <- 29 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Vilebranch Coin [19702] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Witherbark Coin [19703] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ?
+   rewards: [19858] no tooltip
+
+8239 Sandfury, Skullsplitter, and Bloodscalp Coins | L60 req58 | xp 660 money 0 | DROP | mobs to 62
+   from: Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   to:   Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   items: Sandfury Coin [19704] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Skullsplitter Coin [19705] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ? ; Bloodscalp Coin [19706] <- 28 mobs (Hakkari Shadowcaster, Hakkari Shadow Hunter, Hakkari Blood Priest...) RATE ?
+   rewards: [19858] no tooltip
+
+8240 A Bijou for Zanza | L60 req58 | xp 6600 money 18000 | -
+   from: Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   to:   Vinchaxa [15070] L60 ELITE @ Stranglethorn 14.5,15.8
+   text: Destroy any one of the Hakkari Bijous found in Zul'Gurub at the Altar of Zanza on Yojamba Isle. When done, speak with Vinchaxa nearby.
+   rewards: [19858] no tooltip
+
+8243 Zanza's Potent Potables | L60 req58 | xp None money 0 | NOXP REP[270, 21000]
+   from: Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   to:   Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   items: Zandalar Honor Token [19858] <- no source in qdb
+   rewards: [20080] no tooltip, [20079] no tooltip, [20081] no tooltip
+
+8246 Signets of the Zandalar | L60 req58 | xp None money 0 | NOXP REP[270, 42000]
+   from: Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   to:   Rin'wosho the Trader [14921] L63 ELITE @ Stranglethorn 15.1,16.0
+   items: Zandalar Honor Token [19858] <- no source in qdb
+   rewards: [20077] no tooltip, [20076] no tooltip, [20078] no tooltip

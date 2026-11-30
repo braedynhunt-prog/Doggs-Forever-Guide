@@ -1,0 +1,653 @@
+# Silithus (category 1377): 103 quests, 369,130 XP; clean (no drop / elite / group / dungeon / skill flag) 22 quests 97,710 XP
+
+9415 Report to Marshal Bluewall | L60 req1 | xp None money 0 | NOXP
+   from: Rifleman Torrig [17082] L55 @ Silithus 50.7,34.7
+   to:   Marshal Bluewall [17080] L60 @ Silithus 33.3,51.1
+   text: Speak with Marshal Bluewall at the Alliance encampment near Hive'Zora.
+
+9419 Scouring the Desert | L60 req1 | xp 6600 money 0 | PVP | mobs to 1
+   from: Marshal Bluewall [17080] L60 @ Silithus 33.3,51.1
+   to:   Marshal Bluewall [17080] L60 @ Silithus 33.3,51.1
+   kill: Silithus Dust Turnin Quest Doodad [17090] L1 @ Silithus 33.0,50.8
+   rewards: Major Healing Potion [13446], Major Mana Potion [13444]
+
+8857 Secrets of the Colossus - Ashi | L60 req51 | xp 9950 money 27000 | -
+   from: Colossus Researcher Nestor [15798] L60 @ Silithus 49.5,37.2
+   to:   Oglethorpe Obnoticus [7406] L50 @ Stranglethorn 28.4,76.3
+   text: Take the Colossus of Ashi's Husk to Oglethorpe Obnoticus in Booty Bay. 
+   rewards: Colossal Bag of Loot [21528]
+
+8858 Secrets of the Colossus - Regal | L60 req51 | xp 9950 money 27000 | -
+   from: Colossus Researcher Eazel [15799] L60 @ Silithus 49.5,37.3
+   to:   Overseer Oilfist [14625] L60 @ Searing Gorge 38.1,27.0
+   text: Take the Colossus of Regal's Husk to Overseer Oilfist in Searing Gorge. 
+   rewards: Colossal Bag of Loot [21528]
+
+8859 Secrets of the Colossus - Zora | L60 req51 | xp 9950 money 27000 | -
+   from: Colossus Researcher Sophia [15797] L60 @ Silithus 49.5,37.3
+   to:   Lord Maxwell Tyrosus [11034] L62 @ E Plaguelands 71.9,48.4
+   text: Take the Colossus of Zora's Husk to Lord Maxwell Tyrosus at Light's Hope Chapel in the Eastern Plaguelands. 
+   rewards: Colossal Bag of Loot [21528]
+
+1125 The Spirits of Southwind | L55 req54 | xp 5650 money 13419 | - | mobs to 57
+   from: Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   to:   Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   pre:  1124 Wasteland (L55 req54)
+   unlocks: 1126 Hive in the Tower (L57 xp 6000)
+   kill: Tortured Druid [12178] L55-56 @ Silithus 62.1,52.6 (19) ; Tortured Sentinel [12179] L56-57 @ Silithus 62.7,53.1 (26)
+
+8277 Deadly Desert Venom | L55 req54 | xp 5650 money 16783 | DROP | mobs to 56
+   from: Beetix Ficklespragg [15189] L56-57 @ Silithus 51.6,38.6
+   to:   Beetix Ficklespragg [15189] L56-57 @ Silithus 51.6,38.6
+   unlocks: 8278 Noggle's Last Hope (L57 xp 6000)
+   items: Stonelash Scorpid Stinger [20373] <- 1 mobs (Stonelash Scorpid) RATE 22.46% ; Sand Skitterer Fang [20376] <- 1 mobs (Sand Skitterer) RATE 21.85%
+
+8280 Securing the Supply Lines | L55 req54 | xp 5650 money 16783 | - | mobs to 56
+   from: Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   unlocks: 8281 Stepping Up Security (L57 xp 6000)
+   kill: Dredge Striker [11740] L55-56 @ Silithus 54.4,28.1 (68)
+
+1126 Hive in the Tower | L57 req54 | xp 6000 money 15750 | DROP | mobs to 57
+   from: Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   to:   Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   pre:  1125 The Spirits of Southwind (L55 req54)
+   unlocks: 6844 Umber, Archivist (L57 xp 3000)
+   items: Encrusted Silithid Object [17346] <- 1 mobs (Hive'Ashi Ambusher) RATE 75.0%
+
+6844 Umber, Archivist | L57 req54 | xp 3000 money 0 | -
+   from: Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   to:   Umber [11939] L55 @ Moonglade 44.9,35.6
+   pre:  1126 Hive in the Tower (L57 req54)
+   unlocks: 6845 Uncovering Past Secrets (L57 xp 7550)
+   text: Take the Encrusted Silithid Object to Umber - the Cenarion Circle's archivist - in the village of Nighthaven, Moonglade.
+
+8278 Noggle's Last Hope | L57 req54 | xp 6000 money 6500 | DROP | mobs to 59
+   from: Beetix Ficklespragg [15189] L56-57 @ Silithus 51.6,38.6
+   to:   Beetix Ficklespragg [15189] L56-57 @ Silithus 51.6,38.6
+   pre:  8277 Deadly Desert Venom (L55 req54)
+   unlocks: 8282 Noggle's Lost Satchel (L58 xp 6200)
+   items: Stonelash Flayer Stinger [20375] <- 1 mobs (Stonelash Flayer) RATE 9.81% ; Stonelash Pincer Stinger [20374] <- 1 mobs (Stonelash Pincer) RATE 9.21% ; Rock Stalker Fang [20377] <- 1 mobs (Rock Stalker) RATE 7.81%
+   rewards: Major Healing Potion [13446], Major Mana Potion [13444]
+
+8281 Stepping Up Security | L57 req54 | xp 6000 money 23188 | - | mobs to 58
+   from: Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   pre:  8280 Securing the Supply Lines (L55 req54)
+   kill: Dredge Crusher [11741] L57-58 @ Silithus 39.1,51.3 (66)
+
+8282 Noggle's Lost Satchel | L58 req54 | xp 6200 money 0 | -
+   from: Noggle Ficklespragg [15190] L55-56 @ Silithus 51.6,38.5
+   to:   Noggle Ficklespragg [15190] L55-56 @ Silithus 51.6,38.5
+   pre:  8278 Noggle's Last Hope (L57 req54)
+   items: Noggle's Satchel [20379] <- 1 objects (Noggle's Satchel)
+   rewards: Elixir of the Mongoose [13452], Elixir of the Sages [13447], Noggle's Razorblade [287076]
+
+8284 The Twilight Mystery | L58 req54 | xp 6200 money 21175 | -
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   unlocks: 8285 The Deserter (L59 xp 4800)
+   items: Twilight Tablet Fragment [20378] <- 2 objects (Twilight Tablet Fragment)
+
+8283 WANTED: Deathclasp, Terror of the Sands | L59 req54 | xp 8050 money 18000 | GROUP DROP ELITE | mobs to 59
+   from: obj Wanted Poster: Deathclasp [180448] @ Silithus 51.4,38.3
+   to:   Vish Kozus [15182] L61 ELITE @ Silithus 50.8,33.6
+   items: Deathclasp's Pincer [20385] <- 1 mobs (Deathclasp) all-elite RATE 97.37%
+   rewards: Sandstrider's Mark [20646], Black Crystal Dagger [20647]
+
+8285 The Deserter | L59 req54 | xp 4800 money 13800 | -
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   pre:  8284 The Twilight Mystery (L58 req54)
+   unlocks: 8279 The Twilight Lexicon (L60 xp 8300)
+   text: Take the restored tablet to Hermit Ortell in Silithus. 
+
+8323 True Believers | L59 req54 | xp 6400 money 22713 | DROP | mobs to 61
+   from: Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   to:   Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   pre:  8279 The Twilight Lexicon (L60 req54)
+   unlocks: 8324 Still Believing (L59 xp None)
+   items: Encrypted Twilight Text [20404] <- 11 mobs (Twilight Keeper Havunth, Twilight Avenger, Twilight Geolord...) RATE ?
+
+8324 Still Believing | L59 req54 | xp None money 4500 | NOXP DROP | mobs to 61
+   from: Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   to:   Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   pre:  8323 True Believers (L59 req54)
+   items: Encrypted Twilight Text [20404] <- 11 mobs (Twilight Keeper Havunth, Twilight Avenger, Twilight Geolord...) RATE ?
+
+8279 The Twilight Lexicon | L60 req54 | xp 8300 money 29400 | DROP | mobs to 60
+   from: Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   to:   Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   pre:  8285 The Deserter (L59 req54)
+   unlocks: 8287 A Terrible Purpose (L60 xp 6600), 8323 True Believers (L59 xp 6400)
+   items: Twilight Lexicon - Chapter 1 [20394] <- 1 mobs (Twilight Keeper Mayna) RATE 100.0% ; Twilight Lexicon - Chapter 2 [20395] <- 1 mobs (Twilight Keeper Exeter) RATE 100.0% ; Twilight Lexicon - Chapter 3 [20396] <- 1 mobs (Twilight Keeper Havunth) RATE 96.15%
+
+8287 A Terrible Purpose | L60 req54 | xp 6600 money 28800 | -
+   from: Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   pre:  8279 The Twilight Lexicon (L60 req54)
+   text: Take the Decoded Tablet Parchment to Commander Mar'alith.
+
+8318 Secret Communication | L60 req57 | xp 6600 money 28800 | DROP | mobs to 61
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   unlocks: 8319 Encrypted Twilight Texts (L60 xp None)
+   items: Encrypted Twilight Text [20404] <- 11 mobs (Twilight Keeper Havunth, Twilight Avenger, Twilight Geolord...) RATE ?
+
+8319 Encrypted Twilight Texts | L60 req57 | xp None money 0 | NOXP DROP | mobs to 61
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8318 Secret Communication (L60 req57)
+   items: Encrypted Twilight Text [20404] <- 11 mobs (Twilight Keeper Havunth, Twilight Avenger, Twilight Geolord...) RATE ?
+
+8304 Dearest Natalia | L60 req58 | xp 6600 money 19800 | GROUP | mobs to 60
+   from: Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   unlocks: 8306 Into The Maw of Madness (L60 xp 9950), 8309 Glyph Chasing (L60 xp 8300), 8310 Breaking the Code (L60 xp 8300)
+   kill: Frankal Stonebridge [15171] L60 @ Silithus 40.8,88.9 ; Rutgar Glyphshaper [15170] L60 @ Silithus 41.3,88.5
+
+8306 Into The Maw of Madness | L60 req58 | xp 9950 money 27000 | GROUP ELITE | mobs to 62
+   from: Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   pre:  8304 Dearest Natalia (L60 req58)
+   kill: Mistress Natalia Mar'alith [15215] L61-62 ELITE @ 10073 44.4,86.1
+   rewards: Corrupted Blackwood Staff [20724]
+
+8308 Brann Bronzebeard's Lost Letter | L60 req58 | xp 8300 money 0 | GROUP
+   from: item Brann Bronzebeard's Lost Letter [20461] / item Brann Bronzebeard's Lost Letter [20460]
+   to:   Rutgar Glyphshaper [15170] L60 @ Silithus 41.3,88.5
+   text: Take Brann Bronzebeard's Letter to Bronzebeard's Encampment in southern Silithus.
+   rewards: Brann's Trusty Pick [20723]
+
+8309 Glyph Chasing | L60 req58 | xp 8300 money 38400 | GROUP
+   from: Rutgar Glyphshaper [15170] L60 @ Silithus 41.3,88.5
+   to:   Rutgar Glyphshaper [15170] L60 @ Silithus 41.3,88.5
+   pre:  8304 Dearest Natalia (L60 req58)
+   unlocks: 8314 Unraveling the Mystery (L60 xp 4950)
+   items: Hive'Ashi Rubbing [20455] <- 1 objects (Hive'Ashi Glyphed Crystal) ; Hive'Zora Rubbing [20454] <- 1 objects (Hive'Zora Glyphed Crystal) ; Hive'Regal Rubbing [20456] <- 1 objects (Hive'Regal Glyphed Crystal)
+
+8310 Breaking the Code | L60 req58 | xp 8300 money 38400 | GROUP DROP ELITE | mobs to 61
+   from: Frankal Stonebridge [15171] L60 @ Silithus 40.8,88.9
+   to:   Frankal Stonebridge [15171] L60 @ Silithus 40.8,88.9
+   pre:  8304 Dearest Natalia (L60 req58)
+   unlocks: 8314 Unraveling the Mystery (L60 xp 4950)
+   items: Hive'Ashi Silithid Brain [20457] <- 7 mobs (Hive'Ashi Stinger, Hive'Ashi Worker, Hive'Ashi Defender...) RATE ? ; Hive'Zora Silithid Brain [20458] <- 6 mobs (Hive'Zora Waywatcher, Hive'Zora Tunneler, Hive'Zora Wasp...) RATE ? ; Hive'Regal Silithid Brain [20459] <- 5 mobs (Hive'Regal Ambusher, Hive'Regal Burrower, Hive'Regal Spitfire...) all-elite RATE ?
+
+8314 Unraveling the Mystery | L60 req58 | xp 4950 money 14850 | GROUP
+   from: Rutgar Glyphshaper [15170] L60 @ Silithus 41.3,88.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8309 Glyph Chasing (L60 req58) ; 8310 Breaking the Code (L60 req58)
+   unlocks: 8315 The Calling (L60 xp 9950)
+   text: Rutgar Glyphshaper at Bronzebeard's Encampment wants you to deliver the Glyphed Crystal Prism to Geologist Larksbane at the Cenarion Hold in Silithus.
+
+8315 The Calling | L60 req58 | xp 9950 money 29850 | RAID DROP | mobs to 63
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8314 Unraveling the Mystery (L60 req58)
+   unlocks: 8316 Armaments of War (L60 xp 6600), 8376 Armaments of War (L60 xp 6600), 8377 Armaments of War (L60 xp 6600), 8378 Armaments of War (L60 xp 6600), 8379 Armaments of War (L60 xp 6600), 8381 Armaments of War (L60 xp 6600)
+   items: Crystal Unlocking Mechanism [20465] <- 1 mobs (Emissary Roman'khan) all-elite RATE ?
+
+8316 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20699] no tooltip, [20710] no tooltip
+
+8376 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20700] no tooltip, [20711] no tooltip
+
+8377 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20702] no tooltip, [20713] no tooltip
+
+8378 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20703] no tooltip, [20715] no tooltip
+
+8379 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20707] no tooltip, [20717] no tooltip
+
+8381 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20705] no tooltip, [20716] no tooltip
+
+8382 Armaments of War | L60 req58 | xp 6600 money 0 | RAID
+   from: Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   pre:  8315 The Calling (L60 req58)
+   rewards: [20704] no tooltip, [20714] no tooltip
+
+9248 A Humble Offering | L60 req58 | xp 6600 money 0 | DROP ELITE REP[609, 0] | mobs to 63
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   items: Abyssal Scepter [20515] <- 4 mobs (Prince Skaldrenox, High Marshal Whirlaxis, Baron Kazum...) all-elite RATE ?
+   rewards: Band of Cenarius [22725]
+
+8286 What Tomorrow Brings | L60 req60 | xp 6600 money 0 | ELITE | mobs to 61
+   from: Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   to:   Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   unlocks: 8288 Only One May Rise (L60 xp 6600)
+   kill: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+
+8301 The Path of the Righteous | L60 req60 | xp 6600 money 0 | GROUP DROP | mobs to 61
+   from: Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   to:   Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   pre:  8288 Only One May Rise (L60 req60)
+   unlocks: 8302 The Hand of the Righteous (L60 xp 660), 8303 Anachronos (L60 xp None)
+   items: Silithid Carapace Fragment [20384] <- 18 mobs (Hive'Ashi Stinger, Hive'Ashi Worker, Hive'Ashi Defender...) RATE 50.7%
+   rewards: Proxy of Nozdormu [20403]
+
+8302 The Hand of the Righteous | L60 req60 | xp 660 money 0 | GROUP DROP | mobs to 61
+   from: Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   to:   Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   pre:  8301 The Path of the Righteous (L60 req60)
+   items: Silithid Carapace Fragment [20384] <- 18 mobs (Hive'Ashi Stinger, Hive'Ashi Worker, Hive'Ashi Defender...) RATE 50.7%
+   rewards: Proxy of Nozdormu [20403]
+
+8303 Anachronos | L60 req60 | xp None money 0 | NOXP REP[910, 0]
+   from: Baristolth of the Shifting Sands [15180] L60 @ Silithus 49.5,36.5
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8301 The Path of the Righteous (L60 req60)
+   unlocks: 8305 Long Forgotten Memories (L60 xp 6600)
+   text: Seek out Anachronos at the Caverns of Time in Tanaris.
+
+8305 Long Forgotten Memories | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   to:   obj Crystalline Tear [180633] @ Silithus 28.7,89.1
+   pre:  8303 Anachronos (L60 req60)
+   unlocks: 8519 A Pawn on the Eternal Board (L60 xp 6600)
+   text: Locate the Crystalline Tear in Silithus and gaze into its depths.
+
+8320 Twilight Geolords | L60 req60 | xp 6600 money 24300 | - | mobs to 60
+   from: Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   to:   Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   unlocks: 8321 Vyral the Vile (L60 xp 6600)
+   kill: Twilight Geolord [11881] L58-60 @ Silithus 28.7,52.4 (45)
+
+8321 Vyral the Vile | L60 req60 | xp 6600 money 9000 | DROP | mobs to 61
+   from: Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   to:   Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   pre:  8320 Twilight Geolords (L60 req60)
+   items: Vyral's Signet Ring [20466] <- 1 mobs (Vyral the Vile) RATE 86.67%
+   rewards: Desert Wind Gauntlets [20650], Sunprism Pendant [20649]
+
+8331 Aurel Goldleaf | L60 req60 | xp 660 money 0 | GROUP REP[609, 3000]
+   from: Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   text: Speak with Aurel Goldleaf in Cenarion Hold.
+
+8332 Dukes of the Council | L60 req60 | xp 6600 money 0 | GROUP DROP ELITE REP[609, 3000] | mobs to 60
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   unlocks: 8333 Medallion of Station (L60 xp None), 8348 Signet of the Dukes (L60 xp 8300), 8349 Bor Wildmane (L60 xp 660)
+   items: Large Brilliant Shard [14344] <- no source in qdb ; Abyssal Crest [20513] <- 4 mobs (Crimson Templar, Azure Templar, Hoary Templar...) all-elite RATE ?
+   rewards: Twilight Cultist Medallion of Station [20422]
+
+8333 Medallion of Station | L60 req60 | xp None money 0 | NOXP DROP ELITE REP[609, 3000] | mobs to 60
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   pre:  8332 Dukes of the Council (L60 req60)
+   items: Large Brilliant Shard [14344] <- no source in qdb ; Abyssal Crest [20513] <- 4 mobs (Crimson Templar, Azure Templar, Hoary Templar...) all-elite RATE ?
+   rewards: Twilight Cultist Medallion of Station [20422]
+
+8341 Lords of the Council | L60 req60 | xp 6600 money 0 | GROUP DROP ELITE REP[609, 21000] | mobs to 62
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   unlocks: 8342 Twilight Ring of Lordship (L60 xp None), 8351 Bor Wishes to Speak (L60 xp 660), 8352 Scepter of the Council (L60 xp 9950)
+   items: Large Brilliant Shard [14344] <- no source in qdb ; Abyssal Signet [20514] <- 4 mobs (The Duke of Cynders, The Duke of Fathoms, The Duke of Shards...) all-elite RATE ?
+   rewards: Twilight Cultist Ring of Lordship [20451]
+
+8342 Twilight Ring of Lordship | L60 req60 | xp None money 0 | NOXP DROP ELITE REP[609, 21000] | mobs to 62
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   pre:  8341 Lords of the Council (L60 req60)
+   items: Abyssal Signet [20514] <- 4 mobs (The Duke of Cynders, The Duke of Fathoms, The Duke of Shards...) all-elite RATE ? ; Large Brilliant Shard [14344] <- no source in qdb
+   rewards: Twilight Cultist Ring of Lordship [20451]
+
+8343 Goldleaf's Discovery | L60 req60 | xp 660 money 0 | REP[609, 21000]
+   from: Huum Wildmane [15270] L60 @ Silithus 48.6,37.9
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   text: Speak with Aurel Goldleaf in Cenarion Hold.
+
+8348 Signet of the Dukes | L60 req60 | xp 8300 money 18000 | GROUP DROP ELITE REP[609, 3000] | mobs to 62
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8332 Dukes of the Council (L60 req60)
+   unlocks: 8363 Abyssal Signets (L60 xp None)
+   items: Abyssal Signet [20514] <- 4 mobs (The Duke of Cynders, The Duke of Fathoms, The Duke of Shards...) all-elite RATE ?
+   rewards: Sack of Spoils [20601]
+
+8349 Bor Wildmane | L60 req60 | xp 660 money 0 | GROUP REP[609, 3000]
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8332 Dukes of the Council (L60 req60)
+   text: Speak with Bor Wildmane in Cenarion Hold.
+
+8351 Bor Wishes to Speak | L60 req60 | xp 660 money 0 | RAID REP[609, 21000]
+   from: Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8341 Lords of the Council (L60 req60)
+   text: Speak with Bor Wildmane in Cenarion Hold.
+
+8352 Scepter of the Council | L60 req60 | xp 9950 money 27000 | RAID DROP REP[609, 21000] | mobs to 63
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8341 Lords of the Council (L60 req60)
+   unlocks: 8364 Abyssal Scepters (L60 xp 3300)
+   items: Abyssal Scepter [20515] <- 4 mobs (Prince Skaldrenox, High Marshal Whirlaxis, Baron Kazum...) all-elite RATE ?
+   rewards: [20602] no tooltip
+
+8361 Abyssal Contacts | L60 req60 | xp 6600 money 9000 | GROUP DROP ELITE | mobs to 60
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   unlocks: 8362 Abyssal Crests (L60 xp None)
+   items: Abyssal Crest [20513] <- 4 mobs (Crimson Templar, Azure Templar, Hoary Templar...) all-elite RATE ?
+   rewards: Bag of Spoils [20603]
+
+8362 Abyssal Crests | L60 req60 | xp None money 0 | NOXP GROUP DROP ELITE | mobs to 60
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8361 Abyssal Contacts (L60 req60)
+   items: Abyssal Crest [20513] <- 4 mobs (Crimson Templar, Azure Templar, Hoary Templar...) all-elite RATE ?
+   rewards: Bag of Spoils [20603]
+
+8363 Abyssal Signets | L60 req60 | xp None money 0 | NOXP GROUP DROP ELITE REP[609, 3000] | mobs to 62
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8348 Signet of the Dukes (L60 req60)
+   items: Abyssal Signet [20514] <- 4 mobs (The Duke of Cynders, The Duke of Fathoms, The Duke of Shards...) all-elite RATE ?
+   rewards: Sack of Spoils [20601]
+
+8364 Abyssal Scepters | L60 req60 | xp 3300 money 0 | RAID DROP REP[609, 21000] | mobs to 63
+   from: Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   pre:  8352 Scepter of the Council (L60 req60)
+   items: Abyssal Scepter [20515] <- 4 mobs (Prince Skaldrenox, High Marshal Whirlaxis, Baron Kazum...) all-elite RATE ?
+   rewards: [20602] no tooltip
+
+8496 Bandages for the Field | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing X [20806]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   items: Heavy Runecloth Bandage [14530] <- no source in qdb ; Heavy Mageweave Bandage [8545] <- no source in qdb ; Heavy Silk Bandage [6451] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Followup Logistics Assignment [20805]
+
+8497 Desert Survival Kits | L60 req60 | xp 660 money 0 | DROP | mobs to 63
+   from: item Logistics Task Briefing I [20807]
+   to:   Calandrath [15174] L54 @ Silithus 51.9,39.2
+   items: Globe of Water [7079] <- 19 mobs (Sea Elemental, Sea Spray, Toxic Horror...) RATE 5.8% ; Powerful Anti-Venom [19440] <- no source in qdb ; Smoked Desert Dumplings [20452] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Logistics Assignment [21132]
+
+8498 Twilight Battle Orders | L60 req60 | xp 660 money 0 | GROUP DROP ELITE | mobs to 60
+   from: item Tactical Task Briefing X [20943]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   items: Twilight Battle Orders [20803] <- 1 mobs (Twilight Prophet) all-elite RATE 20.0%
+   rewards: Cenarion Tactical Badge [20801], Tactical Assignment [20809]
+
+8501 Target: Hive'Ashi Stingers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 58
+   from: item Combat Task Briefing XII [20941]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Ashi Stinger [11698] L57-58 ELITE @ Silithus 49.0,36.7 (19)
+   rewards: Cenarion Combat Badge [20802]
+
+8502 Target: Hive'Ashi Workers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 58
+   from: item Combat Task Briefing III [20942]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Ashi Worker [11721] L57-58 ELITE @ Silithus 45.5,21.2 (11)
+   rewards: Cenarion Combat Badge [20802]
+
+8507 Field Duty | L60 req60 | xp None money 0 | NOXP GROUP
+   from: Windcaller Kaldon [15540] L60 ELITE @ Silithus 50.0,36.4
+   to:   Windcaller Kaldon [15540] L60 ELITE @ Silithus 50.0,36.4
+   items: Signed Field Duty Papers [20810] <- no source in qdb
+   rewards: Combat Assignment [20808], Logistics Assignment [21132], Tactical Assignment [20809]
+
+8508 Field Duty Papers | L60 req60 | xp None money 0 | NOXP
+   from: Captain Blackanvil [15440] L60 ELITE @ Silithus 32.8,52.6
+   to:   Captain Blackanvil [15440] L60 ELITE @ Silithus 32.8,52.6
+   items: Prepared Field Duty Papers [23024] <- no source in qdb
+   rewards: Signed Field Duty Papers [20810]
+
+8519 A Pawn on the Eternal Board | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: obj Crystalline Tear [180633] @ Silithus 28.7,89.1
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8305 Long Forgotten Memories (L60 req60)
+   unlocks: 8555 The Charge of the Dragonflights (L60 xp 660)
+   text: Learn all that you can of the past, then speak with Anachronos at the Caverns of Time in Tanaris. 
+
+8534 Hive'Zora Scout Report | L60 req60 | xp 660 money 0 | GROUP DROP ELITE | mobs to 60
+   from: item Tactical Task Briefing VI [21165]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   items: Hive'Zora Scout Report [21158] <- 1 mobs (Cenarion Scout Azenel) all-elite RATE ?
+   rewards: Cenarion Tactical Badge [20801], Followup Tactical Assignment [21133]
+
+8535 Hoary Templar | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Tactical Task Briefing IV [20947]
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   kill: Hoary Templar [15212] L60 ELITE @ Silithus 28.1,53.8 (6)
+   rewards: Cenarion Tactical Badge [20801], Tactical Assignment [20809]
+
+8536 Earthen Templar | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Tactical Task Briefing III [21751]
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   kill: Earthen Templar [15307] L60 ELITE @ Silithus 28.1,53.8 (6)
+   rewards: Cenarion Tactical Badge [20801], Followup Tactical Assignment [21133]
+
+8537 Crimson Templar | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Tactical Task Briefing II [20945]
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   kill: Crimson Templar [15209] L60 ELITE @ Silithus 28.1,53.8 (6)
+   rewards: Cenarion Tactical Badge [20801], Tactical Assignment [20809]
+
+8538 The Four Dukes | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 62
+   from: item Tactical Task Briefing V [20948]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: The Duke of Cynders [15206] L62 ELITE @ Silithus 26.5,54.1 (3) ; The Duke of Fathoms [15207] L62 ELITE @ Silithus 26.5,54.1 (3) ; The Duke of Zephyrs [15220] L62 ELITE @ Silithus 26.5,54.1 (3) ; The Duke of Shards [15208] L62 ELITE @ Silithus 26.5,54.1 (3)
+   rewards: Mark of Cenarius [21508]
+
+8539 Target: Hive'Zora Hive Sisters | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing V [21249]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Zora Hive Sister [11729] L59-60 ELITE @ Silithus 26.7,62.2 (29)
+   rewards: Cenarion Combat Badge [20802]
+
+8540 Boots for the Guard | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing II [20939]
+   to:   Vish Kozus [15182] L61 ELITE @ Silithus 50.8,33.6
+   items: Ornate Mithril Boots [7936] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Logistics Assignment [21132]
+
+8541 Grinding Stones for the Guard | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing III [20940]
+   to:   Vish Kozus [15182] L61 ELITE @ Silithus 50.8,33.6
+   items: Dense Grinding Stone [12644] <- no source in qdb ; Solid Grinding Stone [7966] <- no source in qdb ; Heavy Grinding Stone [3486] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Logistics Assignment [21132]
+
+8548 Volunteer's Battlegear | L60 req60 | xp 3300 money 0 | -
+   from: Vargus [15176] L57 @ Silithus 51.2,38.9
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   pre:  8800 Cenarion Battlegear (L60 req60)
+   items: Cenarion Combat Badge [20802] <- no source in qdb ; Cenarion Logistics Badge [20800] <- no source in qdb ; Cenarion Tactical Badge [20801] <- no source in qdb
+   rewards: Gloves of Earthen Power [21178], Band of Earthen Wrath [21179], Earthweave Cloak [21187]
+
+8572 Veteran's Battlegear | L60 req60 | xp 3300 money 0 | -
+   from: Vargus [15176] L57 @ Silithus 51.2,38.9
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   pre:  8800 Cenarion Battlegear (L60 req60)
+   items: Cenarion Combat Badge [20802] <- no source in qdb ; Cenarion Logistics Badge [20800] <- no source in qdb ; Cenarion Tactical Badge [20801] <- no source in qdb
+   rewards: Grace of Earth [21181], Band of Earthen Might [21182], Earthpower Vest [21183]
+
+8573 Champion's Battlegear | L60 req60 | xp 3300 money 0 | -
+   from: Vargus [15176] L57 @ Silithus 51.2,38.9
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   pre:  8800 Cenarion Battlegear (L60 req60)
+   items: Cenarion Combat Badge [20802] <- no source in qdb ; Cenarion Logistics Badge [20800] <- no source in qdb ; Cenarion Tactical Badge [20801] <- no source in qdb ; Mark of Cenarius [21508] <- no source in qdb
+   rewards: Fist of Cenarius [21188], Wrath of Cenarius [21190], Earthstrike [21180]
+
+8574 Stalwart's Battlegear | L60 req60 | xp 3300 money 0 | -
+   from: Vargus [15176] L57 @ Silithus 51.2,38.9
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   pre:  8800 Cenarion Battlegear (L60 req60)
+   items: Cenarion Combat Badge [20802] <- no source in qdb ; Cenarion Logistics Badge [20800] <- no source in qdb ; Cenarion Tactical Badge [20801] <- no source in qdb ; Mark of Remulos [21515] <- no source in qdb
+   rewards: Deeprock Bracers [21184], Earthcalm Orb [21185], Rockfury Bracers [21186], Might of Cenarius [21189]
+
+8687 Target: Hive'Zora Tunnelers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 59
+   from: item Combat Task Briefing VII [21251]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Zora Tunneler [11726] L58-59 ELITE @ Silithus 25.8,64.4 (9)
+   rewards: Cenarion Combat Badge [20802]
+
+8737 Azure Templar | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Tactical Task Briefing I [21245]
+   to:   Bor Wildmane [15306] L56 @ Silithus 48.6,37.8
+   kill: Azure Templar [15211] L60 ELITE @ Silithus 28.1,53.8 (6)
+   rewards: Cenarion Tactical Badge [20801], Followup Tactical Assignment [21133]
+
+8738 Hive'Regal Scout Report | L60 req60 | xp 660 money 0 | GROUP DROP ELITE | mobs to 60
+   from: item Tactical Task Briefing VII [21166]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   items: Hive'Regal Scout Report [21160] <- 1 mobs (Cenarion Scout Landion) all-elite RATE ?
+   rewards: Cenarion Tactical Badge [20801], Followup Tactical Assignment [21133]
+
+8739 Hive'Ashi Scout Report | L60 req60 | xp 660 money 0 | GROUP DROP ELITE | mobs to 60
+   from: item Tactical Task Briefing VIII [21167]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   items: Hive'Ashi Scout Report [21161] <- 1 mobs (Cenarion Scout Jalia) all-elite RATE ?
+   rewards: Cenarion Tactical Badge [20801], Tactical Assignment [20809]
+
+8740 Twilight Marauders | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Tactical Task Briefing IX [20944]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   kill: Twilight Marauder Morna [15541] L60 ELITE @ Silithus 57.6,17.9 ; Twilight Marauder [15542] L58-59 @ Silithus 57.1,17.5 (2)
+   rewards: Cenarion Tactical Badge [20801], Followup Tactical Assignment [21133]
+
+8743 Bang a Gong! | L60 req60 | xp None money 0 | NOXP EVENT REP[910, 0]
+   from: obj The Scarab Gong [180717] @ Silithus 25.7,90.9
+   to:   obj The Scarab Gong [180717] @ Silithus 25.7,90.9
+   pre:  8742 The Might of Kalimdor (L60 req60)
+   items: The Scepter of the Shifting Sands [21175] <- no source in qdb
+   rewards: Black Qiraji Resonating Crystal [21176]
+
+8745 Treasure of the Timeless One | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Jonathan the Revelator [15693] L61 ELITE @ Silithus 25.9,91.0
+   to:   Jonathan the Revelator [15693] L61 ELITE @ Silithus 25.9,91.0
+   pre:  8742 The Might of Kalimdor (L60 req60)
+   rewards: Fang of Korialstrasz [21523], Shadowsong's Sorrow [21522], Runesword of the Red [21521], Ravencrest's Legacy [21520]
+
+8770 Target: Hive'Ashi Defenders | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 59
+   from: item Combat Task Briefing I [21749]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Ashi Defender [11722] L58-59 ELITE @ Silithus 43.6,21.3 (24)
+   rewards: Cenarion Combat Badge [20802]
+
+8771 Target: Hive'Ashi Sandstalkers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 59
+   from: item Combat Task Briefing II [21750]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Ashi Sandstalker [11723] L58-59 ELITE @ Silithus 44.7,21.4 (16)
+   rewards: Cenarion Combat Badge [20802]
+
+8772 Target: Hive'Zora Waywatchers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 59
+   from: item Combat Task Briefing VI [21250]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Zora Waywatcher [11725] L58-59 ELITE @ Silithus 26.4,61.4 (21)
+   rewards: Cenarion Combat Badge [20802]
+
+8773 Target: Hive'Zora Reavers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing IV [21248]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Zora Reaver [11728] L59-60 ELITE @ Silithus 26.7,61.9 (29)
+   rewards: Cenarion Combat Badge [20802]
+
+8774 Target: Hive'Regal Ambushers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing VIII [21252]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Regal Ambusher [11730] L59-60 ELITE @ Silithus 59.0,86.1 (22)
+   rewards: Cenarion Combat Badge [20802]
+
+8775 Target: Hive'Regal Spitfires | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing IX [21253]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Regal Spitfire [11732] L59-60 ELITE @ Silithus 57.5,83.6 (35)
+   rewards: Cenarion Combat Badge [20802]
+
+8776 Target: Hive'Regal Slavemakers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing X [21255]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Regal Slavemaker [11733] L59-60 ELITE @ Silithus 57.6,84.9 (40)
+   rewards: Cenarion Combat Badge [20802]
+
+8777 Target: Hive'Regal Burrowers | L60 req60 | xp 660 money 0 | GROUP ELITE | mobs to 60
+   from: item Combat Task Briefing XI [21256]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   kill: Hive'Regal Burrower [11731] L59-60 ELITE @ Silithus 59.1,80.5 (10)
+   rewards: Cenarion Combat Badge [20802]
+
+8778 The Ironforge Brigade Needs Explosives! | L60 req60 | xp 660 money 0 | DROP | mobs to 63
+   from: item Logistics Task Briefing IV [21257]
+   to:   Arcanist Nozzlespring [15444] L60 ELITE @ Silithus 32.5,52.0
+   items: Oil of Immolation [8956] <- 6 mobs (Bloodpetal Flayer, Jadefire Betrayer, Southsea Freebooter...) RATE ? ; Goblin Rocket Fuel [9061] <- 6 mobs (Clunk, Spirestone Ogre Magus, Tortured Druid...) RATE 2.0% ; Dense Blasting Powder [15992] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Followup Logistics Assignment [20805]
+
+8779 Scrying Materials | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing V [21259]
+   to:   Geologist Larksbane [15183] L60 @ Silithus 49.7,37.5
+   items: Large Brilliant Shard [14344] <- no source in qdb ; Large Radiant Shard [11178] <- no source in qdb ; Huge Emerald [12364] <- 14 objects (Small Thorium Vein)
+   rewards: Cenarion Logistics Badge [20800], Followup Logistics Assignment [20805]
+
+8780 Armor Kits for the Field | L60 req60 | xp 660 money 0 | DROP ELITE | mobs to 54
+   from: item Logistics Task Briefing VII [21263]
+   to:   Janela Stouthammer [15443] L60 ELITE @ Silithus 32.9,52.5
+   items: Rugged Armor Kit [15564] <- 3 mobs (Rabid Blisterpaw, Scorching Elemental, Larion) RATE ? ; Heavy Armor Kit [4265] <- 1 mobs (Olaf) all-elite RATE 3.57%
+   rewards: Cenarion Logistics Badge [20800], Followup Logistics Assignment [20805]
+
+8781 Arms for the Field | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing VI [21260]
+   to:   Janela Stouthammer [15443] L60 ELITE @ Silithus 32.9,52.5
+   items: Moonsteel Broadsword [3853] <- no source in qdb
+   rewards: Cenarion Logistics Badge [20800], Followup Logistics Assignment [20805]
+
+8782 Uniform Supplies | L60 req60 | xp 660 money 0 | DROP | mobs to 62
+   from: item Logistics Task Briefing VIII [21262]
+   to:   Windcaller Proudhorn [15191] L55 @ Silithus 51.1,38.3
+   items: Mooncloth [14342] <- no source in qdb ; Bolt of Runecloth [14048] <- 1 objects (Felsteel Chest) ; Ironweb Spider Silk [14227] <- 31 mobs (Carrion Lurker, Venom Mist Lurker, Plague Lurker...) RATE 13.0%
+   rewards: Cenarion Logistics Badge [20800], Logistics Assignment [21132]
+
+8783 Extraordinary Materials | L60 req60 | xp 660 money 0 | -
+   from: item Logistics Task Briefing IX [21265]
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   items: Enchanted Thorium Bar [12655] <- no source in qdb ; Enchanted Leather [12810] <- vendor
+   rewards: Cenarion Logistics Badge [20800], Logistics Assignment [21132]
+
+8800 Cenarion Battlegear | L60 req60 | xp None money 0 | NOXP
+   from: Windcaller Kaldon [15540] L60 ELITE @ Silithus 50.0,36.4
+   to:   Vargus [15176] L57 @ Silithus 51.2,38.9
+   unlocks: 8548 Volunteer's Battlegear (L60 xp 3300), 8572 Veteran's Battlegear (L60 xp 3300), 8573 Champion's Battlegear (L60 xp 3300), 8574 Stalwart's Battlegear (L60 xp 3300)
+   text: Talk to Vargus at Cenarion Hold in Silithus.
+
+8829 The Ultimate Deception | L60 req60 | xp 660 money 0 | GROUP DROP ELITE | mobs to 61
+   from: item Logistics Task Briefing XI [21514]
+   to:   Aurel Goldleaf [15282] L60 @ Silithus 52.0,38.2
+   items: Skin of Shadow [12753] <- 6 mobs (Risen Construct, Risen Bonewarder, Lady Illucia Barov...) all-elite; 1 objects (Skin of Shadow) ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2% ; Twilight Cultist Robe [20407] <- 9 mobs (Twilight Avenger, Twilight Geolord, Twilight Stonecaller...) RATE ?
+   rewards: Mark of Remulos [21515]
+
+9023 The Perfect Poison | L60 req60 | xp 6600 money 0 | RAID DROP | mobs to 63
+   from: Dirk Thunderwood [16091] L60 ELITE @ Silithus 52.1,39.1
+   to:   Dirk Thunderwood [16091] L60 ELITE @ Silithus 52.1,39.1
+   items: Venoxis's Venom Sac [22216] <- 1 mobs (High Priest Venoxis) all-elite RATE ? ; Kurinnaxx's Venom Sac [22217] <- 1 mobs (Kurinnaxx) all-elite RATE ?
+   rewards: [22378] no tooltip, [22379] no tooltip, [22377] no tooltip, [22348] no tooltip, [22347] no tooltip, [22380] no tooltip
+
+9338 Allegiance to Cenarion Circle | L60 req60 | xp None money 0 | NOXP
+   from: Windcaller Kaldon [15540] L60 ELITE @ Silithus 50.0,36.4
+   to:   Windcaller Kaldon [15540] L60 ELITE @ Silithus 50.0,36.4
+   items: Cenarion Combat Badge [20802] <- no source in qdb ; Cenarion Logistics Badge [20800] <- no source in qdb ; Cenarion Tactical Badge [20801] <- no source in qdb

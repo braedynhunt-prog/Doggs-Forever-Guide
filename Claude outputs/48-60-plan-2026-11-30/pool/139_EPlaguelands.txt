@@ -1,0 +1,654 @@
+# E Plaguelands (category 139): 101 quests, 290,330 XP; clean (no drop / elite / group / dungeon / skill flag) 28 quests 119,570 XP
+
+5065 The Lost Tablets of Mosh'aru | L58 req40 | xp 7750 money 21313 | GROUP
+   from: Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   to:   Prospector Ironboot [10460] L48 @ Tanaris 66.9,24.0
+   pre:  3528 The God Hakkar (L53 req40)
+   unlocks: 4788 The Final Tablets (L58 xp 7750)
+   items: Third Mosh'aru Tablet [12411] <- 1 objects (Third Mosh'aru Tablet) ; Fourth Mosh'aru Tablet [12412] <- 1 objects (Fourth Mosh'aru Tablet)
+
+5142 Little Pamela | L55 req50 | xp 2800 money 0 | -
+   from: Marlene Redpath [10927] L10 @ W Plaguelands 49.2,78.6
+   to:   Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   exclusive to: [5601]
+   text: Find Pamela Redpath.
+
+5149 Pamela's Doll | L55 req50 | xp 2800 money 0 | -
+   from: Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   to:   Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   unlocks: 5152 Auntie Marlene (L56 xp 2900), 5241 Uncle Carlin (L56 xp 2900)
+   items: Pamela's Doll [12885] <- no source in qdb
+
+5211 Defenders of Darrowshire | L55 req50 | xp 5650 money 13419 | - | mobs to 57
+   from: Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   kill: Darrowshire Spirit [11064] L57 @ E Plaguelands 38.7,33.5 (61)
+
+5503 Argent Dawn Commission | L55 req50 | xp 560 money 0 | -
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   exclusive to: [5401, 5405]
+   unlocks: 5402 Minion's Scourgestones (L55 xp 560), 5403 Invader's Scourgestones (L55 xp 560), 5404 Corruptor's Scourgestones (L55 xp 560), 5508 Corruptor's Scourgestones (L55 xp 560), 5509 Invader's Scourgestones (L55 xp 560), 5510 Minion's Scourgestones (L55 xp 560)
+   rewards: Argent Dawn Commission [12846]
+
+5508 Corruptor's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 62
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Corruptor's Scourgestone [12843] <- 33 mobs (Putridius, Araj the Summoner, Darkmaster Gandling...) RATE 86.4%
+   rewards: Argent Dawn Valor Token [12844]
+
+5509 Invader's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 62
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Invader's Scourgestone [12841] <- 78 mobs (Skeletal Warlord, Flesh Golem, Lord Maldazzar...) RATE 27.5%
+   rewards: Argent Dawn Valor Token [12844]
+
+5510 Minion's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 59
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Minion's Scourgestone [12840] <- 47 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE 34.8%
+   rewards: Argent Dawn Valor Token [12844]
+
+5601 Sister Pamela | L55 req50 | xp 560 money 0 | -
+   from: Jessica Redpath [11629] L50 @ Winterspring 61.3,39.0
+   to:   Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   exclusive to: [5142]
+   text: Find Pamela Redpath in Darrowshire.
+
+6021 Zaeldarr the Outcast | L55 req50 | xp 4200 money 13340 | DROP | mobs to 55
+   from: Caretaker Alen [11038] L52 @ E Plaguelands 69.9,53.7
+   to:   Caretaker Alen [11038] L52 @ E Plaguelands 69.9,53.7
+   items: Zaeldarr's Head [15785] <- 1 mobs (Zaeldarr the Outcast) RATE 82.14%
+
+6164 Augustus' Receipt Book | L55 req50 | xp 1400 money 0 | -
+   from: Augustus the Touched [12384] L55 @ E Plaguelands 11.4,26.4
+   to:   Augustus the Touched [12384] L55 @ E Plaguelands 11.4,26.4
+   items: Augustus' Receipt Book [15884] <- 1 objects (Augustus' Receipt Book)
+
+5152 Auntie Marlene | L56 req50 | xp 2900 money 0 | -
+   from: Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   to:   Marlene Redpath [10927] L10 @ W Plaguelands 49.2,78.6
+   pre:  5149 Pamela's Doll (L55 req50)
+   unlocks: 5153 A Strange Historian (L56 xp 4350)
+   text: Speak with Marlene, south of the Ruins of Andorhal.
+
+5153 A Strange Historian | L56 req50 | xp 4350 money 10875 | GROUP
+   from: Marlene Redpath [10927] L10 @ W Plaguelands 49.2,78.6
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   pre:  5152 Auntie Marlene (L56 req50)
+   unlocks: 5154 The Annals of Darrowshire (L56 xp 5800)
+   items: Joseph's Wedding Ring [12894] <- 1 objects (Joseph Redpath's Monument)
+
+5168 Heroes of Darrowshire | L56 req50 | xp 5800 money 14500 | GROUP
+   from: Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   pre:  5210 Brother Carlin (L56 req50)
+   unlocks: 5206 Marauders of Darrowshire (L60 xp 6600)
+   items: Davil's Libram [12954] <- 1 objects (Davil's Libram) ; Redpath's Shield [12955] <- 1 objects (Redpath's Shield)
+
+5210 Brother Carlin | L56 req50 | xp 2900 money 0 | -
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   pre:  5154 The Annals of Darrowshire (L56 req50)
+   unlocks: 5168 Heroes of Darrowshire (L56 xp 5800), 5181 Villains of Darrowshire (L57 xp 6000)
+   text: Bring the Extended Annals of Darrowshire to Carlin Redpath in Eastern Plaguelands.
+
+5241 Uncle Carlin | L56 req50 | xp 2900 money 0 | -
+   from: Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   pre:  5149 Pamela's Doll (L55 req50)
+   text: Find Carlin Redpath.
+
+5181 Villains of Darrowshire | L57 req50 | xp 6000 money 15750 | -
+   from: Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   pre:  5210 Brother Carlin (L56 req50)
+   unlocks: 5206 Marauders of Darrowshire (L60 xp 6600)
+   items: Skull of Horgus [12956] <- 1 objects (Horgus' Skull) ; Shattered Sword of Marduk [12957] <- 1 objects (Shattered Sword of Marduk)
+
+5206 Marauders of Darrowshire | L60 req50 | xp 6600 money 19800 | -
+   from: Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   to:   Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   pre:  5168 Heroes of Darrowshire (L56 req50) ; 5181 Villains of Darrowshire (L57 req50)
+   unlocks: 5941 Return to Chromie (L60 xp 3300)
+   items: Resonating Skull [13155] <- no source in qdb
+
+5941 Return to Chromie | L60 req50 | xp 3300 money 0 | -
+   from: Carlin Redpath [11063] L58 @ E Plaguelands 71.7,50.0
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   pre:  5206 Marauders of Darrowshire (L60 req50)
+   unlocks: 5721 The Battle of Darrowshire (L60 xp 8300)
+   text: Take the Bundle of Relics to Chromie in Andorhal.
+
+5942 Hidden Treasures | L60 req50 | xp 9950 money 0 | -
+   from: Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   to:   obj Joseph's Chest [177544] @ E Plaguelands 30.9,77.8
+   pre:  5721 The Battle of Darrowshire (L60 req55)
+   text: Bring Joseph's Key to Joseph's Chest.
+   rewards: Ring of Protection [15855], Archlight Talisman [15856], Magebane Scion [15857]
+
+5542 Demon Dogs | L56 req52 | xp 5800 money 14500 | - | mobs to 58
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6 / Lord Tirion Fordring [12126] L63 ELITE @ W Plaguelands 54.0,24.4
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   unlocks: 5742 Redemption (L56 xp 580)
+   kill: Plaguehound Runt [8596] L53-54 @ E Plaguelands 26.2,61.6 (51) ; Plaguehound [8597] L55-56 @ E Plaguelands 56.5,53.1 (34) ; Frenzied Plaguehound [8598] L57-58 @ E Plaguelands 45.8,28.5 (73)
+
+5543 Blood Tinged Skies | L56 req52 | xp 5800 money 14500 | - | mobs to 55
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6 / Lord Tirion Fordring [12126] L63 ELITE @ W Plaguelands 54.0,24.4
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   unlocks: 5742 Redemption (L56 xp 580)
+   kill: Plaguebat [8600] L53-55 @ E Plaguelands 31.1,65.2 (86)
+
+5544 Carrion Grubbage | L56 req52 | xp 5800 money 14500 | DROP | mobs to 57
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6 / Lord Tirion Fordring [12126] L63 ELITE @ W Plaguelands 54.0,24.4
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   unlocks: 5742 Redemption (L56 xp 580)
+   items: Slab of Carrion Worm Meat [13853] <- 3 mobs (Carrion Grub, Carrion Devourer, Random Worm) RATE 50.3%
+
+5742 Redemption | L56 req52 | xp 580 money 0 | ELITE | mobs to 61
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   pre:  5542 Demon Dogs (L56 req52) ; 5543 Blood Tinged Skies (L56 req52) ; 5544 Carrion Grubbage (L56 req52)
+   unlocks: 5781 Of Forgotten Memories (L57 xp 6000)
+   kill: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+
+5781 Of Forgotten Memories | L57 req52 | xp 6000 money 15750 | DROP | mobs to 57
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   pre:  5742 Redemption (L56 req52)
+   unlocks: 5845 Of Lost Honor (L58 xp 6200)
+   items: Taelan's Hammer [14613] <- 1 mobs (Mercutio Filthgorger) RATE 100.0%
+
+5845 Of Lost Honor | L58 req52 | xp 6200 money 17050 | -
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   pre:  5781 Of Forgotten Memories (L57 req52)
+   unlocks: 5846 Of Love and Family (L58 xp 6200)
+   items: Symbol of Lost Honor [14625] <- 1 objects (Symbol of Lost Honor)
+
+5846 Of Love and Family | L58 req52 | xp 6200 money 17050 | -
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   to:   Artist Renfray [11936] L12 @ W Plaguelands 65.8,75.4
+   pre:  5845 Of Lost Honor (L58 req52)
+   unlocks: 5848 Of Love and Family (L60 xp 6600)
+   text: Travel to island of Caer Darrow, in the south-central region of the Plaguelands, and look for any clues as to the whereabouts of the painting.
+
+5246 Fragments of the Past | L56 req53 | xp 5800 money 14500 | -
+   from: Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   to:   Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   pre:  5245 Troubled Spirits of Kel'Theril (L56 req53)
+   unlocks: 5247 Fragments of the Past (L57 xp 6000)
+   items: Sacred Highborne Writings [13313] <- 1 objects (Sacred Highborne Writings)
+
+5247 Fragments of the Past | L57 req53 | xp 6000 money 15750 | GROUP
+   from: Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   to:   Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   pre:  5246 Fragments of the Past (L56 req53)
+   unlocks: 5248 Tormented By the Past (L58 xp 4650)
+   items: Enchanted Thorium Bar [12655] <- no source in qdb ; Crystal Restore [11562] <- no source in qdb ; Vial of Dire Water [16973] <- 1 objects (Dire Pool)
+
+7790 River Ends | L57 req53 | xp 600 money 0 | -
+   from: Fallen Skyborne [270191] L54 @ W Plaguelands 70.1,44.1
+   to:   obj Argent Wayfinder [668183] @ W Plaguelands 70.1,44.1
+   unlocks: 8152 Rapid Escape (L57 xp 3000)
+   text: Look for the cause of the Skyborne struggle along Thondroril River.
+
+8152 Rapid Escape | L57 req53 | xp 3000 money 0 | -
+   from: obj Argent Wayfinder [668183] @ W Plaguelands 70.1,44.1
+   to:   Argent Medic [16284] L57-58 @ E Plaguelands 55.7,41.8 (2) (Wowhead)
+   pre:  7790 River Ends (L57 req53)
+   unlocks: 97986 Argent Arbiter (L57 xp 600)
+
+97986 Argent Arbiter | L57 req53 | xp 600 money 0 | -
+   from: Argent Medic [16284] L57-58 @ E Plaguelands 55.7,41.8 (2)
+   to:   Argent Medic [2614] LNone @ no spawn
+   pre:  8152 Rapid Escape (L57 req53)
+   unlocks: 98109 Bleeding Edge (L57 xp 600)
+   text: Speak with the medic at the other Argent Dawn field camp northwest of Blackwood Lake in Eastern Plaguelands.
+
+97987 Stormwind's High Order | L57 req53 | xp 6000 money 0 | -
+   from: Adon [11706] L60 @ E Plaguelands 50.9,11.5
+   to:   Saera Wirraway [270112] L58 @ Stormwind 78.6,48.1
+   pre:  98109 Bleeding Edge (L57 req53)
+   text: Speak with Saera Wirraway in Stormwind in The Park.
+   rewards: High Order Pendant [281286], Shen'dorei Signet [281288]
+
+98109 Bleeding Edge | L57 req53 | xp 600 money 0 | -
+   from: Argent Medic [2614] LNone @ no spawn
+   to:   Adon [11706] L60 @ E Plaguelands 50.9,11.5
+   pre:  97986 Argent Arbiter (L57 req53)
+   unlocks: 97987 Stormwind's High Order (L57 xp 6000)
+   text: Speak with Adon the high elf northwest of the ruins of Northdale, on the road to Quel'Thalas.
+
+5248 Tormented By the Past | L58 req53 | xp 4650 money 12788 | -
+   from: Aurora Skycaller [10304] L62 @ E Plaguelands 46.5,16.0
+   to:   Remorseful Highborne [10684] L56 @ Winterspring 56.1,44.4
+   pre:  5247 Fragments of the Past (L57 req53)
+   unlocks: 5252 Remorseful Highborne (L58 xp 4650)
+   text: Take the Crystal of Zin-Malor to Lake Kel'Theril in Winterspring and find a highborne spirit that will speak to you.
+
+6026 That's Asking A Lot | L58 req54 | xp 6200 money 25071 | -
+   from: Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   to:   Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   unlocks: 6041 When Smokey Sings, I Get Violent (L58 xp 6200)
+   items: Thorium Bar [12359] <- no source in qdb ; Golden Rod [11128] <- no source in qdb ; Hi-Explosive Bomb [10562] <- no source in qdb ; Unstable Trigger [10560] <- no source in qdb
+
+6041 When Smokey Sings, I Get Violent | L58 req54 | xp 6200 money 26500 | GROUP | mobs to 1
+   from: Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   to:   Smokey LaRue [11033] L55 @ E Plaguelands 70.9,48.4
+   pre:  6026 That's Asking A Lot (L58 req54)
+   kill: Scourge Structure [12247] L1 @ E Plaguelands 28.4,21.2 (8)
+   rewards: Smokey's Explosive Launcher [16992], Smokey's Fireshooter [16993], Moist Towelette [5951], Smokey's Drape [17523]
+
+6024 Hameya's Plea | L60 req54 | xp 6600 money 9000 | DROP | mobs to 60
+   from: obj Torn Scroll [177667] @ E Plaguelands 22.9,73.0
+   to:   obj Mound of Dirt [177675] @ E Plaguelands 23.6,73.8
+   items: Hameya's Key [15767] <- 1 mobs (Infiltrator Hameya) RATE 87.5%
+   rewards: Hameya's Slayer [15814], Hameya's Cloak [15815]
+
+5264 Lord Maxwell Tyrosus | L60 req55 | xp 6600 money 19800 | GROUP
+   from: Duke Nicholas Zverenhoff [11039] L60 @ E Plaguelands 71.6,50.1
+   to:   Lord Maxwell Tyrosus [11034] L62 @ E Plaguelands 71.9,48.4
+   pre:  5263 Above and Beyond (L60 req55)
+   unlocks: 5265 The Argent Hold (L60 xp 9950)
+   text: Speak with Lord Maxwell Tyrosus. He is inside the church.
+
+5265 The Argent Hold | L60 req55 | xp 9950 money 27000 | GROUP
+   from: Lord Maxwell Tyrosus [11034] L62 @ E Plaguelands 71.9,48.4
+   to:   obj The Argent Hold [176317] @ E Plaguelands 72.0,48.4
+   pre:  5264 Lord Maxwell Tyrosus (L60 req55)
+   text: Open the Argent Hold and claim your reward.
+   rewards: Argent Avenger [13246], Argent Defender [13243], Argent Crusader [13249]
+
+5281 The Restless Souls | L60 req55 | xp 6600 money 19800 | DUNGEON
+   from: Caretaker Alen [11038] L52 @ E Plaguelands 69.9,53.7
+   to:   Egan [11140] L59 @ E Plaguelands 11.4,26.6
+   unlocks: 5282 The Restless Souls (L60 xp 8300)
+   text: Find Egan. You only know that he was last seen around Stratholme.
+
+5513 Mantles of the Dawn | L60 req55 | xp 6600 money 19800 | REP[529, 21000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   exclusive to: [5504, 5507]
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+
+5517 Chromatic Mantle of the Dawn | L60 req55 | xp 8300 money 0 | REP[529, 42000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   exclusive to: [5521, 5524]
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+   rewards: Chromatic Mantle of the Dawn [18182]
+
+5721 The Battle of Darrowshire | L60 req55 | xp 8300 money 0 | RAID | mobs to 60
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Pamela Redpath [10926] L1 @ E Plaguelands 31.1,78.0
+   pre:  5941 Return to Chromie (L60 req50)
+   unlocks: 5942 Hidden Treasures (L60 xp 9950)
+   kill: Joseph Redpath [10936] L60 @ E Plaguelands 33.6,78.5
+   rewards: [15723] no tooltip
+
+9124 Cryptstalker Armor Doesn't Make Itself... | L60 req55 | xp 6600 money 0 | DROP REP[529, 3000] | mobs to 60
+   from: Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   to:   Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   unlocks: 9125 Crypt Fiend Parts (L60 xp None)
+   items: Crypt Fiend Parts [22525] <- 10 mobs (Crypt Fiend, Crypt Walker, Crypt Horror...) RATE ?
+   rewards: Insignia of the Crusade [22524]
+
+9125 Crypt Fiend Parts | L60 req55 | xp None money 900 | NOXP DROP REP[529, 3000] | mobs to 60
+   from: Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   to:   Huntsman Leopold [16132] L60 ELITE @ E Plaguelands 71.7,48.9
+   pre:  9124 Cryptstalker Armor Doesn't Make Itself... (L60 req55)
+   items: Crypt Fiend Parts [22525] <- 10 mobs (Crypt Fiend, Crypt Walker, Crypt Horror...) RATE ?
+   rewards: Insignia of the Crusade [22524]
+
+9126 Bonescythe Digs | L60 req55 | xp 6600 money 0 | DROP REP[529, 3000] | mobs to 62
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   unlocks: 9127 Bone Fragments (L60 xp None)
+   items: Bone Fragments [22526] <- 35 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE ?
+   rewards: Insignia of the Crusade [22524]
+
+9127 Bone Fragments | L60 req55 | xp None money 900 | NOXP DROP REP[529, 3000] | mobs to 62
+   from: Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   to:   Rohan the Assassin [16131] L60 ELITE @ E Plaguelands 71.6,48.9
+   pre:  9126 Bonescythe Digs (L60 req55)
+   items: Bone Fragments [22526] <- 35 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE ?
+   rewards: Insignia of the Crusade [22524]
+
+9128 The Elemental Equation | L60 req55 | xp 6600 money 0 | DROP REP[529, 3000] | mobs to 60
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   unlocks: 9129 Core of Elements (L60 xp None)
+   items: Core of Elements [22527] <- 33 mobs (Scorching Elemental, Living Blaze, Obsidian Elemental...) RATE ?
+   rewards: Insignia of the Dawn [22523]
+
+9129 Core of Elements | L60 req55 | xp None money 900 | NOXP DROP REP[529, 3000] | mobs to 60
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   pre:  9128 The Elemental Equation (L60 req55)
+   items: Core of Elements [22527] <- 33 mobs (Scorching Elemental, Living Blaze, Obsidian Elemental...) RATE ?
+   rewards: Insignia of the Dawn [22523]
+
+9131 Binding the Dreadnaught | L60 req55 | xp 6600 money 0 | DROP REP[529, 3000] | mobs to 60
+   from: Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   to:   Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   unlocks: 9132 Dark Iron Scraps (L60 xp None)
+   items: Dark Iron Scraps [22528] <- 143 mobs (Dark Iron Steamsmith, Dark Iron Slaver, Dark Iron Taskmaster...) RATE ?
+   rewards: Insignia of the Dawn [22523]
+
+9132 Dark Iron Scraps | L60 req55 | xp None money 900 | NOXP DROP REP[529, 3000] | mobs to 60
+   from: Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   to:   Korfax, Champion of the Light [16112] L60 ELITE @ E Plaguelands 72.0,48.5
+   pre:  9131 Binding the Dreadnaught (L60 req55)
+   items: Dark Iron Scraps [22528] <- 143 mobs (Dark Iron Steamsmith, Dark Iron Slaver, Dark Iron Taskmaster...) RATE ?
+   rewards: Insignia of the Dawn [22523]
+
+9136 Savage Flora | L60 req55 | xp 6600 money 0 | DROP REP[529, 3000] | mobs to 60
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   unlocks: 9137 Savage Fronds (L60 xp None)
+   items: Savage Frond [22529] <- 23 mobs (Cursed Sycamore, Bloodpetal Lasher, Bloodpetal Flayer...) RATE ?
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9137 Savage Fronds | L60 req55 | xp None money 900 | NOXP DROP REP[529, 3000] | mobs to 60
+   from: Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   to:   Rayne [16135] L60 ELITE @ E Plaguelands 71.4,49.4
+   pre:  9136 Savage Flora (L60 req55)
+   items: Savage Frond [22529] <- 23 mobs (Cursed Sycamore, Bloodpetal Lasher, Bloodpetal Flayer...) RATE ?
+   rewards: Insignia of the Dawn [22523], Insignia of the Crusade [22524]
+
+9141 They Call Me "The Rooster" | L60 req55 | xp 3300 money 0 | REP[529, 3000]
+   from: Dispatch Commander Metz [16212] L60 @ E Plaguelands 71.3,48.0
+   to:   Dispatch Commander Metz [16212] L60 @ E Plaguelands 71.3,48.0
+   unlocks: 9142 Craftsman's Writ (L60 xp None)
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+   rewards: Sealed Craftsman's Writ [22568]
+
+9142 Craftsman's Writ | L60 req55 | xp None money 0 | NOXP REP[529, 3000]
+   from: Dispatch Commander Metz [16212] L60 @ E Plaguelands 71.3,48.0
+   to:   Dispatch Commander Metz [16212] L60 @ E Plaguelands 71.3,48.0
+   pre:  9141 They Call Me "The Rooster" (L60 req55)
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+   rewards: Sealed Craftsman's Writ [22568]
+
+9165 Writ of Safe Passage | L60 req55 | xp None money 0 | SIDE? NOXP ELITE | mobs to 60
+   from: Guard Didier [16226] L60 ELITE @ E Plaguelands 70.6,48.3
+   to:   Dispatch Commander Metz [16212] L60 @ E Plaguelands 71.3,48.0
+   kill: Field Marshal Chambers [16254] L60 ELITE @ E Plaguelands 40.8,34.6
+   rewards: Insignia of the Dawn [22523], Insignia of the Crusade [22524]
+
+9178 Craftsman's Writ - Dense Weightstone | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Dense Weightstone [22600]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Dense Weightstone [12643] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9179 Craftsman's Writ - Imperial Plate Chest | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Imperial Plate Chest [22601]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Imperial Plate Chest [12422] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9181 Craftsman's Writ - Volcanic Hammer | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Volcanic Hammer [22602]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Volcanic Hammer [12792] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9182 Craftsman's Writ - Huge Thorium Battleaxe | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Huge Thorium Battleaxe [22603]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Huge Thorium Battleaxe [12775] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9183 Craftsman's Writ - Radiant Circlet | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Radiant Circlet [22604]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Radiant Circlet [12417] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9184 Craftsman's Writ - Wicked Leather Headband | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Wicked Leather Headband [22605]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Wicked Leather Headband [15086] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9185 Craftsman's Writ - Rugged Armor Kit | L60 req55 | xp None money 0 | NOXP DROP | mobs to 54
+   from: item Craftsman's Writ - Rugged Armor Kit [22606]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Rugged Armor Kit [15564] <- 3 mobs (Rabid Blisterpaw, Scorching Elemental, Larion) RATE ?
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9186 Craftsman's Writ - Wicked Leather Belt | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Wicked Leather Belt [22607]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Wicked Leather Belt [15088] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9187 Craftsman's Writ - Runic Leather Pants | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Runic Leather Pants [22608]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Runic Leather Pants [15095] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9188 Craftsman's Writ - Brightcloth Pants | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Brightcloth Pants [22609]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Brightcloth Pants [14104] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9190 Craftsman's Writ - Runecloth Boots | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Runecloth Boots [22610]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Runecloth Boots [13864] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9191 Craftsman's Writ - Runecloth Bag | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Runecloth Bag [22611]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Runecloth Bag [14046] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9194 Craftsman's Writ - Runecloth Robe | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Runecloth Robe [22612]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Runecloth Robe [13858] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9195 Craftsman's Writ - Goblin Sapper Charge | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Goblin Sapper Charge [22613]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Goblin Sapper Charge [10646] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9196 Craftsman's Writ - Thorium Grenade | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Thorium Grenade [22614]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Thorium Grenade [15993] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9197 Craftsman's Writ - Gnomish Battle Chicken | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Gnomish Battle Chicken [22615]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Gnomish Battle Chicken [10725] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9198 Craftsman's Writ - Thorium Tube | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Thorium Tube [22616]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Thorium Tube [16000] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9200 Craftsman's Writ - Major Mana Potion | L60 req55 | xp None money 0 | NOXP | mobs to 63
+   from: item Craftsman's Writ - Major Mana Potion [22617]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Major Mana Potion [13444] <- 421 mobs (Grimtooth, Red Dragonspawn, Red Wyrmkin...); 4 objects (Felsteel Chest)
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9201 Craftsman's Writ - Greater Arcane Protection Potion | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Greater Arcane Protection Potion [22620]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Greater Arcane Protection Potion [13461] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9202 Craftsman's Writ - Major Healing Potion | L60 req55 | xp None money 0 | NOXP | mobs to 63
+   from: item Craftsman's Writ - Major Healing Potion [22618]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Major Healing Potion [13446] <- 723 mobs (Blue Dragonspawn, Grimtooth, Wyrmkin Dreamwalker...); 7 objects (Dented Footlocker)
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9203 Craftsman's Writ - Flask of Petrification | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Flask of Petrification [22621]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Flask of Petrification [13506] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9204 Craftsman's Writ - Stonescale Eel | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Stonescale Eel [22622]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Stonescale Eel [13422] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9205 Craftsman's Writ - Plated Armorfish | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Plated Armorfish [22623]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Plated Armorfish [13890] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9206 Craftsman's Writ - Lightning Eel | L60 req55 | xp None money 0 | NOXP
+   from: item Craftsman's Writ - Lightning Eel [22624]
+   to:   Packmaster Stonebruiser [16283] L59 @ E Plaguelands 70.7,48.5
+   items: Lightning Eel [13757] <- no source in qdb
+   rewards: Insignia of the Crusade [22524], Insignia of the Dawn [22523]
+
+9221 Superior Armaments of Battle - Friend of the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 3000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Band of Piety [22681], Band of Resolution [22680], Verimonde's Last Resort [22688], Supply Bag [22679], Leggings of the Plague Hunter [22690], Sanctified Leather Helm [22689]
+
+9222 Epic Armaments of Battle - Friend of the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 3000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Amulet of the Dawn [22657], Bracers of Hope [22667], Bracers of Subterfuge [22668], Medallion of the Dawn [22659], Talisman of Ascendance [22678], The Purifier [22656]
+
+9223 Superior Armaments of Battle - Honored Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 9000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Band of Piety [22681], Band of Resolution [22680], Verimonde's Last Resort [22688], Supply Bag [22679], Leggings of the Plague Hunter [22690], Sanctified Leather Helm [22689]
+
+9224 Epic Armaments of Battle - Honored Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 9000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Amulet of the Dawn [22657], Bracers of Hope [22667], Bracers of Subterfuge [22668], Medallion of the Dawn [22659], Talisman of Ascendance [22678], The Purifier [22656]
+
+9225 Epic Armaments of Battle - Revered Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 21000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Amulet of the Dawn [22657], Bracers of Hope [22667], Bracers of Subterfuge [22668], Medallion of the Dawn [22659], Talisman of Ascendance [22678], The Purifier [22656]
+
+9226 Superior Armaments of Battle - Revered Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 21000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Band of Piety [22681], Band of Resolution [22680], Verimonde's Last Resort [22688], Supply Bag [22679], Leggings of the Plague Hunter [22690], Sanctified Leather Helm [22689]
+
+9227 Superior Armaments of Battle - Exalted Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 42000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Band of Piety [22681], Band of Resolution [22680], Verimonde's Last Resort [22688], Supply Bag [22679], Leggings of the Plague Hunter [22690], Sanctified Leather Helm [22689]
+
+9228 Epic Armaments of Battle - Exalted Amongst the Dawn | L60 req55 | xp None money 0 | NOXP REP[529, 42000]
+   from: Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Insignia of the Dawn [22523] <- no source in qdb ; Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Amulet of the Dawn [22657], Bracers of Hope [22667], Bracers of Subterfuge [22668], Medallion of the Dawn [22659], Talisman of Ascendance [22678], The Purifier [22656]
+
+9664 Establishing New Outposts | L60 req55 | xp 6600 money 24300 | PVP | mobs to 1
+   from: Emmisary Whitebeard [17069] L55 @ E Plaguelands 71.5,49.7
+   to:   Emmisary Whitebeard [17069] L55 @ E Plaguelands 71.5,49.7
+   kill: <TXT>Crown Guard Capture Quest Doodad [17689] L1 @ E Plaguelands 34.1,64.1 ; <TXT>Eastwall Capture Quest Doodad [17690] L1 @ E Plaguelands 59.0,39.4 ; <TXT>Northpass Capture Quest Doodad [17696] L1 @ E Plaguelands 49.2,18.2 ; <TXT>Plaguewood Capture Quest Doodad [17698] L1 @ E Plaguelands 18.2,25.1
+
+6185 The Eastern Plagues | L60 req56 | xp 8300 money 24900 | GROUP ELITE | mobs to 62
+   from: Flint Shadowmore [12425] L60 ELITE @ W Plaguelands 43.6,84.5
+   to:   Flint Shadowmore [12425] L60 ELITE @ W Plaguelands 43.6,84.5
+   pre:  6184 Flint Shadowmore (L60 req56)
+   unlocks: 6186 The Blightcaller Cometh (L60 xp 6600)
+   kill: Nathanos Blightcaller [11878] L62 ELITE @ E Plaguelands 22.2,63.5 ; Nathanos Blightcaller [11878] L62 ELITE @ E Plaguelands 22.2,63.5 ; Flesh Eater [3] L24-25 @ Duskwood 23.8,37.1 (9)
+   items: SI:7 Insignia (Rutger) [16003] <- 1 objects (Mangled Human Remains) ; SI:7 Insignia (Fredo) [16001] <- 1 objects (Mangled Human Remains) ; SI:7 Insignia (Turyen) [16002] <- 1 objects (Mangled Human Remains)
+
+6187 Order Must Be Restored | L60 req56 | xp 9950 money 0 | RAID | mobs to 62
+   from: Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   pre:  6186 The Blightcaller Cometh (L60 req56)
+   kill: Nathanos Blightcaller [11878] L62 ELITE @ E Plaguelands 22.2,63.5
+   rewards: [16996] no tooltip, [16997] no tooltip, [16998] no tooltip
+
+5464 Menethil's Gift | L60 req57 | xp 8300 money 24900 | GROUP
+   from: obj Menethil's Gift [176631] @ Stratholme -1.0,-1.0
+   to:   Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   pre:  5463 Menethil's Gift (L60 req57)
+   unlocks: 5465 Soulbound Keepsake (L60 xp 4950)
+   text: Take the Soulbound Keepsake to Leonid Barthalomew in Eastern Plaguelands.
+
+8929 In Search of Anthion | L60 req58 | xp 6600 money 19800 | -
+   from: Deliana [16013] L60 @ Ironforge 43.5,52.6 / Deliana [230319] L60 @ Dun Morogh 58.1,29.5
+   to:   Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   pre:  8926 Just Compensation (L60 req58) ; 8931 Just Compensation (L60 req58) ; 8932 Just Compensation (L60 req58) ; 8933 Just Compensation (L60 req58) ; 8934 Just Compensation (L60 req58) ; 8935 Just Compensation (L60 req58) ; 8936 Just Compensation (L60 req58) ; 8937 Just Compensation (L60 req58)
+   unlocks: 8945 Dead Man's Plea (L60 xp 8300)
+   text: Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.
+
+8946 Proof of Life | L60 req58 | xp 6600 money 19800 | -
+   from: Ysida Harmon [16031] L60 @ Stratholme -1.0,-1.0
+   to:   Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   pre:  8945 Dead Man's Plea (L60 req58)
+   unlocks: 8947 Anthion's Strange Request (L60 xp 6600)
+   text: Bring Ysida's Locket to Anthion Harmon in Eastern Plaguelands.
+
+8947 Anthion's Strange Request | L60 req58 | xp 6600 money 19800 | -
+   from: Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   to:   Anthion Harmon [16016] L60 @ E Plaguelands 26.1,11.3
+   pre:  8946 Proof of Life (L60 req58)
+   unlocks: 8948 Anthion's Old Friend (L60 xp 6600)
+   items: Dark Iron Bar [11371] <- no source in qdb ; Enchanted Leather [12810] <- vendor ; Mooncloth [14342] <- no source in qdb ; Cured Rugged Hide [15407] <- no source in qdb
+
+9121 The Dread Citadel - Naxxramas | L60 req60 | xp None money 0 | NOXP DROP ELITE REP[529, 0] | mobs to 61
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   exclusive to: [9122, 9123]
+   unlocks: 9033 Echoes of War (L60 xp 6600), 9120 The Fall of Kel'Thuzad (L60 xp 9950), 9233 Omarion's Handbook (L60 xp None)
+   items: Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Nexus Crystal [20725] <- no source in qdb ; Righteous Orb [12811] <- 15 mobs (Crimson Guardsman, Crimson Conjuror, Crimson Initiate...) all-elite RATE 14.6%
+
+9122 The Dread Citadel - Naxxramas | L60 req60 | xp None money 0 | NOXP REP[529, 21000]
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   exclusive to: [9121, 9123]
+   unlocks: 9033 Echoes of War (L60 xp 6600), 9120 The Fall of Kel'Thuzad (L60 xp 9950), 9233 Omarion's Handbook (L60 xp None)
+   items: Arcane Crystal [12363] <- 9 objects (Small Thorium Vein) ; Nexus Crystal [20725] <- no source in qdb
+
+9123 The Dread Citadel - Naxxramas | L60 req60 | xp None money 0 | NOXP REP[529, 42000]
+   from: Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   to:   Archmage Angela Dosantos [16116] L60 ELITE @ E Plaguelands 71.7,48.7
+   exclusive to: [9121, 9122]
+   unlocks: 9033 Echoes of War (L60 xp 6600), 9120 The Fall of Kel'Thuzad (L60 xp 9950), 9233 Omarion's Handbook (L60 xp None)
+   text: Archmage Angela Dosantos at Light's Hope Chapel in the Eastern Plaguelands will grant you Arcane Cloaking at no cost. You must be Exalted with the Argent Dawn.
+
+9211 The Ice Guard | L60 req60 | xp None money 0 | NOXP REP[529, 9000]
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   items: Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Ice Guard [22636]
+
+9213 The Shadow Guard | L60 req60 | xp None money 0 | NOXP REP[529, 9000]
+   from: Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   to:   Mataus the Wrathcaster [16133] L60 ELITE @ E Plaguelands 71.6,48.6
+   items: Insignia of the Crusade [22524] <- no source in qdb
+   rewards: Shadow Guard [22638]

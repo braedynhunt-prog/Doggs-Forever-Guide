@@ -1,0 +1,26 @@
+# Dalaran (category 16560): 4 quests, 18,850 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 5,450 XP
+
+96609 A Taste of Home | L52 req44 | xp 5100 money 15500 | DROP | mobs to 53
+   from: Arille Azuregaze [29049] L26-28 @ Alterac 18.5,65.7
+   to:   Arille Azuregaze [29049] L26-28 @ Alterac 18.5,65.7
+   items: Silvermoon Shimmerwine [274966] <- 8 mobs (Blood Elf Surveyor, Blood Elf Reclaimer, Blood Elf Defender...) RATE 9.8%
+   rewards: Shimmerwine Shanker [276903], Shimmerwine Spirits [276904], Everlasting Silvermoon Shimmerwine [276896]
+
+96812 Thicker Than Water | L54 req45 | xp 5450 money 16500 | -
+   from: Sergeant Danneth [266593] L52 @ Blasted Lands 65.2,15.3
+   to:   Orphan Matron Aria [34365] L45 @ Alterac 21.6,73.2
+   pre:  96799 A Heavy Responsibility (L54 req45)
+   text: Return to Orphan Matron Aria in Dalaran and inform her of Sergeant Danneth's intentions to take in Randal.
+   rewards: Denric's Dog Tags [276900], Uncle's Heroism [276901], Youngster's First Bow [276902]
+
+96602 More Unstable Magic | L58 req48 | xp None money 6500 | NOXP
+   from: Archmage Celindra [252085] L40 @ Alterac 14.2,60.0
+   to:   Archmage Celindra [252085] L40 @ Alterac 14.2,60.0
+   pre:  96603 Unstable Magic (L60 req48)
+   items: Mote of Unstable Magic [274964] <- no source in qdb
+
+96603 Unstable Magic | L60 req48 | xp 8300 money 33900 | GROUP
+   from: Archmage Celindra [252085] L40 @ Alterac 14.2,60.0
+   to:   Archmage Celindra [252085] L40 @ Alterac 14.2,60.0
+   unlocks: 96602 More Unstable Magic (L58 xp None)
+   items: Mote of Unstable Magic [274964] <- no source in qdb

@@ -1,0 +1,33 @@
+# 1216 (category 1216): 5 quests, 28,960 XP; clean (no drop / elite / group / dungeon / skill flag) 3 quests 12,410 XP
+
+8461 Deadwood of the North | L55 req45 | xp 5650 money 0 | - | mobs to 55
+   from: Nafien [15395] L55 @ Felwood 64.8,8.1
+   to:   Nafien [15395] L55 @ Felwood 64.8,8.1
+   unlocks: 8465 Speak to Salfa (L55 xp 560), 8467 Feathers for Nafien (L55 xp 560)
+   kill: Deadwood Den Watcher [7156] L53-54 @ Felwood 61.8,8.2 (12) ; Deadwood Avenger [7157] L54-55 @ Felwood 62.2,8.7 (17) ; Deadwood Shaman [7158] L53-54 @ Felwood 62.2,9.6 (16)
+   rewards: Leggings of the Ursa [21316], Helm of the Pathfinder [21317]
+
+8464 Winterfall Activity | L58 req45 | xp 6200 money 0 | - | mobs to 58
+   from: Salfa [11556] L55 @ Winterspring 27.7,34.5
+   to:   Salfa [11556] L55 @ Winterspring 27.7,34.5
+   unlocks: 8469 Beads for Salfa (L56 xp 580)
+   kill: Winterfall Shaman [7439] L56-57 @ Winterspring 68.0,37.3 (6) ; Winterfall Den Watcher [7440] L55-56 @ Winterspring 58.1,35.9 (15) ; Winterfall Ursa [7438] L57-58 @ Winterspring 66.8,38.0 (12)
+   rewards: Earth Warder's Gloves [21318], Gloves of the Pathfinder [21319], Vest of the Den Watcher [21320], Ursa's Embrace [21322]
+
+8481 The Root of All Evil | L60 req45 | xp 6600 money 0 | SIDE? GROUP REP[576, 42000]
+   from: Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   to:   Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   unlocks: 8484 The Brokering of Peace (L60 xp 9950)
+   items: Essence of Xandivious [21145] <- 1 objects (Xandivious' Demon Bag)
+   rewards: Defender of the Timbermaw [21326]
+
+8484 The Brokering of Peace | L60 req45 | xp 9950 money 29850 | REP[576, 42000]
+   from: Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   to:   King Magni Bronzebeard [2784] L63 BOSS @ Ironforge 39.1,56.2
+   pre:  8481 The Root of All Evil (L60 req45)
+   text: Bring the Timbermaw Offering of Peace to King Magni Bronzebeard in Ironforge.
+
+86798 Timbermaw Reinforcements | L55 req47 | xp 560 money 0 | -
+   from: Gatekeeper Rageroar [236573] L55 @ Azshara 42.3,20.1
+   to:   Gorn One Eye [11555] L55 @ Felwood 65.2,2.7
+   text: Speak to Gorn One Eye in Timbermaw Hold and ask him to provide reinforcements.

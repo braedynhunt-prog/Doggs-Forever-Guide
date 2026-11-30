@@ -1,0 +1,97 @@
+# -367 (category -367): 16 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8811 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Darnassus Commendation Officer [15731] L55 @ Ironforge 61.2,69.4 / Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   to:   Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   unlocks: 8830 One Commendation Signet (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8812 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Gnomeregan Commendation Officer [15733] L55 @ Ironforge 58.6,72.7 / Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   to:   Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   unlocks: 8834 One Commendation Signet (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8813 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Ironforge Commendation Officer [15734] L55 @ Ironforge 61.1,77.0 / Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   to:   Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   unlocks: 8836 One Commendation Signet (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8814 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Stormwind Commendation Officer [15735] L55 @ Ironforge 63.3,69.3 / Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   to:   Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   unlocks: 8838 One Commendation Signet (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8819 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Darnassus Commendation Officer [15731] L55 @ Ironforge 61.2,69.4 / Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   to:   Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   unlocks: 8831 Ten Commendation Signets (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8820 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Gnomeregan Commendation Officer [15733] L55 @ Ironforge 58.6,72.7 / Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   to:   Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   unlocks: 8835 Ten Commendation Signets (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8821 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Ironforge Commendation Officer [15734] L55 @ Ironforge 61.1,77.0 / Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   to:   Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   unlocks: 8837 Ten Commendation Signets (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8822 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Stormwind Commendation Officer [15735] L55 @ Ironforge 63.3,69.3 / Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   to:   Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   unlocks: 8839 Ten Commendation Signets (L60 xp None)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8830 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   to:   Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   pre:  8811 One Commendation Signet (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8831 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   to:   Officer Maloof [15766] L55 @ Stormwind 62.4,74.5
+   pre:  8819 Ten Commendation Signets (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8834 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   to:   Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   pre:  8812 One Commendation Signet (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8835 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   to:   Officer Ironbeard [15764] L55 @ Ironforge 43.2,46.5
+   pre:  8820 Ten Commendation Signets (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8836 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   to:   Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   pre:  8813 One Commendation Signet (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8837 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   to:   Officer Lunalight [15762] L55 @ Darnassus 38.2,38.6
+   pre:  8821 Ten Commendation Signets (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8838 One Commendation Signet | L60 req1 | xp None money 0 | NOXP
+   from: Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   to:   Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   pre:  8814 One Commendation Signet (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb
+
+8839 Ten Commendation Signets | L60 req1 | xp None money 0 | NOXP
+   from: Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   to:   Officer Porterhouse [15763] L55 @ Ironforge 69.7,46.0
+   pre:  8822 Ten Commendation Signets (L60 req1)
+   items: Alliance Commendation Signet [21436] <- no source in qdb

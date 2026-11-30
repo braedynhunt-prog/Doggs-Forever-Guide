@@ -1,0 +1,15 @@
+# 2361 (category 2361): 2 quests, 1,240 XP; clean (no drop / elite / group / dungeon / skill flag) 2 quests 1,240 XP
+
+95006 Stolen Power | L58 req54 | xp 620 money 0 | -
+   from: Orokai [216289] L62 @ Moonglade 41.5,43.6
+   to:   Dendrite Starblaze [11802] L60 @ Moonglade 56.2,30.6
+   pre:  96209 The Ancient, Orokai (L58 req54)
+   unlocks: 93773 The Pact (L58 xp 3100)
+   text: Speak with Orokai when you are ready to see what he learned from the Faintly Glowing Branch.
+
+96209 The Ancient, Orokai | L58 req54 | xp 620 money 0 | -
+   from: Dendrite Starblaze [11802] L60 @ Moonglade 56.2,30.6
+   to:   Orokai [216289] L62 @ Moonglade 41.5,43.6
+   pre:  92612 Aid from Moonglade (L58 req54)
+   unlocks: 95006 Stolen Power (L58 xp 620)
+   text: Seek out Orokai in Moonglade.

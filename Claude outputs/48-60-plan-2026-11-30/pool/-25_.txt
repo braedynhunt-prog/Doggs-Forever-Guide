@@ -1,0 +1,7 @@
+# -25 (category -25): 1 quests, 8,300 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8371 Concerted Efforts | L60 req51 | xp 8300 money 38400 | PVP
+   from: Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   to:   Alliance Brigadier General [15351] L60 @ Alterac 39.3,82.3
+   unlocks: 8385 Concerted Efforts (L60 xp 6600)
+   items: Alterac Valley Mark of Honor [20560] <- no source in qdb ; Arathi Basin Mark of Honor [20559] <- no source in qdb ; Warsong Gulch Mark of Honor [20558] <- no source in qdb

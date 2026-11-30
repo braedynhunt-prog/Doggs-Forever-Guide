@@ -1,0 +1,13 @@
+# -1002 (category -1002): 2 quests, 1,650 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 1,650 XP
+
+171 A Warden of the Alliance | L60 req10 | xp 1650 money 0 | -
+   from: Human Orphan [14305] L4 @ Stormwind 56.3,54.3
+   to:   Orphan Matron Nightingale [14450] L10 @ Stormwind 56.3,54.0
+   pre:  558 Jaina's Autograph (no Wowhead row) ; 4822 You Scream, I Scream... (no Wowhead row)
+   items: Human Orphan Whistle [18598] <- no source in qdb
+   rewards: [23007] no tooltip, [23015] no tooltip, [23002] no tooltip, [23022] no tooltip
+
+1468 Children's Week | L60 req10 | xp None money 0 | NOXP
+   from: Orphan Matron Nightingale [14450] L10 @ Stormwind 56.3,54.0
+   to:   Human Orphan [14305] L4 @ Stormwind 56.3,54.3
+   text: Use the Human Orphan Whistle to talk with the child you will be looking after during Children's Week.

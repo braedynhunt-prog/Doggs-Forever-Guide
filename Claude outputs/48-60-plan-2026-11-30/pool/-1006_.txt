@@ -1,0 +1,6 @@
+# -1006 (category -1006): 1 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8860 New Year Celebrations! | L60 req1 | xp None money 900 | NOXP
+   from: Wonderform Operator [15732] L30 @ Dun Morogh 53.2,35.6
+   to:   Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   text: Bring the Smokywood Supplies to Innkeeper Allison in Stormwind.

@@ -1,0 +1,43 @@
+# -1003 (category -1003): 7 quests, 9,900 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8311 Hallow's End Treats for Jesper! | L60 req10 | xp 1650 money 0 | DROP | mobs to 50
+   from: Jesper [15310] L1 @ Stormwind 56.5,51.8
+   to:   Jesper [15310] L1 @ Stormwind 56.5,51.8
+   items: Stormwind Nougat [20492] <- 1 mobs (Innkeeper Allison) RATE ? ; Gnomeregan Gumdrop [20494] <- 1 mobs (Talvash del Kissel) RATE ? ; Ironforge Mint [20490] <- 1 mobs (Innkeeper Firebrew) RATE ? ; Darnassus Marzipan [20496] <- 1 mobs (Innkeeper Saelienne) RATE ?
+   rewards: Hallow's End Pumpkin Treat [20557]
+
+8353 Chicken Clucking for a Mint | L60 req10 | xp None money 0 | NOXP | mobs to 30
+   from: Innkeeper Firebrew [5111] L30 @ Ironforge 18.1,51.5
+   to:   Innkeeper Firebrew [5111] L30 @ Ironforge 18.1,51.5
+   kill: Innkeeper Firebrew [5111] L30 @ Ironforge 18.1,51.5
+   rewards: [20490] no tooltip
+
+8355 Incoming Gumdrop | L60 req10 | xp None money 0 | NOXP | mobs to 50
+   from: Talvash del Kissel [6826] L50 @ Ironforge 36.4,3.6
+   to:   Talvash del Kissel [6826] L50 @ Ironforge 36.4,3.6
+   kill: Talvash del Kissel [6826] L50 @ Ironforge 36.4,3.6
+   rewards: [20494] no tooltip
+
+8356 Flexing for Nougat | L60 req10 | xp None money 0 | NOXP | mobs to 30
+   from: Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   to:   Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   kill: Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   rewards: [20492] no tooltip
+
+8357 Dancing for Marzipan | L60 req10 | xp None money 0 | NOXP | mobs to 30
+   from: Innkeeper Saelienne [6735] L30 @ Darnassus 67.4,15.7
+   to:   Innkeeper Saelienne [6735] L30 @ Darnassus 67.4,15.7
+   kill: Innkeeper Saelienne [6735] L30 @ Darnassus 67.4,15.7
+   rewards: [20496] no tooltip
+
+1658 Crashing the Wickerman Festival | L60 req25 | xp 6600 money 9000 | PVP
+   from: Sergeant Hartman [15199] L60 ELITE @ Hillsbrad 50.0,57.4
+   to:   Sergeant Hartman [15199] L60 ELITE @ Hillsbrad 50.0,57.4
+   text: Locate the Forsaken's Wickerman Festival in Tirisfal Glade. Return to Sergeant Hartman in Southshore once you've done so.
+   rewards: Hallow's End Pumpkin Treat [20557]
+
+8373 The Power of Pine | L60 req25 | xp 1650 money 0 | PVP
+   from: Sergeant Hartman [15199] L60 ELITE @ Hillsbrad 50.0,57.4
+   to:   Sergeant Hartman [15199] L60 ELITE @ Hillsbrad 50.0,57.4
+   objects: obj Forsaken Stink Bomb [180449] @ Hillsbrad 49.9,57.3 (4)
+   rewards: Hallow's End Pumpkin Treat [20557]

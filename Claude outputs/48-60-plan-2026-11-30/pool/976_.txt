@@ -1,0 +1,6 @@
+# 976 (category 976): 1 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+96912 Field of Honor: Week 1 | L60 req60 | xp None money 0 | NOXP
+   from: Wizzik Dustfizz [267525] L60 @ Tanaris 51.9,27.2
+   to:   Wizzik Dustfizz [267525] L60 @ Tanaris 51.9,27.2
+   text: Win 10 duels.

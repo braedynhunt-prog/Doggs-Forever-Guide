@@ -1,0 +1,32 @@
+# Alterac (category 36): 5 quests, 12,210 XP; clean (no drop / elite / group / dungeon / skill flag) 4 quests 12,210 XP
+
+99191 A Donation of Wool | L60 req12 | xp 660 money 0 | -
+   from: Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   to:   Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   unlocks: 99194 A Donation of Runecloth (L60 xp 6600)
+   items: Wool Cloth [2592] <- 16 objects (Alterac Granite)
+
+99192 A Donation of Silk | L60 req26 | xp 1650 money 0 | -
+   from: Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   to:   Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   unlocks: 99194 A Donation of Runecloth (L60 xp 6600)
+   items: Silk Cloth [4306] <- 36 objects (Alterac Granite)
+
+99193 A Donation of Mageweave | L60 req40 | xp 3300 money 0 | -
+   from: Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   to:   Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   unlocks: 99194 A Donation of Runecloth (L60 xp 6600)
+   items: Mageweave Cloth [4338] <- 19 objects (Alterac Granite)
+
+99194 A Donation of Runecloth | L60 req50 | xp 6600 money 19800 | -
+   from: Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   to:   Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   pre:  99191 A Donation of Wool (L60 req12) ; 99192 A Donation of Silk (L60 req26) ; 99193 A Donation of Mageweave (L60 req40)
+   unlocks: 99195 Additional Runecloth (L60 xp None)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+99195 Additional Runecloth | L60 req50 | xp None money 0 | NOXP
+   from: Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   to:   Belanaa Windveil [276170] L10 @ Alterac 11.7,57.8
+   pre:  99194 A Donation of Runecloth (L60 req50)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)

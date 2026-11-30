@@ -1,0 +1,258 @@
+
+== RATE?
+-1003 8311 Hallow's End Treats for Jesper! L60 req10 xp 1650 | Stormwind Nougat [20492] 1 mobs; Gnomeregan Gumdrop [20494] 1 mobs; Ironforge Mint [20490] 1 mobs; Darnassus Marzipan [20496] 1 mobs
+1377 8318 Secret Communication L60 req57 xp 6600 | Encrypted Twilight Text [20404] 11 mobs
+1377 8323 True Believers L59 req54 xp 6400 | Encrypted Twilight Text [20404] 11 mobs
+1377 8778 The Ironforge Brigade Needs Explosives! L60 req60 xp 660 | Oil of Immolation [8956] 6 mobs
+1537 4512 A Little Slime Goes a Long Way L52 req48 xp 6350 | Filled Cursed Ooze Jar [11947] 1 mobs; Filled Tainted Ooze Jar [11949] 1 mobs
+1537 4513 A Little Slime Goes a Long Way L54 req48 xp 6800 | Filled Pure Sample Jar [11954] 3 mobs | best reward: Hands 37.6 Brazen Gauntlets [Mail] +12 Str +12 Agi +2 Sta
+1977 8195 Zulian, Razzashi, and Hakkari Coins L60 req58 xp 660 | Zulian Coin [19698] 28 mobs; Razzashi Coin [19699] 28 mobs; Hakkari Coin [19700] 28 mobs
+1977 8238 Gurubashi, Vilebranch, and Witherbark Coins L60 req58 xp 660 | Gurubashi Coin [19701] 29 mobs; Vilebranch Coin [19702] 28 mobs; Witherbark Coin [19703] 28 mobs
+1977 8239 Sandfury, Skullsplitter, and Bloodscalp Coins L60 req58 xp 660 | Sandfury Coin [19704] 28 mobs; Skullsplitter Coin [19705] 28 mobs; Bloodscalp Coin [19706] 28 mobs
+361 8469 Beads for Salfa L56 req50 xp 580 | Winterfall Spirit Beads [21383] 7 mobs
+616 92014 Fox Hole L57 req54 xp 6000 | Rustleaf Fox Tail [274586] 1 mobs
+
+== DUN-rate?
+1477 1446 Jammal'an the Prophet L53 req38 xp 6550 | Head of Jammal'an no rate | best reward: Legs 77.0 Rainstrider Leggings [Cloth] +7 Sta +26 Spi +6 SP
+1537 84148 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Beaststalker's Bindings no rate | best reward: Wrist 38.9 Beastmaster's Bindings [Mail] +16 Agi +6 Sta +7 Int +5 Spi
+1537 84149 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Magister's Bindings no rate | best reward: Wrist 25.9 Sorcerer's Bindings [Cloth] +7 Sta +10 Int +7 SP
+1537 84151 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Devout Bracers no rate | best reward: Wrist 54.1 Virtuous Wraps [Cloth] +8 Sta +11 Int +10 Spi +8 SP
+1537 84152 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Shadowcraft Bracers no rate | best reward: Wrist 26.9 Darkmantle Bracers [Leather] +15 Agi +10 Sta +4 Spi
+1537 84153 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Dreadmist Bracers no rate | best reward: Wrist 28.3 Deathmist Bracers [Cloth] +12 Sta +12 Int +7 SP
+1537 84154 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Bracers of Valor no rate
+1537 84163 Just Compensation L60 req58 xp 9950 | Wildheart Belt no rate; Wildheart Gloves no rate | best reward: Hands 0.0 Astral Gloves and Belt Set [] no stats
+1537 84164 Just Compensation L60 req58 xp 9950 | Beaststalker's Belt no rate | best reward: Waist 30.0 Beastmaster's Belt [226888] [Mail] +16 Agi +16 Sta +10 Int
+1537 84165 Just Compensation L60 req58 xp 9950 | Magister's Belt no rate; Magister's Gloves no rate | best reward: Hands 63.2 Sorcerer's Gauntlets [Cloth] +12 Sta +14 Int +9 Spi +12 SP
+1537 84166 Just Compensation L60 req58 xp 9950 | Lightforge Belt no rate | best reward: Waist 0.0 Divine Will Gloves and Belt Set [] no stats
+1537 84167 Just Compensation L60 req58 xp 9950 | Devout Belt no rate | best reward: Hands 0.0 Twilight Gloves and Belt Set [] no stats
+1537 84168 Just Compensation L60 req58 xp 9950 | Shadowcraft Belt no rate | best reward: Hands 62.9 Darkmantle Grips [Leather] +9 Str +22 Agi +9 Sta +8 Spi
+1537 84169 Just Compensation L60 req58 xp 9950 | Dreadmist Belt no rate; Dreadmist Wraps no rate | best reward: Waist 59.5 Deathmist Belt [226905] [Cloth] +13 Sta +13 Int +8 Spi +12 SP
+1537 84170 Just Compensation L60 req58 xp 9950 | Belt of Valor no rate | best reward: Waist 0.0 Immoveable Gloves and Belt Set [] no stats
+1537 84182 Anthion's Parting Words L60 req58 xp 9950 | Lightforge Boots no rate | best reward: Legs 0.0 Merciful Boots, Legs, and Shoulders Set [] no stats
+1537 97447 An Earnest Proposition L60 req58 xp 6600 | Winterspring Blood Sample no rate; Bindings of Elements no rate | best reward: Wrist 50.2 Bracers of The Five Thunders [Mail] +8 Sta +9 Int +11 Spi +6 SP
+1537 97448 Just Compensation L60 req58 xp 9950 | Cord of Elements no rate
+1584 4024 A Taste of Flame L58 req52 xp 6200 | Encased Fiery Essence no rate | best reward: Waist 34.0 Valconian Sash [Cloth] +6 Sta +17 SP
+1584 4282 A Shred of Hope L58 req50 xp 6200 | Marshal Windsor's Lost Information no rate
+2557 1193 A Broken Trap L60 req56 xp 0 | Thorium Widget no rate
+2717 6643 Favor Amongst the Brotherhood, Fiery Core L60 req60 xp 0 | Fiery Core no rate
+2717 6644 Favor Amongst the Brotherhood, Lava Core L60 req60 xp 0 | Lava Core no rate
+
+== OPT?
+139 5510 Minion's Scourgestones L55 req50 xp 560 | Minion's Scourgestone 34.8% (drop_rates.json)
+139 5544 Carrion Grubbage L56 req52 xp 5800 | Slab of Carrion Worm Meat 50.3% (2 droppers, best Carrion Grub 51% of 9596)
+28 5402 Minion's Scourgestones L55 req50 xp 560 | Minion's Scourgestone 34.8% (drop_rates.json)
+361 4101 Cleansing Felwood L55 req48 xp 5650 | Blood Amber 53.9% (drop_rates.json)
+46 3824 Gor'tesh the Brute Lord L53 req48 xp 5250 | Gor'tesh's Lopped Off Head 33.3% (drop_rates.json)
+51 4450 Ledger from Tanaris L46 req43 xp 5050 | Solid Crystal Leg Shaft 33.88% (drop_rates.json) | best reward: Waist 24.0 Girdle of Reprisal [Mail] +12 Str
+616 91698 Barkskin Breakout L58 req54 xp 4650 | Deadwood Key 34.31% (drop_rates.json)
+616 91755 Leaves to Ligatures L56 req54 xp 5800 | Verdant Leaves 57.61% (drop_rates.json)
+616 91883 Spear of the Skylord L59 req55 xp 4800 | Omnuron's Spear 55.2% (1 droppers, best Zarrat Wormwing 55% of 934)
+616 92017 Cleansing Winds L59 req56 xp 4800 | Grand Hippogryph Feather 43.07% (drop_rates.json)
+616 92147 Highfeather Helper L58 req55 xp 6200 | Wormwing Pinfeather 55.3% (5 droppers, best Wormwing Fledgling 73% of 362)
+616 95317 Notation, Notation, Notation L57 req54 xp 6000 | Fel Ash Experimentation Notes 39.19% (drop_rates.json)
+616 95380 A Prolific Source L57 req54 xp 6000 | Fel-Slime Ooze 35.7% (1 droppers, best Noxious Slime 36% of 12989)
+616 97009 Maerion's Misery L59 req56 xp 6400 | Felhound Spike 35.34% (drop_rates.json)
+618 5086 Toxic Horrors L56 req52 xp 5800 | Toxic Horror Droplet 39.71% (drop_rates.json)
+
+== GROUP?
+-368 9085 Shadows of Doom L60 req50 xp 0 | elite target outside a dungeon
+1377 8283 WANTED: Deathclasp, Terror of the Sands L59 req54 xp 8050 | elite target outside a dungeon | best reward: Main Hand 434.2 Black Crystal Dagger [Dagger] 23.3 dps +3 Int +52 SP
+1377 8286 What Tomorrow Brings L60 req60 xp 6600 | elite target outside a dungeon
+1377 8304 Dearest Natalia L60 req58 xp 6600 | typed Group on Wowhead; targets carry no elite rank in the data
+1377 8306 Into The Maw of Madness L60 req58 xp 9950 | elite target outside a dungeon | best reward: Two-Hand 634.5 Corrupted Blackwood Staff [Staff] 35.7 dps +11 Sta +22 Int +54 SP
+1377 8310 Breaking the Code L60 req58 xp 8300 | elite target outside a dungeon
+1377 8332 Dukes of the Council L60 req60 xp 6600 | elite target outside a dungeon | best reward: Neck 0.0 Twilight Cultist Medallion of Station [] no stats
+1377 8333 Medallion of Station L60 req60 xp 0 | elite target outside a dungeon | best reward: Neck 0.0 Twilight Cultist Medallion of Station [] no stats
+1377 8341 Lords of the Council L60 req60 xp 6600 | elite target outside a dungeon | best reward: Finger 0.0 Twilight Cultist Ring of Lordship [] no stats
+1377 8342 Twilight Ring of Lordship L60 req60 xp 0 | elite target outside a dungeon | best reward: Finger 0.0 Twilight Cultist Ring of Lordship [] no stats
+1377 8348 Signet of the Dukes L60 req60 xp 8300 | elite target outside a dungeon
+1377 8361 Abyssal Contacts L60 req60 xp 6600 | elite target outside a dungeon
+1377 8362 Abyssal Crests L60 req60 xp 0 | elite target outside a dungeon
+1377 8363 Abyssal Signets L60 req60 xp 0 | elite target outside a dungeon
+1377 8498 Twilight Battle Orders L60 req60 xp 660 | elite target outside a dungeon
+1377 8501 Target: Hive'Ashi Stingers L60 req60 xp 660 | elite target outside a dungeon
+1377 8502 Target: Hive'Ashi Workers L60 req60 xp 660 | elite target outside a dungeon
+1377 8534 Hive'Zora Scout Report L60 req60 xp 660 | elite target outside a dungeon
+1377 8535 Hoary Templar L60 req60 xp 660 | elite target outside a dungeon
+1377 8536 Earthen Templar L60 req60 xp 660 | elite target outside a dungeon
+1377 8537 Crimson Templar L60 req60 xp 660 | elite target outside a dungeon
+1377 8538 The Four Dukes L60 req60 xp 660 | elite target outside a dungeon
+1377 8539 Target: Hive'Zora Hive Sisters L60 req60 xp 660 | elite target outside a dungeon
+1377 8687 Target: Hive'Zora Tunnelers L60 req60 xp 660 | elite target outside a dungeon
+1377 8737 Azure Templar L60 req60 xp 660 | elite target outside a dungeon
+1377 8738 Hive'Regal Scout Report L60 req60 xp 660 | elite target outside a dungeon
+1377 8739 Hive'Ashi Scout Report L60 req60 xp 660 | elite target outside a dungeon
+1377 8740 Twilight Marauders L60 req60 xp 660 | elite target outside a dungeon
+1377 8770 Target: Hive'Ashi Defenders L60 req60 xp 660 | elite target outside a dungeon
+1377 8771 Target: Hive'Ashi Sandstalkers L60 req60 xp 660 | elite target outside a dungeon
+1377 8772 Target: Hive'Zora Waywatchers L60 req60 xp 660 | elite target outside a dungeon
+1377 8773 Target: Hive'Zora Reavers L60 req60 xp 660 | elite target outside a dungeon
+1377 8774 Target: Hive'Regal Ambushers L60 req60 xp 660 | elite target outside a dungeon
+1377 8775 Target: Hive'Regal Spitfires L60 req60 xp 660 | elite target outside a dungeon
+1377 8776 Target: Hive'Regal Slavemakers L60 req60 xp 660 | elite target outside a dungeon
+1377 8777 Target: Hive'Regal Burrowers L60 req60 xp 660 | elite target outside a dungeon
+1377 8780 Armor Kits for the Field L60 req60 xp 660 | elite target outside a dungeon
+1377 8829 The Ultimate Deception L60 req60 xp 660 | elite target outside a dungeon
+1377 9248 A Humble Offering L60 req58 xp 6600 | elite target outside a dungeon | best reward: Finger 0.0 Band of Cenarius [] +10 Sta
+139 5742 Redemption L56 req52 xp 580 | elite target outside a dungeon
+139 6041 When Smokey Sings, I Get Violent L58 req54 xp 6200 | typed Group on Wowhead; targets carry no elite rank in the data | best reward: Back 0.0 Smokey's Drape [] +9 Sta
+139 6185 The Eastern Plagues L60 req56 xp 8300 | elite target outside a dungeon
+139 9121 The Dread Citadel - Naxxramas L60 req60 xp 0 | elite target outside a dungeon
+139 9165 Writ of Safe Passage L60 req55 xp 0 | elite target outside a dungeon
+16 3510 The Name of the Beast L58 req45 xp 6200 | elite target outside a dungeon
+16 86814 Blackmaw Counter-Offensive L55 req47 xp 7050 | elite target outside a dungeon | best reward: Feet 52.0 Hippogryph Hide Boots [Mail] +17 Str +9 Sta +9 SP
+16 89015 Deadliest Catch L56 req50 xp 5800 | elite target outside a dungeon | best reward: Head 86.7 Bad Hat [Cloth] +17 Int +17 Spi +12 SP
+16941 94340 Craftsman's Writ: Truesilver Transformer L60 req1 xp 0 | elite target outside a dungeon
+28 5166 Breastplate of the Chromatic Flight L60 req57 xp 9950 | elite target outside a dungeon
+28 5167 Legplates of the Chromatic Defier L60 req57 xp 9950 | elite target outside a dungeon | best reward: Legs 96.5 Legplates of the Chromatic Defier [Mail] +14 Sta +16 Int +19 Spi +15 SP
+33 206 Mai'Zoth L46 req30 xp 5050 | elite target outside a dungeon | best reward: Legs 19.2 Archer's Leggings [Mail] +17 Agi +6 Sta
+33 96075 In Demand - Blackrock Legal Records L60 req60 xp 0 | elite target outside a dungeon
+33 96076 In Demand - Ancient Elven Curiosities L60 req60 xp 0 | elite target outside a dungeon
+33 96088 In Demand - Titan Relics L60 req60 xp 0 | elite target outside a dungeon
+361 5156 Verifying the Corruption L54 req48 xp 6800 | typed Group on Wowhead; targets carry no elite rank in the data
+38 2501 Badlands Reagent Run II L44 req40 xp 3750 | elite target outside a dungeon
+4 2521 To Serve Kum'isha L55 req45 xp 8450 | elite target outside a dungeon | best reward: Chest 0.0 Emerald Encrusted Chest [] no stats
+4 2522 Kum'isha's Endeavors L55 req45 xp 5650 | elite target outside a dungeon | best reward: Chest 0.0 Emerald Encrusted Chest [] no stats
+4 3627 Uniting the Shattered Amulet L60 req45 xp 8300 | elite target outside a dungeon
+4 3628 You Are Rakh'likh, Demon L60 req45 xp 9950 | elite target outside a dungeon | best reward: Neck 0.0 Necklace of Sanctuary [] no stats
+4 81919 Brought to Heel L54 req45 xp 6800 | elite target outside a dungeon
+4 93686 Kum'isha's Endeavors L55 req45 xp 5650 | elite target outside a dungeon | best reward: Chest 0.0 Emerald Encrusted Chest [] no stats
+46 4023 A Taste of Flame L54 req52 xp 5450 | elite target outside a dungeon
+46 4182 Dragonkin Menace L54 req48 xp 5450 | elite target outside a dungeon
+616 91770 Bark Bite L56 req54 xp 580 | elite target outside a dungeon
+616 91923 Celastrus the Bitter L57 req54 xp 7550 | elite target outside a dungeon | best reward: Two-Hand 642.7 Weed Whacker [Axe] 44.2 dps +12 Str
+616 93422 Blackthorne Blackout L60 req54 xp 8300 | elite target outside a dungeon
+616 96255 Amalgamated Marrow L58 req54 xp 7750 | elite target outside a dungeon
+616 96983 Yashiro's Windwalk L60 req56 xp 8300 | elite target outside a dungeon
+616 97490 Halt the Hail L60 req56 xp 6600 | elite target outside a dungeon | best reward: Neck 24.0 Frost's Whisper Pendant [] +12 SP
+618 969 Luck Be With You L60 req55 xp 6600 | elite target outside a dungeon
+618 4806 Frostmaul E'ko L60 req55 xp 0 | elite target outside a dungeon
+618 5063 Cap of the Scarlet Savant L60 req57 xp 0 | elite target outside a dungeon
+618 5067 Leggings of Arcana L60 req57 xp 0 | elite target outside a dungeon
+618 5068 Breastplate of Bloodthirst L60 req57 xp 0 | elite target outside a dungeon
+618 5981 Rampaging Giants L60 req58 xp 0 | elite target outside a dungeon
+
+== HOLD
+-182 5144 Elemental Leatherworking L55 req40 xp 4200 | needs skill [165, 225]
+-366 8871 The Lunar Festival L60 req1 xp 0 | no starter in the DB or on the Wowhead quest page
+-366 8872 The Lunar Festival L60 req1 xp 0 | no starter in the DB or on the Wowhead quest page
+12 99366 An Epic Ride L60 req60 xp 0 | no starter in the DB or on the Wowhead quest page
+12 99367 An Epic Ride L60 req60 xp 0 | no starter in the DB or on the Wowhead quest page
+1216 8481 The Root of All Evil L60 req45 xp 6600 | side not stated on Wowhead (none listed) or in the DB
+1216 8484 The Brokering of Peace L60 req45 xp 9950 | needs reputation [576, 42000]
+1377 8331 Aurel Goldleaf L60 req60 xp 660 | needs reputation [609, 3000]
+1377 8343 Goldleaf's Discovery L60 req60 xp 660 | needs reputation [609, 21000]
+1377 8349 Bor Wildmane L60 req60 xp 660 | needs reputation [609, 3000]
+139 5513 Mantles of the Dawn L60 req55 xp 6600 | needs reputation [529, 21000]
+139 5517 Chromatic Mantle of the Dawn L60 req55 xp 8300 | needs reputation [529, 42000]
+139 9124 Cryptstalker Armor Doesn't Make Itself... L60 req55 xp 6600 | needs reputation [529, 3000]
+139 9126 Bonescythe Digs L60 req55 xp 6600 | needs reputation [529, 3000]
+139 9128 The Elemental Equation L60 req55 xp 6600 | needs reputation [529, 3000]
+139 9131 Binding the Dreadnaught L60 req55 xp 6600 | needs reputation [529, 3000]
+139 9136 Savage Flora L60 req55 xp 6600 | needs reputation [529, 3000]
+139 9141 They Call Me "The Rooster" L60 req55 xp 3300 | needs reputation [529, 3000]
+1519 84377 End of the Dark Horde L60 req60 xp 9950 | no starter in the DB or on the Wowhead quest page
+1537 95817 Rotgath Stonebeard L60 req1 xp 660 | no starter in the DB or on the Wowhead quest page
+1537 95818 A Quick Craft L60 req1 xp 6600 | side not stated on Wowhead (none listed) or in the DB
+1537 97449 Anthion's Parting Words L60 req58 xp 9950 | no starter in the DB or on the Wowhead quest page | best reward: Legs 0.0 Relief's Boots, Legs, and Shoulders Set [] no stats
+1537 97450 Saving the Best for Last L60 req58 xp 1650 | no starter in the DB or on the Wowhead quest page | best reward: Chest 0.0 Relief's Helm and Chestpiece Set [] no stats
+1584 3911 The Last Element L54 req48 xp 5450 | side not stated on Wowhead (None) or in the DB | best reward: Finger 41.8 Lagrave's Seal [] +7 Int +7 Spi +8 SP
+1584 82062 Ever After L56 req48 xp 7300 | no starter in the DB or on the Wowhead quest page
+16 87346 Chieftain Bloodmaw L55 req47 xp 5650 | side not stated on Wowhead (None) or in the DB
+16554 92067 Feeding Time! L55 req45 xp 0 | side not stated on Wowhead (None) or in the DB
+16620 95263 Somber News L53 req48 xp 1300 | no starter in the DB or on the Wowhead quest page
+16620 96335 The Man in the Iron Chains L53 req48 xp 1300 | side not stated on Wowhead (None) or in the DB
+16620 96337 More Valuable Than Gold L53 req48 xp 5250 | no starter in the DB or on the Wowhead quest page
+16651 93568 Partially Digested Collar L45 req35 xp 3900 | no starter in the DB or on the Wowhead quest page
+16651 93574 Corpsefeeder's Carapace L45 req35 xp 4850 | side not stated on Wowhead (none listed) or in the DB | best reward: Head 38.1 Discarded Circlet [Cloth] +16 Sta +11 Int +10 Spi
+16651 93609 Forlorn Necklace L45 req35 xp 4850 | no starter in the DB or on the Wowhead quest page | best reward: Neck 25.5 Amulet of Forgiveness [] +7 Spi +4 SP
+16941 94263 Craftsman's Writ: Fire Protection Potion L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94264 Craftsman's Writ: Shadow Oil L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94266 Craftsman's Writ: Elixir of Agility L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94276 Craftsman's Writ: Wicked Mithril Blade L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94287 Craftsman's Writ: Fire Goggles L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94300 Craftsman's Writ: Big Voodoo Mask L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16941 94302 Craftsman's Writ: Turtle Scale Breastplate L60 req1 xp 0 | side not stated on Wowhead (None) or in the DB
+16985 95790 Digestible Research L60 req55 xp 6600 | no starter in the DB or on the Wowhead quest page | best reward: Head 42.6 Lost Researcher's Hood [Cloth] +16 Sta +19 Int +10 SP
+2057 5383 Krastinov's Bag of Horrors L60 req55 xp 6600 | side not stated on Wowhead (none listed) or in the DB
+2557 1318 Unfinished Gordok Business L60 req56 xp 8300 | side not stated on Wowhead (none listed) or in the DB | best reward: Hands 39.0 Gordok's Handwraps [Cloth] +10 Sta +10 Spi +7 SP
+2557 7703 Unfinished Gordok Business L60 req56 xp 8300 | side not stated on Wowhead (none listed) or in the DB | best reward: Hands 39.0 Gordok's Handwraps [Cloth] +10 Sta +10 Spi +7 SP
+2557 9030 Anthion's Parting Words L60 req58 xp 6600 | no starter in the DB or on the Wowhead quest page
+2557 84555 Nostro's Compendium L60 req60 xp 9950 | no starter in the DB or on the Wowhead quest page
+2557 98685 Libram of Binding L60 req54 xp 1650 | side not stated on Wowhead (none listed) or in the DB
+2557 98830 The Broken Glaive L60 req52 xp 6600 | side not stated on Wowhead (none listed) or in the DB
+2597 7162 Proving Grounds L60 req51 xp 6600 | needs reputation [730, 0]
+2597 7168 Rise and Be Recognized L60 req51 xp 6600 | needs reputation [730, 3000]
+2597 7169 Honored Amongst the Guard L60 req51 xp 6600 | needs reputation [730, 9000]
+2597 7170 Earned Reverence L60 req51 xp 8300 | needs reputation [730, 21000]
+2597 7171 Legendary Heroes L60 req51 xp 9950 | needs reputation [730, 42000]
+2597 7172 The Eye of Command L60 req51 xp 9950 | needs reputation [730, 42999]
+28 5507 Mantles of the Dawn L60 req55 xp 6600 | needs reputation [529, 21000]
+28 5521 Chromatic Mantle of the Dawn L60 req55 xp 8300 | needs reputation [529, 42000]
+33 1036 Avast Ye, Scallywag L60 req55 xp 660 | side not stated on Wowhead (none listed) or in the DB
+33 4621 Avast Ye, Admiral! L60 req55 xp 9950 | side not stated on Wowhead (none listed) or in the DB | best reward: Head 0.0 Bloodsail Admiral's Hat [] no stats
+33 9272 Dressing the Part L55 req49 xp 0 | side not stated on Wowhead (none listed) or in the DB
+33 96087 In Demand - Plague Records L60 req60 xp 0 | side not stated on Wowhead (none listed) or in the DB
+331 7865 Sentinel Advanced Care Package L60 req45 xp 660 | needs reputation [890, 3000]
+361 5883 Salve via Mining L55 req48 xp 4200 | needs skill [186, 200]
+361 5884 Salve via Gathering L55 req48 xp 4200 | needs skill [182, 200]
+361 5885 Salve via Skinning L55 req48 xp 4200 | needs skill [393, 200]
+361 5886 Salve via Disenchanting L55 req48 xp 4200 | needs skill [333, 200]
+361 8470 Deadwood Ritual Totem L55 req45 xp 5650 | side not stated on Wowhead (None) or in the DB
+44 95816 Sign Me Up! L60 req1 xp 660 | needs reputation [2586, 9000]
+440 8599 Love Song for Narain L60 req60 xp 3300 | needs reputation [910, 0]
+440 8747 The Path of the Protector L60 req60 xp 6600 | needs reputation [910, 0] | best reward: Finger 20.0 Signet Ring of the Bronze Dragonflight [] +10 Str +18 Sta
+440 8748 The Path of the Protector L60 req60 xp 6600 | needs reputation [910, 3000] | best reward: Finger 22.0 Signet Ring of the Bronze Dragonflight [21197] [] +11 Str +19 Sta
+440 8749 The Path of the Protector L60 req60 xp 6600 | needs reputation [910, 9000] | best reward: Finger 24.0 Signet Ring of the Bronze Dragonflight [21198] [] +12 Str +21 Sta
+440 8750 The Path of the Protector L60 req60 xp 6600 | needs reputation [910, 21000] | best reward: Finger 24.0 Signet Ring of the Bronze Dragonflight [21199] [] +12 Str +22 Sta
+440 8751 The Protector of Kalimdor L60 req60 xp 9950 | needs reputation [910, 42000] | best reward: Finger 26.0 Signet Ring of the Bronze Dragonflight [21200] [] +13 Str +24 Sta
+440 8752 The Path of the Conqueror L60 req60 xp 6600 | needs reputation [910, 0] | best reward: Finger 20.3 Signet Ring of the Bronze Dragonflight [21201] [] +18 Agi +8 Sta
+440 8753 The Path of the Conqueror L60 req60 xp 6600 | needs reputation [910, 3000] | best reward: Finger 21.5 Signet Ring of the Bronze Dragonflight [21202] [] +19 Agi +9 Sta
+440 8754 The Path of the Conqueror L60 req60 xp 6600 | needs reputation [910, 9000] | best reward: Finger 23.7 Signet Ring of the Bronze Dragonflight [21203] [] +21 Agi +11 Sta
+440 8755 The Path of the Conqueror L60 req60 xp 6600 | needs reputation [910, 21000] | best reward: Finger 24.9 Signet Ring of the Bronze Dragonflight [21204] [] +22 Agi +11 Sta
+440 8756 The Qiraji Conqueror L60 req60 xp 9950 | needs reputation [910, 42000] | best reward: Finger 27.1 Signet Ring of the Bronze Dragonflight [21205] [] +24 Agi +13 Sta
+440 8757 The Path of the Invoker L60 req60 xp 6600 | needs reputation [910, 0] | best reward: Finger 50.3 Signet Ring of the Bronze Dragonflight [21206] [] +6 Sta +7 Int +21 SP
+440 8758 The Path of the Invoker L60 req60 xp 6600 | needs reputation [910, 3000] | best reward: Finger 53.5 Signet Ring of the Bronze Dragonflight [21207] [] +7 Sta +8 Int +22 SP
+440 8759 The Path of the Invoker L60 req60 xp 6600 | needs reputation [910, 9000] | best reward: Finger 59.5 Signet Ring of the Bronze Dragonflight [21208] [] +8 Sta +8 Int +25 SP
+440 8760 The Path of the Invoker L60 req60 xp 6600 | needs reputation [910, 21000] | best reward: Finger 61.5 Signet Ring of the Bronze Dragonflight [21209] [] +8 Sta +8 Int +26 SP
+440 8761 The Grand Invoker L60 req60 xp 9950 | needs reputation [910, 42000] | best reward: Finger 66.7 Signet Ring of the Bronze Dragonflight [21210] [] +8 Sta +9 Int +28 SP
+616 92094 Rocket Gnomes L57 req52 xp 600 | no starter in the DB or on the Wowhead quest page
+616 93825 Barkbound Blessings L57 req54 xp 6000 | side not stated on Wowhead (none listed) or in the DB
+616 93827 Windswept Wards L58 req54 xp 6200 | side not stated on Wowhead (none listed) or in the DB
+616 93831 Sweetpaw Jam L57 req54 xp 4500 | side not stated on Wowhead (none listed) or in the DB
+616 93833 Wicked Wisdom L57 req54 xp 4500 | side not stated on Wowhead (none listed) or in the DB
+616 93834 Burrow Beetles L57 req54 xp 3000 | side not stated on Wowhead (none listed) or in the DB
+616 96561 Last Wishes L60 req56 xp 3300 | no starter in the DB or on the Wowhead quest page
+616 96666 Burrow Bonding L57 req54 xp 3000 | side not stated on Wowhead (none listed) or in the DB
+618 8471 Winterfall Ritual Totem L56 req50 xp 5800 | side not stated on Wowhead (none listed) or in the DB
+618 96265 Secret of the Barrow Deeps L60 req60 xp 6600 | side not stated on Wowhead (none listed) or in the DB
+
+== ASK
+
+== COND
+1216 86798 Timbermaw Reinforcements L55 req47 xp 560 | offered only if the optional 86797 Return to Rageroar was done in chapter 55 (Wowhead series)
+16 86747 Legashi Horns L53 req47 xp 530 | no giver in the DB or on Wowhead (ends at Ekkal, Azshara 42.0,38.9): taken if it is offered or drops
+16 88812 Reclaiming Ravencrest L55 req47 xp 5650 | Wowhead's series puts it after 88809 Preserving Eldarath, which is out: taken only if it is offered
+16 89228 Winter Frontier Fishery L48 req45 xp 4400 | asks for Raw Winter Squid (item 13755), which has no source in the data; in Classic it is fished, and only in the winter months. Taken only if he can fish it at Talrendis (fishing stops are optional, rule 5); abandon otherwise
+16 90813 Pay Dirt! L53 req50 xp 6550 | Alliance on Wowhead, required level 50, no giver known (ends at Berdun Cliffbrew, Azshara 12.6,77.4)
+16591 94891 News to Farholde L46 req38 xp 4050 | offered only if the optional 94890 Bring Me His Head was done in chapter 43 (Wowhead series)
+16591 94894 The Twilight Threat L45 req38 xp 4850 | delivers Kilgar's Head (quest source item 265837), which only Overlord Kilgar drops: the follow-up of the elite quest Bring Me His Head (94890, out). Taken only if it is offered
+33 594 Message in a Bottle L45 req45 xp 2900 | the bottle on the Stranglethorn beach starts it and it needs level 45; the Cape chapter is played at about 44: taken only if he is 45 by then
+33 609 Voodoo Dues L44 req30 xp 3750 | three named ogres at the Ruins of Aboraz (level 43-44, not elite): Maury's Clubbed Foot 70.4%, Jon-Jon's Golden Spyglass 58.9%, Chucky's Huge Ring 59.4% - one kill each (rule 12), so all three at once is about one in four. Taken in chapter 45, tried in chapter 49, abandoned if a piece is missing
+33 3721 An OOX of Your Own L50 req40 xp 7100 | behind 648 Rescue OOX-17/TN!, which is conditional
+357 2766 Find OOX-22/FE! L45 req40 xp 3900 | starts from the OOX-22/FE Distress Beacon: 0.34% per kill over 70 Feralas mob types (Wowhead item page, 1,413 of 419,697 kills, 13 Nov) - rule 12. Taken only if the beacon drops; the rescue is handed in at Booty Bay
+357 2767 Rescue OOX-22/FE! L45 req40 xp 4850 | behind 2766 Find OOX-22/FE!, which is conditional | best reward: Shoulder 31.3 Failed Flying Experiment [Leather] +10 Str +10 Agi
+357 95555 Corrupted Nature L50 req40 xp 4700 | no giver and no side on Wowhead; taken only if it is offered
+440 351 Find OOX-17/TN! L48 req43 xp 4400 | starts from the OOX-17/TN Distress Beacon: 0.41% per kill over 82 Tanaris mob types (Wowhead item page, 1,085 of 263,968 kills, 13 Nov) - rule 12. Taken only if the beacon drops; the rescue is handed in at Booty Bay
+440 648 Rescue OOX-17/TN! L48 req43 xp 5450 | behind 351 Find OOX-17/TN!, which is conditional | best reward: Wrist 23.8 Reloading Assist Armbands [Mail] +10 Agi +5 Spi
+440 2876 Ship Schedules L45 req40 xp 4850 | starts from the Ship Schedule, found in 13.4% of Pirate's Footlockers (80 of 595), which 5.6% of the Southsea pirates drop (609 of 10,817; Wowhead item pages 13 Nov): about 0.75% per kill - rule 12. Taken only if it turns up while killing pirates for the other quests
+47 485 Find OOX-09/HL! L48 req43 xp 4400 | starts from the OOX-09/HL Distress Beacon: 0.58% per kill over 49 Hinterlands mob types (Wowhead item page, 509 of 87,752 kills, 13 Nov) - rule 12. Taken only if the beacon drops; the rescue is handed in at Booty Bay
+47 836 Rescue OOX-09/HL! L48 req43 xp 5450 | behind 485 Find OOX-09/HL!, which is conditional | best reward: Feet 29.9 Gnomish Inventor Boots [Cloth] +7 Sta +2 Int +11 Spi
+490 3884 Williden's Journal L50 req48 xp 3550 | starts from A Mangled Journal: 0.97% per kill over 44 Un'Goro mob types (4,684 of 484,568, Wowhead item page 13 Nov), and the item needs level 48 - rule 12. Taken only if the journal has dropped
+51 3377 Prayer to Elune L50 req40 xp 470 | 470 XP hand-in at Zamael Lunthistle, who stands 0.2-0.6 units from level 48-51 elite Twilight mobs in the DB (chapter 52 spec, 13 Nov): only if he can be reached
+
+== GATE
+
+== GROUP-OPT
+
+== LATER

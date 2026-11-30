@@ -1,0 +1,7 @@
+# 3429 (category 3429): 1 quests, 9,950 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+8791 The Fall of Ossirian | L60 req60 | xp 9950 money 0 | RAID
+   from: item Head of Ossirian the Unscarred [21220]
+   to:   Commander Mar'alith [15181] L62 ELITE @ Silithus 49.2,34.2
+   text: Deliver the Head of Ossirian the Unscarred to Commander Mar'alith at Cenarion Hold in Silithus. 
+   rewards: [21504] no tooltip, [21507] no tooltip, [21505] no tooltip, [21506] no tooltip

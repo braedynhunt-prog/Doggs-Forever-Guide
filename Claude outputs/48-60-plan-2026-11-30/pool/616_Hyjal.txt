@@ -1,0 +1,894 @@
+# Hyjal (category 616): 139 quests, 550,900 XP; clean (no drop / elite / group / dungeon / skill flag) 102 quests 326,920 XP
+
+92094 Rocket Gnomes | L57 req52 | xp 600 money 0 | NOSTART
+   from: ?
+   to:   Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9 (Wowhead)
+   text: Wennzut Togglespring lost sight of his brother, Fenwick, floating in his parachute into Hyjal. Look for where he may have ended up.
+
+90750 More Work? | L55 req54 | xp 560 money 0 | -
+   from: Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   to:   Daythor Brellan [264521] L60 @ Hyjal 15.6,52.1
+   pre:  92449 Blight No More (L58 req54) ; 95026 Blight No More (HORDE)
+   unlocks: 95218 More of the Same (L56 xp 580)
+   text: Speak with the peasant to let him know the job's done.
+
+90487 Ancient Allies | L56 req54 | xp 580 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   pre:  93747 Violence Into Verdure (L56 req54) ; 95611 Rites of Respect (L56 req54)
+   text: Travel west from the hermit's cave to find an outpost of ancients and dryads on the lower slopes of Mount Hyjal.
+
+91754 Rub Some Dirt In It | L56 req54 | xp 2900 money 0 | -
+   from: Hyacinth [248367] L60 @ Hyjal 54.0,84.4
+   to:   Hyacinth [248367] L60 @ Hyjal 54.0,84.4
+   unlocks: 91770 Bark Bite (L56 xp 580)
+   items: Untainted Soil [247889] <- 1 objects (Untainted Soil)
+
+91755 Leaves to Ligatures | L56 req54 | xp 5800 money 16167 | DROP | mobs to 56
+   from: Hyacinth [248367] L60 @ Hyjal 54.0,84.4
+   to:   Hyacinth [248367] L60 @ Hyjal 54.0,84.4
+   unlocks: 91770 Bark Bite (L56 xp 580)
+   items: Verdant Leaves [247892] <- 1 mobs (Tainted Shrubbery) RATE 57.61%
+
+91770 Bark Bite | L56 req54 | xp 580 money 0 | ELITE | mobs to 60
+   from: Hyacinth [248367] L60 @ Hyjal 54.0,84.4
+   to:   Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   pre:  91754 Rub Some Dirt In It (L56 req54) ; 91755 Leaves to Ligatures (L56 req54)
+   unlocks: 92959 The Dying Ancients (L56 xp 7300), 95766 Fine Feathered Friend (L56 xp 580)
+   kill: Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   rewards: Heavy Runecloth Bandage [14530]
+
+92008 Premiere Parts | L56 req54 | xp 2900 money 0 | -
+   from: Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   to:   Nami [228216] L60 @ Hyjal 60.1,61.2
+   unlocks: 92009 Crate Expectations (L56 xp 5800)
+   text: Retrieve Kaylaena Springbolt's parts order from Nami in Everlook.
+
+92009 Crate Expectations | L56 req54 | xp 5800 money 14500 | -
+   from: Nami [228216] L60 @ Hyjal 60.1,61.2
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   pre:  92008 Premiere Parts (L56 req54)
+   unlocks: 92011 Rubble Rummage (L58 xp 6200)
+   text: Gently transport the crate of parts and baubles to Kaylaena Springwhisper in Mount Hyjal.
+
+92015 Area Denial Skunks | L56 req54 | xp 1450 money 0 | -
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   unlocks: 92014 Fox Hole (L57 xp 6000)
+   text: Make skunks leave the area around Johun's equipment without killing them.
+
+92064 Tree Free | L56 req54 | xp 580 money 0 | - | mobs to 60
+   from: Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9
+   to:   Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9
+   pre:  92702 Branch Out (L56 req54)
+   unlocks: 96559 Supply Drop (L57 xp 3000)
+   kill: Tree Branch [254501] L60 @ Hyjal 25.5,76.0 (3)
+
+92328 Siegecraft | L56 req54 | xp 1450 money 0 | -
+   from: Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   pre:  92011 Rubble Rummage (L58 req54)
+   unlocks: 92329 Drum Up Trouble (L60 xp 8300)
+   text: Turn the two gears and connect the two battery terminals on both sides of Kaylaena's Glaive Thrower.
+
+92594 Kindling, Kinda | L56 req54 | xp 4350 money 12542 | - | mobs to 56
+   from: Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   kill: Tainted Shrubbery [248395] L55-56 @ Hyjal 63.7,71.9 (123)
+
+92702 Branch Out | L56 req54 | xp 580 money 0 | -
+   from: Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9
+   to:   Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9
+   unlocks: 92064 Tree Free (L56 xp 580)
+   items: Sturdy Tree Branch [274617] <- 1 objects (Sturdy Tree Branch)
+
+93747 Violence Into Verdure | L56 req54 | xp 1450 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  95568 Seeds for a New Season (L56 req54)
+   unlocks: 90487 Ancient Allies (L56 xp 580)
+   text: Plant the Enchanted Seeds near the Ruined Ballista, the Ruined Catapult, and the Ruined Flying Machine.
+
+93759 The Bounty of Nature | L56 req54 | xp 4350 money 0 | DROP | mobs to 58
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  94479 One Person's Trash (L56 req54) ; 95568 Seeds for a New Season (L56 req54) ; 95569 Hope for Hatchlings (L56 req54)
+   unlocks: 95611 Rites of Respect (L56 xp 1450)
+   items: Hyjal Venison Cut [251641] <- 2 mobs (Hyjal Stag, Predatory Hyjal Stag) RATE 24.7% ; Scarlet Dart Tuber [267289] <- 1 objects (Scarlet Dart Tuber)
+   rewards: Ketharas' Hyjal Stew [262433]
+
+94479 One Person's Trash | L56 req54 | xp 580 money 0 | -
+   from: obj Loose Cog [650234] @ Hyjal 75.3,77.4
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   unlocks: 93759 The Bounty of Nature (L56 xp 4350), 96796 Woods Workshop (L56 xp 580)
+   text: Search the Tainted Foothills for someone interested in the metallic piece you found.
+
+95218 More of the Same | L56 req54 | xp 580 money 0 | -
+   from: Daythor Brellan [264521] L60 @ Hyjal 15.6,52.1
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   pre:  90750 More Work? (L55 req54)
+   unlocks: 94832 Belle's Ring (L58 xp 620)
+   text: Speak with Sefira Everbright.
+
+95568 Seeds for a New Season | L56 req54 | xp 4350 money 10875 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   unlocks: 93747 Violence Into Verdure (L56 xp 1450), 93759 The Bounty of Nature (L56 xp 4350)
+   items: Untainted Seed [260176] <- 1 mobs (Collector of Suffering); 3 objects (Untainted Flower)
+
+95569 Hope for Hatchlings | L56 req54 | xp 5800 money 14500 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   unlocks: 93759 The Bounty of Nature (L56 xp 4350)
+   items: Hyjal Owl Egg [269920] <- 1 objects (Hyjal Owl Egg)
+
+95611 Rites of Respect | L56 req54 | xp 1450 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  93759 The Bounty of Nature (L56 req54)
+   unlocks: 90487 Ancient Allies (L56 xp 580)
+   text: Bury the remains at Ketharas' shrine.
+   rewards: Staghide Drape [274035]
+
+95766 Fine Feathered Friend | L56 req54 | xp 580 money 0 | -
+   from: Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  91770 Bark Bite (L56 req54)
+   text: Find the strange bird in the corrupted lands on the southwest slope.
+
+96796 Woods Workshop | L56 req54 | xp 580 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   pre:  94479 One Person's Trash (L56 req54)
+   text: Bring the Spare Part to the tinker known as Kaylaena in lower Hyjal.
+
+96833 Venom Maws | L56 req54 | xp 580 money 0 | -
+   from: Quintus Wainworth [266803] L54 @ Hyjal 79.8,70.7
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   exclusive to: [96830]
+   text: Pass on the warning of the aggressive chimaera known as Ghansurok to others on the mountain.
+
+90647 The Staff of the Mountain | L57 req54 | xp 6000 money 17719 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   pre:  92317 Stolen Life (L58 req54) ; 92335 Ashes of the Legion Ascent (L59 req54) ; 92500 A Bit of the Sky (L58 req54)
+   unlocks: 92169 Paying Back the Pact (L59 xp 8050)
+   text: Bring the Staff of the Mountain to Tiala Whitemane at the Summit of Eternity.
+
+91564 Itching for a Fixing | L57 req54 | xp 3000 money 0 | DROP | mobs to 60
+   from: Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   to:   Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   items: Mithril Casing [10561] <- 4 mobs (Clunk, Frostwolf Shredder Unit, Stormpike Shredder Unit...) RATE 2.2% ; Mechanical Repair Kit [11590] <- no source in qdb
+   rewards: Thorium Grenade [15993], Schematic: Dimensional Transporter: Mt. Hyjal [264233]
+
+91697 Meet the Elders | L57 req54 | xp 600 money 0 | -
+   from: Osi Mistpaw [256646] L61 @ Hyjal 21.1,80.2
+   to:   Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   pre:  93831 Sweetpaw Jam (L57 req54)
+   unlocks: 93825 Barkbound Blessings (L57 xp 6000), 93826 Deal Dread to Deadwood (L57 xp 6000), 93827 Windswept Wards (L58 xp 6200)
+   text: Find and speak with Elder Mistpaw and Elder Pinespeaker within Barkskin Burrow.
+
+91881 The Western Post | L57 req54 | xp 600 money 0 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   pre:  95316 The Experimental Method (L57 req54)
+   exclusive to: [94782]
+   text: Meet Sefira Everbright at the outpost.
+
+91923 Celastrus the Bitter | L57 req54 | xp 7550 money 0 | GROUP DROP ELITE | mobs to 57
+   from: Thylaen [265586] L60 @ Hyjal 54.8,84.6
+   to:   Thylaen [265586] L60 @ Hyjal 54.8,84.6
+   items: Broken Frond of Celastrus [282028] <- 1 mobs (Celastrus the Bitter) all-elite RATE 100.0%
+   rewards: Brush Cutter [274265], Weed Whacker [274270], Deadhead Blade [274271]
+
+92014 Fox Hole | L57 req54 | xp 6000 money 0 | DROP | mobs to 57
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   pre:  92015 Area Denial Skunks (L56 req54)
+   unlocks: 96992 Resupply (L57 xp 3000)
+   items: Rustleaf Fox Tail [274586] <- 1 mobs (Rustleaf Fox) RATE ?
+   rewards: Foxtail Ward [275633]
+
+92111 Of Friend and Fur | L57 req54 | xp 600 money 0 | -
+   from: Brerufa [256978] L60 @ Hyjal 20.6,71.7
+   to:   Osi Mistpaw [256646] L61 @ Hyjal 21.1,80.2
+   pre:  93952 Balance Through Strength (L57 req54)
+   unlocks: 93831 Sweetpaw Jam (L57 xp 4500)
+   text: Enter Barkskin Burrow and find the furbolg they call Osi.
+
+92189 Back to the Grind | L57 req54 | xp 4500 money 0 | -
+   from: Trigg Ironhand [265866] L56-60 @ Hyjal 15.8,50.7
+   to:   Trigg Ironhand [265866] L56-60 @ Hyjal 15.8,50.7
+   items: Dense Sharpening Stone [12404] <- no source in qdb ; Dense Grinding Stone [12644] <- no source in qdb
+   rewards: Lost Veteran's Sabatons [274718], Plans: Bold Dirk [251468]
+
+92433 Now We're Cooking | L57 req54 | xp 3000 money 0 | -
+   from: Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   to:   Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   items: Savory Stag Sliders [250065] <- no source in qdb
+   rewards: Recipe: Steaming Stag Steak [250179], Steaming Stag Steak [250071]
+
+93383 Contents Under Pressure | L57 req54 | xp 1500 money 0 | -
+   from: Personal Survival Pack [254644] L57 @ Hyjal 25.5,74.6
+   to:   Personal Survival Pack [254644] L57 @ Hyjal 25.5,74.6
+   pre:  96559 Supply Drop (L57 req54)
+   text: Wait until you can safely open the Personal Survival Pack.
+   rewards: Rocket Pilot Gloves [275715], Rocketeer Leggings [275721], Rusty Propeller Blade [275729]
+
+93615 Kits and Cats | L57 req54 | xp 4500 money 0 | -
+   from: Shalla'kal [255683] L60 @ Hyjal 31.3,50.3
+   to:   Shalla'kal [255683] L60 @ Hyjal 31.3,50.3
+   text: Find Shalla'kal's kittens in the wilds of Mount Hyjal.
+   rewards: Claw of Shalla'kal [276338]
+
+93617 Prey and Predator | L57 req54 | xp 3000 money 0 | - | mobs to 58
+   from: Kala'th [255693] L60 @ Hyjal 28.7,43.0
+   to:   Kala'th [255693] L60 @ Hyjal 28.7,43.0
+   pre:  96978 Violent Venison (L57 req54)
+   kill: Predatory Hyjal Stag [256809] L57-58 @ Hyjal 35.2,41.8
+   rewards: Cured Staghide Leggings [276339]
+
+93825 Barkbound Blessings | L57 req54 | xp 6000 money 15750 | SIDE?
+   from: Suma Mossmane [260661] L61 @ Hyjal 20.8,79.8
+   to:   Suma Mossmane [260661] L61 @ Hyjal 20.8,79.8
+   pre:  91697 Meet the Elders (L57 req54)
+   items: Moonveil Moss [262802] <- 1 objects (Moonveil Moss)
+
+93826 Deal Dread to Deadwood | L57 req54 | xp 6000 money 17719 | - | mobs to 57
+   from: Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   to:   Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   pre:  91697 Meet the Elders (L57 req54)
+   kill: Deadwood Totemic [252116] L56-57 @ Hyjal 33.1,69.8 ; Deadwood Fel-Tender [252096] L56-57 @ Hyjal 33.2,68.5
+
+93828 Herbs of the Hollow | L57 req54 | xp 3000 money 0 | -
+   from: Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   to:   Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   text: Collect 10 Dried Hanging Herbs from around Barkskin Burrow and return them to Fennar Mossmane.
+
+93830 Water of Hyjal | L57 req54 | xp 3000 money 0 | -
+   from: Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   to:   Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   items: Filled Hyjal Waterskin [263030] <- no source in qdb
+
+93831 Sweetpaw Jam | L57 req54 | xp 4500 money 0 | SIDE?
+   from: Osi Mistpaw [256646] L61 @ Hyjal 21.1,80.2
+   to:   Osi Mistpaw [256646] L61 @ Hyjal 21.1,80.2
+   pre:  92111 Of Friend and Fur (L57 req54)
+   unlocks: 91697 Meet the Elders (L57 xp 600)
+   items: Bear Berries [262818] <- 1 objects (Bear Berries)
+   rewards: Sweetpaw Jam [267341]
+
+93833 Wicked Wisdom | L57 req54 | xp 4500 money 11813 | SIDE? DROP | mobs to 57
+   from: Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   to:   Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   items: Intact Owl Body [262816] <- 1 mobs (Hyjal Owl) RATE ?
+
+93834 Burrow Beetles | L57 req54 | xp 3000 money 0 | SIDE? DROP | mobs to 57
+   from: Dala Fairmaw [256629] L61 @ Hyjal 21.1,78.5
+   to:   Dala Fairmaw [256629] L61 @ Hyjal 21.1,78.5
+   items: Burrow Beetle Bits [262803] <- 1 mobs (Burrow Beetle) RATE 100.0%
+   rewards: Major Rejuvenation Potion [18253]
+
+93952 Balance Through Strength | L57 req54 | xp 4500 money 11813 | - | mobs to 57
+   from: Brerufa [256978] L60 @ Hyjal 20.6,71.7
+   to:   Brerufa [256978] L60 @ Hyjal 20.6,71.7
+   unlocks: 92111 Of Friend and Fur (L57 xp 600), 93925 Beads for Brerufa (L57 xp 600)
+   kill: Deadwood Den Guardian [252063] L56-57 @ Hyjal 37.9,68.4
+
+94504 Barkskin Beginnings | L57 req54 | xp 3000 money 0 | -
+   from: Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   to:   Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   text: Raise your reputation with the Barkskin Burrow to Neutral.
+
+95027 Feathers in Flight | L57 req54 | xp 6000 money 0 | - | mobs to 57
+   from: Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   to:   Hnaz Blunderflame [249968] L58 @ Hyjal 15.6,50.0
+   exclusive to: [92609]
+   items: Hyjal Owl Feather [253341] <- 2 mobs (Hyjal Owl, Tainted Hyjal Owl); 1 objects (Hyjal Owl Nest)
+   rewards: Blunderflame Bone Bow [275439]
+
+95316 The Experimental Method | L57 req54 | xp 6000 money 0 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  95380 A Prolific Source (L57 req54) ; 96262 Prickly Pinecones (L57 req54)
+   unlocks: 91881 The Western Post (L57 xp 600)
+   text: Use the pinecones to destroy the Ashen Reign workstations.
+   rewards: Crowfeather Tunic [275832], Bristlecone Cloak [275833]
+
+95317 Notation, Notation, Notation | L57 req54 | xp 6000 money 15750 | DROP | mobs to 57
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   unlocks: 95380 A Prolific Source (L57 xp 6000), 96262 Prickly Pinecones (L57 xp 4500)
+   items: Fel Ash Experimentation Notes [274396] <- 1 mobs (Ashen Acolyte) RATE 39.19%
+
+95318 Taste of Ash | L57 req54 | xp 6000 money 0 | - | mobs to 57
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   pre:  95320 A Curious Question (L57 req54)
+   unlocks: 95319 Crystalline Collection (L57 xp 6000)
+   kill: Ashen Acolyte [260422] L56-57 @ Hyjal 49.3,69.5
+   rewards: Acolyte Blade [275836]
+
+95319 Crystalline Collection | L57 req54 | xp 6000 money 15750 | -
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   pre:  95318 Taste of Ash (L57 req54)
+   unlocks: 95378 The Hydra's Head (L58 xp 6200), 95379 A Revenge So Sweet (L58 xp 6200)
+   items: Fel-Slime Crystal [274412] <- 1 objects (Crystallized Fel-Slime) ; Pristine Fel-Slime Crystal [268990] <- 1 objects (Pristine Crystallized Fel-Slime)
+
+95320 A Curious Question | L57 req54 | xp 600 money 0 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   unlocks: 95318 Taste of Ash (L57 xp 6000)
+   text: Find the imprisoned demon.
+
+95380 A Prolific Source | L57 req54 | xp 6000 money 15750 | DROP | mobs to 57
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  95317 Notation, Notation, Notation (L57 req54)
+   unlocks: 95316 The Experimental Method (L57 xp 6000)
+   items: Fel-Slime Ooze [273008] <- 2 mobs (Noxious Slime, Forlorn Ghost) RATE 35.7%
+
+96262 Prickly Pinecones | L57 req54 | xp 4500 money 11813 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  95317 Notation, Notation, Notation (L57 req54)
+   unlocks: 95316 The Experimental Method (L57 xp 6000)
+   items: Prickly Pinecone [273304] <- 1 objects (Prickly Pinecone)
+
+96559 Supply Drop | L57 req54 | xp 3000 money 0 | -
+   from: Fenwick Togglespring [249549] L57 @ Hyjal 25.3,75.9
+   to:   Personal Survival Pack [254644] L57 @ Hyjal 25.5,74.6
+   pre:  92064 Tree Free (L56 req54)
+   unlocks: 93383 Contents Under Pressure (L57 xp 1500)
+   text: Locate Fenwick Togglespring's Pilot Survival Kit.
+
+96666 Burrow Bonding | L57 req54 | xp 3000 money 0 | SIDE?
+   from: Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   to:   Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   text: Raise your reputation with the Barkskin Burrow to Friendly.
+
+96978 Violent Venison | L57 req54 | xp 600 money 0 | -
+   from: Jereman [267158] L60 ELITE @ Hyjal 41.1,45.2
+   to:   Kala'th [255693] L60 @ Hyjal 28.7,43.0
+   pre:  96931 Heading Up the Mountain (L58 req54)
+   unlocks: 93617 Prey and Predator (L57 xp 3000)
+   text: Speak to the Wild God, Kala'th.
+
+96992 Resupply | L57 req54 | xp 3000 money 0 | -
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   pre:  92014 Fox Hole (L57 req54)
+   unlocks: 92593 Avalanche of Corruption (L59 xp 3200)
+   items: Nail [276087] <- 1 objects (Pile of Nails) ; Metal Bracket [276088] <- 1 objects (Bracket)
+
+90702 Disturbed Grave | L58 req54 | xp 6200 money 20029 | DROP | mobs to 58
+   from: obj Unmarked Grave [651262] @ Hyjal 22.5,48.6
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   items: Ring of the Fallen Soldier [273642] <- 2 mobs (Fleshflay Ravener, Fleshflayer Ravener) RATE 2.7%
+
+90865 Eyes of the Watchers | L58 req54 | xp 6200 money 17050 | DROP | mobs to 58
+   from: Eluneth [264089] L60 @ Hyjal 18.8,62.0
+   to:   Eluneth [264089] L60 @ Hyjal 18.8,62.0
+   items: Watcher's Eye [273322] <- 1 mobs (Eternal Sentry) RATE 70.11%
+
+91696 Open Season | L58 req54 | xp 6200 money 0 | -
+   from: Barkskin Matriarch [244425] L57 @ Hyjal 31.5,58.6
+   to:   Brerufa [256978] L60 @ Hyjal 20.6,71.7
+   pre:  91698 Barkskin Breakout (L58 req54)
+   text: Escort the Barkskin Matriarch out of Deadwood Den and return to Barkskin Burrow.
+   rewards: Scented Runewood Brooch [269741]
+
+91698 Barkskin Breakout | L58 req54 | xp 4650 money 12788 | DROP | mobs to 58
+   from: Barkskin Matriarch [244425] L57 @ Hyjal 31.5,58.6
+   to:   Barkskin Matriarch [244425] L57 @ Hyjal 31.5,58.6
+   unlocks: 91696 Open Season (L58 xp 6200)
+   items: Deadwood Key [272936] <- 1 mobs (Deadwood Warden) RATE 34.31%
+
+92011 Rubble Rummage | L58 req54 | xp 6200 money 0 | -
+   from: Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   pre:  92009 Crate Expectations (L56 req54)
+   unlocks: 92328 Siegecraft (L56 xp 1450)
+   items: Frayed Wire [250775] <- 1 objects (Tangle of Wire) ; Calcified Excrement [269244] <- 1 objects (Calcified Excrement) ; Warped Metal Scrap [269246] <- 2 objects (Tarnished Shield Dome)
+   rewards: Power Recycler [275688]
+
+92100 Anywhere But Here | L58 req54 | xp 4650 money 12788 | -
+   from: Veteran of the Third War [255009] L61 ELITE @ Hyjal 20.4,59.3
+   to:   obj Embroidered Scabbard [654121] @ Hyjal 8.8,46.5
+   unlocks: 96550 Battle Recall (L58 xp 1550)
+   text: Find the Veteran of the Third War's scabbard near Elderwild.
+
+92101 Lifted by Legacy | L58 req54 | xp 6200 money 17050 | -
+   from: Veteran of the Third War [255038] L61 ELITE @ Hyjal 8.8,46.5
+   to:   obj Carving [652438] @ Thousand Needles 31.9,24.1
+   pre:  96550 Battle Recall (L58 req54)
+   text: Find the Veteran of the Third War's markings of significance on the Great Lift.
+
+92102 Praise | L58 req54 | xp 6200 money 0 | -
+   from: Veteran of the Third War [255191] L61 ELITE @ Thousand Needles 31.9,24.5
+   to:   Veteran of the Third War [265375] L61 ELITE @ Hyjal 27.5,50.9
+   unlocks: 93567 Ends Meet (L58 xp 3100)
+   text: Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest.
+
+92171 Taking to New Heights | L58 req54 | xp 620 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Skylord Omnuron [254131] L60 ELITE @ Hyjal 54.3,64.0
+   pre:  93773 The Pact (L58 req54)
+   unlocks: 92500 A Bit of the Sky (L58 xp 620)
+   text: Travel to the Shrine of Aviana on Mount Hyjal and seek out Skylord Omnuron for aid.
+
+92317 Stolen Life | L58 req54 | xp 4650 money 12788 | DROP | mobs to 61
+   from: Marrosis [267113] L60 ELITE @ Hyjal 27.1,50.0
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  96939 The Balance of Life and Death (L58 req54)
+   unlocks: 90647 The Staff of the Mountain (L57 xp 6000)
+   items: Drop of Stolen Life [272973] <- 4 mobs (Death Wailer, Fleshflay Ravener, Forgotten Soldier...) RATE 3.2%
+
+92449 Blight No More | L58 req54 | xp 6200 money 0 | - | mobs to 58
+   from: Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   exclusive to: [95026]
+   unlocks: 90750 More Work? (L55 xp 560), 91688 To the Summit of Eternity (L59 xp 640)
+   kill: Forgotten Soldier [249247] L57-58 @ Hyjal 23.6,52.9 ; Fleshflay Ravener [249228] L57-58 @ Hyjal 23.9,54.7 (92)
+   rewards: Greaves of Mourning [275438]
+
+92500 A Bit of the Sky | L58 req54 | xp 620 money 0 | -
+   from: Skylord Omnuron [254131] L60 ELITE @ Hyjal 54.3,64.0
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  92171 Taking to New Heights (L58 req54)
+   unlocks: 90647 The Staff of the Mountain (L57 xp 6000)
+   items: The Jewel of the Horizon [272974] <- 1 objects (The Jewel of the Horizon)
+
+93510 Wake Memories | L58 req54 | xp 6200 money 0 | -
+   from: Veteran of the Third War [255038] L61 ELITE @ Hyjal 8.8,46.5
+   to:   obj Weathered Anchor [654126] @ Redridge 30.4,57.0
+   pre:  96550 Battle Recall (L58 req54)
+   text: Find the anchor on Lake Everstill the War Veteran remembers from childhood.
+
+93551 Praise | L58 req54 | xp 6200 money 0 | -
+   from: Veteran of the Third War [255305] L61 ELITE @ Redridge 30.5,57.0
+   to:   Veteran of the Third War [265375] L61 ELITE @ Hyjal 27.5,50.9
+   text: Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest.
+
+93773 The Pact | L58 req54 | xp 3100 money 0 | -
+   from: Dendrite Starblaze [11802] L60 @ Moonglade 56.2,30.6
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  95006 Stolen Power (L58 req54)
+   unlocks: 92171 Taking to New Heights (L58 xp 620), 96930 The Capricious Corvid (L58 xp 620)
+   text: Report back Ketharas on Mount Hyjal.
+
+93827 Windswept Wards | L58 req54 | xp 6200 money 21175 | SIDE? DROP | mobs to 59
+   from: Thobon Sapclaw [256660] L61 @ Hyjal 18.5,78.6
+   to:   Thobon Sapclaw [256660] L61 @ Hyjal 18.5,78.6
+   pre:  91697 Meet the Elders (L57 req54)
+   items: Enchanted Harpy Amulet [263028] <- 5 mobs (Wormwing Harpy, Wormwing Windwitch, Wormwing Ambusher...) RATE 58.6%
+
+93832 Shatter the Stonewatchers | L58 req54 | xp 4650 money 12788 | - | mobs to 58
+   from: Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   to:   Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   kill: Eternal Sentry [249237] L57-58 @ Hyjal 22.9,46.0
+
+95107 Deeproar Down | L58 req54 | xp 4650 money 0 | DROP | mobs to 58
+   from: Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   to:   Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   kill: Chieftain Deeproar [259875] L58 @ Hyjal 27.9,60.0 (13)
+   items: Broken Staff [268507] <- 1 mobs (Chieftain Deeproar) RATE 6.67%
+   rewards: Staff of the Deeproar [275291], Barkskin Scepter [275293], Deadwood Boomstick [275296]
+
+95108 Mystic Mix | L58 req54 | xp 4650 money 12788 | -
+   from: Elder Pinespeaker [256650] L61 @ Hyjal 21.8,79.4
+   to:   Elder Mistpaw [256627] L61 @ Hyjal 21.8,79.0
+   text: Kill two Deadwood Death Mystics and destroy two Deadwood Cauldrons within Deadwood Den.
+
+95378 The Hydra's Head | L58 req54 | xp 6200 money 19113 | DROP | mobs to 58
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   pre:  95319 Crystalline Collection (L57 req54)
+   unlocks: 96435 A Fitting End (L58 xp 620)
+   items: Bones of Tyaeha Darkoath [273291] <- 1 mobs (Tyaeha Darkoath) RATE 70.08% ; Bones of Dazka Shadowsleep [273292] <- 1 mobs (Dazka Shadowsleep) RATE 67.24% ; Bones of Frezzlie Popwhiz [273290] <- 1 mobs (Frezzlie Popwhiz) RATE 76.38%
+
+95379 A Revenge So Sweet | L58 req54 | xp 6200 money 19113 | - | mobs to 58
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   pre:  95319 Crystalline Collection (L57 req54)
+   kill: Brashann Grimdark [260440] L58 @ Hyjal 49.2,70.7 (20)
+
+96077 Belle's Ring | L58 req54 | xp 6200 money 0 | -
+   from: Daythor Brellan [264521] L60 @ Hyjal 15.6,52.1
+   to:   Michelle Belle [2329] L11 @ Elwynn 43.4,65.5
+   pre:  94832 Belle's Ring (L58 req54)
+   text: Deliver the ring to Michelle Belle at the Lion's Pride Inn in Elwynn Forest.
+   rewards: Thomas's Ring [273800]
+
+96131 An Oldstone But An Old Friend | L58 req54 | xp 620 money 0 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  96321 The Dying God (L58 req54)
+   unlocks: 92612 Aid from Moonglade (L58 xp 620)
+   text: Take the Faintly Glowing Branch to Ketharas.
+
+96255 Amalgamated Marrow | L58 req54 | xp 7750 money 25438 | GROUP ELITE | mobs to 58
+   from: obj Bone Pile [652449] @ Hyjal 40.8,80.3
+   to:   Felflick [263757] L56 @ Hyjal 48.6,73.5
+   pre:  96435 A Fitting End (L58 req54)
+   unlocks: 96322 A Revenge Now Bitter (L58 xp 7750)
+   kill: Awakened Fel Ash Slime [264306] L58 ELITE @ Hyjal 40.7,80.4
+
+96321 The Dying God | L58 req54 | xp 620 money 0 | -
+   from: Velician [278305] LNone @ Hyjal 36.7,78.2
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   unlocks: 96131 An Oldstone But An Old Friend (L58 xp 620)
+   text: Find someone on Mount Hyjal who may be interested in the Faintly Glowing Staff.
+
+96322 A Revenge Now Bitter | L58 req54 | xp 7750 money 0 | -
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  96255 Amalgamated Marrow (L58 req54)
+   text: Speak to Felflick.
+   rewards: Felflick's Fire Flicker [275837], Dirtwalker Pendant [275838]
+
+96435 A Fitting End | L58 req54 | xp 620 money 0 | -
+   from: Felflick [263757] L56 @ Hyjal 48.6,73.5
+   to:   obj Bone Pile [652449] @ Hyjal 40.8,80.3
+   pre:  95378 The Hydra's Head (L58 req54)
+   unlocks: 96255 Amalgamated Marrow (L58 xp 7750)
+   text: Throw the warlock bones onto the bone pile near the slime pools.
+
+96550 Battle Recall | L58 req54 | xp 1550 money 0 | -
+   from: obj Embroidered Scabbard [654121] @ Hyjal 8.8,46.5
+   to:   Veteran of the Third War [255038] L61 ELITE @ Hyjal 8.8,46.5
+   pre:  92100 Anywhere But Here (L58 req54)
+   unlocks: 92101 Lifted by Legacy (L58 xp 6200), 93510 Wake Memories (L58 xp 6200)
+   text: Use the Embroidered Scabbard to speak with the war veteran and hear his story at the overlook in Elderwild.
+
+96930 The Capricious Corvid | L58 req54 | xp 620 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   pre:  93773 The Pact (L58 req54)
+   unlocks: 96931 Heading Up the Mountain (L58 xp 620)
+   text: Return to the Curious Crow.
+
+96931 Heading Up the Mountain | L58 req54 | xp 620 money 0 | -
+   from: Curious Crow [257753] L60 ELITE @ Hyjal 48.3,85.7
+   to:   Jereman [267158] L60 ELITE @ Hyjal 41.1,45.2
+   pre:  96930 The Capricious Corvid (L58 req54)
+   unlocks: 96939 The Balance of Life and Death (L58 xp 620), 96964 A Clever Creature (L59 xp 640), 96978 Violent Venison (L57 xp 600)
+   text: Touch the Crow Effigy on the bridge overlooking the Cradle of Tranquility to call the Wild God, Jereman.
+
+96939 The Balance of Life and Death | L58 req54 | xp 620 money 0 | -
+   from: Jereman [267158] L60 ELITE @ Hyjal 41.1,45.2
+   to:   Marrosis [267113] L60 ELITE @ Hyjal 27.1,50.0
+   pre:  96931 Heading Up the Mountain (L58 req54)
+   unlocks: 92317 Stolen Life (L58 xp 4650), 96957 Bone Sweet Bone (L58 xp 4650)
+   text: Speak to the Wild God, Marrosis.
+
+96957 Bone Sweet Bone | L58 req54 | xp 4650 money 12788 | -
+   from: Marrosis [267113] L60 ELITE @ Hyjal 27.1,50.0
+   to:   Marrosis [267113] L60 ELITE @ Hyjal 27.1,50.0
+   pre:  96939 The Balance of Life and Death (L58 req54)
+   items: Sun-Bleached Bone [275927] <- 1 objects (Sun-Bleached Bonepile)
+
+91688 To the Summit of Eternity | L59 req54 | xp 640 money 900 | -
+   from: Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   to:   Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   pre:  92449 Blight No More (L58 req54) ; 92591 Final Death (L59 req57)
+   exclusive to: [95248]
+   text: Travel to the Summit of Eternity and speak with the druids about the survivor village.
+
+92169 Paying Back the Pact | L59 req54 | xp 8050 money 31769 | GROUP
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   pre:  90647 The Staff of the Mountain (L57 req54)
+   unlocks: 92833 Ve'han's Fall (L60 xp 8300)
+   text: Use the Staff of the Mountain on 10  members of the Blackthorne Pact on the Summit of Eternity to remove their wards and then kill them.
+
+92335 Ashes of the Legion Ascent | L59 req54 | xp 1600 money 0 | -
+   from: Renalard [259695] L55-60 @ Hyjal 60.0,49.4
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  96964 A Clever Creature (L59 req54)
+   unlocks: 90647 The Staff of the Mountain (L57 xp 6000)
+   items: Azgalor's Ashes [253239] <- 1 objects (Azgalor's Remains)
+
+92593 Avalanche of Corruption | L59 req54 | xp 3200 money 0 | -
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   pre:  96992 Resupply (L57 req54)
+   unlocks: 96494 Gathering Storm (L59 xp 640)
+   text: Enter Dae'gun and locate a high vantage point, then report details to Johun.
+
+92960 Siphoned Ephemeral Essence | L59 req54 | xp 6400 money 22713 | DROP | mobs to 59
+   from: Elaena Moonwhisper [263406] L57 @ Hyjal 43.8,32.2
+   to:   Elaena Moonwhisper [263406] L57 @ Hyjal 43.8,32.2
+   unlocks: 96003 Drawing Down the Malevolent (L60 xp 6600)
+   items: Ephemeral Essence [271220] <- 1 mobs (Defiling Hound) RATE 24.28%
+
+95273 Water of Hyjal | L59 req54 | xp 6400 money 0 | GROUP
+   from: Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   to:   Fennar Mossmane [256626] L61 @ Hyjal 20.2,78.0
+   text: Empty the Barkskin Purification Tonic provided by Fennar Mossmane in the water at the bottom of Deadwood Den.
+   rewards: Shallow Bindings [275390], Murkborn Girdle [275434]
+
+95793 Stemming the Demon Tide | L59 req54 | xp 6400 money 20556 | - | mobs to 59
+   from: Witherbeard [249052] L60 ELITE @ Hyjal 43.7,31.9
+   to:   Witherbeard [249052] L60 ELITE @ Hyjal 43.7,31.9
+   kill: Felguard Sentinel [249229] L58-59 @ Hyjal 50.9,36.4
+
+96025 As the Crow Flies | L59 req54 | xp 640 money 0 | -
+   from: Elaena Moonwhisper [263406] L57 @ Hyjal 43.8,32.2
+   to:   Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   pre:  96003 Drawing Down the Malevolent (L60 req54)
+   text: Meet Elaena's friend at the summit in Hyjal.
+
+96494 Gathering Storm | L59 req54 | xp 640 money 0 | -
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   pre:  92593 Avalanche of Corruption (L59 req54)
+   unlocks: 96529 A Shaw Deal (L59 xp 6400)
+   text: Find the Blackthorne reinforcement point at the entrance to Hyjal Summit.
+
+96529 A Shaw Deal | L59 req54 | xp 6400 money 18400 | -
+   from: Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   to:   Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   pre:  96494 Gathering Storm (L59 req54)
+   unlocks: 96676 Unsealing Blackthorne Pact (L59 xp 8050)
+   text: Bring the Blackthorne Information to Master Mathias Shaw in Stormwind.
+
+96676 Unsealing Blackthorne Pact | L59 req54 | xp 8050 money 0 | -
+   from: Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   to:   Johun "Punchy" Dillas [249234] L60 ELITE @ Hyjal 43.9,37.8
+   pre:  96529 A Shaw Deal (L59 req54)
+   text: Bring the Alliance Equipment to Johun "Punchy" Dillas in Hyjal.
+   rewards: Punchy's Punchers [275669], Stormwind Intelligence Seal [275685], Field Agent Beverage [275671]
+
+96964 A Clever Creature | L59 req54 | xp 640 money 0 | -
+   from: Jereman [267158] L60 ELITE @ Hyjal 41.1,45.2
+   to:   Renalard [259695] L55-60 @ Hyjal 60.0,49.4
+   pre:  96931 Heading Up the Mountain (L58 req54)
+   unlocks: 92335 Ashes of the Legion Ascent (L59 xp 1600), 96971 To Outfox a Demon (L59 xp 4800)
+   text: Speak to the Wild God Renalard.
+
+96971 To Outfox a Demon | L59 req54 | xp 4800 money 13800 | -
+   from: Renalard [259695] L55-60 @ Hyjal 60.0,49.4
+   to:   Renalard [259695] L55-60 @ Hyjal 60.0,49.4
+   pre:  96964 A Clever Creature (L59 req54)
+   items: Abandoned Supplies [275958] <- 1 objects (Abandoned Supplies)
+
+92329 Drum Up Trouble | L60 req54 | xp 8300 money 0 | GROUP
+   from: Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   to:   Kaylaena Springwhisper [249235] L60 @ Hyjal 60.1,61.2
+   pre:  92328 Siegecraft (L56 req54)
+   unlocks: 93444 Bait the Beast (L60 xp 8300)
+   text: Walk to the ridge south of Kaylaena's workshop and find a way to make a loud distracting commotion to draw the chimaera Ghansurok in range to be attacked.
+   rewards: Copper Plated Pipe [275701], Glaive Thrower Muffler [275700], Yaely's Mending Tool [275698]
+
+92833 Ve'han's Fall | L60 req54 | xp 8300 money 33900 | GROUP ELITE | mobs to 60
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   pre:  92169 Paying Back the Pact (L59 req54)
+   unlocks: 93848 Work Well Done (L60 xp 6600)
+   kill: Ve'han Talongrasp [267182] L60 ELITE @ Hyjal 75.8,34.6 (18)
+
+93127 Summit Sentries | L60 req54 | xp 4950 money 0 | -
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   pre:  93407 A Thorn in the Paw (L60 req57)
+   text: Reactivate the sentinel stones north, west, and south around the Blackthorne cultists.
+   rewards: Whitemane's Plateau [275666], Summit Drape [275668]
+
+93422 Blackthorne Blackout | L60 req54 | xp 8300 money 29400 | GROUP DROP ELITE | mobs to 60
+   from: Rhylin Stonethorn [255151] L60 @ Hyjal 70.7,51.2
+   to:   Rhylin Stonethorn [255151] L60 @ Hyjal 70.7,51.2
+   kill: Blackthorne Courier [264508] L60 ELITE @ Hyjal 75.6,34.0 (112)
+   items: Blackthorne Intelligence [273772] <- 1 mobs (Blackthorne Courier) all-elite RATE 76.77%
+
+93848 Work Well Done | L60 req54 | xp 6600 money 0 | -
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   pre:  92833 Ve'han's Fall (L60 req54)
+   text: Return to Ketharas and inform him of what occurred at the Summit of Eternity.
+   rewards: Wild Wristguards [275739], Ring of Nature's Cycles [275740], Ketharas' Linked Belt [275741], Horn of Ve'han [275736], Hermit's Pauldron [275737]
+
+96003 Drawing Down the Malevolent | L60 req54 | xp 6600 money 0 | ELITE | mobs to 60
+   from: Elaena Moonwhisper [263406] L57 @ Hyjal 43.8,32.2
+   to:   Elaena Moonwhisper [263406] L57 @ Hyjal 43.8,32.2
+   pre:  92960 Siphoned Ephemeral Essence (L59 req54)
+   unlocks: 96025 As the Crow Flies (L59 xp 640)
+   kill: Bethra'zel the Feeble [263394] L60 ELITE @ Hyjal 58.5,33.2 (5) ; Mazzogore [252457] L60 ELITE @ Hyjal 50.3,37.7 (9)
+   rewards: Depleted Eye of Influence [275630]
+
+96301 Power Wash | L60 req54 | xp 1650 money 0 | -
+   from: Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   to:   Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   text: Enter the Well of Eternity and observe its effects on the Venom-dripping Heart.
+
+96303 Memory Mist | L60 req54 | xp 3300 money 0 | -
+   from: Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   to:   Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   pre:  93584 Cult Closure (L60 req56)
+   text: Use the Enchanted Branch to release 5 wisps around Nordrassil.
+
+99670 Return to Jereman | L60 req54 | xp 660 money 0 | -
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Jereman [267158] L60 ELITE @ Hyjal 41.1,45.2
+   text: Return to Jereman at the Cradle of Tranquility.
+   rewards: Jereman's Bauble [275738]
+
+92959 The Dying Ancients | L56 req55 | xp 7300 money 0 | GROUP
+   from: Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   to:   Fraxinus [248366] L60 ELITE @ Hyjal 53.3,84.3
+   pre:  91770 Bark Bite (L56 req54)
+   text: Hunt down and destroy the corrupted ancient Sunderbark, then plant a seed in his remains.
+   rewards: Sunderbark Vigil [276754]
+
+92147 Highfeather Helper | L58 req55 | xp 6200 money 20029 | DROP | mobs to 59
+   from: Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   to:   Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   items: Wormwing Pinfeather [268997] <- 7 mobs (Wormwing Harpy, Wormwing Windwitch, Wormwing Ambusher...) RATE 55.3%
+
+96145 Past Wing and Claw | L58 req55 | xp 620 money 0 | -
+   from: Lisbael Highfeather [268168] L57-60 @ Hyjal 42.1,52.1
+   to:   Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   text: Seek Phoebe Highfeather at the Shrine of Aviana.
+
+96252 Tarnished Treasures | L58 req55 | xp 3100 money 0 | -
+   from: Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   to:   Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   items: Tarnished Highfeather Bangle [273164] <- 1 objects (Tarnished Highfeather Bangle)
+   rewards: Highfeather Bangle [275831]
+
+96296 Fetid Corruption | L58 req55 | xp 4650 money 12788 | -
+   from: obj Corrupted Growth [651409] @ Hyjal 48.5,56.3
+   to:   Phoebe Highfeather [260825] L60-61 @ Hyjal 54.5,63.9
+   objects: obj Corrupted Growth [651409] @ Hyjal 48.5,56.3
+
+91883 Spear of the Skylord | L59 req55 | xp 4800 money 13800 | DROP | mobs to 59
+   from: Skylord Omnuron [254131] L60 ELITE @ Hyjal 54.3,64.0
+   to:   Skylord Omnuron [254131] L60 ELITE @ Hyjal 54.3,64.0
+   items: Omnuron's Spear [268998] <- 2 mobs (Zarrat Wormwing, Searshrike Wormwing) RATE 55.2%
+
+93406 Unfrozen Deliveries | L56 req56 | xp 4350 money 10875 | DROP | mobs to 58
+   from: Innkeeper Vizzie [11118] L30 @ Winterspring 61.4,38.8
+   to:   Innkeeper Vizzie [11118] L30 @ Winterspring 61.4,38.8
+   pre:  93197 Mending Communications (L58 req56)
+   unlocks: 93269 Top of the Post (L58 xp 620)
+   items: Missing Mail [258323] <- 5 mobs (Rogue Ice Thistle, Ice Thistle Yeti, Ice Thistle Matriarch...) RATE 9.1%
+
+96979 Sacred Refreshment | L57 req56 | xp 1500 money 0 | -
+   from: Galvinquam Leafsyre [267109] L58 @ Hyjal 32.9,54.4
+   to:   Galvinquam Leafsyre [267109] L58 @ Hyjal 32.9,54.4
+   unlocks: 96991 Trail Assist (L59 xp 4800)
+   text: Fill Galvinquam Leafsyre's drinking gourd at the waterfall ahead.
+
+93197 Mending Communications | L58 req56 | xp 3100 money 0 | -
+   from: Sebelia [243815] L60 @ Hyjal 70.9,51.5
+   to:   Innkeeper Vizzie [11118] L30 @ Winterspring 61.4,38.8
+   unlocks: 93406 Unfrozen Deliveries (L56 xp 4350)
+   text: Take mail parcels from Sebelia at the summit camp on Mount Hyjal to Innkeeper Vizzie in Everlook.
+
+93269 Top of the Post | L58 req56 | xp 620 money 0 | -
+   from: Innkeeper Vizzie [11118] L30 @ Winterspring 61.4,38.8
+   to:   Sebelia [243815] L60 @ Hyjal 70.9,51.5
+   pre:  93406 Unfrozen Deliveries (L56 req56)
+   text: Take mail from Everlook up to Innkeeper Sebelia on the summit of Mount Hyjal.
+   rewards: Hyjal Postal Satchel [260307], Hyjal Postal Clasp [260308]
+
+93567 Ends Meet | L58 req56 | xp 3100 money 4500 | -
+   from: Veteran of the Third War [265375] L61 ELITE @ Hyjal 27.5,50.9
+   to:   Veteran of the Third War [265375] L61 ELITE @ Hyjal 27.5,50.9
+   pre:  92102 Praise (L58 req54)
+   unlocks: 96558 Soldier's Solace (L60 xp 8300)
+   text: Allow the Veteran of the Third War to tell his story at the broken cannon in Mourning's Rest.
+
+92017 Cleansing Winds | L59 req56 | xp 4800 money 15956 | DROP | mobs to 59
+   from: Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   to:   Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   unlocks: 92016 Rootwork (L60 xp 3300), 96302 Arch Absolution (L60 xp 3300)
+   items: Grand Hippogryph Feather [274287] <- 1 mobs (Mountain Squallclimber) RATE 43.07% ; Oily Chimaera Hair [274288] <- 1 mobs (Wildbreath Chimaerok) RATE 46.14%
+
+96959 Blademaster's Bonfires | L59 req56 | xp 3200 money 0 | -
+   from: Yashiro [267121] L60 ELITE @ Hyjal 49.3,32.6
+   to:   Yashiro [267121] L60 ELITE @ Hyjal 49.3,32.6
+   unlocks: 96983 Yashiro's Windwalk (L60 xp 8300)
+   text: Light the two bonfires in Dae'gun and return to Yashiro.
+
+96991 Trail Assist | L59 req56 | xp 4800 money 13800 | -
+   from: Galvinquam Leafsyre [267109] L58 @ Hyjal 32.9,54.4
+   to:   Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   pre:  96979 Sacred Refreshment (L57 req56)
+   text: Deliver Galvinquam's Belongings to Marn Euhron in the Summit.
+
+97009 Maerion's Misery | L59 req56 | xp 6400 money 18400 | DROP | mobs to 59
+   from: Maerion Thaelemaches [267097] L60 ELITE @ Hyjal 63.4,26.1
+   to:   Maerion Thaelemaches [267097] L60 ELITE @ Hyjal 63.4,26.1
+   unlocks: 97010 Blind Vengeance (L59 xp 3200)
+   items: Felhound Spike [276100] <- 1 mobs (Defiling Hound) RATE 35.34%
+
+97010 Blind Vengeance | L59 req56 | xp 3200 money 0 | -
+   from: Maerion Thaelemaches [267097] L60 ELITE @ Hyjal 63.4,26.1
+   to:   Maerion Thaelemaches [267097] L60 ELITE @ Hyjal 63.4,26.1
+   pre:  97009 Maerion's Misery (L59 req56)
+   text: Climb to the top of the Horde Mage Tower and throw an Explosive Runeshard to signal for Maerion Thaelemaches to launch his attack on the demons.
+   rewards: Thaelemaches' Talisman [276337]
+
+92016 Rootwork | L60 req56 | xp 3300 money 0 | -
+   from: Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   to:   Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   pre:  92017 Cleansing Winds (L59 req56)
+   text: Enter the Well of Eternity and examine the roots of Nordrassil.
+
+92533 Twisted Tools | L60 req56 | xp 6600 money 0 | DROP | mobs to 60
+   from: Toron Rockhoof [243855] L60 @ Hyjal 68.9,48.4
+   to:   Toron Rockhoof [243855] L60 @ Hyjal 68.9,48.4
+   unlocks: 93444 Bait the Beast (L60 xp 8300)
+   items: Wicked Ritualist's Kris [273832] <- 2 mobs (Blackthorne Cultist, Blackthorne Outrunner) RATE 8.7% ; Recoiling Gnarlybark Staff [273828] <- 2 mobs (Blackthorne Adept, Blackthorne Priest) RATE 8.3%
+   rewards: Reforged Spear [275645], Cleansed Ritual Kris [275647], Purified Gnarlybark Staff [275648]
+
+93444 Bait the Beast | L60 req56 | xp 8300 money 0 | GROUP
+   from: Fayran Elthas [41861] L60 ELITE @ Hyjal 68.7,46.8
+   to:   Fayran Elthas [41861] L60 ELITE @ Hyjal 68.7,46.8
+   pre:  92329 Drum Up Trouble (L60 req54) ; 92533 Twisted Tools (L60 req56) ; 93407 A Thorn in the Paw (L60 req57)
+   text: Kill a Nightsaber Guardian, then bait out and kill Ghansurok using the Nightsaber Guardian haunch on the northern ridge of the summit.  Return with the heart of the chimaera.
+   rewards: Ghansurok Hide Tunic [275708], Chimaera Wing Cape [275711]
+
+93584 Cult Closure | L60 req56 | xp 6600 money 24300 | - | mobs to 60
+   from: Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   to:   Thisalee Crow [254915] L60 @ Hyjal 69.0,50.0
+   unlocks: 96303 Memory Mist (L60 xp 3300)
+   kill: Blackthorne Cultist [249551] L60 @ Hyjal 72.3,40.4 ; Blackthorne Adept [264570] L60 @ Hyjal 73.0,34.2
+
+96302 Arch Absolution | L60 req56 | xp 3300 money 0 | -
+   from: Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   to:   Marn Euhorn [264795] L60 @ Hyjal 68.3,46.7
+   pre:  92017 Cleansing Winds (L59 req56)
+   text: Take Marn's incense and allow the smoke to ward the air around Archimonde's remains.
+
+96558 Soldier's Solace | L60 req56 | xp 8300 money 0 | GROUP
+   from: Veteran of the Third War [265375] L61 ELITE @ Hyjal 27.5,50.9
+   to:   obj Battle Cache [613848] @ Hyjal 29.0,52.8
+   pre:  93567 Ends Meet (L58 req56)
+   text: Recover the Battle Cache buried on Mount Hyjal.
+   rewards: Kanai's Knife [274383], Toy Soldier [274386], Illegible Dogtags [274384], Fishing Trip [274800]
+
+96561 Last Wishes | L60 req56 | xp 3300 money 0 | NOSTART
+   from: ?
+   to:   obj Broken Fishing Basket [654150] @ Hyjal 35.7,45.2
+   items: Fishing Trip [274800] <- no source in qdb
+
+96983 Yashiro's Windwalk | L60 req56 | xp 8300 money 0 | GROUP ELITE | mobs to 61
+   from: Yashiro [267121] L60 ELITE @ Hyjal 49.3,32.6
+   to:   Yashiro [267121] L60 ELITE @ Hyjal 49.3,32.6
+   pre:  96959 Blademaster's Bonfires (L59 req56)
+   kill: Doomguard Xarkul [267439] L61 ELITE @ Hyjal 61.5,31.6 (43)
+   rewards: Polished Doomguard Edge [276335], Yashiro's Spirit Bead [276336]
+
+97490 Halt the Hail | L60 req56 | xp 6600 money 0 | GROUP DROP ELITE | mobs to 60
+   from: Umaron Stragarelm [11757] L42 @ Winterspring 61.9,38.2
+   to:   Umaron Stragarelm [11757] L42 @ Winterspring 61.9,38.2
+   items: Hailspite Frostmoss [278091] <- 1 mobs (Hailspite) all-elite RATE 92.96%
+   rewards: Hailgiant's Fists [281279], Mountain Climbers [281280], Frost's Whisper Pendant [281281]
+
+92591 Final Death | L59 req57 | xp 6400 money 0 | DROP | mobs to 60
+   from: Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   to:   Sefira Everbright [244517] L60 @ Hyjal 15.7,54.7
+   unlocks: 91688 To the Summit of Eternity (L59 xp 640)
+   items: Reanimator's Amulet [268573] <- 1 mobs (Scourge Reanimator) RATE 91.29%
+   rewards: Lichbane [275347]
+
+93407 A Thorn in the Paw | L60 req57 | xp 6600 money 23300 | -
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   unlocks: 93127 Summit Sentries (L60 xp 4950), 93444 Bait the Beast (L60 xp 8300), 93547 A Thorny Solution (L60 xp 1650)
+   items: Thorn Seed [263227] <- 1 objects (Thorn Bush)
+
+93521 Challenger of the Gods | L60 req57 | xp 1650 money 2300 | -
+   from: obj Bookshelf [710894] @ Hyjal 76.9,35.4
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   text: Take Ve'han's Research Notes to Tiala Whitemane.
+
+93547 A Thorny Solution | L60 req57 | xp 1650 money 2300 | -
+   from: Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   to:   Tiala Whitemane [40833] L60 @ Hyjal 68.8,50.6
+   pre:  93407 A Thorn in the Paw (L60 req57)
+   text: Plant thorn seeds near the inn, the storage tower, and the grouping of trees at the loyalist druid camp.
+   rewards: Bramblebark Barrier [275649]

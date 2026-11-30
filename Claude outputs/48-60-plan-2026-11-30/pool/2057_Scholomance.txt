@@ -1,0 +1,84 @@
+# Scholomance (category 2057): 12 quests, 79,050 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+5343 Barov Family Fortune | L60 req52 | xp 6600 money 28800 | DUNGEON
+   from: Weldon Barov [11023] L60 ELITE @ W Plaguelands 43.5,83.7
+   to:   Weldon Barov [11023] L60 ELITE @ W Plaguelands 43.5,83.7
+   unlocks: 5344 The Last Barov (L60 xp 8300)
+   items: The Deed to Brill [13471] <- 1 objects (The Deed to Brill) ; The Deed to Caer Darrow [13448] <- 1 objects (The Deed to Caer Darrow) ; The Deed to Southshore [13450] <- 1 objects (The Deed to Southshore) ; The Deed to Tarren Mill [13451] <- 1 objects (The Deed to Tarren Mill)
+
+5529 Plagued Hatchlings | L58 req55 | xp 6200 money 21175 | DUNGEON | mobs to 59
+   from: Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   unlocks: 5582 Healthy Dragon Scale (L58 xp None)
+   kill: Plagued Hatchling [10678] L57-59 @ Scholomance -1.0,-1.0
+
+5582 Healthy Dragon Scale | L58 req55 | xp None money 0 | NOXP DUNGEON
+   from: item Healthy Dragon Scale [13920]
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   pre:  5529 Plagued Hatchlings (L58 req55)
+   text: Bring the Healthy Dragon Scale to Betina Bigglezink at the Light's Hope Chapel in Eastern Plaguelands.
+
+5382 Doctor Theolen Krastinov, the Butcher | L60 req55 | xp 6600 money 19800 | DUNGEON | mobs to 60
+   from: Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   to:   Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   unlocks: 5515 Krastinov's Bag of Horrors (L60 xp 6600)
+   kill: Doctor Theolen Krastinov [11261] L60 ELITE @ Scholomance -1.0,-1.0
+   objects: obj Remains of Eva Sarkhoff [176544] @ Scholomance -1.0,-1.0 ; obj Remains of Lucien Sarkhoff [176545] @ Scholomance -1.0,-1.0
+
+5383 Krastinov's Bag of Horrors | L60 req55 | xp 6600 money 19800 | SIDE? DUNGEON NOTINQDB NOSTART NOEND
+   from: ?
+   to:   ?
+
+5384 Kirtonos the Herald | L60 req55 | xp 8300 money 0 | DUNGEON | mobs to 60
+   from: Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   to:   Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   pre:  5515 Krastinov's Bag of Horrors (L60 req55)
+   unlocks: 5461 The Human, Ras Frostwhisper (L60 xp 6600)
+   kill: Kirtonos the Herald [10506] L60 ELITE @ Scholomance -1.0,-1.0
+   rewards: Penelope's Rose [15805], Mirah's Song [15806], Spectral Essence [13544]
+
+5515 Krastinov's Bag of Horrors | L60 req55 | xp 6600 money 19800 | DUNGEON DROP | mobs to 61
+   from: Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   to:   Eva Sarkhoff [11216] L54 @ W Plaguelands 70.2,73.7
+   pre:  5382 Doctor Theolen Krastinov, the Butcher (L60 req55)
+   unlocks: 5384 Kirtonos the Herald (L60 xp 8300)
+   items: Krastinov's Bag of Horrors [13725] <- 1 mobs (Jandice Barov) all-elite RATE 14.34%
+
+4771 Dawn's Gambit | L60 req57 | xp 9950 money 27000 | DUNGEON | mobs to 60
+   from: Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   pre:  5531 Betina Bigglezink (L60 req57)
+   kill: Vectus [10432] L60 ELITE @ Scholomance -1.0,-1.0
+   rewards: Windreaper [15853], Dancing Sliver [15854]
+
+5466 The Lich, Ras Frostwhisper | L60 req57 | xp 9950 money 0 | DUNGEON DROP | mobs to 62
+   from: Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   to:   Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   pre:  5465 Soulbound Keepsake (L60 req57)
+   items: Human Head of Ras Frostwhisper [13626] <- 1 mobs (Ras Frostwhisper) all-elite RATE 1.45%
+   rewards: Warblade of Caer Darrow [13982], Crown of Caer Darrow [13986], Darrowspike [13984], Darrowshire Strongguard [14002]
+
+5531 Betina Bigglezink | L60 req57 | xp 1650 money 0 | DUNGEON
+   from: Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   to:   Betina Bigglezink [11035] L57 @ E Plaguelands 71.7,49.9
+   pre:  5522 Leonid Barthalomew (L60 req57)
+   unlocks: 4771 Dawn's Gambit (L60 xp 9950)
+   text: Bring the Frozen Eggs to Betina Bigglezink.
+
+8969 The Left Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | DUNGEON DROP | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8962 Components of Importance (L60 req58) ; 8963 Components of Importance (L60 req58) ; 8964 Components of Importance (L60 req58) ; 8965 Components of Importance (L60 req58)
+   exclusive to: [8966, 8967, 8968]
+   unlocks: 8970 I See Alcaz Island In Your Future... (L60 xp 6600)
+   kill: Kormok [16118] L58-60 ELITE @ Scholomance -1.0,-1.0
+   items: Left Piece of Lord Valthalak's Amulet [21984] <- 5 mobs (Mor Grayhoof, Isalien, Jarien...) all-elite RATE ?
+
+8992 The Right Piece of Lord Valthalak's Amulet | L60 req58 | xp 8300 money 24900 | DUNGEON | mobs to 60
+   from: Bodley [16033] L60 @ 10074 48.9,63.9
+   to:   Bodley [16033] L60 @ 10074 48.9,63.9
+   pre:  8985 More Components of Importance (L60 req58) ; 8986 More Components of Importance (L60 req58) ; 8987 More Components of Importance (L60 req58) ; 8988 More Components of Importance (L60 req58)
+   exclusive to: [8989, 8990, 8991]
+   unlocks: 8994 Final Preparations (L60 xp 6600)
+   kill: Kormok [16118] L58-60 ELITE @ Scholomance -1.0,-1.0
+   items: Lord Valthalak's Amulet [22048] <- no source in qdb

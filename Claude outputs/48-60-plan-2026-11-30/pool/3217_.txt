@@ -1,0 +1,16 @@
+# 3217 (category 3217): 3 quests, 1,980 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+97270 Brawl at the Maul | L60 req55 | xp 660 money 0 | PVP NOSTART
+   from: ?
+   to:   Griniblix the Spectator [14395] L57 @ no spawn
+   text: Speak with Griniblix the Spectator above the Maul in Dire Maul.
+
+99233 Brawl at the Maul | L60 req55 | xp 660 money 0 | PVP NOSTART
+   from: ?
+   to:   Griniblix the Spectator [14395] L57 @ no spawn
+   text: Speak with Griniblix the Spectator above the Maul in Dire Maul.
+
+99234 Brawl at the Maul | L60 req55 | xp 660 money 0 | PVP NOSTART NOEND
+   from: ?
+   to:   ?
+   text: Speak with Griniblix the Spectator above the Maul in Dire Maul.

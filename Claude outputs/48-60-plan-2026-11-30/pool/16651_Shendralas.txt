@@ -1,0 +1,85 @@
+# Shen'dralas (category 16651): 13 quests, 34,320 XP; clean (no drop / elite / group / dungeon / skill flag) 10 quests 21,670 XP
+
+96010 Fragments of the Pylons | L41 req35 | xp 2450 money 0 | PRECHAIN
+   from: Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   to:   Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   pre:  92914 Strange Pylons (L43 req35)
+   unlocks: 96018 Powering the Pylons (L43 xp 3600)
+   items: Pylon Fragment [255656] <- 1 objects (Pylon Shard) ; Pylon Shard [255657] <- 1 objects (Pylon Shard)
+
+92914 Strange Pylons | L43 req35 | xp 3600 money 3000 | PRECHAIN
+   from: obj Shen'dralar Pylon [577959] @ Shen'dralas 43.7,34.3 / obj Shen'dralar Pylon [577960] @ Shen'dralas 73.3,23.1
+   to:   Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   unlocks: 96010 Fragments of the Pylons (L41 xp 2450)
+   text: Explore Shen'dralas in an effort to find other pylons like the one you found.
+
+93016 A Brief History Lesson | L43 req35 | xp 360 money 0 | PRECHAIN
+   from: Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   to:   Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   pre:  96018 Powering the Pylons (L43 req35)
+   unlocks: 93394 Meeting the Magister (L43 xp 360)
+   text: Speak with Mordent Evenshade in Shen'dralas for information about the crystals you repaired.
+
+93341 Forlorn Gardens | L43 req35 | xp 1800 money 0 | PRECHAIN
+   from: Mithera [254578] L60 @ Shen'dralas 53.3,76.0
+   to:   Mithera [254578] L60 @ Shen'dralas 53.3,76.0
+   pre:  93394 Meeting the Magister (L43 req35)
+   unlocks: 93362 What They've Done to My Peonies (L43 xp 3600), 93594 Word of the Woods (L43 xp 360)
+   text: Investigate the Forlorn Gardens near Shen'dralas and then return to Mithera at the nearby temple.
+
+93394 Meeting the Magister | L43 req35 | xp 360 money 0 | PRECHAIN
+   from: Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   to:   Magister Kirandis [254656] L60 @ Shen'dralas 47.4,76.5
+   pre:  93016 A Brief History Lesson (L43 req35)
+   unlocks: 93341 Forlorn Gardens (L43 xp 1800), 93450 Phantasmal Problems (L42 xp 860), 99257 A Heart of Crystal (L43 xp 3600)
+   text: Locate Magister Kirandis inside the temple of Shen'dralas.
+
+93594 Word of the Woods | L43 req35 | xp 360 money 0 | PRECHAIN
+   from: Mithera [254578] L60 @ Shen'dralas 53.3,76.0
+   to:   Woodwyrd [254674] L60 ELITE @ Shen'dralas 69.7,71.8
+   pre:  93341 Forlorn Gardens (L43 req35)
+   unlocks: 93404 Rot and Regret (L49 xp 5700)
+   text: Find Woodwyrd in the Forlorn Gardens at Shen'dralas in the Desolace.
+
+96018 Powering the Pylons | L43 req35 | xp 3600 money 0 | PRECHAIN
+   from: Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   to:   Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   pre:  96010 Fragments of the Pylons (L41 req35)
+   unlocks: 93016 A Brief History Lesson (L43 xp 360)
+   text: Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.
+
+93568 Partially Digested Collar | L45 req35 | xp 3900 money 0 | NOSTART DROP | mobs to 43
+   from: ?
+   to:   Liranne [255385] L60 @ Shen'dralas 47.5,65.6
+   items: Partially Digested Collar [259461] <- 1 mobs (Prowler) RATE 50.21%
+
+93574 Corpsefeeder's Carapace | L45 req35 | xp 4850 money 13000 | SIDE? NOSTART DROP ELITE | mobs to 45
+   from: ?
+   to:   Kog'thug the Brave [253527] L43 ELITE @ Shen'dralas 72.7,31.2
+   items: Corpsefeeder's Carapace [259893] <- 1 mobs (Corpsefeeder) all-elite RATE 90.74%
+   rewards: Corpsefeeder's Shedding [271810], Clacking Carapace Spaulders [271811], Discarded Circlet [271812]
+
+93601 Passing the Blame | L45 req35 | xp 390 money 600 | -
+   from: Woodwyrd [254674] L60 ELITE @ Shen'dralas 69.7,71.8
+   to:   Kog'thug the Brave [253527] L43 ELITE @ Shen'dralas 72.7,31.2
+   pre:  93404 Rot and Regret (L49 req35)
+   unlocks: 93604 Agamaggan's Blood (L45 xp 3900)
+   text: Seek out a quilboar of significance at the Bristleback Retreat.
+
+93606 Not on Squealing Terms | L45 req35 | xp 3900 money 0 | SIDE?
+   from: Kog'thug the Brave [253527] L43 ELITE @ Shen'dralas 72.7,31.2
+   to:   Quolga the Wise [255678] L42-43 ELITE @ Shen'dralas 58.1,14.8
+   pre:  93604 Agamaggan's Blood (L45 req35)
+   items: Benevolent Bouquet [260244] <- no source in qdb
+   rewards: Forlorn Necklace [260247], Rejected Roses [271618]
+
+93609 Forlorn Necklace | L45 req35 | xp 4850 money 13000 | NOSTART
+   from: ?
+   to:   Mithera [254578] L60 @ Shen'dralas 53.3,76.0
+   items: Forlorn Necklace [260247] <- no source in qdb
+   rewards: Amulet of Vengeance [272184], Amulet of Forgiveness [272185]
+
+93644 Tattered Journal | L45 req35 | xp 3900 money 6500 | DROP | mobs to 43
+   from: item Tattered Journal [260347]
+   to:   Mordent Evenshade [253471] L60 ELITE @ Shen'dralas 35.2,46.6
+   items: Tattered Journal [260347] <- 2 mobs (Outcast Necromancer, Magram Necromancer) RATE 14.4%

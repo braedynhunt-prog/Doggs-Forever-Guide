@@ -1,0 +1,42 @@
+# Arathi (category 45): 6 quests, 20,150 XP; clean (no drop / elite / group / dungeon / skill flag) 3 quests 6,750 XP
+
+642 The Princess Trapped | L37 req30 | xp 2850 money 4000 | PRECHAIN DROP | mobs to 38
+   from: obj Shards of Myzrael [138492] @ Arathi 62.5,33.7
+   to:   obj Iridescent Shards [2701] @ Arathi 84.3,30.9
+   unlocks: 651 Stones of Binding (L38 xp 2850)
+   items: Mote of Myzrael [4435] <- 3 mobs (Drywhisker Kobold, Drywhisker Surveyor, Drywhisker Digger) RATE 30.4%
+
+651 Stones of Binding | L38 req30 | xp 2850 money 4500 | PRECHAIN
+   from: obj Iridescent Shards [2701] @ Arathi 84.3,30.9
+   to:   obj Stone of Inner Binding [2702] @ Arathi 36.2,57.4
+   pre:  642 The Princess Trapped (L37 req30)
+   unlocks: 652 Breaking the Keystone (L42 xp 3450)
+   items: Burning Key [4483] <- 1 objects (Stone of West Binding) ; Cresting Key [4484] <- 1 objects (Stone of East Binding) ; Thundering Key [4485] <- 1 objects (Stone of Outer Binding)
+
+653 Myzrael's Allies | L40 req30 | xp 2350 money 0 | PRECHAIN
+   from: obj Keystone [2688] @ Arathi 36.1,58.1
+   to:   Gerrig Bonegrip [2786] L30 @ Ironforge 50.8,5.6
+   pre:  652 Breaking the Keystone (L42 req30)
+   unlocks: 687 Theldurin the Lost (L40 xp 1550)
+   text: Speak with Gerrig Bonegrip in the Forlorn Cavern of Ironforge.
+
+687 Theldurin the Lost | L40 req30 | xp 1550 money 0 | PRECHAIN
+   from: Gerrig Bonegrip [2786] L30 @ Ironforge 50.8,5.6 / Zaruk [2787] L60 @ Arathi 74.5,35.6
+   to:   Theldurin the Lost [2785] L30 @ Badlands 51.2,76.8
+   pre:  653 Myzrael's Allies (L40 req30) ; 688 Myzrael's Allies (HORDE)
+   unlocks: 692 The Lost Fragments (L41 xp 3300)
+   text: Find Theldurin the Lost.
+
+652 Breaking the Keystone | L42 req30 | xp 3450 money 0 | PRECHAIN GROUP DROP ELITE | mobs to 42
+   from: obj Stone of Inner Binding [2702] @ Arathi 36.2,57.4
+   to:   obj Keystone [2688] @ Arathi 36.1,58.1
+   pre:  651 Stones of Binding (L38 req30)
+   unlocks: 653 Myzrael's Allies (L40 xp 2350)
+   items: Rod of Order [4469] <- 1 mobs (Fozruk) all-elite RATE 88.43%
+
+656 Summoning the Princess | L50 req30 | xp 7100 money 14500 | GROUP DROP ELITE | mobs to 44
+   from: Theldurin the Lost [2785] L30 @ Badlands 51.2,76.8
+   to:   obj Shards of Myzrael [138492] @ Arathi 62.5,33.7
+   pre:  692 The Lost Fragments (L41 req30)
+   items: Eldritch Shackles [4473] <- 1 mobs (Myzrael) all-elite RATE 92.5%
+   rewards: Pulsating Crystalline Shard [4743]

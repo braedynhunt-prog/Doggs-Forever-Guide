@@ -1,0 +1,63 @@
+# Moonglade (category 493): 9 quests, 52,020 XP; clean (no drop / elite / group / dungeon / skill flag) 5 quests 20,570 XP
+
+1124 Wasteland | L55 req54 | xp 2800 money 0 | -
+   from: Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   to:   Layo Starstrike [13220] L55 @ Silithus 81.9,18.9
+   pre:  1123 Rabine Saturna (HORDE) ; 6762 Rabine Saturna (L55 req54)
+   unlocks: 1125 The Spirits of Southwind (L55 xp 5650)
+   text: Speak with Layo Starstrike near the Valor's Rest graveyard of Silithus, showing him Rabine's Letter.
+
+1185 Under the Chitin Was... | L57 req54 | xp 3000 money 0 | -
+   from: Umber [11939] L55 @ Moonglade 44.9,35.6
+   to:   Umber [11939] L55 @ Moonglade 44.9,35.6
+   pre:  6845 Uncovering Past Secrets (L57 req54)
+
+6845 Uncovering Past Secrets | L57 req54 | xp 7550 money 17000 | -
+   from: Umber [11939] L55 @ Moonglade 44.9,35.6
+   to:   Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   pre:  6844 Umber, Archivist (L57 req54)
+   unlocks: 1185 Under the Chitin Was... (L57 xp 3000)
+   text: Speak with Rabine Saturna in the village of Nighthaven, Moonglade.
+   rewards: Ring of Living Stone [18400], Glowing Crystal Ring [18402]
+
+92612 Aid from Moonglade | L58 req54 | xp 620 money 0 | -
+   from: Ketharas [256222] L60 @ Hyjal 73.3,81.9
+   to:   Dendrite Starblaze [11802] L60 @ Moonglade 56.2,30.6
+   pre:  96131 An Oldstone But An Old Friend (L58 req54)
+   unlocks: 96209 The Ancient, Orokai (L58 xp 620)
+   text: Travel to Nighthaven, in Moonglade, and ask Dendrite Starblaze for assistance on Ketharas' behalf.
+
+5526 Shards of the Felvine | L60 req56 | xp 8300 money 0 | DUNGEON
+   from: Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   to:   Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   pre:  5527 A Reliquary of Purity (L60 req56)
+   items: Sealed Reliquary of Purity [18540] <- no source in qdb
+   rewards: Milli's Shield [18535], Milli's Lexicon [18536]
+
+5527 A Reliquary of Purity | L60 req56 | xp 6600 money 19800 | -
+   from: Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   to:   Rabine Saturna [11801] L60 @ Moonglade 51.7,45.1
+   unlocks: 5526 Shards of the Felvine (L60 xp 8300)
+   items: Reliquary of Purity [22201] <- 1 objects (Dusty Reliquary)
+
+8735 The Nightmare's Corruption | L60 req60 | xp 6600 money 0 | RAID DROP REP[910, 0] | mobs to 63
+   from: Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   to:   Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   pre:  8734 Tyrande and Remulos (L60 req60)
+   unlocks: 8736 The Nightmare Manifests (L60 xp 9950)
+   items: Fragment of the Nightmare's Corruption [21147] <- 3 mobs (Emeraldon Boughguard, Emeraldon Tree Warder, Emeraldon Oracle) all-elite RATE ? ; Fragment of the Nightmare's Corruption [21149] <- 1 mobs (Twilight Corrupter) all-elite RATE ? ; Fragment of the Nightmare's Corruption [21148] <- 4 mobs (Jademir Oracle, Jademir Tree Warder, Jademir Boughguard...) all-elite RATE ? ; Fragment of the Nightmare's Corruption [21146] <- 3 mobs (Verdantine Boughguard, Verdantine Oracle, Verdantine Tree Warder) all-elite RATE ?
+
+8736 The Nightmare Manifests | L60 req60 | xp 9950 money 0 | RAID REP[910, 0]
+   from: Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   to:   Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   pre:  8735 The Nightmare's Corruption (L60 req60)
+   unlocks: 8741 The Champion Returns (L60 xp 6600)
+   text: Defend Nighthaven from Eranikus. Do not let Keeper Remulos perish. Do not slay Eranikus. Defend yourself. Await Tyrande. 
+   rewards: [21531] no tooltip, [21532] no tooltip
+
+8741 The Champion Returns | L60 req60 | xp 6600 money 0 | REP[910, 0]
+   from: Keeper Remulos [11832] L62 ELITE @ Moonglade 36.2,41.8
+   to:   Anachronos [15192] L61 BOSS @ Tanaris 65.3,50.0
+   pre:  8736 The Nightmare Manifests (L60 req60)
+   unlocks: 8742 The Might of Kalimdor (L60 xp 9950)
+   text: Take the Green Scepter Shard to Anachronos at the Caverns of Time in Tanaris. 

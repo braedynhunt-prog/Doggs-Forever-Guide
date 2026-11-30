@@ -1,0 +1,15 @@
+# zephras-isle (category 16593): 2 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+93161 The Ancient Hilt | L60 req1 | xp None money 0 | NOXP
+   from: obj Ancient Hilt [676059] @ zephras-isle 58.2,24.0
+   to:   Ealaane Nimbuswalker [259012] L10 @ zephras-isle 66.0,74.3
+   unlocks: 97029 Eluvi'ana (L60 xp None)
+   text: Find someone who would be interested in the Ancient Hilt you found in the ruins of Ban'aethal.
+   rewards: [282315] no tooltip
+
+97029 Eluvi'ana | L60 req1 | xp None money 0 | NOXP
+   from: Ealaane Nimbuswalker [259012] L10 @ zephras-isle 66.0,74.3
+   to:   Ealaane Nimbuswalker [259012] L10 @ zephras-isle 66.0,74.3
+   pre:  93161 The Ancient Hilt (L60 req1)
+   items: Ancient Skyborne Blade [264501] <- 1 objects (Ancient Sword)
+   rewards: [276188] no tooltip

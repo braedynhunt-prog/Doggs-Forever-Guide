@@ -1,0 +1,100 @@
+# Badlands (category 3): 15 quests, 44,850 XP; clean (no drop / elite / group / dungeon / skill flag) 3 quests 8,400 XP
+
+692 The Lost Fragments | L41 req30 | xp 3300 money 5500 | PRECHAIN DROP | mobs to 43
+   from: Theldurin the Lost [2785] L30 @ Badlands 51.2,76.8
+   to:   Theldurin the Lost [2785] L30 @ Badlands 51.2,76.8
+   pre:  687 Theldurin the Lost (L40 req30)
+   unlocks: 656 Summoning the Princess (L50 xp 7100)
+   items: Torn Scroll Fragment [4518] <- 1 mobs (Enraged Rock Elemental) RATE 4.66% ; Crumpled Scroll Fragment [4519] <- 1 mobs (Enraged Rock Elemental) RATE 5.02% ; Singed Scroll Fragment [4520] <- 1 mobs (Enraged Rock Elemental) RATE 5.04%
+
+735 The Star, the Hand and the Heart | L44 req30 | xp 5600 money 0 | GROUP DROP ELITE | mobs to 44
+   from: Gerrig Bonegrip [2786] L30 @ Ironforge 50.8,5.6
+   to:   Gerrig Bonegrip [2786] L30 @ Ironforge 50.8,5.6
+   pre:  727 To Ironforge for Yagyin's Digest (done 39e)
+   unlocks: 737 Forbidden Knowledge (L40 xp 2350)
+   items: Star of Xil'yeh [4646] <- 1 mobs (Grel'borg the Miser) all-elite RATE 18.75% ; Hand of Dagun [4641] <- 1 mobs (Dagun the Ravenous) all-elite RATE 92.31% ; The Legacy Heart [4644] <- 1 mobs (Mogh the Undying) all-elite RATE 75.54%
+
+710 Study of the Elements: Rock | L37 req35 | xp 2850 money 0 | PRECHAIN DROP | mobs to 39
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   unlocks: 711 Study of the Elements: Rock (L39 xp 3000)
+   items: Small Stone Shard [4626] <- 2 mobs (Lesser Rock Elemental, Earth Elemental) RATE 33.5%
+
+713 Coolant Heads Prevail | L37 req35 | xp 2850 money 0 | PRECHAIN
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   unlocks: 714 Gyro... What? (L37 xp 2850)
+   items: Frost Oil [3829] <- no source in qdb
+
+714 Gyro... What? | L37 req35 | xp 2850 money 0 | PRECHAIN
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   pre:  713 Coolant Heads Prevail (L37 req35)
+   unlocks: 715 Liquid Stone (L37 xp 2100), 734 This Is Going to Be Hard (L42 xp None)
+   items: Gyrochronatom [4389] <- vendor
+
+711 Study of the Elements: Rock | L39 req35 | xp 3000 money 0 | PRECHAIN DROP | mobs to 40
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   pre:  710 Study of the Elements: Rock (L37 req35)
+   unlocks: 712 Study of the Elements: Rock (L42 xp 3450)
+   items: Large Stone Slab [4627] <- 1 mobs (Rock Elemental) RATE 18.53%
+
+712 Study of the Elements: Rock | L42 req35 | xp 3450 money 0 | PRECHAIN DROP | mobs to 44
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   pre:  711 Study of the Elements: Rock (L39 req35)
+   unlocks: 716 Stone Is Better than Cloth (L42 xp 2550), 734 This Is Going to Be Hard (L42 xp None)
+   items: Bracers of Rock Binding [4628] <- 1 mobs (Greater Rock Elemental) RATE 28.59%
+
+734 This Is Going to Be Hard | L42 req35 | xp None money 0 | PRECHAIN NOXP
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lucien Tosselwrench [2920] L31 @ Badlands 25.8,44.2
+   pre:  712 Study of the Elements: Rock (L42 req35) ; 714 Gyro... What? (L37 req35)
+   unlocks: 777 This Is Going to Be Hard (L42 xp None)
+   text: Speak to Lucien Tosselwrench in the Badlands.
+
+777 This Is Going to Be Hard | L42 req35 | xp None money 0 | PRECHAIN NOXP
+   from: Lucien Tosselwrench [2920] L31 @ Badlands 25.8,44.2
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   pre:  734 This Is Going to Be Hard (L42 req35)
+   unlocks: 778 This Is Going to Be Hard (L45 xp 4850)
+   text: Bring Cog #5 to Lotwil Veriatus.
+
+778 This Is Going to Be Hard | L45 req35 | xp 4850 money 0 | DROP | mobs to 45
+   from: Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   pre:  777 This Is Going to Be Hard (L42 req35)
+   items: Lotwil's Shackles of Elemental Binding [4847] <- 1 mobs (Fam'retor Guardian) RATE 85.44%
+   rewards: Nifty Stopwatch [2820]
+
+732 Tremors of the Earth | L43 req40 | xp 3600 money 0 | PRECHAIN DROP | mobs to 42
+   from: Garek [2888] L50 @ Badlands 61.9,54.3
+   to:   Garek [2888] L50 @ Badlands 61.9,54.3
+   pre:  718 Mirages (done 35)
+   unlocks: 717 Tremors of the Earth (L50 xp 5900)
+   items: Sign of the Earth [4640] <- 1 mobs (Boss Tho'grun) RATE 86.98%
+
+706 Fiery Blaze Enchantments | L45 req40 | xp 3900 money 0 | GROUP DROP | mobs to 45
+   from: Sigrun Ironhew [2860] L40 @ Badlands 53.8,43.3
+   to:   Sigrun Ironhew [2860] L40 @ Badlands 53.8,43.3
+   items: Black Drake's Heart [4612] <- 2 mobs (Scalding Whelp, Scorched Guardian) RATE 4.0%
+   rewards: Fiery Blaze Enchantment [5421]
+
+717 Tremors of the Earth | L50 req40 | xp 5900 money 0 | GROUP DROP ELITE | mobs to 50
+   from: Garek [2888] L50 @ Badlands 61.9,54.3
+   to:   Garek [2888] L50 @ Badlands 61.9,54.3
+   pre:  732 Tremors of the Earth (L43 req40)
+   items: Blacklash's Bindings [4615] <- 1 mobs (Blacklash) all-elite RATE 95.33% ; Chains of Hematus [4645] <- 1 mobs (Hematus) all-elite RATE 92.95%
+   rewards: Blazewind Breastplate [11193], Prismscale Hauberk [11194], Warforged Chestplate [11195], Mindburst Medallion [11196]
+
+779 Seal of the Earth | L50 req40 | xp None money 0 | NOXP
+   from: obj Seal of the Earth [2933] @ Badlands 81.5,49.9
+   to:   obj Seal of the Earth [2933] @ Badlands 81.5,49.9
+   items: Diamond Runestone [4845] <- 1 objects (Pillar of Diamond) ; Opal Runestone [4844] <- 1 objects (Pillar of Opal) ; Amethyst Runestone [4843] <- 1 objects (Pillar of Amethyst)
+
+81900 The Burning Beast | L54 req45 | xp 2700 money 4000 | -
+   from: obj Weathered Etching [441061] @ Searing Gorge 14.6,36.4
+   to:   Bloodmage Lynnore [7506] L53 @ Blasted Lands 50.6,14.3
+   unlocks: 81917 Chains That Bind (L54 xp 5450)
+   text: Find an expert on the beasts of the Blasted Lands.

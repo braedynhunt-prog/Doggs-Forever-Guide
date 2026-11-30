@@ -1,0 +1,50 @@
+# Desolace (category 405): 7 quests, 7,830 XP; clean (no drop / elite / group / dungeon / skill flag) 1 quests 1,550 XP
+
+92811 Economic Warfare | L60 req1 | xp None money 0 | SIDE? NOXP DROP | mobs to 45
+   from: Gorhak [253139] L40 @ Desolace 66.2,79.4
+   to:   Gorhak [253139] L40 @ Desolace 66.2,79.4
+   pre:  93226 Buying Friendship: Magram (L45 req30) ; 94872 Buying Friendship: Magram (HORDE)
+   items: Carved Centaur Totem [254432] <- 39 mobs (Kolkar Centaur, Kolkar Scout, Kolkar Mauler...) RATE 25.0%
+
+92812 Economic Warfare | L60 req1 | xp None money 0 | NOXP DROP | mobs to 45
+   from: Molkar [253140] L40 @ Desolace 35.7,92.2
+   to:   Molkar [253140] L40 @ Desolace 35.7,92.2
+   pre:  93227 Buying Friendship: Gelkis (L45 req30) ; 94873 Buying Friendship: Gelkis (HORDE)
+   items: Carved Centaur Totem [254432] <- 39 mobs (Kolkar Centaur, Kolkar Scout, Kolkar Mauler...) RATE 25.0%
+
+93224 Carved Centaur Totems | L40 req30 | xp 2350 money 0 | PRECHAIN DROP | mobs to 45
+   from: Captain Pentigast [5396] L42 @ Desolace 66.7,10.9
+   to:   Captain Pentigast [5396] L42 @ Desolace 66.7,10.9
+   exclusive to: [93225]
+   unlocks: 93226 Buying Friendship: Magram (L45 xp 390), 93227 Buying Friendship: Gelkis (L45 xp 390)
+   items: Carved Centaur Totem [254432] <- 39 mobs (Kolkar Centaur, Kolkar Scout, Kolkar Mauler...) RATE 25.0%
+
+93465 Notes on Draenethyst | L40 req30 | xp 3150 money 5000 | PRECHAIN DROP | mobs to 40
+   from: Azore Aldamort [11863] L60 @ Desolace 38.9,27.2
+   to:   Azore Aldamort [11863] L60 @ Desolace 38.9,27.2
+   pre:  93464 The Visiting Mage (L38 req30)
+   unlocks: 93678 Abridged Notes on Draenethyst (L40 xp 1550)
+   items: Gimashi's Findings [258774] <- 1 mobs (Gimashi) RATE 95.79%
+
+93678 Abridged Notes on Draenethyst | L40 req30 | xp 1550 money 0 | PRECHAIN
+   from: Azore Aldamort [11863] L60 @ Desolace 38.9,27.2
+   to:   Magtoor [1776] L42 @ Swamp of Sorrows 26.0,31.4
+   pre:  93465 Notes on Draenethyst (L40 req30)
+   unlocks: 93679 Visions of Another (L55 xp 560)
+   text: Take Azore's transcribed notes back to Magtoor at the Harborage in Swamp of Sorrows.
+
+93226 Buying Friendship: Magram | L45 req30 | xp 390 money 0 | REP[93, 0]
+   from: Captain Pentigast [5396] L42 @ Desolace 66.7,10.9 / Gorhak [253139] L40 @ Desolace 66.2,79.4
+   to:   Gorhak [253139] L40 @ Desolace 66.2,79.4
+   pre:  93224 Carved Centaur Totems (L40 req30) ; 93225 Carved Centaur Totems (HORDE)
+   exclusive to: [93227, 94872, 94873]
+   unlocks: 92811 Economic Warfare (L60 xp None)
+   text: Bring the Totem Tote to the Magram Quartermaster at Magram Village in the Desolace to significantly increase your reputation with that clan. You must be of at least Neutral standing with the Magram Clan Centaur.
+
+93227 Buying Friendship: Gelkis | L45 req30 | xp 390 money 0 | REP[92, 0]
+   from: Captain Pentigast [5396] L42 @ Desolace 66.7,10.9 / Molkar [253140] L40 @ Desolace 35.7,92.2
+   to:   Molkar [253140] L40 @ Desolace 35.7,92.2
+   pre:  93224 Carved Centaur Totems (L40 req30) ; 93225 Carved Centaur Totems (HORDE)
+   exclusive to: [93226, 94872, 94873]
+   unlocks: 92812 Economic Warfare (L60 xp None)
+   text: Bring the Totem Tote to the Gelkis Quartermaster at Gelkis Village in the Desolace to significantly increase your reputation with that clan. You must be of at least Neutral standing with the Gelkis Clan Centaur.

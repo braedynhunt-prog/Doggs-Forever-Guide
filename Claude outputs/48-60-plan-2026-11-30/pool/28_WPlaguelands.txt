@@ -1,0 +1,408 @@
+# W Plaguelands (category 28): 61 quests, 266,550 XP; clean (no drop / elite / group / dungeon / skill flag) 30 quests 120,490 XP
+
+5903 A Plague Upon Thee | L55 req48 | xp 5650 money 16783 | -
+   from: Nathaniel Dumah [11616] L55 @ W Plaguelands 43.4,84.8
+   to:   Nathaniel Dumah [11616] L55 @ W Plaguelands 43.4,84.8
+   unlocks: 5904 A Plague Upon Thee (L55 xp 2800)
+   items: Plagueland Termites [15043] <- 1 objects (Large Termite Mound)
+
+5904 A Plague Upon Thee | L55 req48 | xp 2800 money 0 | -
+   from: Nathaniel Dumah [11616] L55 @ W Plaguelands 43.4,84.8
+   to:   obj Termite Barrel [177491] @ W Plaguelands 48.3,32.0
+   pre:  5903 A Plague Upon Thee (L55 req48)
+   unlocks: 6389 A Plague Upon Thee (L55 xp 5650)
+   text: Find someplace suitable in the center of the Northridge Lumber Mill in Western Plaguelands to place the Barrel of Plagueland Termites.
+
+6389 A Plague Upon Thee | L55 req48 | xp 5650 money 16783 | -
+   from: obj Termite Barrel [177491] @ W Plaguelands 48.3,32.0
+   to:   Nathaniel Dumah [11616] L55 @ W Plaguelands 43.4,84.8
+   pre:  5904 A Plague Upon Thee (L55 req48)
+   text: Release the Plagueland Termites in the Northridge Lumber Mill, then return with the Barrel of Plagueland Termites to Nathaniel Dumah at Chillwind Camp in Western Plaguelands.
+
+5021 Better Late Than Never | L52 req50 | xp 2550 money 0 | -
+   from: Janice Felstone [10778] L5 @ W Plaguelands 38.4,54.0
+   to:   obj Janice's Parcel [175894] @ W Plaguelands 38.7,55.2
+   unlocks: 5022 Better Late Than Never (L52 xp 2550)
+   text: The ramblings of the ghostly woman indicated that she needed a package delivered. She claimed that it was where her horse was. As to where the horse is or where the package was to be delivered - the ghost remains incomprehensible.
+
+5022 Better Late Than Never | L52 req50 | xp 2550 money 0 | -
+   from: obj Janice's Parcel [175894] @ W Plaguelands 38.7,55.2
+   to:   Royal Factor Bathrilor [10782] L40 @ Stormwind 57.2,48.1
+   pre:  5021 Better Late Than Never (L52 req50)
+   unlocks: 5048 Good Natured Emma (L52 xp 5100)
+   text: Check with the Royal Factors of Stormwind to learn the whereabouts of an Emma Felstone. There is usually a census officer located in City Hall.
+
+5050 Good Luck Charm | L52 req50 | xp 2550 money 0 | -
+   from: Ol' Emma [3520] L2 @ Stormwind 60.2,57.0 / Jeremiah Payson [8403] L30 @ 1497 67.6,44.2
+   to:   Janice Felstone [10778] L5 @ W Plaguelands 38.4,54.0
+   pre:  5048 Good Natured Emma (L52 req50) ; 5049 The Jeremiah Blues (no Wowhead row)
+   unlocks: 5051 Two Halves Become One (L54 xp 5450)
+   text: Return to Janice Felstone in Western Plaguelands her Good Luck Half-Charm.
+
+5092 Clear the Way | L52 req50 | xp 5100 money 12700 | - | mobs to 52
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   unlocks: 5097 All Along the Watchtowers (L56 xp 5800), 5215 The Scourge Cauldrons (L53 xp 530)
+   kill: Skeletal Flayer [1783] L50-51 @ W Plaguelands 43.7,67.3 (45) ; Slavering Ghoul [1791] L50-52 @ W Plaguelands 46.3,70.7 (45)
+
+5215 The Scourge Cauldrons | L53 req50 | xp 530 money 0 | -
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   pre:  5092 Clear the Way (L52 req50)
+   unlocks: 5216 Target: Felstone Field (L53 xp 5250)
+   text: Speak with High Priestess MacDonnell at Chillwind Point, Western Plaguelands.
+
+5216 Target: Felstone Field | L53 req50 | xp 5250 money 11156 | DROP | mobs to 53
+   from: High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   to:   obj Scourge Cauldron [176361] @ W Plaguelands 37.2,56.8
+   pre:  5215 The Scourge Cauldrons (L53 req50)
+   unlocks: 5217 Return to Chillwind Camp (L53 xp 2650)
+   items: Felstone Field Cauldron Key [13194] <- 1 mobs (Cauldron Lord Bilemaw) RATE 96.43%
+
+5217 Return to Chillwind Camp | L53 req50 | xp 2650 money 8000 | -
+   from: obj Scourge Cauldron [176361] @ W Plaguelands 37.2,56.8
+   to:   High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   pre:  5216 Target: Felstone Field (L53 req50)
+   unlocks: 5218 Felstone Field Cauldron (L53 xp 530), 5219 Target: Dalson's Tears (L55 xp 5650)
+   text: Bring the Filled Felstone Field Bottle to High Priestess MacDonnell at Chillwind Camp, Western Plaguelands.
+
+5218 Felstone Field Cauldron | L53 req50 | xp 530 money 0 | DROP | mobs to 61
+   from: obj Scourge Cauldron [176361] @ W Plaguelands 37.2,56.8
+   to:   obj Scourge Cauldron [176361] @ W Plaguelands 37.2,56.8
+   pre:  5217 Return to Chillwind Camp (L53 req50) ; 5230 Return to the Bulwark (HORDE)
+   items: Arcane Quickener [13320] <- vendor ; Osseous Agitator [13357] <- 10 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE 2.1% ; Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+5051 Two Halves Become One | L54 req50 | xp 5450 money 0 | -
+   from: Janice Felstone [10778] L5 @ W Plaguelands 38.4,54.0
+   to:   Janice Felstone [10778] L5 @ W Plaguelands 38.4,54.0
+   pre:  5050 Good Luck Charm (L52 req50)
+   items: Good Luck Charm [12723] <- no source in qdb
+   rewards: Felstone Good Luck Charm [13473]
+
+5219 Target: Dalson's Tears | L55 req50 | xp 5650 money 13419 | DROP | mobs to 55
+   from: High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   to:   obj Scourge Cauldron [177289] @ W Plaguelands 46.2,51.9
+   pre:  5217 Return to Chillwind Camp (L53 req50)
+   unlocks: 5220 Return to Chillwind Camp (L55 xp 2800)
+   items: Dalson's Tears Cauldron Key [13195] <- 1 mobs (Cauldron Lord Malvinious) RATE 98.8%
+
+5220 Return to Chillwind Camp | L55 req50 | xp 2800 money 8500 | -
+   from: obj Scourge Cauldron [177289] @ W Plaguelands 46.2,51.9
+   to:   High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   pre:  5219 Target: Dalson's Tears (L55 req50)
+   unlocks: 5221 Dalson's Tears Cauldron (L55 xp 560), 5222 Target: Writhing Haunt (L55 xp 5650)
+   text: Bring the Filled Dalson's Tears Bottle to High Priestess MacDonnell at Chillwind Camp, Western Plaguelands.
+
+5221 Dalson's Tears Cauldron | L55 req50 | xp 560 money 0 | DROP | mobs to 61
+   from: obj Scourge Cauldron [177289] @ W Plaguelands 46.2,51.9
+   to:   obj Scourge Cauldron [177289] @ W Plaguelands 46.2,51.9
+   pre:  5220 Return to Chillwind Camp (L55 req50) ; 5232 Return to the Bulwark (HORDE)
+   items: Arcane Quickener [13320] <- vendor ; Somatic Intensifier [13356] <- 15 mobs (Slavering Ghoul, Rotting Ghoul, Soulless Ghoul...) RATE 4.8% ; Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+5222 Target: Writhing Haunt | L55 req50 | xp 5650 money 13419 | DROP | mobs to 56
+   from: High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   to:   obj Scourge Cauldron [176393] @ W Plaguelands 53.0,65.6
+   pre:  5220 Return to Chillwind Camp (L55 req50)
+   unlocks: 5223 Return to Chillwind Camp (L55 xp 2800)
+   items: Writhing Haunt Cauldron Key [13197] <- 1 mobs (Cauldron Lord Razarch) RATE 98.01%
+
+5223 Return to Chillwind Camp | L55 req50 | xp 2800 money 8500 | -
+   from: obj Scourge Cauldron [176393] @ W Plaguelands 53.0,65.6
+   to:   High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   pre:  5222 Target: Writhing Haunt (L55 req50)
+   unlocks: 5224 Writhing Haunt Cauldron (L55 xp 560), 5225 Target: Gahrron's Withering (L58 xp 6200)
+   text: Bring the Filled Writhing Haunt Bottle to High Priestess MacDonnell at Chillwind Camp, Western Plaguelands.
+
+5224 Writhing Haunt Cauldron | L55 req50 | xp 560 money 0 | DROP | mobs to 61
+   from: obj Scourge Cauldron [176393] @ W Plaguelands 53.0,65.6
+   to:   obj Scourge Cauldron [176393] @ W Plaguelands 53.0,65.6
+   pre:  5223 Return to Chillwind Camp (L55 req50) ; 5234 Return to the Bulwark (HORDE)
+   items: Arcane Quickener [13320] <- vendor ; Somatic Intensifier [13356] <- 15 mobs (Slavering Ghoul, Rotting Ghoul, Soulless Ghoul...) RATE 4.8% ; Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+5401 Argent Dawn Commission | L55 req50 | xp 560 money 0 | -
+   from: Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   to:   Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   exclusive to: [5405, 5503]
+   unlocks: 5402 Minion's Scourgestones (L55 xp 560), 5403 Invader's Scourgestones (L55 xp 560), 5404 Corruptor's Scourgestones (L55 xp 560), 5508 Corruptor's Scourgestones (L55 xp 560), 5509 Invader's Scourgestones (L55 xp 560), 5510 Minion's Scourgestones (L55 xp 560)
+   rewards: Argent Dawn Commission [12846]
+
+5402 Minion's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 59
+   from: Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   to:   Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Minion's Scourgestone [12840] <- 47 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE 34.8%
+   rewards: Argent Dawn Valor Token [12844]
+
+5403 Invader's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 62
+   from: Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   to:   Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Invader's Scourgestone [12841] <- 78 mobs (Skeletal Warlord, Flesh Golem, Lord Maldazzar...) RATE 27.5%
+   rewards: Argent Dawn Valor Token [12844]
+
+5404 Corruptor's Scourgestones | L55 req50 | xp 560 money 0 | DROP | mobs to 62
+   from: Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   to:   Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   pre:  5401 Argent Dawn Commission (L55 req50) ; 5503 Argent Dawn Commission (L55 req50) ; 5405 Argent Dawn Commission (HORDE)
+   items: Corruptor's Scourgestone [12843] <- 33 mobs (Putridius, Araj the Summoner, Darkmaster Gandling...) RATE 86.4%
+   rewards: Argent Dawn Valor Token [12844]
+
+5097 All Along the Watchtowers | L56 req50 | xp 5800 money 18042 | - | mobs to 1
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   pre:  5092 Clear the Way (L52 req50)
+   unlocks: 211 Alas, Andorhal (L60 xp 8300), 5533 Scholomance (L55 xp 560)
+   kill: Andorhal Tower One [10902] L1 @ W Plaguelands 40.0,71.6 ; Andorhal Tower Two [10903] L1 @ W Plaguelands 42.3,66.2 ; Andorhal Tower Three [10904] L1 @ W Plaguelands 44.3,63.2 ; Andorhal Tower Four [10905] L1 @ W Plaguelands 46.6,71.0
+
+5154 The Annals of Darrowshire | L56 req50 | xp 5800 money 14500 | -
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   pre:  5153 A Strange Historian (L56 req50)
+   unlocks: 5210 Brother Carlin (L56 xp 2900)
+   items: Annals of Darrowshire [12900] <- 1 objects (Musty Tome)
+
+6004 Unfinished Business | L56 req50 | xp 5800 money 17208 | - | mobs to 56
+   from: Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   to:   Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   unlocks: 6023 Unfinished Business (L57 xp 6000)
+   kill: Scarlet Medic [10605] L52-54 @ W Plaguelands 44.8,51.7 (10) ; Scarlet Hunter [1831] L52-53 @ W Plaguelands 46.5,50.3 (11) ; Scarlet Mage [1826] L55-56 @ W Plaguelands 53.8,37.8 (7) ; Scarlet Knight [1833] L54-55 @ W Plaguelands 50.5,37.5 (15)
+
+6023 Unfinished Business | L57 req50 | xp 6000 money 18594 | - | mobs to 57
+   from: Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   to:   Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   pre:  6004 Unfinished Business (L56 req50)
+   unlocks: 6025 Unfinished Business (L58 xp 6200)
+   kill: Huntsman Radley [11613] L56 @ W Plaguelands 57.8,36.1 ; Cavalier Durgen [11611] L57 @ W Plaguelands 55.1,23.6
+
+5225 Target: Gahrron's Withering | L58 req50 | xp 6200 money 17050 | DROP | mobs to 58
+   from: High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   to:   obj Scourge Cauldron [176392] @ W Plaguelands 62.5,58.5
+   pre:  5223 Return to Chillwind Camp (L55 req50)
+   unlocks: 5226 Return to Chillwind Camp (L58 xp 3100)
+   items: Gahrron's Withering Cauldron Key [13196] <- 1 mobs (Cauldron Lord Soulwrath) RATE 98.03%
+
+5226 Return to Chillwind Camp | L58 req50 | xp 3100 money 9000 | -
+   from: obj Scourge Cauldron [176392] @ W Plaguelands 62.5,58.5
+   to:   High Priestess MacDonnell [11053] L60 @ W Plaguelands 43.0,84.5
+   pre:  5225 Target: Gahrron's Withering (L58 req50)
+   unlocks: 5227 Gahrron's Withering Cauldron (L58 xp 620), 5237 Mission Accomplished! (L58 xp 9300)
+   text: Bring the Filled Gahrron's Withering Bottle to High Priestess MacDonnell at Chillwind Camp, Western Plaguelands.
+
+5227 Gahrron's Withering Cauldron | L58 req50 | xp 620 money 0 | DROP | mobs to 61
+   from: obj Scourge Cauldron [176392] @ W Plaguelands 62.5,58.5
+   to:   obj Scourge Cauldron [176392] @ W Plaguelands 62.5,58.5
+   pre:  5226 Return to Chillwind Camp (L58 req50) ; 5236 Return to the Bulwark (HORDE)
+   items: Arcane Quickener [13320] <- vendor ; Ectoplasmic Resonator [13354] <- 10 mobs (Cold Wraith, Blood Wraith, Hungering Wraith...) RATE 3.2% ; Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+5237 Mission Accomplished! | L58 req50 | xp 9300 money 0 | -
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   pre:  5226 Return to Chillwind Camp (L58 req50)
+   rewards: Valiant Shortsword [15801], Intrepid Shortsword [15800], Heroic Commendation Medal [15799]
+
+6025 Unfinished Business | L58 req50 | xp 6200 money 25071 | GROUP
+   from: Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   to:   Kirsta Deepshadow [11610] L53 @ W Plaguelands 51.9,28.1
+   pre:  6023 Unfinished Business (L57 req50)
+   text: Enter Hearthglen and find a high vantage point from which you can see the town and gauge the Scarlet Crusade's forces, then return to Kirsta Deepshadow in Western Plaguelands.
+
+211 Alas, Andorhal | L60 req50 | xp 8300 money 0 | GROUP
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   pre:  5097 All Along the Watchtowers (L56 req50)
+   items: Araj's Phylactery Shard [17114] <- 1 objects (Araj's Phylactery)
+   rewards: Mark of Resolution [17759]
+
+4984 The Wildlife Suffers Too | L54 req51 | xp 4100 money 9225 | - | mobs to 54
+   from: Mulgris Deepriver [10739] L55 @ W Plaguelands 53.7,64.7
+   to:   Mulgris Deepriver [10739] L55 @ W Plaguelands 53.7,64.7
+   unlocks: 4985 The Wildlife Suffers Too (L56 xp 4350)
+   kill: Diseased Wolf [1817] L53-54 @ W Plaguelands 47.4,45.1 (63)
+
+4985 The Wildlife Suffers Too | L56 req51 | xp 4350 money 10875 | - | mobs to 56
+   from: Mulgris Deepriver [10739] L55 @ W Plaguelands 53.7,64.7
+   to:   Mulgris Deepriver [10739] L55 @ W Plaguelands 53.7,64.7
+   pre:  4984 The Wildlife Suffers Too (L54 req51)
+   unlocks: 4986 Glyphed Oaken Branch (L56 xp 5800)
+   kill: Diseased Grizzly [1816] L55-56 @ W Plaguelands 59.9,52.8 (75)
+
+4986 Glyphed Oaken Branch | L56 req51 | xp 5800 money 0 | -
+   from: Mulgris Deepriver [10739] L55 @ W Plaguelands 53.7,64.7
+   to:   Mathrengyl Bearwalker [4217] L60 @ Darnassus 35.4,8.4
+   pre:  4985 The Wildlife Suffers Too (L56 req51)
+   text: Based on the magic enchanted within the Glyphed Oaken Branch, its delivery to the Cenarion Circle in Darnassus is the next step the tauren druid sought. Seek one of the druids there for assistance.
+   rewards: Cerise Drape [15804]
+
+5058 Mrs. Dalson's Diary | L55 req52 | xp None money 0 | NOXP
+   from: obj Mrs. Dalson's Diary [175926] @ W Plaguelands 47.8,50.7
+   to:   obj Mrs. Dalson's Diary [175926] @ W Plaguelands 47.8,50.7
+
+5059 Locked Away | L55 req52 | xp None money 0 | NOXP DROP | mobs to 55
+   from: obj Outhouse [175925] @ W Plaguelands 48.1,49.6
+   to:   obj Outhouse [175925] @ W Plaguelands 48.1,49.6
+   items: Dalson Outhouse Key [12738] <- 1 mobs (Wandering Skeleton) RATE 60.36%
+
+5060 Locked Away | L55 req52 | xp 7050 money 25000 | DROP | mobs to 56
+   from: obj Locked Cabinet [175924] @ W Plaguelands 47.4,49.6
+   to:   obj Locked Cabinet [175924] @ W Plaguelands 47.4,49.6
+   items: Dalson Cabinet Key [12739] <- 1 mobs (Farmer Dalson) RATE 100.0%
+   rewards: Farmer Dalson's Shotgun [13474], Dalson Family Wedding Ring [13475]
+
+5344 The Last Barov | L60 req52 | xp 8300 money 18000 | PVP DROP ELITE | mobs to 60
+   from: Weldon Barov [11023] L60 ELITE @ W Plaguelands 43.5,83.7
+   to:   Weldon Barov [11023] L60 ELITE @ W Plaguelands 43.5,83.7
+   pre:  5343 Barov Family Fortune (L60 req52)
+   items: Head of Alexi Barov [13470] <- 1 mobs (Alexi Barov) all-elite RATE ?
+   rewards: [14023] no tooltip
+
+5861 Find Myranda | L60 req52 | xp 4950 money 14850 | -
+   from: Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6
+   to:   Myranda the Hag [11872] L58 @ W Plaguelands 50.8,77.8
+   pre:  5848 Of Love and Family (L60 req52)
+   unlocks: 5862 Scarlet Subterfuge (L60 xp 6600)
+   text: Travel to Uther's Tomb, located in the southern Plaguelands. Show Myranda the Hag Tirion's Gift.
+
+5862 Scarlet Subterfuge | L60 req52 | xp 6600 money 19800 | GROUP
+   from: Myranda the Hag [11872] L58 @ W Plaguelands 50.8,77.8
+   to:   Highlord Taelan Fordring [1842] L63 ELITE @ W Plaguelands 42.0,14.8
+   pre:  5861 Find Myranda (L60 req52)
+   unlocks: 5944 In Dreams (L60 xp 9950)
+   text: Speak to Myranda to gain the Scarlet Illusion. Travel to Hearthglen while under the Scarlet Illusion and deliver Tirion's Gift to Highlord Taelan Fordring.  Hearthglen is to the north, Taelan should be inside of Mardenholde Keep.
+
+5944 In Dreams | L60 req52 | xp 9950 money 0 | GROUP
+   from: Highlord Taelan Fordring [1842] L63 ELITE @ W Plaguelands 42.0,14.8
+   to:   Tirion Fordring [1855] L61 ELITE @ E Plaguelands 5.2,35.6 / Lord Tirion Fordring [12126] L63 ELITE @ W Plaguelands 54.0,24.4
+   pre:  5862 Scarlet Subterfuge (L60 req52)
+   text: Escort Taelan Fordring out of Hearthglen.
+   rewards: Mark of Fordring [15411], Ornate Adamantium Breastplate [15413], Shimmering Platinum Warhammer [15418], Shroud of the Exile [15421], Fordring's Seal [16058]
+
+4971 A Matter of Time | L56 req53 | xp 5800 money 0 | - | mobs to 57
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   unlocks: 4972 Counting Out Time (L56 xp 5800)
+   kill: Temporal Parasite [10717] L55-57 @ W Plaguelands 48.1,65.2 (20)
+   rewards: Orchid Amice [15812], Gold Link Belt [15813]
+
+4972 Counting Out Time | L56 req53 | xp 5800 money 0 | -
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   pre:  4971 A Matter of Time (L56 req53)
+   unlocks: 4973 Counting Out Time (L56 xp 580)
+   items: Andorhal Watch [12638] <- 1 objects (Small Lockbox)
+   rewards: Attuned Dampener [12650]
+
+4973 Counting Out Time | L56 req53 | xp 580 money 0 | -
+   from: Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   to:   Chromie [10667] L63 @ W Plaguelands 39.5,66.8
+   pre:  4972 Counting Out Time (L56 req53)
+   items: Andorhal Watch [12638] <- 1 objects (Small Lockbox)
+   rewards: Attuned Dampener [12650]
+
+5533 Scholomance | L55 req55 | xp 560 money 0 | -
+   from: Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   to:   Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   pre:  5097 All Along the Watchtowers (L56 req50)
+   unlocks: 5537 Skeletal Fragments (L57 xp 4500)
+   text: Speak with Alchemist Arbington at Chillwind Point, Western Plaguelands.
+
+92842 A Cousin Abroad | L55 req55 | xp 560 money 0 | -
+   from: Argent Officer Pureheart [10840] L60 @ W Plaguelands 43.0,83.5
+   to:   Quintus Wainworth [266803] L54 @ Hyjal 79.8,70.7
+   exclusive to: [97319]
+   text: Find the missing cousin somewhere on Mount Hyjal.
+
+5537 Skeletal Fragments | L57 req55 | xp 4500 money 11813 | DROP | mobs to 57
+   from: Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   to:   Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   pre:  5533 Scholomance (L55 req55)
+   unlocks: 5538 Mold Rhymes With... (L57 xp 600)
+   items: Skeletal Fragments [14619] <- 7 mobs (Skeletal Flayer, Skeletal Sorcerer, Skeletal Terror...) RATE 20.3%
+
+5538 Mold Rhymes With... | L57 req55 | xp 600 money 0 | -
+   from: Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   to:   Krinkle Goodsteel [5411] L40 @ Tanaris 51.5,28.8
+   pre:  5537 Skeletal Fragments (L57 req55)
+   unlocks: 5801 Fire Plume Forged (L57 xp 4500)
+   text: Bring the Imbued Skeletal Fragments and 15 gold coins to Krinkle Goodsteel in Gadgetzan.
+
+5505 The Key to Scholomance | L60 req55 | xp 9950 money 0 | -
+   from: Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   to:   Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   pre:  5803 Araj's Scarab (L60 req55)
+   rewards: Skeleton Key [13704]
+
+5507 Mantles of the Dawn | L60 req55 | xp 6600 money 19800 | REP[529, 21000]
+   from: Argent Quartermaster Lightspark [10857] L58 @ W Plaguelands 42.8,83.7
+   to:   Argent Quartermaster Lightspark [10857] L58 @ W Plaguelands 42.8,83.7
+   exclusive to: [5504, 5513]
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+
+5521 Chromatic Mantle of the Dawn | L60 req55 | xp 8300 money 0 | REP[529, 42000]
+   from: Argent Quartermaster Lightspark [10857] L58 @ W Plaguelands 42.8,83.7
+   to:   Argent Quartermaster Lightspark [10857] L58 @ W Plaguelands 42.8,83.7
+   exclusive to: [5517, 5524]
+   items: Argent Dawn Valor Token [12844] <- no source in qdb
+   rewards: Chromatic Mantle of the Dawn [18182]
+
+5803 Araj's Scarab | L60 req55 | xp 4950 money 14850 | GROUP
+   from: Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   to:   Alchemist Arbington [11056] L58 @ W Plaguelands 42.7,83.8
+   pre:  5801 Fire Plume Forged (L57 req55)
+   unlocks: 5505 The Key to Scholomance (L60 xp 9950)
+   items: Araj's Scarab [14610] <- 1 objects (Araj's Phylactery)
+
+6184 Flint Shadowmore | L60 req56 | xp 4950 money 14850 | GROUP
+   from: Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   to:   Flint Shadowmore [12425] L60 ELITE @ W Plaguelands 43.6,84.5
+   pre:  6183 Honor the Dead (L60 req56)
+   unlocks: 6185 The Eastern Plagues (L60 xp 8300)
+   text: Travel to Chillwind Camp in the Western Plaguelands and meet up with your contact, Flint Shadowmore. 
+
+5162 Wrath of the Blue Flight | L60 req57 | xp 6600 money 19800 | GROUP
+   from: Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   to:   Jeziba [10976] L58 @ W Plaguelands 39.4,66.8
+   pre:  5161 Wrath of the Blue Flight (L60 req57)
+   unlocks: 5164 Catalogue of the Wayward (L60 xp 660)
+   text: Speak with Jeziba in the Plaguelands. He resides in Andorhal.
+
+5164 Catalogue of the Wayward | L60 req57 | xp 660 money 0 | GROUP
+   from: Jeziba [10976] L58 @ W Plaguelands 39.4,66.8
+   to:   obj Catalogue of the Wayward [176192] @ W Plaguelands 39.4,66.6
+   pre:  5162 Wrath of the Blue Flight (L60 req57)
+   unlocks: 5166 Breastplate of the Chromatic Flight (L60 xp 9950), 5167 Legplates of the Chromatic Defier (L60 xp 9950)
+   text: Read from the Catalogue of the Wayward. 
+
+5166 Breastplate of the Chromatic Flight | L60 req57 | xp 9950 money 0 | GROUP DROP ELITE | mobs to 62
+   from: obj Catalogue of the Wayward [176192] @ W Plaguelands 39.4,66.6
+   to:   Jeziba [10976] L58 @ W Plaguelands 39.4,66.8
+   pre:  5164 Catalogue of the Wayward (L60 req57)
+   items: Chromatic Carapace [12871] <- 1 mobs (Gyth) all-elite RATE 3.85% ; Brilliant Chromatic Scale [12607] <- 3 mobs (Chromatic Whelp, Chromatic Dragonspawn, Chromatic Elite Guard) RATE 7.9% ; Blood of Heroes [12938] <- 1 objects (Blood of Heroes) ; Frayed Abomination Stitching [12735] <- 4 mobs (Patchwork Horror, Bile Spewer, Venom Belcher...) all-elite RATE 46.2%
+   rewards: Breastplate of the Chromatic Flight [12895]
+
+5167 Legplates of the Chromatic Defier | L60 req57 | xp 9950 money 0 | GROUP DROP ELITE | mobs to 62
+   from: obj Catalogue of the Wayward [176192] @ W Plaguelands 39.4,66.6
+   to:   Jeziba [10976] L58 @ W Plaguelands 39.4,66.8
+   pre:  5164 Catalogue of the Wayward (L60 req57)
+   items: Chromatic Carapace [12871] <- 1 mobs (Gyth) all-elite RATE 3.85% ; Brilliant Chromatic Scale [12607] <- 3 mobs (Chromatic Whelp, Chromatic Dragonspawn, Chromatic Elite Guard) RATE 7.9% ; Blood of Heroes [12938] <- 1 objects (Blood of Heroes) ; Skin of Shadow [12753] <- 6 mobs (Risen Construct, Risen Bonewarder, Lady Illucia Barov...) all-elite; 1 objects (Skin of Shadow)
+   rewards: Legguards of the Chromatic Defier [12903], Legplates of the Chromatic Defier [12945]
+
+5461 The Human, Ras Frostwhisper | L60 req57 | xp 6600 money 19800 | GROUP
+   from: Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   to:   Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   pre:  5384 Kirtonos the Herald (L60 req55)
+   unlocks: 5462 The Dying, Ras Frostwhisper (L60 xp 4950)
+   items: Keepsake of Remembrance [13585] <- 1 objects (Keepsake of Remembrance)
+
+5462 The Dying, Ras Frostwhisper | L60 req57 | xp 4950 money 14850 | GROUP
+   from: Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   to:   Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   pre:  5461 The Human, Ras Frostwhisper (L60 req57)
+   unlocks: 5463 Menethil's Gift (L60 xp 6600)
+   text: Travel to Light's Hope in Eastern Plaguelands and seek out Leonid Barthalomew the Revered. Show him the Keepsake of Remembrance and tell him all that you have discovered.
+
+5465 Soulbound Keepsake | L60 req57 | xp 4950 money 14850 | GROUP
+   from: Leonid Barthalomew the Revered [11036] L60 @ E Plaguelands 71.9,48.3
+   to:   Magistrate Marduke [11286] L57 @ W Plaguelands 70.6,74.1
+   pre:  5464 Menethil's Gift (L60 req57)
+   unlocks: 5466 The Lich, Ras Frostwhisper (L60 xp 9950)
+   text: Return to Magistrate Marduke in Caer Darrow. Show him the Soulbound Keepsake.

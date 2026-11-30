@@ -1,0 +1,79 @@
+# 2597 (category 2597): 12 quests, 85,010 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+7081 Alterac Valley Graveyards | L60 req51 | xp 6600 money 24300 | PVP | mobs to 1
+   from: Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   to:   Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   kill: PvP Graveyard Credit Marker [13756] L1 @ 2597 48.9,48.1 (6)
+
+7102 Towers and Bunkers | L60 req51 | xp 6600 money 24300 | PVP | mobs to 1
+   from: Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   to:   Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   kill: PvP Tower Credit Marker [13778] L1 @ no spawn
+
+7122 Capture a Mine | L60 req51 | xp 6600 money 24300 | PVP | mobs to 1
+   from: Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   to:   Sergeant Durgen Stormpike [13777] L58 ELITE @ Alterac 36.8,77.2
+   kill: PvP Mine Credit Marker [13796] L1 @ 2597 48.4,37.8 (2)
+
+7162 Proving Grounds | L60 req51 | xp 6600 money 0 | REP[730, 0]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   unlocks: 7168 Rise and Be Recognized (L60 xp 6600)
+   items: Stormpike Banner [17849] <- 1 objects (Stormpike Banner)
+   rewards: [17691] no tooltip, [19484] no tooltip
+
+7168 Rise and Be Recognized | L60 req51 | xp 6600 money 0 | REP[730, 3000]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   pre:  7162 Proving Grounds (L60 req51)
+   unlocks: 7169 Honored Amongst the Guard (L60 xp 6600)
+   items: Stormpike Insignia Rank 1 [17691] <- no source in qdb
+   rewards: [17900] no tooltip
+
+7169 Honored Amongst the Guard | L60 req51 | xp 6600 money 0 | REP[730, 9000]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   pre:  7168 Rise and Be Recognized (L60 req51)
+   unlocks: 7170 Earned Reverence (L60 xp 8300)
+   items: Stormpike Insignia Rank 2 [17900] <- no source in qdb
+   rewards: [17901] no tooltip
+
+7170 Earned Reverence | L60 req51 | xp 8300 money 0 | REP[730, 21000]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   pre:  7169 Honored Amongst the Guard (L60 req51)
+   unlocks: 7171 Legendary Heroes (L60 xp 9950)
+   items: Stormpike Insignia Rank 3 [17901] <- no source in qdb
+   rewards: [17902] no tooltip
+
+7171 Legendary Heroes | L60 req51 | xp 9950 money 0 | REP[730, 42000]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   pre:  7170 Earned Reverence (L60 req51)
+   unlocks: 7172 The Eye of Command (L60 xp 9950)
+   items: Stormpike Insignia Rank 4 [17902] <- no source in qdb
+   rewards: [17903] no tooltip
+
+7172 The Eye of Command | L60 req51 | xp 9950 money 0 | REP[730, 42999]
+   from: Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   pre:  7171 Legendary Heroes (L60 req51)
+   items: Stormpike Insignia Rank 5 [17903] <- no source in qdb
+   rewards: [17904] no tooltip
+
+7261 The Sovereign Imperative | L60 req51 | xp 6600 money 19800 | PVP
+   from: Lieutenant Rotimer [13843] L60 @ Ironforge 32.2,63.3
+   to:   Lieutenant Haggerdin [13841] L61 ELITE @ Alterac 39.5,81.2
+   text: Travel to Alterac Valley in the Hillsbrad Foothills. Outside of the entrance tunnel, find and speak with Lieutenant Haggerdin.  For the glory of Bronzebeard!
+
+7141 The Battle of Alterac | L60 req58 | xp 9950 money 43350 | PVP
+   from: Prospector Stonehewer [13816] L61 @ Alterac 40.6,79.6
+   to:   Prospector Stonehewer [13816] L61 @ Alterac 40.6,79.6
+   unlocks: 8271 Hero of the Stormpike (L60 xp 660)
+   text: Enter Alterac Valley, defeat the Horde general Drek'thar, and then return to Prospector Stonehewer in the Alterac Mountains.
+
+8271 Hero of the Stormpike | L60 req58 | xp 660 money 0 | PVP
+   from: Prospector Stonehewer [13816] L61 @ Alterac 40.6,79.6
+   to:   Prospector Stonehewer [13816] L61 @ Alterac 40.6,79.6
+   pre:  7141 The Battle of Alterac (L60 req58)
+   rewards: [19107] no tooltip, [19106] no tooltip, [19108] no tooltip, [20648] no tooltip

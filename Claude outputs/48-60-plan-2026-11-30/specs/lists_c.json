@@ -1,0 +1,197 @@
+{
+ "dm_east": {
+  "run_level": 56,
+  "pickup_level": 56,
+  "required": [
+   7488,
+   7441,
+   5526
+  ],
+  "leadins": [
+   7494,
+   5527
+  ],
+  "group_leadins": [],
+  "conditional": [],
+  "grind": [],
+  "zones": [
+   2557,
+   357,
+   1537,
+   1377,
+   493
+  ]
+ },
+ "dm_west": {
+  "run_level": 59,
+  "pickup_level": 56,
+  "required": [
+   7461,
+   7877,
+   7482
+  ],
+  "leadins": [],
+  "group_leadins": [],
+  "conditional": [],
+  "grind": [
+   98830,
+   7505
+  ],
+  "zones": [
+   2557,
+   357
+  ]
+ },
+ "dm_north": {
+  "run_level": 59,
+  "pickup_level": 57,
+  "required": [
+   7703
+  ],
+  "leadins": [],
+  "group_leadins": [],
+  "conditional": [],
+  "grind": [
+   5525
+  ],
+  "zones": [
+   2557
+  ]
+ },
+ "scholomance_visit1": {
+  "run_level": 59,
+  "pickup_level": 58,
+  "required": [
+   5343,
+   5382,
+   5515,
+   5384,
+   5529,
+   97169
+  ],
+  "leadins": [
+   5092,
+   5097,
+   5533,
+   5537,
+   5538,
+   5801,
+   5505,
+   97168
+  ],
+  "group_leadins": [
+   5803
+  ],
+  "conditional": [
+   4771
+  ],
+  "grind": [],
+  "zones": [
+   2057,
+   28,
+   440,
+   490,
+   139,
+   1537
+  ]
+ },
+ "scholomance_visit2": {
+  "run_level": 60,
+  "pickup_level": 57,
+  "required": [
+   5466
+  ],
+  "leadins": [
+   5461,
+   5462,
+   5464,
+   5465
+  ],
+  "group_leadins": [],
+  "conditional": [],
+  "grind": [],
+  "zones": [
+   2057,
+   28,
+   45,
+   139,
+   2017
+  ]
+ },
+ "stratholme_live": {
+  "run_level": 59,
+  "pickup_level": 55,
+  "required": [
+   5282,
+   5251,
+   5262,
+   5848,
+   5243,
+   5214
+  ],
+  "leadins": [
+   5281,
+   5542,
+   5543,
+   5544,
+   5742,
+   5781,
+   5845,
+   5846
+  ],
+  "group_leadins": [],
+  "conditional": [],
+  "grind": [
+   5212
+  ],
+  "zones": [
+   2017,
+   139,
+   28
+  ]
+ },
+ "stratholme_undead": {
+  "run_level": 60,
+  "pickup_level": 57,
+  "required": [
+   5263,
+   5125
+  ],
+  "leadins": [
+   5264,
+   5265
+  ],
+  "group_leadins": [
+   5861,
+   5862,
+   5944
+  ],
+  "conditional": [
+   5213,
+   5463
+  ],
+  "grind": [],
+  "zones": [
+   2017,
+   139,
+   28
+  ]
+ },
+ "no_xp_row": [
+  {
+   "id": 5528,
+   "key": "dm_north",
+   "list": "required"
+  },
+  {
+   "id": 5582,
+   "key": "scholomance_visit1",
+   "list": "grind"
+  },
+  {
+   "id": 5122,
+   "key": "stratholme_live",
+   "list": "required"
+  }
+ ]
+}

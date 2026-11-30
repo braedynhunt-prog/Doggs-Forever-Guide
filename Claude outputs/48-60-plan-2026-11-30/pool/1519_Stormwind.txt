@@ -1,0 +1,164 @@
+# Stormwind (category 1519): 25 quests, 106,800 XP; clean (no drop / elite / group / dungeon / skill flag) 16 quests 71,720 XP
+
+7791 A Donation of Wool | L60 req12 | xp 660 money 0 | -
+   from: Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   to:   Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   unlocks: 7795 A Donation of Runecloth (L60 xp 6600)
+   items: Wool Cloth [2592] <- 16 objects (Alterac Granite)
+
+7793 A Donation of Silk | L60 req26 | xp 1650 money 0 | -
+   from: Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   to:   Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   unlocks: 7795 A Donation of Runecloth (L60 xp 6600)
+   items: Silk Cloth [4306] <- 36 objects (Alterac Granite)
+
+7794 A Donation of Mageweave | L60 req40 | xp 3300 money 0 | -
+   from: Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   to:   Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   unlocks: 7795 A Donation of Runecloth (L60 xp 6600)
+   items: Mageweave Cloth [4338] <- 19 objects (Alterac Granite)
+
+3787 Jonespyre's Request | L50 req47 | xp 1200 money 0 | -
+   from: Tannysa [5566] L35 @ Stormwind 54.3,84.1
+   to:   Quintis Jonespyre [7879] L55 @ Feralas 32.5,43.8
+   pre:  3781 Morrowgrain Research (L50 req47)
+   exclusive to: [3788]
+   text: Speak with Quintis Jonespyre in Feathermoon Stronghold.
+
+3789 Assisting Arch Druid Staghelm | L50 req47 | xp 470 money 0 | -
+   from: Innkeeper Allison [6740] L30 @ Stormwind 60.4,75.3
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   exclusive to: [3763, 3790]
+   text: Speak with Arch Druid Fandral Staghelm in Darnassus.
+
+95264 Shaw Needs To Know | L53 req48 | xp 1300 money 8000 | -
+   from: Sully McCleary [260271] L50 @ Dustwallow 63.5,42.3
+   to:   Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   pre:  95263 Somber News (L53 req48)
+   text: Bring the news to Matthias Shaw in Stormwind.
+   rewards: Courier's Clasp [279833], Fatebound Buckler [279831], Dustwallow Dirk [279474]
+
+5066 A Call to Arms: The Plaguelands! | L50 req50 | xp 470 money 0 | -
+   from: Crier Goodman [2198] L3 @ Stormwind 56.4,74.1
+   to:   Commander Ashlam Valorfist [10838] L61 @ W Plaguelands 42.7,84.0
+   exclusive to: [5090, 5091]
+   text: Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.
+
+5048 Good Natured Emma | L52 req50 | xp 5100 money 10200 | -
+   from: Royal Factor Bathrilor [10782] L40 @ Stormwind 57.2,48.1
+   to:   Ol' Emma [3520] L2 @ Stormwind 60.2,57.0
+   pre:  5022 Better Late Than Never (L52 req50)
+   unlocks: 5050 Good Luck Charm (L52 xp 2550)
+   text: Find Ol' Emma in Stormwind and see if she is in fact Emma Felstone. If she is, then perhaps she'd like the package Janice Felstone made for her.
+
+6402 Stormwind Rendezvous | L60 req50 | xp 660 money 0 | RAID
+   from: Marshal Maxwell [9560] L55 @ Burning Steppes 84.7,69.0
+   to:   Reginald Windsor [12580] L63 ELITE @ Stormwind 73.6,91.0
+   pre:  4322 Jail Break! (L58 req50)
+   unlocks: 6403 The Great Masquerade (L60 xp 9950), 99435 The Great Masquerade (L60 xp 9950)
+   text: Travel to Stormwind City and venture to the city gates. Speak with Squire Rowe so that he may let Marshal Windsor know that you have arrived.
+
+6403 The Great Masquerade | L60 req50 | xp 9950 money 29850 | RAID
+   from: Reginald Windsor [12580] L63 ELITE @ Stormwind 73.6,91.0
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   pre:  6402 Stormwind Rendezvous (L60 req50)
+   exclusive to: [99435]
+   unlocks: 6501 The Dragon's Eye (L60 xp 6600)
+   text: Follow Reginald Windsor through Stormwind. Protect him from harm!
+
+6501 The Dragon's Eye | L60 req50 | xp 6600 money 19800 | RAID
+   from: Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   to:   Haleh [10929] L62 ELITE @ Winterspring 54.5,51.2
+   pre:  6403 The Great Masquerade (L60 req50)
+   unlocks: 6502 Drakefire Amulet (L60 xp 8300)
+   text: You must search the world for a being capable of restoring the power to the Fragment of the Dragon's Eye. The only information you possess about such a being is that they exist.
+
+7795 A Donation of Runecloth | L60 req50 | xp 6600 money 19800 | -
+   from: Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   to:   Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   pre:  7791 A Donation of Wool (L60 req12) ; 7793 A Donation of Silk (L60 req26) ; 7794 A Donation of Mageweave (L60 req40)
+   unlocks: 7796 Additional Runecloth (L60 xp None)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+7796 Additional Runecloth | L60 req50 | xp None money 0 | NOXP
+   from: Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   to:   Clavicus Knavingham [14722] L35 @ Stormwind 53.9,81.7
+   pre:  7795 A Donation of Runecloth (L60 req50)
+   items: Runecloth [14047] <- 3 objects (Heavy Fel Iron Chest)
+
+99435 The Great Masquerade | L60 req50 | xp 9950 money 29850 | RAID
+   from: Squire Rowe [17804] L52 @ Stormwind 74.2,90.3
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   pre:  6402 Stormwind Rendezvous (L60 req50)
+   exclusive to: [6403]
+   text: Follow Reginald Windsor through Stormwind. Protect him from harm!  Speak to Squire Rowe if you need to contact Reginald Windsor again.
+
+1015 The New Frontier | L55 req54 | xp 560 money 0 | -
+   from: Crier Goodman [2198] L3 @ Stormwind 56.4,74.1
+   to:   Arch Druid Fandral Staghelm [3516] L63 BOSS @ Darnassus 34.8,9.3
+   exclusive to: [1047, 1019]
+   unlocks: 6761 The New Frontier (L55 xp 560)
+   text: Speak with Arch Druid Fandral Staghelm at the Cenarion Enclave of Darnassus about the Cenarion Circle's call to explore the frontiers of Kalimdor.
+
+6182 The First and the Last | L60 req56 | xp 660 money 0 | GROUP
+   from: Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   to:   Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   unlocks: 6183 Honor the Dead (L60 xp 660)
+   text: Speak with Mathias Shaw in Old Town Stormwind. He resides in the Barracks.
+
+6183 Honor the Dead | L60 req56 | xp 660 money 0 | GROUP
+   from: Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   to:   Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   pre:  6182 The First and the Last (L60 req56)
+   unlocks: 6184 Flint Shadowmore (L60 xp 4950)
+   text: Speak with Mathias Shaw again if you wish to accept his task.
+
+6186 The Blightcaller Cometh | L60 req56 | xp 6600 money 19800 | GROUP
+   from: Flint Shadowmore [12425] L60 ELITE @ W Plaguelands 43.6,84.5
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   pre:  6185 The Eastern Plagues (L60 req56)
+   unlocks: 6187 Order Must Be Restored (L60 xp 9950)
+   text: Return to Stormwind and inform Highlord Bolvar Fordragon of the fate of Nathanos Marris.
+
+7495 Victory for the Alliance | L60 req60 | xp 9950 money 29850 | -
+   from: item Head of Onyxia [18423]
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   pre:  6502 Drakefire Amulet (L60 req50)
+   unlocks: 7496 Celebrating Good Times (L60 xp 9950)
+   text: Take the Head of Onyxia to Highlord Bolvar Fordragon in Stormwind.
+
+7496 Celebrating Good Times | L60 req60 | xp 9950 money 0 | -
+   from: Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   to:   Major Mattingly [14394] L60 ELITE @ Stormwind 67.2,85.5
+   pre:  7495 Victory for the Alliance (L60 req60)
+   unlocks: 7497 The Journey Has Just Begun (L60 xp None)
+   text: Seek out Major Mattingly in the Valley of Heroes.
+   rewards: Onyxia Blood Talisman [18406], Dragonslayer's Signet [18403], Onyxia Tooth Pendant [18404]
+
+7497 The Journey Has Just Begun | L60 req60 | xp None money 0 | NOXP SKILL[165, 300]
+   from: Major Mattingly [14394] L60 ELITE @ Stormwind 67.2,85.5
+   to:   Major Mattingly [14394] L60 ELITE @ Stormwind 67.2,85.5
+   pre:  7496 Celebrating Good Times (L60 req60)
+
+7781 The Lord of Blackrock | L60 req60 | xp 9950 money 29850 | -
+   from: item Head of Nefarian [19003]
+   to:   Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   unlocks: 7782 The Lord of Blackrock (L60 xp 9950)
+   text: Return the Head of Nefarian to Highlord Bolvar Fordragon in Stormwind.
+
+7782 The Lord of Blackrock | L60 req60 | xp 9950 money 0 | -
+   from: Highlord Bolvar Fordragon [1748] L63 ELITE @ Stormwind 80.2,38.4
+   to:   Field Marshal Stonebridge [14721] L62 ELITE @ Stormwind 71.5,80.5
+   pre:  7781 The Lord of Blackrock (L60 req60)
+   text: Venture to the Valley of Heroes in Stormwind City and speak with Field Marshal Afrasiabi.
+   rewards: Master Dragonslayer's Medallion [19383], Master Dragonslayer's Orb [19366], Master Dragonslayer's Ring [19384]
+
+84377 End of the Dark Horde | L60 req60 | xp 9950 money 43350 | NOSTART
+   from: ?
+   to:   Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7 / General Marcus Jonathan [466] L60 ELITE @ Stormwind 69.2,82.7
+   text: Take the Head of Rend Blackhand to Master Mathias Shaw in Stormwind.
+
+97883 End of the Dark Horde | L60 req60 | xp 660 money 900 | -
+   from: Master Mathias Shaw [332] L62 @ Stormwind 78.3,70.7
+   to:   Major Mattingly [14394] L60 ELITE @ Stormwind 67.2,85.5
+   text: Bring the Head of Rend Blackhand to Major Mattingly in Stormwind.

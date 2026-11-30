@@ -1,0 +1,801 @@
+# 16941 (category 16941): 134 quests, 0 XP; clean (no drop / elite / group / dungeon / skill flag) 0 quests 0 XP
+
+94004 Craftsman's Writ: Elixir of Ogre's Strength | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Elixir of Ogre's Strength [264011]
+   to:   Sos'mol [257281] L36 @ Alterac 38.4,61.1
+   items: Craftsman's Writ: Elixir of Ogre's Strength [264011] <- no source in qdb ; Elixir of Ogre's Strength [3391] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94212 Craftsman's Writ: Elixir of Wisdom | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Elixir of Wisdom [264012]
+   to:   Muggol Breezebeard [257296] L36 @ Arathi 48.7,55.8
+   items: Craftsman's Writ: Elixir of Wisdom [264012] <- no source in qdb ; Elixir of Wisdom [3383] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94213 Craftsman's Writ: Lesser Mana Potion | L60 req1 | xp None money 0 | NOXP | mobs to 60
+   from: item Craftsman's Writ: Lesser Mana Potion [264013]
+   to:   Ash'alari [257315] L60 @ Ashenvale 60.2,72.7
+   items: Craftsman's Writ: Lesser Mana Potion [264013] <- no source in qdb ; Lesser Mana Potion [3385] <- 714 mobs (Flesh Eater, Skeletal Warrior, Skeletal Horror...); 26 objects (Tattered Chest); vendor
+   rewards: [284584] no tooltip
+
+94214 Craftsman's Writ: Shadow Protection Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Shadow Protection Potion [264014]
+   to:   Kzixx [3134] L25 @ Duskwood 81.8,19.8
+   items: Craftsman's Writ: Shadow Protection Potion [264014] <- no source in qdb ; Shadow Protection Potion [6048] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94215 Craftsman's Writ: Free Action Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Free Action Potion [264015]
+   to:   Webbed Mudsnout Gnoll [261928] L27-28 @ Hillsbrad 62.4,69.2
+   items: Craftsman's Writ: Free Action Potion [264015] <- no source in qdb ; Free Action Potion [5634] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94216 Craftsman's Writ: Elixir of Lesser Agility | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Elixir of Lesser Agility [264016]
+   to:   Ziz Fizziks [4201] L20 @ stonetalon-mountains 59.0,62.6
+   items: Craftsman's Writ: Elixir of Lesser Agility [264016] <- no source in qdb ; Elixir of Lesser Agility [3390] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94217 Craftsman's Writ: Lesser Troll's Blood Elixir | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Lesser Troll's Blood Elixir [264017]
+   to:   Short John Mithril [14508] L47 @ Stranglethorn 29.6,47.4
+   items: Craftsman's Writ: Lesser Troll's Blood Elixir [264017] <- no source in qdb ; Strong Troll's Blood Potion [3388] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94218 Craftsman's Writ: Elixir of Defense | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Elixir of Defense [264018]
+   to:   Rizzle Brassbolts [4720] L30 @ Thousand Needles 77.2,77.4
+   items: Craftsman's Writ: Elixir of Defense [264018] <- no source in qdb ; Elixir of Greater Defense [8951] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94219 Craftsman's Writ: Draught of Water Breathing | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Draught of Water Breathing [264019]
+   to:   Kixxle [8305] L25 @ Wetlands 50.2,37.7
+   items: Craftsman's Writ: Draught of Water Breathing [264019] <- no source in qdb ; Elixir of Water Breathing [5996] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94220 Craftsman's Writ: Pearl-Handled Dagger | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Pearl-Handled Dagger [264020]
+   to:   Alan Sneeks [257282] L28 @ Alterac 30.6,61.0
+   items: Craftsman's Writ: Pearl-Handled Dagger [264020] <- no source in qdb ; Pearl-handled Dagger [5540] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94221 Craftsman's Writ: Golden Rod | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Golden Rod [264021]
+   to:   Muggol Breezebeard [257296] L36 @ Arathi 48.7,55.8
+   items: Craftsman's Writ: Golden Rod [264021] <- no source in qdb ; Golden Rod [11128] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94222 Craftsman's Writ: Iridescent Hammer | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Iridescent Hammer [264022]
+   to:   Cowardly Peon [257316] L19 @ Ashenvale 78.5,68.9
+   items: Craftsman's Writ: Iridescent Hammer [264022] <- no source in qdb ; Iridescent Hammer [5541] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94223 Craftsman's Writ: Silver Skeleton Key | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Silver Skeleton Key [264023]
+   to:   obj Battered Trunk [642320] @ Duskwood 26.3,36.2
+   items: Craftsman's Writ: Silver Skeleton Key [264023] <- no source in qdb ; Silver Skeleton Key [15869] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94224 Craftsman's Writ: Heavy Bronze Mace | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Heavy Bronze Mace [264024]
+   to:   Gorgrash [261932] L23-24 @ Hillsbrad 80.0,48.5
+   items: Craftsman's Writ: Heavy Bronze Mace [264024] <- no source in qdb ; Heavy Bronze Mace [3491] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94225 Craftsman's Writ: Rough Bronze Leggings | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Rough Bronze Leggings [264025]
+   to:   Ziz Fizziks [4201] L20 @ stonetalon-mountains 59.0,62.6
+   items: Craftsman's Writ: Rough Bronze Leggings [264025] <- no source in qdb ; Rough Bronze Leggings [2865] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94226 Craftsman's Writ: Green Iron Gauntlets | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Green Iron Gauntlets [264026]
+   to:   "Sea Wolf" MacKinley [2501] L44 @ Stranglethorn 27.8,77.1
+   items: Craftsman's Writ: Green Iron Gauntlets [264026] <- no source in qdb ; Green Iron Gauntlets [3485] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94227 Craftsman's Writ: Big Bronze Knife | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Big Bronze Knife [264027]
+   to:   "Plucky" Johnson [6626] L1 @ Thousand Needles 79.6,75.6
+   items: Craftsman's Writ: Big Bronze Knife [264027] <- no source in qdb ; Big Bronze Knife [3848] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94228 Craftsman's Writ: Green Iron Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Green Iron Boots [264028]
+   to:   Kixxle [8305] L25 @ Wetlands 50.2,37.7
+   items: Craftsman's Writ: Green Iron Boots [264028] <- no source in qdb ; Green Iron Boots [3484] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94229 Craftsman's Writ: Ornate Spyglass | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Ornate Spyglass [264029]
+   to:   Alan Sneeks [257282] L28 @ Alterac 30.6,61.0
+   items: Craftsman's Writ: Ornate Spyglass [264029] <- no source in qdb ; Ornate Spyglass [5507] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94230 Craftsman's Writ: Explosive Sheep | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Explosive Sheep [264030]
+   to:   Alyce [257304] L36 @ Arathi 34.0,23.3
+   items: Craftsman's Writ: Explosive Sheep [264030] <- no source in qdb ; Explosive Sheep [4384] <- vendor
+   rewards: [284584] no tooltip
+
+94231 Craftsman's Writ: Moonsight Rifle | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Moonsight Rifle [264031]
+   to:   Grembly [257317] L22 @ Ashenvale 82.1,51.0
+   items: Craftsman's Writ: Moonsight Rifle [264031] <- no source in qdb ; Moonsight Rifle [4383] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94232 Craftsman's Writ: Minor Recombobulator | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Minor Recombobulator [264032]
+   to:   Kzixx [3134] L25 @ Duskwood 81.8,19.8
+   items: Craftsman's Writ: Minor Recombobulator [264032] <- no source in qdb ; Minor Recombobulator [4381] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94233 Craftsman's Writ: Practice Lock | L60 req1 | xp None money 0 | NOXP | mobs to 27
+   from: item Craftsman's Writ: Practice Lock [264033]
+   to:   Gorgrash [261932] L23-24 @ Hillsbrad 80.0,48.5
+   items: Craftsman's Writ: Practice Lock [264033] <- no source in qdb ; Practice Lock [6712] <- 3 mobs (Rotting Slime, Horde Peon, Ashenvale Outrunner); 1 objects (Rusty Chest)
+   rewards: [284584] no tooltip
+
+94234 Craftsman's Writ: Shadow Goggles | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Shadow Goggles [264034]
+   to:   Ziz Fizziks [4201] L20 @ stonetalon-mountains 59.0,62.6
+   items: Craftsman's Writ: Shadow Goggles [264034] <- no source in qdb ; Shadow Goggles [4373] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94235 Craftsman's Writ: Gnomish Universal Remote | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Gnomish Universal Remote [264035]
+   to:   Scooty [7853] L30 @ Stranglethorn 27.6,77.5
+   items: Craftsman's Writ: Gnomish Universal Remote [264035] <- no source in qdb ; Gnomish Universal Remote [7506] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94236 Craftsman's Writ: Big Bronze Bomb | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Big Bronze Bomb [264036]
+   to:   Razzeric [4706] L30 @ Thousand Needles 80.3,76.1
+   items: Craftsman's Writ: Big Bronze Bomb [264036] <- no source in qdb ; Big Bronze Bomb [4380] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94237 Craftsman's Writ: Crafted Solid Shot | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Crafted Solid Shot [264037]
+   to:   Kixxle [8305] L25 @ Wetlands 50.2,37.7
+   items: Craftsman's Writ: Crafted Solid Shot [264037] <- no source in qdb ; Crafted Solid Shot [8069] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94238 Craftsman's Writ: Heavy Leather Ball | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Heavy Leather Ball [264038]
+   to:   Sos'mol [257281] L36 @ Alterac 38.4,61.1
+   items: Craftsman's Writ: Heavy Leather Ball [264038] <- no source in qdb ; Heavy Leather Ball [18662] <- vendor
+   rewards: [284584] no tooltip
+
+94239 Craftsman's Writ: Fine Leather Pants | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Fine Leather Pants [264039]
+   to:   Alyce [257304] L36 @ Arathi 34.0,23.3
+   items: Craftsman's Writ: Fine Leather Pants [264039] <- no source in qdb ; Fine Leather Pants [5958] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94240 Craftsman's Writ: Herbalist's Gloves | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Herbalist's Gloves [264040]
+   to:   Murache [257322] L22 @ Ashenvale 64.8,80.2
+   items: Craftsman's Writ: Herbalist's Gloves [264040] <- no source in qdb ; Herbalist's Gloves [7349] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94241 Craftsman's Writ: Dark Leather Tunic | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Dark Leather Tunic [264041]
+   to:   Kzixx [3134] L25 @ Duskwood 81.8,19.8
+   items: Craftsman's Writ: Dark Leather Tunic [264041] <- no source in qdb ; Dark Leather Tunic [2317] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94242 Craftsman's Writ: Pilferer's Gloves | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Pilferer's Gloves [264042]
+   to:   Kris Legace [3536] L30 @ Hillsbrad 80.1,38.9
+   items: Craftsman's Writ: Pilferer's Gloves [264042] <- no source in qdb ; Pilferer's Gloves [7358] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94243 Craftsman's Writ: Heavy Quiver | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Heavy Quiver [264043]
+   to:   Ziz Fizziks [4201] L20 @ stonetalon-mountains 59.0,62.6
+   items: Craftsman's Writ: Heavy Quiver [264043] <- no source in qdb ; Heavy Quiver [7371] <- vendor
+   rewards: [284584] no tooltip
+
+94244 Craftsman's Writ: Dark Leather Shoulders | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Dark Leather Shoulders [264044]
+   to:   Narkk [2663] L42 @ Stranglethorn 28.1,74.4
+   items: Craftsman's Writ: Dark Leather Shoulders [264044] <- no source in qdb ; Dark Leather Shoulders [4252] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94245 Craftsman's Writ: Barbaric Gloves | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Barbaric Gloves [264045]
+   to:   Goblin Pit Boss [4496] L30 @ Thousand Needles 79.9,76.7
+   items: Craftsman's Writ: Barbaric Gloves [264045] <- no source in qdb ; Barbaric Gloves [4254] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94246 Craftsman's Writ: Red Whelp Gloves | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Red Whelp Gloves [264046]
+   to:   Kixxle [8305] L25 @ Wetlands 50.2,37.7
+   items: Craftsman's Writ: Red Whelp Gloves [264046] <- no source in qdb ; Red Whelp Gloves [7284] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94247 Craftsman's Writ: Lesser Wizard's Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Lesser Wizard's Robe [264047]
+   to:   Alan Sneeks [257282] L28 @ Alterac 30.6,61.0
+   items: Craftsman's Writ: Lesser Wizard's Robe [264047] <- no source in qdb ; Lesser Wizard's Robe [5766] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94248 Craftsman's Writ: Blue Overalls | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Blue Overalls [264048]
+   to:   Alyce [257304] L36 @ Arathi 34.0,23.3
+   items: Craftsman's Writ: Blue Overalls [264048] <- no source in qdb ; Blue Overalls [6263] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94249 Craftsman's Writ: Azure Silk Hood | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Azure Silk Hood [264049]
+   to:   Cowardly Peon [257316] L19 @ Ashenvale 78.5,68.9
+   items: Craftsman's Writ: Azure Silk Hood [264049] <- no source in qdb ; Azure Silk Hood [7048] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94250 Craftsman's Writ: Small Silk Pack | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Small Silk Pack [264050]
+   to:   Kzixx [3134] L25 @ Duskwood 81.8,19.8
+   items: Craftsman's Writ: Small Silk Pack [264050] <- no source in qdb ; Small Silk Pack [4245] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94251 Craftsman's Writ: Phoenix Pants | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Phoenix Pants [264051]
+   to:   Bath'rah the Windwatcher [6176] L35 @ Alterac 80.5,66.9
+   items: Craftsman's Writ: Phoenix Pants [264051] <- no source in qdb ; Phoenix Pants [4317] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94252 Craftsman's Writ: Red Woolen Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Red Woolen Boots [264052]
+   to:   Ziz Fizziks [4201] L20 @ stonetalon-mountains 59.0,62.6
+   items: Craftsman's Writ: Red Woolen Boots [264052] <- no source in qdb ; Red Woolen Boots [4313] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94253 Craftsman's Writ: Colorful Kilt | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Colorful Kilt [264053]
+   to:   Hekshi [261961] L60 @ Stranglethorn 50.7,19.3
+   items: Craftsman's Writ: Colorful Kilt [264053] <- no source in qdb ; Colorful Kilt [10048] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94254 Craftsman's Writ: Greater Adept's Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Greater Adept's Robe [264054]
+   to:   Magus Tirth [6548] L51 @ Thousand Needles 78.3,75.7
+   items: Craftsman's Writ: Greater Adept's Robe [264054] <- no source in qdb ; Greater Adept's Robe [6264] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94255 Craftsman's Writ: Spider Silk Slippers | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Spider Silk Slippers [264055]
+   to:   Kixxle [8305] L25 @ Wetlands 50.2,37.7
+   items: Craftsman's Writ: Spider Silk Slippers [264055] <- no source in qdb ; Spider Silk Slippers [4321] <- no source in qdb
+   rewards: [284584] no tooltip
+
+94256 Craftsman's Writ: Frost Protection Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Frost Protection Potion [264056]
+   to:   Lotwil Veriatus [2921] L36 @ Badlands 25.9,44.9
+   items: Craftsman's Writ: Frost Protection Potion [264056] <- no source in qdb ; Frost Protection Potion [6050] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94257 Craftsman's Writ: Lesser Invisibility Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Lesser Invisibility Potion [264057]
+   to:   Centaur Pariah [13717] L42 @ Desolace 50.4,86.7
+   items: Craftsman's Writ: Lesser Invisibility Potion [264057] <- no source in qdb ; Lesser Invisibility Potion [3823] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94258 Craftsman's Writ: Lesser Stoneshield Potion | L60 req1 | xp None money 0 | NOXP DROP | mobs to 57
+   from: item Craftsman's Writ: Lesser Stoneshield Potion [264058]
+   to:   Mudcrush Durtfeet [4503] L42 @ Dustwallow 35.1,38.3
+   items: Craftsman's Writ: Lesser Stoneshield Potion [264058] <- no source in qdb ; Lesser Stoneshield Potion [4623] <- 5 mobs (Vilebranch Witch Doctor, Stonevault Rockchewer, Scorpok Stinger...) RATE ?
+   rewards: [284585] no tooltip
+
+94259 Craftsman's Writ: Nature Protection Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Nature Protection Potion [264059]
+   to:   Greta Mosshoof [10922] L59 @ Felwood 51.2,82.1
+   items: Craftsman's Writ: Nature Protection Potion [264059] <- no source in qdb ; Nature Protection Potion [6052] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94260 Craftsman's Writ: Catseye Draught | L60 req1 | xp None money 0 | NOXP DROP | mobs to 58
+   from: item Craftsman's Writ: Catseye Draught [264060]
+   to:   Scout Raroul [262143] L45 @ Feralas 72.4,52.5
+   items: Craftsman's Writ: Catseye Draught [264060] <- no source in qdb ; Catseye Elixir [10592] <- 6 mobs (Southsea Freebooter, Spiteflayer, Smolderthorn Shadow Priest...) RATE ?
+   rewards: [284585] no tooltip
+
+94261 Craftsman's Writ: Great Rage Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Great Rage Potion [264061]
+   to:   Dendrite Starblaze [11802] L60 @ Moonglade 56.2,30.6
+   items: Craftsman's Writ: Great Rage Potion [264061] <- no source in qdb ; Great Rage Potion [5633] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94262 Craftsman's Writ: Mana Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mana Potion [264062]
+   to:   Spek [262284] L45 @ Riverglades 76.9,54.1
+   items: Craftsman's Writ: Mana Potion [264062] <- no source in qdb ; Mana Potion [3827] <- vendor
+   rewards: [284585] no tooltip
+
+94263 Craftsman's Writ: Fire Protection Potion | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Fire Protection Potion [264063]
+   to:   Durganon [262294] L59 @ Searing Gorge 41.1,58.3
+   items: Craftsman's Writ: Fire Protection Potion [264063] <- no source in qdb ; Fire Protection Potion [6049] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94264 Craftsman's Writ: Shadow Oil | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Shadow Oil [264064]
+   to:   Mukomonji [262306] L62 ELITE @ Swamp of Sorrows 62.4,52.9
+   items: Craftsman's Writ: Shadow Oil [264064] <- no source in qdb ; Shadow Oil [3824] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94265 Craftsman's Writ: Goblin Rocket Fuel | L60 req1 | xp None money 0 | NOXP DROP | mobs to 60
+   from: item Craftsman's Writ: Goblin Rocket Fuel [264065]
+   to:   Alchemist Pestlezugg [5594] L45 @ Tanaris 50.9,27.0
+   items: Craftsman's Writ: Goblin Rocket Fuel [264065] <- no source in qdb ; Goblin Rocket Fuel [9061] <- 6 mobs (Clunk, Spirestone Ogre Magus, Tortured Druid...) RATE 2.0%
+   rewards: [284585] no tooltip
+
+94266 Craftsman's Writ: Elixir of Agility | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Elixir of Agility [264066]
+   to:   Juo [262388] L49 @ Hinterlands 80.1,55.4
+   items: Craftsman's Writ: Elixir of Agility [264066] <- no source in qdb ; Elixir of Agility [8949] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94267 Craftsman's Writ: Wildvine Potion | L60 req1 | xp None money 0 | NOXP DROP | mobs to 63
+   from: item Craftsman's Writ: Wildvine Potion [264067]
+   to:   Spark Nilminer [9272] L45 @ Un'Goro 43.5,7.4
+   items: Craftsman's Writ: Wildvine Potion [264067] <- no source in qdb ; Wildvine Potion [9144] <- 4 mobs (Crushridge Warmonger, Scorpok Stinger, Angerclaw Bear...) RATE ?
+   rewards: [284585] no tooltip
+
+94268 Craftsman's Writ: Steel Plate Helm | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Steel Plate Helm [264068]
+   to:   Furious Shadowforge Digger [257429] L36 @ Badlands 44.3,11.4
+   items: Craftsman's Writ: Steel Plate Helm [264068] <- no source in qdb ; Steel Plate Helm [7922] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94269 Craftsman's Writ: Inlaid Mithril Cylinder | L60 req1 | xp None money 0 | NOXP DROP | mobs to 48
+   from: item Craftsman's Writ: Inlaid Mithril Cylinder [264069]
+   to:   Bibbly F'utzbuckle [11438] L45 @ Desolace 62.3,39.0
+   items: Craftsman's Writ: Inlaid Mithril Cylinder [264069] <- no source in qdb ; Inlaid Mithril Cylinder [9060] <- 2 mobs (Clunk, 7:XT) RATE ?
+   rewards: [284585] no tooltip
+
+94270 Craftsman's Writ: Steel Weapon Chain | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Steel Weapon Chain [264070]
+   to:   Ugbert [270919] L35 @ Dustwallow 41.0,27.9
+   items: Craftsman's Writ: Steel Weapon Chain [264070] <- no source in qdb ; Steel Weapon Chain [6041] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94271 Craftsman's Writ: Ornate Mithril Shoulders | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Ornate Mithril Shoulders [264071]
+   to:   Taronn Redfeather [10921] L50 @ Felwood 50.9,81.6
+   items: Craftsman's Writ: Ornate Mithril Shoulders [264071] <- no source in qdb ; Ornate Mithril Shoulder [7928] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94272 Craftsman's Writ: Blue Glittering Axe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Blue Glittering Axe [264072]
+   to:   Scout Raroul [262143] L45 @ Feralas 72.4,52.5
+   items: Craftsman's Writ: Blue Glittering Axe [264072] <- no source in qdb ; Blue Glittering Axe [7942] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94273 Craftsman's Writ: Moonsteel Broadsword | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Moonsteel Broadsword [264073]
+   to:   Meliri [12024] L49 @ Moonglade 51.2,42.3
+   items: Craftsman's Writ: Moonsteel Broadsword [264073] <- no source in qdb ; Moonsteel Broadsword [3853] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94274 Craftsman's Writ: Golden Scale Coif | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Golden Scale Coif [264074]
+   to:   Spek [262284] L45 @ Riverglades 76.9,54.1
+   items: Craftsman's Writ: Golden Scale Coif [264074] <- no source in qdb ; Golden Scale Coif [3837] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94275 Craftsman's Writ: Solid Sharpening Stone | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Solid Sharpening Stone [264075]
+   to:   Master Smith Burninate [14624] L52 @ Searing Gorge 38.8,28.5
+   items: Craftsman's Writ: Solid Sharpening Stone [264075] <- no source in qdb ; Solid Sharpening Stone [7964] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94276 Craftsman's Writ: Wicked Mithril Blade | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Wicked Mithril Blade [264076]
+   to:   Mukomonji [262306] L62 ELITE @ Swamp of Sorrows 62.4,52.9
+   items: Craftsman's Writ: Wicked Mithril Blade [264076] <- no source in qdb ; Wicked Mithril Blade [7943] <- no source in qdb
+
+94277 Craftsman's Writ: Truesilver Rod | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Truesilver Rod [264077]
+   to:   Spigot Operator Luglunket [7408] L40 @ Tanaris 52.5,28.4
+   items: Craftsman's Writ: Truesilver Rod [264077] <- no source in qdb ; Truesilver Rod [11144] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94278 Craftsman's Writ: Golden Scale Gauntlets | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Golden Scale Gauntlets [264078]
+   to:   Gilveradin Sunchaser [7801] L45 @ Hinterlands 26.7,48.6
+   items: Craftsman's Writ: Golden Scale Gauntlets [264078] <- no source in qdb ; Golden Scale Gauntlets [9366] <- no source in qdb
+
+94279 Craftsman's Writ: Heavy Mithril Axe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Heavy Mithril Axe [264079]
+   to:   Torwa Pathfinder [9619] L51 @ Un'Goro 71.6,76.0
+   items: Craftsman's Writ: Heavy Mithril Axe [264079] <- no source in qdb ; Heavy Mithril Axe [7941] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94280 Craftsman's Writ: Mechanical Dragonling | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mechanical Dragonling [264080]
+   to:   Garyanne Fleezlebop [257437] L42 @ Badlands 67.7,51.7
+   items: Craftsman's Writ: Mechanical Dragonling [264080] <- no source in qdb ; Mechanical Dragonling [4396] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94281 Craftsman's Writ: Advanced Target Dummy | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Advanced Target Dummy [264081]
+   to:   Bibbly F'utzbuckle [11438] L45 @ Desolace 62.3,39.0
+   items: Craftsman's Writ: Advanced Target Dummy [264081] <- no source in qdb ; Advanced Target Dummy [4392] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94282 Craftsman's Writ: Craftsman's Monocle | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Craftsman's Monocle [264082]
+   to:   The Ravenous [262072] L40 @ Dustwallow 54.0,56.5
+   items: Craftsman's Writ: Craftsman's Monocle [264082] <- no source in qdb ; Craftsman's Monocle [4393] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94283 Craftsman's Writ: Goblin Land Mine | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Goblin Land Mine [264083]
+   to:   Jessir Moonbow [11019] L50 @ Felwood 51.4,82.0
+   items: Craftsman's Writ: Goblin Land Mine [264083] <- no source in qdb ; Goblin Land Mine [4395] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94284 Craftsman's Writ: Catseye Ultra Goggles | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Catseye Ultra Goggles [264084]
+   to:   Scout Raroul [262143] L45 @ Feralas 72.4,52.5
+   items: Craftsman's Writ: Catseye Ultra Goggles [264084] <- no source in qdb ; Catseye Ultra Goggles [10501] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94285 Craftsman's Writ: Unstable Trigger | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Unstable Trigger [264085]
+   to:   Narianna [12029] L51 @ Moonglade 53.3,42.7
+   items: Craftsman's Writ: Unstable Trigger [264085] <- no source in qdb ; Unstable Trigger [10560] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94286 Craftsman's Writ: Flash Bomb | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Flash Bomb [264086]
+   to:   Spek [262284] L45 @ Riverglades 76.9,54.1
+   items: Craftsman's Writ: Flash Bomb [264086] <- no source in qdb ; Flash Bomb [4852] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94287 Craftsman's Writ: Fire Goggles | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Fire Goggles [264087]
+   to:   Durganon [262294] L59 @ Searing Gorge 41.1,58.3
+   items: Craftsman's Writ: Fire Goggles [264087] <- no source in qdb ; Fire Goggles [10500] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94288 Craftsman's Writ: Mithril Frag Bomb | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mithril Frag Bomb [264088]
+   to:   Bullets Bigblast [262379] L53 @ Swamp of Sorrows 70.0,41.6
+   items: Craftsman's Writ: Mithril Frag Bomb [264088] <- no source in qdb ; Mithril Frag Bomb [10514] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94289 Craftsman's Writ: Gyromatic Micro-Adjuster | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Gyromatic Micro-Adjuster [264089]
+   to:   Jhordy Lapforge [14743] L50 @ Tanaris 52.3,26.9
+   items: Craftsman's Writ: Gyromatic Micro-Adjuster [264089] <- no source in qdb ; Gyromatic Micro-Adjustor [10498] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94290 Craftsman's Writ: Mechanical Repair Kit | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mechanical Repair Kit [264090]
+   to:   Rhapsody Shindigger [5634] L44 @ Hinterlands 26.9,48.6
+   items: Craftsman's Writ: Mechanical Repair Kit [264090] <- no source in qdb ; Mechanical Repair Kit [11590] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94291 Craftsman's Writ: Dark Iron Bomb | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Dark Iron Bomb [264091]
+   to:   Gibbert [3000] L45 @ Un'Goro 44.1,7.2
+   items: Craftsman's Writ: Dark Iron Bomb [264091] <- no source in qdb ; Dark Iron Bomb [16005] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94292 Craftsman's Writ: Comfortable Leather Hat | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Comfortable Leather Hat [264092]
+   to:   Garek [2888] L50 @ Badlands 61.9,54.3
+   items: Craftsman's Writ: Comfortable Leather Hat [264092] <- no source in qdb ; Comfortable Leather Hat [8174] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94293 Craftsman's Writ: Guardian Cloak | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Guardian Cloak [264093]
+   to:   Azore Aldamort [11863] L60 @ Desolace 38.9,27.2
+   items: Craftsman's Writ: Guardian Cloak [264093] <- no source in qdb ; Guardian Cloak [5965] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94294 Craftsman's Writ: Dusky Bracers | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Dusky Bracers [264094]
+   to:   The Ravenous [262072] L40 @ Dustwallow 54.0,56.5
+   items: Craftsman's Writ: Dusky Bracers [264094] <- no source in qdb ; Dusky Bracers [7378] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94295 Craftsman's Writ: Wild Leather Helmet | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Wild Leather Helmet [264095]
+   to:   Ivy Leafrunner [10924] L63 @ Felwood 51.0,81.6
+   items: Craftsman's Writ: Wild Leather Helmet [264095] <- no source in qdb ; Wild Leather Helmet [8214] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94296 Craftsman's Writ: Wild Leather Shoulders | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Wild Leather Shoulders [264096]
+   to:   Scout Raroul [262143] L45 @ Feralas 72.4,52.5
+   items: Craftsman's Writ: Wild Leather Shoulders [264096] <- no source in qdb ; Wild Leather Shoulders [8210] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94297 Craftsman's Writ: Quickdraw Quiver | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Quickdraw Quiver [264097]
+   to:   Narianna [12029] L51 @ Moonglade 53.3,42.7
+   items: Craftsman's Writ: Quickdraw Quiver [264097] <- no source in qdb ; Quickdraw Quiver [8217] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94298 Craftsman's Writ: Swift Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Swift Boots [264098]
+   to:   Spek [262284] L45 @ Riverglades 76.9,54.1
+   items: Craftsman's Writ: Swift Boots [264098] <- no source in qdb ; Swift Boots [7391] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94299 Craftsman's Writ: Nightscape Shoulders | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Nightscape Shoulders [264099]
+   to:   Evonice Sootsmoker [14628] L51 @ Searing Gorge 38.4,27.7
+   items: Craftsman's Writ: Nightscape Shoulders [264099] <- no source in qdb ; Nightscape Shoulders [8192] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94300 Craftsman's Writ: Big Voodoo Mask | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Big Voodoo Mask [264100]
+   to:   Mukomonji [262306] L62 ELITE @ Swamp of Sorrows 62.4,52.9
+   items: Craftsman's Writ: Big Voodoo Mask [264100] <- no source in qdb ; Big Voodoo Mask [8201] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94301 Craftsman's Writ: Big Voodoo Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Big Voodoo Robe [264101]
+   to:   Yeh'kinya [8579] L41 @ Tanaris 67.0,22.4
+   items: Craftsman's Writ: Big Voodoo Robe [264101] <- no source in qdb ; Big Voodoo Robe [8200] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94302 Craftsman's Writ: Turtle Scale Breastplate | L60 req1 | xp None money 0 | SIDE? NOXP
+   from: item Craftsman's Writ: Turtle Scale Breastplate [264102]
+   to:   Juo [262388] L49 @ Hinterlands 80.1,55.4
+   items: Craftsman's Writ: Turtle Scale Breastplate [264102] <- no source in qdb ; Turtle Scale Breastplate [8189] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94303 Craftsman's Writ: Thick Leather Ammo Pouch | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Thick Leather Ammo Pouch [264103]
+   to:   Nergal [12959] L52 @ Un'Goro 43.3,7.7
+   items: Craftsman's Writ: Thick Leather Ammo Pouch [264103] <- no source in qdb ; Thick Leather Ammo Pouch [8218] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94304 Craftsman's Writ: Mageweave Bag | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mageweave Bag [264104]
+   to:   Rigglefuzz [2817] L37 @ Badlands 42.4,52.9
+   items: Craftsman's Writ: Mageweave Bag [264104] <- no source in qdb ; Mageweave Bag [10050] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94305 Craftsman's Writ: Shadoweave Gloves | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Shadoweave Gloves [264105]
+   to:   Willow [13656] L45 @ Desolace 62.2,39.6
+   items: Craftsman's Writ: Shadoweave Gloves [264105] <- no source in qdb ; Shadoweave Gloves [10023] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94306 Craftsman's Writ: Crimson Silk Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Crimson Silk Robe [264106]
+   to:   Tabetha [6546] L62 @ Dustwallow 46.1,57.1
+   items: Craftsman's Writ: Crimson Silk Robe [264106] <- no source in qdb ; Crimson Silk Robe [7063] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94307 Craftsman's Writ: Shadoweave Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Shadoweave Robe [264107]
+   to:   Eridan Bluewind [9116] L57 @ Felwood 51.4,81.5
+   items: Craftsman's Writ: Shadoweave Robe [264107] <- no source in qdb ; Shadoweave Robe [10004] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94308 Craftsman's Writ: Enchanted Mageweave Pouch | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Enchanted Mageweave Pouch [264108]
+   to:   Impsy [14470] L56 @ Felwood 41.4,45.0
+   items: Craftsman's Writ: Enchanted Mageweave Pouch [264108] <- no source in qdb ; Enchanted Mageweave Pouch [22246] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94309 Craftsman's Writ: Star Belt | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Star Belt [264109]
+   to:   Mylentha Riverbend [11795] L60 @ Moonglade 51.8,32.6
+   items: Craftsman's Writ: Star Belt [264109] <- no source in qdb ; Star Belt [4329] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94310 Craftsman's Writ: Black Mageweave Vest | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Black Mageweave Vest [264110]
+   to:   Spek [262284] L45 @ Riverglades 76.9,54.1
+   items: Craftsman's Writ: Black Mageweave Vest [264110] <- no source in qdb ; Black Mageweave Vest [9998] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94311 Craftsman's Writ: Red Mageweave Pants | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Red Mageweave Pants [264111]
+   to:   Lookout Captain Lolo Longstriker [14634] L59 @ Searing Gorge 37.7,26.6
+   items: Craftsman's Writ: Red Mageweave Pants [264111] <- no source in qdb ; Red Mageweave Pants [10009] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94312 Craftsman's Writ: Orange Martial Shirt | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Orange Martial Shirt [264112]
+   to:   Bullets Bigblast [262379] L53 @ Swamp of Sorrows 70.0,41.6
+   items: Craftsman's Writ: Orange Martial Shirt [264112] <- no source in qdb ; Orange Martial Shirt [10052] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94313 Craftsman's Writ: White Bandit Mask | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: White Bandit Mask [264113]
+   to:   Vizzklick [6568] L50 @ Tanaris 51.0,27.4
+   items: Craftsman's Writ: White Bandit Mask [264113] <- no source in qdb ; White Bandit Mask [10008] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94314 Craftsman's Writ: Cindercloth Robe | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Cindercloth Robe [264114]
+   to:   Atal'ai Exile [5598] L45 @ Hinterlands 33.8,75.2
+   items: Craftsman's Writ: Cindercloth Robe [264114] <- no source in qdb ; Cindercloth Robe [10042] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94315 Craftsman's Writ: Earthen Silk Belt | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Earthen Silk Belt [264115]
+   to:   Petra Grossen [9273] L46 @ Un'Goro 43.7,7.2
+   items: Craftsman's Writ: Earthen Silk Belt [264115] <- no source in qdb ; Earthen Silk Belt [7061] <- no source in qdb
+   rewards: [284585] no tooltip
+
+94316 Craftsman's Writ: Potion of Demonslaying | L60 req1 | xp None money 0 | NOXP DROP | mobs to 59
+   from: Archmage Xylem [8379] L60 @ Azshara 29.2,40.2 / item Craftsman's Writ: Potion of Demonslaying [264116]
+   to:   Archmage Xylem [8379] L60 @ Azshara 29.2,40.2
+   items: Craftsman's Writ: Potion of Demonslaying [264116] <- no source in qdb ; Elixir of Demonslaying [9224] <- 7 mobs (Vilebranch Soul Eater, Scorpok Stinger, Frenzied Plaguehound...) RATE ?
+   rewards: [284586] no tooltip
+
+94317 Craftsman's Writ: Dreamless Sleep Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Dreamless Sleep Potion [264117]
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   items: Craftsman's Writ: Dreamless Sleep Potion [264117] <- no source in qdb ; Dreamless Sleep Potion [12190] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94318 Craftsman's Writ: Greater Fire Protection Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Greater Fire Protection Potion [264118]
+   to:   Gorzeeki Wildeyes [14437] L55 @ Burning Steppes 12.4,31.6
+   items: Craftsman's Writ: Greater Fire Protection Potion [264118] <- no source in qdb ; Greater Fire Protection Potion [13457] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94319 Craftsman's Writ: Draught of Detect Demon | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Draught of Detect Demon [264119]
+   to:   Hastings [257743] L60 @ Deadwind Pass 47.0,75.3
+   items: Craftsman's Writ: Draught of Detect Demon [264119] <- no source in qdb ; Elixir of Detect Demon [9233] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94320 Craftsman's Writ: Gift of Arthas | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Gift of Arthas [264120]
+   to:   Adon [11706] L60 @ E Plaguelands 50.9,11.5
+   items: Craftsman's Writ: Gift of Arthas [264120] <- no source in qdb ; Gift of Arthas [9088] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94322 Craftsman's Writ: Limited Invulnerability Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Limited Invulnerability Potion [264122]
+   to:   Jarund Stoutstrider [11805] L55 @ Silithus 82.0,18.1
+   items: Craftsman's Writ: Limited Invulnerability Potion [264122] <- no source in qdb ; Limited Invulnerability Potion [3387] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94323 Craftsman's Writ: Major Rejuvenation Potion | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Major Rejuvenation Potion [264123]
+   to:   Kirala Fairgrass [262024] L60 @ W Plaguelands 59.6,53.1
+   items: Craftsman's Writ: Major Rejuvenation Potion [264123] <- no source in qdb ; Major Rejuvenation Potion [18253] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94324 Craftsman's Writ: Distilled Firewater | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Distilled Firewater [264124]
+   to:   Bor'dorc [262041] L60 @ Winterspring 64.8,33.2
+   items: Craftsman's Writ: Distilled Firewater [264124] <- no source in qdb ; Distilled Firewater [246948] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94325 Craftsman's Writ: Radiant Circlet | L60 req1 | xp None money 0 | NOXP NOEND
+   from: item Craftsman's Writ: Radiant Circlet [264125]
+   to:   ?
+   items: Craftsman's Writ: Radiant Circlet [264125] <- no source in qdb ; Radiant Circlet [12417] <- no source in qdb
+
+94326 Craftsman's Writ: Radiant Belt | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Radiant Belt [264126]
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   items: Craftsman's Writ: Radiant Belt [264126] <- no source in qdb ; Radiant Belt [12416] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94328 Craftsman's Writ: Mithril Spurs | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Mithril Spurs [264128]
+   to:   Calliard [257750] L60 @ Deadwind Pass 48.4,68.7
+   items: Craftsman's Writ: Mithril Spurs [264128] <- no source in qdb ; Mithril Spurs [7969] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94333 Craftsman's Writ: Ebon Shiv | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Ebon Shiv [264133]
+   to:   Xizzer Fizzbolt [11185] L57 @ Winterspring 60.8,38.6
+   items: Craftsman's Writ: Ebon Shiv [264133] <- no source in qdb ; Ebon Shiv [7947] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94334 Craftsman's Writ: Masterwork Target Dummy | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Masterwork Target Dummy [264134]
+   to:   Rayan Dawnrisen [11705] L55 @ Azshara 30.0,40.2
+   items: Craftsman's Writ: Masterwork Target Dummy [264134] <- no source in qdb ; Masterwork Target Dummy [16023] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94335 Craftsman's Writ: Green Lens | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Green Lens [264135]
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   items: Craftsman's Writ: Green Lens [264135] <- no source in qdb ; Green Lens [10504] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94340 Craftsman's Writ: Truesilver Transformer | L60 req1 | xp None money 0 | NOXP DROP ELITE | mobs to 61
+   from: item Craftsman's Writ: Truesilver Transformer [264140]
+   to:   Khur Hornstriker [15175] L57 @ Silithus 48.7,37.0
+   items: Craftsman's Writ: Truesilver Transformer [264140] <- no source in qdb ; Truesilver Transformer [18631] <- 7 mobs (Anvilrage Marshal, Rage Talon Dragonspawn, Blackhand Iron Guard...) all-elite RATE ?
+   rewards: [284586] no tooltip
+
+94341 Craftsman's Writ: Sniper Scope | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Sniper Scope [264141]
+   to:   Suspicious Adventurer [262033] L60 @ W Plaguelands 65.7,76.1
+   items: Craftsman's Writ: Sniper Scope [264141] <- no source in qdb ; Sniper Scope [10548] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94346 Craftsman's Writ: Runic Leather Headband | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Runic Leather Headband [264146]
+   to:   Hastings [257743] L60 @ Deadwind Pass 47.0,75.3
+   items: Craftsman's Writ: Runic Leather Headband [264146] <- no source in qdb ; Runic Leather Headband [15094] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94347 Craftsman's Writ: Wicked Leather Bracers | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Wicked Leather Bracers [264147]
+   to:   Quartermaster Miranda Breechlock [11536] L58 @ E Plaguelands 71.8,50.2
+   items: Craftsman's Writ: Wicked Leather Bracers [264147] <- no source in qdb ; Wicked Leather Bracers [15084] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94348 Craftsman's Writ: Chimeric Vest | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Chimeric Vest [264148]
+   to:   Earthcaller Franzahl [14348] L62 ELITE @ Winterspring 54.0,90.4
+   items: Craftsman's Writ: Chimeric Vest [264148] <- no source in qdb ; Chimeric Vest [15075] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94350 Craftsman's Writ: Runic Leather Bracers | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Runic Leather Bracers [264150]
+   to:   Fallen Adventurer [262016] L49 @ W Plaguelands 38.2,72.4
+   items: Craftsman's Writ: Runic Leather Bracers [264150] <- no source in qdb ; Runic Leather Bracers [15092] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94351 Craftsman's Writ: Frostsaber Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Frostsaber Boots [264151]
+   to:   Blixxrak [11183] L55 @ Winterspring 61.7,37.8
+   items: Craftsman's Writ: Frostsaber Boots [264151] <- no source in qdb ; Frostsaber Boots [15071] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94352 Craftsman's Writ: Wizardweave Turban | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Wizardweave Turban [264152]
+   to:   Joy Ar'nareth [11707] L59 @ Azshara 30.0,40.1
+   items: Craftsman's Writ: Wizardweave Turban [264152] <- no source in qdb ; Wizardweave Turban [14130] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94353 Craftsman's Writ: Runecloth Bag | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Runecloth Bag [264153]
+   to:   Kum'isha the Collector [7363] L60 @ Blasted Lands 52.0,35.6
+   items: Craftsman's Writ: Runecloth Bag [264153] <- no source in qdb ; Runecloth Bag [14046] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94354 Craftsman's Writ: Runecloth Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Runecloth Boots [264154]
+   to:   Gorzeeki Wildeyes [14437] L55 @ Burning Steppes 12.4,31.6
+   items: Craftsman's Writ: Runecloth Boots [264154] <- no source in qdb ; Runecloth Boots [13864] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94355 Craftsman's Writ: Tuxedo Jacket | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Tuxedo Jacket [264155]
+   to:   Hastings [257743] L60 @ Deadwind Pass 47.0,75.3
+   items: Craftsman's Writ: Tuxedo Jacket [264155] <- no source in qdb ; Tuxedo Jacket [10036] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94356 Craftsman's Writ: Felcloth Boots | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Felcloth Boots [264156]
+   to:   Egan [11140] L59 @ E Plaguelands 11.4,26.6
+   items: Craftsman's Writ: Felcloth Boots [264156] <- no source in qdb ; Felcloth Boots [14108] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94358 Craftsman's Writ: Shadoweave Mask | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Shadoweave Mask [264158]
+   to:   Hermit Ortell [15194] L56-58 @ Silithus 67.2,69.8
+   items: Craftsman's Writ: Shadoweave Mask [264158] <- no source in qdb ; Shadoweave Mask [10025] <- no source in qdb
+   rewards: [284586] no tooltip
+
+94359 Craftsman's Writ: Ghostweave Vest | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Ghostweave Vest [264159]
+   to:   obj An Old Tombstone [642497] @ W Plaguelands 49.9,77.5
+   items: Craftsman's Writ: Ghostweave Vest [264159] <- no source in qdb ; Ghostweave Vest [14141] <- no source in qdb
+
+94360 Craftsman's Writ: Soul Pouch | L60 req1 | xp None money 0 | NOXP
+   from: item Craftsman's Writ: Soul Pouch [264160]
+   to:   Zelizax [262044] L60 @ Winterspring 57.6,88.1
+   items: Craftsman's Writ: Soul Pouch [264160] <- no source in qdb ; Soul Pouch [21340] <- no source in qdb
+   rewards: [284586] no tooltip
