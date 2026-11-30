@@ -10,6 +10,8 @@ file is that list. Layout (plain text, '#' starts a comment):
     start 42.0                      level on entry to the first chapter (or --start)
     share 0.65                      quest XP as a share of all XP earned (or --share)
     == 42 Riverglades III | wants 42 | zones 16591
+    == 43 A dungeon | wants 43 | kill 15000 | zones ...     'kill N' (30 Nov 2026): XP the chapter's dungeon run pays in
+                                    kills, added as it stands on top of quest XP / share
     94881 95064, 96015              required quests, counted
     opt: 94925 95121                optional quests: listed and summed apart, never counted
     == 43 Krol'dok Stronghold | wants 43
@@ -181,6 +183,10 @@ def gated_walk(chapters, Q, start, share):
         while todo and (Q.get(todo[0], {}).get('reqlevel') or 0) <= int(level):
             q = todo.pop(0)
             level = add_xp(level, round((Q.get(q, {}).get('xp') or 0) * scale(int(level), Q.get(q, {}).get('level') or 0)) / share)
+        level = add_xp(level, ch.get('kill', 0))
+        while todo and (Q.get(todo[0], {}).get('reqlevel') or 0) <= int(level):      # quests the chapter's kill XP opens
+            q = todo.pop(0)
+            level = add_xp(level, round((Q.get(q, {}).get('xp') or 0) * scale(int(level), Q.get(q, {}).get('level') or 0)) / share)
         held += [(ch['title'], q) for q in todo]
     return level, held
 
@@ -197,8 +203,10 @@ def parse(path):
         if line.startswith('=='):
             title, _, rest = line[2:].partition('|')
             w = re.search(r'wants\s+(\d+)', rest)
+            kx = re.search(r'kill\s+([\d,]+)', rest)
             zs = rest.partition('zones')[2].split('|')[0]
             chapters.append({'title': title.strip(), 'wants': int(w.group(1)) if w else None, 'req': [], 'opt': [],
+                             'kill': int(kx.group(1).replace(',', '')) if kx else 0,
                              'zones': {int(x) for x in zs.replace(',', ' ').split() if x.isdigit()}, 'ok': set()})
             continue
         if not chapters: raise SystemExit(f'{path}: quest ids before the first "== chapter" line: {raw}')
@@ -221,6 +229,7 @@ def main():
     ap.add_argument('--share', type=float)
     ap.add_argument('--start', type=float)
     ap.add_argument('--table', action='store_true')
+    ap.add_argument('--written', action='store_true', help='the route file describes chapters that are already written: do not list "already handed in" lines')
     a = ap.parse_args()
     if a.table or not a.route:
         for l in sorted(XP_TO_LEVEL): print(f'{l:2d} -> {l + 1:2d}  {XP_TO_LEVEL[l]:>9,}')
@@ -231,7 +240,7 @@ def main():
     if start is None: raise SystemExit('no start level: give "start N" in the route file or --start N')
     Q = load_quests(); done = handed_in()
     seen, problems = {}, []
-    level, cum, cum_money, cum_opt = start, 0, 0, 0
+    level, cum, cum_money, cum_opt, cum_kill = start, 0, 0, 0, 0
     print(f'quest share {share:.2f}; start level {start:.1f}')
     print(f"{'chapter':46} {'n':>3} {'quest XP':>9} {'money':>9} {'cum XP':>9} {'in':>5} {'out':>5} {'max req':>7} {'opt XP':>8}")
     for ch in chapters:
@@ -240,7 +249,7 @@ def main():
             seen.setdefault(qid, ch['title'])
             if qid not in Q: problems.append(f"{qid} ({ch['title']}): no row in data/zone_*.json")
             elif not Q[qid].get('xp'): problems.append(f"{qid} {Q[qid].get('name')} ({ch['title']}): no XP on Wowhead")
-            if qid in done: problems.append(f"{qid} ({ch['title']}): already handed in in {done[qid]}")
+            if qid in done and not a.written: problems.append(f"{qid} ({ch['title']}): already handed in in {done[qid]}")
         raw = sum((Q.get(q, {}).get('xp') or 0) for q in ch['req'])
         xp = sum(round((Q.get(q, {}).get('xp') or 0) * scale(int(level), Q.get(q, {}).get('level') or 0)) for q in ch['req'])
         low = [q for q in ch['req'] if scale(int(level), Q.get(q, {}).get('level') or 0) < 1]
@@ -249,7 +258,7 @@ def main():
         reqs = [(Q.get(q, {}).get('reqlevel') or 0) for q in ch['req']]
         maxreq = max(reqs) if reqs else 0
         entry = level
-        level = add_xp(level, xp / share); cum += xp; cum_money += mon; cum_opt += oxp
+        level = add_xp(level, xp / share + ch['kill']); cum += xp; cum_money += mon; cum_opt += oxp; cum_kill += ch['kill']
         wants = ch['wants'] if ch['wants'] is not None else maxreq
         flag = ''
         if maxreq and int(entry) < maxreq:
@@ -257,11 +266,12 @@ def main():
             flag = f'  UNDER: needs {maxreq}, enters at {entry:.1f} ({len(late)} quests: {late[:8]})'
         elif wants and int(entry) < wants: flag = f'  UNDER: wants {wants}, enters at {entry:.1f}'
         if low: flag += f'  SCALED: {len(low)} quests 6+ levels under the entry level pay {raw - xp:,} less ({low[:8]})'
+        if ch['kill']: flag = f"  +{ch['kill']:,} kill XP" + flag
         print(f"{ch['title'][:46]:46} {len(ch['req']):3d} {xp:9,} {money(mon):>9} {cum:9,} {entry:5.1f} {level:5.1f} {maxreq:7d} {oxp:8,}{flag}")
     problems += prerequisite_problems(chapters, done)
     problems += zone_problems(chapters)
     lo, hi = int(start), int(level) + 1
-    print(f'\nrequired quest XP {cum:,}; quest money {money(cum_money)}; optional XP listed {cum_opt:,}; ends at {level:.1f}')
+    print(f'\nrequired quest XP {cum:,}; quest money {money(cum_money)}; optional XP listed {cum_opt:,}' + (f'; kill XP given on chapter lines {cum_kill:,}' if cum_kill else '') + f'; ends at {level:.1f}')
     if hi <= 60: print(f'{lo} -> {hi} needs {bracket(lo, hi):,} XP in all ({round(bracket(lo, hi) * share):,} from quests at this share)')
     glevel, held = gated_walk(chapters, Q, start, share)
     if held:
