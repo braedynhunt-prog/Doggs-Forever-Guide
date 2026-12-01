@@ -148,10 +148,11 @@ def quest_xp():
         import glob
         _XP, fresh = {}, {}
         for p in sorted(glob.glob(os.path.join(gl.BASE, 'data', 'zone_*.json'))):
-            d = json.load(open(p, encoding='utf-8')); fr = bool(d.get('_browser_refresh'))
+            d = json.load(open(p, encoding='utf-8'))
             for q in d.get('quests', []):
                 if q.get('xp') is None: continue
-                if q['id'] in _XP and fresh[q['id']] and not fr: continue
+                fr = (q.get('_browser') or '') if d.get('_browser_refresh') else ''   # 30 Nov 2026: the row's own pull date decides (a row a zone page no longer lists keeps its old date)
+                if q['id'] in _XP and fresh[q['id']] > fr: continue
                 _XP[q['id']] = (q['xp'], q.get('name')); fresh[q['id']] = fr
     return _XP
 
@@ -262,9 +263,10 @@ def quest_money():
         import glob
         allq, fresh = {}, {}
         for p in sorted(glob.glob(os.path.join(gl.BASE, 'data', 'zone_*.json'))):
-            d = json.load(open(p, encoding='utf-8')); fr = bool(d.get('_browser_refresh'))
+            d = json.load(open(p, encoding='utf-8'))
             for q in d.get('quests', []):
-                if q['id'] in allq and fresh[q['id']] and not fr: continue
+                fr = (q.get('_browser') or '') if d.get('_browser_refresh') else ''   # 30 Nov 2026: newest row wins, as in quest_xp()
+                if q['id'] in allq and fresh[q['id']] > fr: continue
                 allq[q['id']] = (q.get('money') or 0, q.get('name')); fresh[q['id']] = fr
         _QMONEY = {k: v for k, v in allq.items() if v[0] > 0}
     return _QMONEY

@@ -28,7 +28,7 @@ ZONES = {'dunmorogh', 'lochmodan', 'ironforge', 'westfall', 'stormwindcity', 'el
          # 30-60 zones (9 Nov 2026). Dungeon steps keep the outdoor zone in [G] as the 1-30 chapters do; the Classic dungeon maps Guidelime's
          # MapDB names are listed too in case a chapter needs an interior arrow. Riverglades / Shen'dralas are Forever maps 2548 / 2652 in MapDB.
          'desolace', 'thousandneedles', 'swampofsorrows', 'hinterlands', 'feralas', 'tanaris', 'searinggorge', 'blastedlands', 'azshara',
-         'felwood', 'ungorocrater', 'westernplaguelands', 'easternplaguelands', 'burningsteppes', 'winterspring', 'silithus', 'deadwindpass',
+         'felwood', 'ungorocrater', 'westernplaguelands', 'easternplaguelands', 'burningsteppes', 'winterspring', 'silithus', 'deadwindpass', 'mounthyjal',   # Mount Hyjal: Forever map 2482 in Guidelime's MapDB, added 30 Nov 2026
          'riverglades', 'shendralas', 'uldaman', 'zulfarrak', 'maraudon', 'templeofatalhakkar', 'blackrockdepths', 'blackrockspire',
          'blackrockmountain', 'scholomance', 'stratholme', 'diremaul', 'scarletmonastery', 'razorfendowns'}
 # zone display name (as written in [G x,y Zone]) -> Forever map id used by the DB spawn tables
@@ -40,7 +40,7 @@ ZID = {'Dun Morogh': 1, 'Loch Modan': 38, 'Ironforge': 1537, 'Westfall': 40, 'El
        # Avatar of Hakkar 1477, Gandling 2057, Rivendare 2017, Herod 796, Amnennar 722, Drakkisath 1583; City of Dalaran NPCs spawn under 36)
        'Desolace': 405, 'Thousand Needles': 400, 'Swamp of Sorrows': 8, 'The Hinterlands': 47, 'Feralas': 357, 'Tanaris': 440,
        'Searing Gorge': 51, 'Blasted Lands': 4, 'Azshara': 16, 'Felwood': 361, "Un'Goro Crater": 490, 'Western Plaguelands': 28,
-       'Eastern Plaguelands': 139, 'Burning Steppes': 46, 'Winterspring': 618, 'Silithus': 1377, 'Deadwind Pass': 41,
+       'Eastern Plaguelands': 139, 'Burning Steppes': 46, 'Winterspring': 618, 'Silithus': 1377, 'Deadwind Pass': 41, 'Mount Hyjal': 616,
        'Riverglades': 16591, "Shen'dralas": 16651, 'Uldaman': 1337, "Zul'Farrak": 1176, 'Maraudon': 2100,
        "The Temple of Atal'Hakkar": 1477, 'Blackrock Depths': 1584, 'Blackrock Spire': 1583, 'Blackrock Mountain': 25,
        'Scholomance': 2057, 'Stratholme': 2017, 'Dire Maul': 2557, 'Scarlet Monastery': 796, 'Razorfen Downs': 722}
