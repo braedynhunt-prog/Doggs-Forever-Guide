@@ -114,7 +114,7 @@ def base(q):
         need = it.get('count')
         txt = f"{it['name']} {r}% ({how})" + (f", {need} needed, ~{round(need / (r / 100))} kills" if need and r else '')
         if r >= 60: return 'PLAIN', txt
-        if r >= 30: return 'OPT?', txt
+        if r >= 30: return 'PLAIN', 'DROP30-60 ' + txt
         return 'OUT', 'drop under 30%: ' + txt
     return 'PLAIN', ''
 for qid, q in P.items(): V[qid] = base(q)

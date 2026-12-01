@@ -1,0 +1,238 @@
+{
+"Cinderhide Armsplints [11764]": {
+"id": 11764,
+"tooltip": "Cinderhide Armsplints | Item Level 57 | Binds when picked upWristLeather71 Armor | <Random enchantment> | +10 Fire Resistance | Durability 35 / 35Requires Level 52 | Sell Price: 1g 7s 26c | Dropped by: Lord Incendius | Drop Chance: 22.97%"
+},
+"Pyremail Wristguards [11765]": {
+"id": 11765,
+"tooltip": "Pyremail Wristguards | Item Level 57 | Binds when picked upWristMail148 Armor | <Random enchantment> | +10 Fire Resistance | Durability 40 / 40Requires Level 52 | Sell Price: 1g 27s 69c | Dropped by: Lord Incendius | Drop Chance: 23.91%"
+},
+"Flameweave Cuffs [11766]": {
+"id": 11766,
+"tooltip": "Flameweave Cuffs | Item Level 57 | Binds when picked upWristCloth35 Armor | <Random enchantment> | +10 Fire Resistance | Durability 30 / 30Requires Level 52 | Sell Price: 85s 12c | Dropped by: Lord Incendius | Drop Chance: 23.09%"
+},
+"Tablet of Kurniya [11126]": {
+"id": 11126,
+"tooltip": "Tablet of Kurniya | Item Level 1 | Quest Item | Unique\"Runes filled with liquid fire dance across the tablet.\" |  | Dropped by: Lord Incendius | Drop Chance: 14.30%"
+},
+"Chief Architect's Monocle [11839]": {
+"id": 11839,
+"tooltip": "Chief Architect's Monocle | Item Level 55 | Binds when picked upHeadCloth64 Armor | +10 Stamina | +24 Intellect | +3 Spirit | Durability 50 / 50Requires Level 50 | Equip: Improves your chance to hit by 1.0%. | Sell Price: 1g 13s 64c | Dropped by: Fineous Darkvire | Drop Chance: 22.78%"
+},
+"Senior Designer's Pantaloons [11841]": {
+"id": 11841,
+"tooltip": "Senior Designer's Pantaloons | Item Level 55 | Binds when picked upLegsCloth69 Armor | +8 Stamina | +7 Intellect | +18 Spirit | Durability 65 / 65Requires Level 50 | Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects. | Sell Price: 1g 51s 52c | Dropped by: Fineous Darkvire | Drop Chance: 21.63%"
+},
+"Lead Surveyor's Mantle [11842]": {
+"id": 11842,
+"tooltip": "Lead Surveyor's Mantle | Item Level 55 | Binds when picked upShoulderMail246 Armor | +14 Intellect | +9 Spirit | Durability 70 / 70Requires Level 50 | Equip: Increases damage and healing done by magical spells and effects by up to 15. | Sell Price: 1g 71s 22c | Dropped by: Fineous Darkvire | Drop Chance: 22.94%"
+},
+"Foreman's Head Protector [22223]": {
+"id": 22223,
+"tooltip": "Foreman's Head Protector | Item Level 55 | Binds when picked upHeadPlate469 Armor | +15 Strength | +14 Stamina | +11 Intellect | Durability 80 / 80Requires Level 50 | Equip: Increases damage and healing done by magical spells and effects by up to 14. | Sell Price: 1g 98s 50c | Dropped by: Fineous Darkvire | Drop Chance: 21.27%"
+},
+"Lavacrest Leggings [11802]": {
+"id": 11802,
+"tooltip": "Lavacrest Leggings | Item Level 58 | Binds when picked upLegsPlate531 Armor | +27 Strength | +12 Stamina | +5 Spirit | Durability 100 / 100Requires Level 53 | Sell Price: 3g 15s 82c | Dropped by: Bael'Gar | Drop Chance: 21.70%"
+},
+"Force of Magma [11803]": {
+"id": 11803,
+"tooltip": "Force of Magma | Item Level 56 | Binds when picked upTwo-HandMace |     123 - 185 Damage |     Speed 3.20 | (48.13 damage per second) | +14 Strength | Durability 100 / 100Requires Level 51 | Chance on hit: Blasts a target for 182 Fire damage. | Sell Price: 5g 1s 93c | Dropped by: Bael'Gar | Drop Chance: 22.25%"
+},
+"Rubidium Hammer [11805]": {
+"id": 11805,
+"tooltip": "Rubidium Hammer | Item Level 56 | Binds when picked upMain HandMace |     51 - 96 Damage |     Speed 2.00 | (36.75 damage per second) | +5 Strength | +120 Armor | Durability 90 / 90Requires Level 51 | Sell Price: 4g 1s 54c | Dropped by: Bael'Gar | Drop Chance: 21.49%"
+},
+"Sash of the Burning Heart [11807]": {
+"id": 11807,
+"tooltip": "Sash of the Burning Heart | Item Level 58 | Binds when picked upWaistCloth46 Armor | +10 Stamina | +10 Intellect | +10 Spirit | Durability 30 / 30Requires Level 53 | Equip: Increases damage done by Fire spells and effects by up to 14. | Sell Price: 90s 23c | Dropped by: Bael'Gar | Drop Chance: 21.29%"
+},
+"Angerforge's Battle Axe [11816]": {
+"id": 11816,
+"tooltip": "Angerforge's Battle Axe | Item Level 56 | Binds when picked upTwo-HandAxe |     100 - 150 Damage |     Speed 2.60 | (48.08 damage per second) | +22 Strength | +11 Stamina | Durability 100 / 100Requires Level 51 | Chance on hit: Deal 109 Physical damage. Trolls and Orcs take 2 times as much damage and are horrified for 4 sec. | Sell Price: 5g 1s 93c | Dropped by: General Angerforge | Drop Chance: 16.60%"
+},
+"Lord General's Sword [11817]": {
+"id": 11817,
+"tooltip": "Lord General's Sword | Item Level 56 | Binds when picked upMain HandSword |     67 - 125 Damage |     Speed 2.60 | (36.92 damage per second) | Durability 90 / 90Requires Level 51 | Chance on hit: Increases attack power by 84 for 10 sec. | Sell Price: 4g 1s 54c | Dropped by: General Angerforge | Drop Chance: 18.72%"
+},
+"Royal Decorated Armor [11820]": {
+"id": 11820,
+"tooltip": "Royal Decorated Armor | Item Level 58 | Binds when picked upChestMail344 Armor | +9 Strength | +12 Agility | +26 Stamina | Durability 120 / 120Requires Level 53 | Sell Price: 2g 70s 70c | Dropped by: General Angerforge | Drop Chance: 16.48%"
+},
+"Warstrife Leggings [11821]": {
+"id": 11821,
+"tooltip": "Warstrife Leggings | Item Level 58 | Binds when picked upLegsLeather144 Armor | +8 Strength | +7 Agility | +22 Stamina | Durability 75 / 75Requires Level 53 | Equip: Increased Defense +7. | Equip: Increases your chance to Dodge an attack by 1.0%. | Sell Price: 2g 25s 58c | Dropped by: General Angerforge | Drop Chance: 16.00%"
+},
+"Force of Will [11810]": {
+"id": 11810,
+"tooltip": "Force of Will | Item Level 60 | Binds when picked up | Unique-EquippedTrinketRequires Level 55 | Equip: Increased Defense +4. |  | Equip: When struck in combat has a chance to reduce all damage taken by 51 for 10 sec. (30s cooldown) | Sell Price: 1g 98s 96c | Dropped by: General Angerforge | Drop Chance: 15.23%"
+},
+"Omnicast Boots [11822]": {
+"id": 11822,
+"tooltip": "Omnicast Boots | Item Level 59 | Binds when picked upFeetCloth58 Armor | +8 Stamina | +12 Intellect | Durability 40 / 40Requires Level 54 | Equip: Increases damage and healing done by magical spells and effects by up to 20. | Sell Price: 1g 42s 11c | Dropped by: Golem Lord Argelmach | Drop Chance: 21.25%"
+},
+"Luminary Kilt [11823]": {
+"id": 11823,
+"tooltip": "Luminary Kilt | Item Level 59 | Binds when picked upLegsLeather147 Armor | +8 Stamina | +20 Intellect | +8 Spirit | Durability 75 / 75Requires Level 54 | Equip: Increases damage and healing done by magical spells and effects by up to 22. | Sell Price: 2g 36s 86c | Dropped by: Golem Lord Argelmach | Drop Chance: 22.13%"
+},
+"Naglering [11669]": {
+"id": 11669,
+"tooltip": "Naglering | Item Level 59 | Binds when picked up | Unique-EquippedFinger+10 Stamina | +60 ArmorRequires Level 54 | Equip: Increased Defense +5. |  | Equip: When struck in combat inflicts 3 Arcane damage to the attacker. | Sell Price: 1g 89s 49c | Dropped by: Golem Lord Argelmach | Drop Chance: 21.58%"
+},
+"Second Wind [11819]": {
+"id": 11819,
+"tooltip": "Second Wind | Item Level 59 | Binds when picked up | Unique-EquippedTrinketRequires Level 54 | Equip: Increases healing done by up to 15 and damage done by up to 5 for all magical spells and effects. |  | Use: Restores 63 Mana every 1 sec for 10 sec. This effect is doubled in Mountainous areas. (15 Min Cooldown) | Sell Price: 1g 89s 49c | Dropped by: Golem Lord Argelmach | Drop Chance: 23.02%"
+},
+"Circle of Flame [11808]": {
+"id": 11808,
+"tooltip": "Circle of Flame | Item Level 59 | Binds when picked upHeadCloth74 Armor | +20 Stamina | +15 Fire Resistance | Durability 60 / 60Requires Level 54 | Use: Channels 59 to 99 health into mana every 1 sec for 10 sec. (5 Min Cooldown) | Sell Price: 1g 89s 49c | Dropped by: Ambassador Flamelash | Drop Chance: 1.01%"
+},
+"Flame Wrath [11809]": {
+"id": 11809,
+"tooltip": "Flame Wrath | Item Level 56 | Binds when picked upTwo-HandPolearm |     127 - 191 Damage |     Speed 3.30 | (48.18 damage per second) | +10 Strength | +17 Stamina | Durability 100 / 100Requires Level 51 | Chance on hit: Shoots a ring of fire dealing 133 to 175 Fire damage to all nearby enemies, and envelops the caster with a Fire Shield for 15 sec. | Sell Price: 5g 1s 93c | Dropped by: Ambassador Flamelash | Drop Chance: 23.11%"
+},
+"Cape of the Fire Salamander [11812]": {
+"id": 11812,
+"tooltip": "Cape of the Fire Salamander | Item Level 58 | Binds when picked upBack41 Armor | +9 Stamina | +6 Spirit | +12 Fire ResistanceRequires Level 53 | Equip: Increases your chance to Dodge an attack by 0.5%. | Sell Price: 1g 35s 35c | Dropped by: Ambassador Flamelash | Drop Chance: 22.62%"
+},
+"Molten Fists [11814]": {
+"id": 11814,
+"tooltip": "Molten Fists | Item Level 58 | Binds when picked upHandsMail215 Armor | +10 Agility | +11 Stamina | +11 Intellect | +10 Fire Resistance | Durability 40 / 40Requires Level 53 | Sell Price: 1g 35s 35c | Dropped by: Ambassador Flamelash | Drop Chance: 23.60%"
+},
+"Golem Skull Helm [11746]": {
+"id": 11746,
+"tooltip": "Golem Skull Helm | Item Level 56 | Binds when picked upHeadPlate477 Armor | +18 Strength | +18 Stamina | Durability 80 / 80Requires Level 51 | Equip: Increased Defense +8. | Sell Price: 2g 10s 40c | Dropped by: Magmus | Drop Chance: 18.63%"
+},
+"Lavastone Hammer [22208]": {
+"id": 22208,
+"tooltip": "Lavastone Hammer | Item Level 58 | Binds when picked upTwo-HandMace |     135 - 203 Damage |     Speed 3.40 | (49.71 damage per second) | +13 Strength | +14 Stamina | +12 Intellect | Durability 100 / 100Requires Level 53 | Equip: Increases damage and healing done by magical spells and effects by up to 20. | Sell Price: 5g 63s 97c | Dropped by: Magmus | Drop Chance: 19.38%"
+},
+"Totem of Rage [22395]": {
+"id": 22395,
+"tooltip": "Totem of Rage | Item Level 57 | Binds when picked upRelicTotemRequires Level 52 | Equip: Increases the damage of your Shock spells by 2%. | Sell Price: 1g 27s 69c | Dropped by: Magmus | Drop Chance: 18.32%"
+},
+"Swiftwalker Boots [12553]": {
+"id": 12553,
+"tooltip": "Swiftwalker Boots | Item Level 59 | Binds when picked upFeetLeather115 Armor | +5 Strength | +21 Agility | +8 Stamina | Durability 50 / 50Requires Level 54 | Sell Price: 1g 78s 12c"
+},
+"Hands of the Exalted Herald [12554]": {
+"id": 12554,
+"tooltip": "Hands of the Exalted Herald | Item Level 59 | Binds when picked upHandsCloth52 Armor | +13 Intellect | +12 Spirit | Durability 30 / 30Requires Level 54 | Equip: Increases healing done by up to 31 and damage done by up to 10 for all magical spells and effects. | Sell Price: 94s 74c"
+},
+"High Priestess Boots [12556]": {
+"id": 12556,
+"tooltip": "High Priestess Boots | Item Level 59 | Binds when picked upFeetCloth58 Armor | +10 Stamina | +7 Spirit | Durability 40 / 40Requires Level 54 | Equip: Reduces the hit chance of Charm effects against you by 10%. | Sell Price: 1g 42s 11c"
+},
+"Ebonsteel Spaulders [12557]": {
+"id": 12557,
+"tooltip": "Ebonsteel Spaulders | Item Level 59 | Binds when picked upShoulderPlate463 Armor | +8 Strength | +9 Agility | +16 Stamina | +90 Armor | Durability 80 / 80Requires Level 54 | Sell Price: 2g 48s 23c"
+},
+"Ironfoe [11684]": {
+"id": 11684,
+"tooltip": "Ironfoe | Item Level 60 | Binds when picked up | Unique-EquippedMain HandMace |     73 - 136 Damage |     Speed 2.40 | (43.54 damage per second) | Durability 105 / 105Requires Level 55 | Equip: Attacks have a chance to grant 2 extra attacks on your next swing. Attacks against Orcs are 2 times as likely to activate this effect. (Proc chance: 6%, 100ms cooldown) | Sell Price: 6g 63s 22c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 1.18%"
+},
+"Hand of Justice [11815]": {
+"id": 11815,
+"tooltip": "Hand of Justice | Item Level 58 | Binds when picked up | Unique-EquippedTrinketRequires Level 53 | Equip: +12 Attack Power. |  | Equip: 1% chance on Melee hit to gain 1 extra attack. Attacks against Dwarves are 3 times as likely to activate this effect. (Proc chance: 3%, 2s cooldown) | Sell Price: 1g 80s 47c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 16.23%"
+},
+"Robes of the Royal Crown [11924]": {
+"id": 11924,
+"tooltip": "Robes of the Royal Crown | Item Level 60 | Binds when picked upChestCloth85 Armor | +19 Stamina | +12 Intellect | +10 Spirit | Durability 80 / 80Requires Level 55 | Equip: Increases damage and healing done by magical spells and effects by up to 18. | Equip: Your spells pierce 2 Magical Resistance. | Sell Price: 1g 98s 96c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.64%"
+},
+"Thaurissan's Royal Scepter [11928]": {
+"id": 11928,
+"tooltip": "Thaurissan's Royal Scepter | Item Level 60 | Binds when picked upHeld In Off-hand+7 Stamina | +6 Intellect | +10 SpiritRequires Level 55 | Equip: Increases healing done by up to 22 and damage done by up to 7 for all magical spells and effects. | Sell Price: 1g 98s 96c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.54%"
+},
+"The Emperor's New Cape [11930]": {
+"id": 11930,
+"tooltip": "The Emperor's New Cape | Item Level 60 | Binds when picked upBack43 Armor | +8 Agility | +16 StaminaRequires Level 55 | Sell Price: 1g 45s 88c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 19.30%"
+},
+"Dreadforge Retaliator [11931]": {
+"id": 11931,
+"tooltip": "Dreadforge Retaliator | Item Level 59 | Binds when picked upTwo-HandAxe |     149 - 225 Damage |     Speed 3.70 | (50.54 damage per second) | +8 Stamina | Durability 100 / 100Requires Level 54 | Equip: Increases your chance to Parry an attack by 1.0%. | Equip: Improves your chance to get a critical strike by 1.0%. | Equip: +42 Attack Power. | Sell Price: 5g 92s 16c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.99%"
+},
+"Guiding Stave of Wisdom [11932]": {
+"id": 11932,
+"tooltip": "Guiding Stave of Wisdom | Item Level 59 | Binds when picked upTwo-HandStaff |     99 - 149 Damage |     Speed 3.30 | (37.58 damage per second) | +11 Stamina | +10 Spirit | Restores +6 mana per 5 sec. | +20 Frost Resistance | Durability 100 / 100Requires Level 54 | Equip: Increases healing done by up to 127 and damage done by up to 42 for all magical spells and effects. | Sell Price: 5g 92s 16c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 17.62%"
+},
+"Imperial Jewel [11933]": {
+"id": 11933,
+"tooltip": "Imperial Jewel | Item Level 60 | Binds when picked upNeck+8 StaminaRequires Level 55 | Equip: +32 Attack Power. | Sell Price: 1g 98s 96c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.41%"
+},
+"Emperor's Seal [11934]": {
+"id": 11934,
+"tooltip": "Emperor's Seal | Item Level 61 | Binds when picked upFinger<Random enchantment> | +6 Arcane Resistance | +6 Frost ResistanceRequires Level 55 | Sell Price: 2g 8s 91c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 19.21%"
+},
+"Wristguards of Renown [22204]": {
+"id": 22204,
+"tooltip": "Wristguards of Renown | Item Level 60 | Binds when picked upWristLeather74 Armor | +9 Strength | +10 Agility | +10 Stamina | Durability 35 / 35Requires Level 55 | Sell Price: 1g 25s 35c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.74%"
+},
+"Sash of the Grand Hunt [22207]": {
+"id": 22207,
+"tooltip": "Sash of the Grand Hunt | Item Level 60 | Binds when picked upWaistMail199 Armor | +15 Agility | +14 Stamina | +6 Intellect | Durability 40 / 40Requires Level 55 | Equip: Improves your chance to hit with ranged weapons by 1.0%. | Sell Price: 1g 49s 22c | Dropped by: Emperor Dagran Thaurissan | Drop Chance: 18.62%"
+},
+"Wraith Scythe [11920]": {
+"id": 11920,
+"tooltip": "Wraith Scythe | Item Level 56 | Binds when picked upMain HandAxe |     57 - 106 Damage |     Speed 2.20 | (37.05 damage per second) | Durability 90 / 90Requires Level 51 | Chance on hit: Steals 49 life from target enemy. Deals 2 times as much damage to Undead. | Sell Price: 4g 1s 54c"
+},
+"The Hammer of Grace [11923]": {
+"id": 11923,
+"tooltip": "The Hammer of Grace | Item Level 57 | Binds when picked upMain HandMace |     47 - 88 Damage |     Speed 2.70 | (25.00 damage per second) | Durability 90 / 90Requires Level 52 | Equip: Increases healing done by up to 124 and damage done by up to 41 for all magical spells and effects. |  | Equip: Dying heals all party members within 40 yds for 1082 to 1270. | Sell Price: 4g 25s 63c"
+},
+"Deathdealer Breastplate [11926]": {
+"id": 11926,
+"tooltip": "Deathdealer Breastplate | Item Level 57 | Binds when picked upChestMail338 Armor | +8 Strength | +11 Stamina | Durability 120 / 120Requires Level 52 | Equip: Improves your chance to get a critical strike by 1.5%. | Sell Price: 2g 55s 38c | Dropped by: Doom'rel"
+},
+"Haunting Specter Leggings [11929]": {
+"id": 11929,
+"tooltip": "Haunting Specter Leggings | Item Level 57 | Binds when picked upLegsCloth71 Armor | +12 Intellect | +26 Spirit | Durability 65 / 65Requires Level 52 | Equip: Increases damage done by Shadow spells and effects by up to 11. | Sell Price: 1g 70s 25c | Dropped by: Anger'rel"
+},
+"Black Steel Bindings [22205]": {
+"id": 22205,
+"tooltip": "Black Steel Bindings | Item Level 57 | Binds when picked upWristPlate261 Armor | +10 Strength | +7 Agility | +10 Stamina | Durability 45 / 45Requires Level 52 | Sell Price: 1g 49s 82c"
+},
+"Magma Forged Band [22255]": {
+"id": 22255,
+"tooltip": "Magma Forged Band | Item Level 57 | Binds when picked up | Unique-EquippedFinger+7 Strength | +12 Agility | +7 StaminaRequires Level 52 | Sell Price: 1g 70s 25c"
+},
+"Mana Shaping Handwraps [22256]": {
+"id": 22256,
+"tooltip": "Mana Shaping Handwraps | Item Level 57 | Binds when picked upHandsCloth51 Armor | +9 Stamina | +11 Intellect | +7 Spirit | Durability 30 / 30Requires Level 52 | Equip: Increases damage and healing done by magical spells and effects by up to 16. | Sell Price: 85s 12c"
+},
+"Boreal Mantle [11782]": {
+"id": 11782,
+"tooltip": "Boreal Mantle | Item Level 57 | Binds when picked upShoulderCloth61 Armor | +5 Stamina | +8 Intellect | Durability 50 / 50Requires Level 52 | Equip: Increases damage done by Frost spells and effects by up to 27. | Sell Price: 1g 27s 69c | Dropped by: Warder Stilgiss | Drop Chance: 21.22%"
+},
+"Chillsteel Girdle [11783]": {
+"id": 11783,
+"tooltip": "Chillsteel Girdle | Item Level 57 | Binds when picked upWaistMail190 Armor | +16 Intellect | +7 Spirit | +10 Frost Resistance | Durability 40 / 40Requires Level 52 | Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects. | Sell Price: 1g 27s 69c | Dropped by: Warder Stilgiss | Drop Chance: 24.34%"
+},
+"Dark Warder's Pauldrons [22241]": {
+"id": 22241,
+"tooltip": "Dark Warder's Pauldrons | Item Level 57 | Binds when picked upShoulderLeather122 Armor | +11 Strength | +17 Agility | +7 Stamina | Durability 60 / 60Requires Level 52 | Sell Price: 1g 60s 4c | Dropped by: Warder Stilgiss | Drop Chance: 26.53%"
+},
+"Verek's Collar [11755]": {
+"id": 11755,
+"tooltip": "Verek's Collar | Item Level 56 | Binds when picked upNeck+6 Strength | +7 StaminaRequires Level 51 | Equip: Increased Defense +3. | Equip: Increases your chance to Dodge an attack by 1.0%. | Sell Price: 1g 60s 61c | Dropped by: Verek | Drop Chance: 31.20%"
+},
+"Verek's Loyal Wraps [276884]": {
+"id": 276884,
+"tooltip": "Verek's Loyal Wraps | Item Level 56 | Binds when picked upWristCloth35 Armor | +14 Spirit | Durability 30 / 30Requires Level 51 | Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects. | Sell Price: 79s 34c | Dropped by: Verek | Drop Chance: 30.66%"
+},
+"Rock Golem Bulwark [11785]": {
+"id": 11785,
+"tooltip": "Rock Golem Bulwark | Item Level 58 | Binds when picked upOff HandShield1994 Armor | 36 Block | +10 Stamina | +10 Arcane Resistance | +10 Nature Resistance | Durability 100 / 100Requires Level 53 | Sell Price: 2g 88s 75c | Dropped by: Panzor the Invincible | Drop Chance: 27.70%"
+},
+"Stone of the Earth [11786]": {
+"id": 11786,
+"tooltip": "Stone of the Earth | Item Level 56 | Binds when picked upTwo-HandSword |     123 - 185 Damage |     Speed 3.20 | (48.13 damage per second) | +28 Stamina | +120 Armor | Durability 100 / 100Requires Level 51 | Sell Price: 5g 1s 93c | Dropped by: Panzor the Invincible | Drop Chance: 22.00%"
+},
+"Shalehusk Boots [11787]": {
+"id": 11787,
+"tooltip": "Shalehusk Boots | Item Level 58 | Binds when picked upFeetPlate417 Armor | +10 Stamina | +100 Armor | Durability 65 / 65Requires Level 53 | Equip: Increases your chance to Dodge an attack by 1.5%. | Sell Price: 2g 36s 41c | Dropped by: Panzor the Invincible | Drop Chance: 19.55%"
+},
+"Soot Encrusted Footwear [22245]": {
+"id": 22245,
+"tooltip": "Soot Encrusted Footwear | Item Level 56 | Binds when picked upFeetCloth55 Armor | +8 Stamina | +9 Intellect | +14 Spirit | Durability 40 / 40Requires Level 51 | Equip: Increases healing done by up to 20 and damage done by up to 7 for all magical spells and effects. | Sell Price: 1g 20s 46c | Dropped by: Panzor the Invincible | Drop Chance: 29.12%"
+}
+}

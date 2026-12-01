@@ -1,0 +1,130 @@
+{
+ "Flameslash Crescent": {
+  "id": 280056,
+  "tooltip": "Flameslash Crescent | Item Level 59 | Binds when picked upTwo-Hand | Axe | 145 - 219 Damage | Speed 3.60 | (50.56 damage per second) | +19 Strength | +8 Intellect | Durability 100 / 100 | Requires Level 54 | Equip: Improves your chance to hit by 1.5%. | Equip: Improves your chance to get a critical strike by 1.0%. | Sell Price: 5 | 74 | 57 | Dropped by: Impaan the Imprisoner | Drop Chance: 33.11% | "
+ },
+ "Robes of Dark Summons": {
+  "id": 280057,
+  "tooltip": "Robes of Dark Summons | Item Level 59 | Binds when picked upChest | Cloth | 84 Armor | +14 Stamina | Durability 80 / 80 | Requires Level 54 | Equip: Improves your chance to hit by 1.8%. | Equip: Increases damage and healing done by magical spells and effects by up to 21 | . | Sell Price: 1 | 84 | 56 | Dropped by: Impaan the Imprisoner | Drop Chance: 31.60% | "
+ },
+ "Impish Chain Hood": {
+  "id": 280058,
+  "tooltip": "Impish Chain Hood | Item Level 59 | Binds when picked upHead | Mail | 284 Armor | +19 Stamina | +16 Spirit | Durability 70 / 70 | Requires Level 54 | Equip: +34 Attack Power. | Sell Price: 2 | 9 | 35 | Dropped by: Impaan the Imprisoner | Drop Chance: 31.05% | "
+ },
+ "Tuskblade Halberd": {
+  "id": 280059,
+  "tooltip": "Tuskblade Halberd | Item Level 60 | Binds when picked upTwo-Hand | Polearm | 148 - 222 Damage | Speed 3.60 | (51.39 damage per second) | +14 Agility | +18 Stamina | Durability 100 / 100 | Requires Level 55 | Equip: Reduces chance to be Dodged or Parried by 2.0%. | Sell Price: 6 | 10 | 14 | Dropped by: Bonesnout the Unbroken | Drop Chance: 33.15% | "
+ },
+ "Lucky Shovelnose Tuft": {
+  "id": 280060,
+  "tooltip": "Lucky Shovelnose Tuft | Item Level 60 | Binds when picked up | Unique-EquippedTrinket | +11 Strength | +11 Spirit | Requires Level 55 | Use: Increases your chance to Dodge by 5% for 15 sec. (5 Min Cooldown) | Sell Price: 1 | 95 | 98 | Dropped by: Bonesnout the Unbroken | Drop Chance: 32.38% | "
+ },
+ "Spike Crested Bracers": {
+  "id": 280061,
+  "tooltip": "Spike Crested Bracers | Item Level 60 | Binds when picked upWrist | Plate | 274 Armor | +10 Stamina | Durability 45 / 45 | Requires Level 55 | Equip: Improves your chance to hit by 0.9%. | Equip: +20 Attack Power. | Sell Price: 1 | 73 | 11 | Dropped by: Bonesnout the Unbroken | Drop Chance: 31.32% | "
+ },
+ "Cloak of the Fleshborer": {
+  "id": 280062,
+  "tooltip": "Cloak of the Fleshborer | Item Level 60 | Binds when picked upBack | 43 Armor | +6 Strength | +6 Agility | +6 Stamina | +6 Intellect | +6 Spirit | Requires Level 55 | Sell Price: 1 | 48 | 7 | Dropped by: Withermaw | Drop Chance: 31.70% | "
+ },
+ "Bloodfur Bulwark": {
+  "id": 280063,
+  "tooltip": "Bloodfur Bulwark | Item Level 60 | Binds when picked upOff Hand | Shield | 2057 Armor | 38 Block | +10 Stamina | +15 Block Value | Durability 100 / 100 | Requires Level 55 | Equip: Increases your chance to Block attacks with a shield by 2.0%. | Sell Price: 3 | 17 | 7 | Dropped by: Withermaw | Drop Chance: 29.82% | "
+ },
+ "Withering Grips": {
+  "id": 280064,
+  "tooltip": "Withering Grips | Item Level 60 | Binds when picked upHands | Leather | 106 Armor | +14 Stamina | +12 Intellect | Durability 35 / 35 | Requires Level 55 | Equip: Increases damage and healing done by magical spells and effects by up to 16 | . | Sell Price: 1 | 25 | 31 | Dropped by: Withermaw | Drop Chance: 29.64% | "
+ },
+ "Behemoth Bones": {
+  "id": 280065,
+  "tooltip": "Behemoth Bones | Item Level 61 | Binds when picked up | Unique-EquippedTrinket | Requires Level 56 | Equip: +34 Attack Power. | Use: Crack open the bone, healing yourself for 480 to 530 and your nearest ally for 480 to 530. (5 Min Cooldown) | Sell Price: 2 | 9 | 62 | Dropped by: Blackmaw Behemoth | Drop Chance: 33.33% | "
+ },
+ "Trousers of the Ebon Giant": {
+  "id": 280066,
+  "tooltip": "Trousers of the Ebon Giant | Item Level 61 | Binds when picked upLegs | Cloth | 76 Armor | +20 Stamina | +16 Spirit | Durability 65 / 65 | Requires Level 56 | Equip: Increases damage and healing done by magical spells and effects by up to 21 | . | Sell Price: 2 | 10 | 37 | Dropped by: Blackmaw Behemoth | Drop Chance: 33.08% | "
+ },
+ "Blackmaw Chain Belt": {
+  "id": 280067,
+  "tooltip": "Blackmaw Chain Belt | Item Level 61 | Binds when picked upWaist | Mail | 202 Armor | +17 Agility | +12 Stamina | Durability 40 / 40 | Requires Level 56 | Equip: Increases your chance to Dodge an attack by 1.0%. | Sell Price: 1 | 58 | 36 | Dropped by: Blackmaw Behemoth | Drop Chance: 29.52% | "
+ },
+ "Bloody Claws of Attack": {
+  "id": 280068,
+  "tooltip": "Bloody Claws of Attack | Item Level 61 | Binds when picked upOne-Hand | Fist Weapon | 73 - 136 Damage | Speed 2.60 | (40.19 damage per second) | Durability 65 / 65 | Requires Level 56 | Equip: Improves your chance to get a critical strike by 0.5%. | Equip: +8 Attack Power. | Equip: Increased Fist Weapons +1. | Sell Price: 5 | 43 | 65 | Dropped by: Elder Shaman Bloodmane | Drop Chance: 33.87% | "
+ },
+ "Shamanic Wristguards": {
+  "id": 280069,
+  "tooltip": "Shamanic Wristguards | Item Level 61 | Binds when picked upWrist | Mail | 157 Armor | +13 Stamina | +10 Intellect | Restores +3 mana per 5 sec. | Durability 40 / 40 | Requires Level 56 | Sell Price: 1 | 63 | 67 | Dropped by: Elder Shaman Bloodmane | Drop Chance: 22.21% | "
+ },
+ "Veilpiercer Girdle": {
+  "id": 280070,
+  "tooltip": "Veilpiercer Girdle | Item Level 61 | Binds when picked upWaist | Leather | 97 Armor | +8 Agility | +13 Stamina | +8 Spirit | Durability 35 / 35 | Requires Level 56 | Equip: Increased Defense +9. | Sell Price: 1 | 37 | 96 | Dropped by: Elder Shaman Bloodmane | Drop Chance: 22.58% | "
+ },
+ "Flamebreak Talisman": {
+  "id": 280071,
+  "tooltip": "Flamebreak Talisman | Item Level 61 | Binds when picked up | Unique-EquippedTrinket | +17 Fire Resistance | Requires Level 56 | Use: Increase your agility by 33 for 30 sec. If there is an elemental nearby, gain an additional 33. (5 Min Cooldown) | Sell Price: 1 | 98 | 84 | Dropped by: Unbound Spirit | Drop Chance: 33.89% | "
+ },
+ "Cowl of Dark Ambition": {
+  "id": 280072,
+  "tooltip": "Cowl of Dark Ambition | Item Level 61 | Binds when picked upHead | Cloth | 70 Armor | +18 Stamina | +16 Intellect | Durability 50 / 50 | Requires Level 56 | Equip: Increases damage done by magical spells and effects by up to 21 | . | Sell Price: 1 | 49 | 71 | Dropped by: Unbound Spirit | Drop Chance: 30.60% | "
+ },
+ "Burnished Pridescales": {
+  "id": 280073,
+  "tooltip": "Burnished Pridescales | Item Level 61 | Binds when picked upChest | Plate | 637 Armor | +16 Strength | +16 Stamina | +19 Spirit | Durability 135 / 135 | Requires Level 56 | Equip: Improves your chance to hit by 1.0%. | Sell Price: 3 | 50 | 68 | Dropped by: Unbound Spirit | Drop Chance: 33.33% | "
+ },
+ "Scalding Flamehoof": {
+  "id": 280074,
+  "tooltip": "Scalding Flamehoof | Item Level 62 | Binds when picked up | Unique-EquippedTrinket | +4 Strength | +4 Agility | +4 Stamina | +4 Intellect | +4 Spirit | Requires Level 57 | Use: Increases Fire damage taken by 14% and movement speed by 14% for 20 sec. (5 Min Cooldown) | Sell Price: 2 | 11 | 20 | Dropped by: Varrox Bleakhoof | Drop Chance: 31.23% | "
+ },
+ "Bleak Eye Shoulderplates": {
+  "id": 280075,
+  "tooltip": "Bleak Eye Shoulderplates | Item Level 62 | Binds when picked upShoulder | Plate | 485 Armor | +14 Agility | +14 Stamina | +12 Intellect | Durability 80 / 80 | Requires Level 57 | Sell Price: 2 | 77 | 73 | Dropped by: Varrox Bleakhoof | Drop Chance: 31.64% | "
+ },
+ "Horns of Varrox": {
+  "id": 280076,
+  "tooltip": "Horns of Varrox | Item Level 62 | Binds when picked upHead | Leather | 141 Armor | +18 Stamina | +12 Shadow Resistance | Durability 60 / 60 | Requires Level 57 | Equip: +48 Attack Power. | Sell Price: 2 | 5 | Dropped by: Varrox Bleakhoof | Drop Chance: 32.76% | "
+ },
+ "Fist of Revelation": {
+  "id": 280077,
+  "tooltip": "Fist of Revelation | Item Level 57 | Binds when picked upOne-Hand | Fist Weapon | 38 - 72 Damage | Speed 2.20 | (25.00 damage per second) | +6 Stamina | +9 Spirit | Durability 65 / 65 | Requires Level 52 | Equip: Improves your chance to hit by 0.6%. | Equip: Increases healing done by up to 124 | and damage done by up to 41 | for all magical spells and effects. | Sell Price: 4 | 14 | 48 | Dropped by: Gortek the Apprentice | Drop Chance: 57.81% | "
+ },
+ "Apprentice's Protective Treads": {
+  "id": 280078,
+  "tooltip": "Apprentice's Protective Treads | Item Level 57 | Binds when picked upFeet | Leather | 112 Armor | +11 Agility | +12 Stamina | Durability 50 / 50 | Requires Level 52 | Equip: Improves your chance to get a critical strike by 1.0%. | Sell Price: 1 | 56 | 43 | Dropped by: Gortek the Apprentice | Drop Chance: 44.67% | "
+ },
+ "Lunarlight Robe": {
+  "id": 280079,
+  "tooltip": "Lunarlight Robe | Item Level 57 | Binds when picked upChest | Leather | 163 Armor | +17 Stamina | +14 Spirit | Durability 100 / 100 | Requires Level 52 | Equip: Your spells pierce 6 Magical Resistance. | Sell Price: 2 | 8 | 81 | Dropped by: Moontouched Wanderer | Drop Chance: 48.69% | "
+ },
+ "Claymore of Two Moons": {
+  "id": 280080,
+  "tooltip": "Claymore of Two Moons | Item Level 57 | Binds when picked upTwo-Hand | Sword | 121 - 182 Damage | Speed 3.10 | (48.87 damage per second) | +17 Stamina | Durability 100 / 100 | Requires Level 52 | Equip: Your attacks have a chance to Wax, dealing 189 Arcane damage or Wane, granting 40 Strength for 10 sec. | Sell Price: 5 | 24 | 1 | Dropped by: Moontouched Wanderer | Drop Chance: 48.56% | "
+ },
+ "Sad-Sack Sandals": {
+  "id": 280081,
+  "tooltip": "Sad-Sack Sandals | Item Level 57 | Binds when picked upFeet | Cloth | 56 Armor | +13 Stamina | Durability 40 / 40 | Requires Level 52 | Equip: Improves your chance to get a critical strike by 0.5%. | Equip: Reduces the hit chance of Fear effects against you by 8%. | Sell Price: 1 | 26 | 22 | Dropped by: Mopes | Drop Chance: 41.46% | "
+ },
+ "Staff of Sorrow": {
+  "id": 280082,
+  "tooltip": "Staff of Sorrow | Item Level 57 | Binds when picked upTwo-Hand | Staff | 104 - 157 Damage | Speed 3.60 | (36.25 damage per second) | +15 Intellect | +21 Spirit | Durability 100 / 100 | Requires Level 52 | Equip: Improves your chance to hit by 1.5%. | Equip: Increases damage and healing done by magical spells and effects by up to 66 | . | Sell Price: 5 | 27 | 89 | Dropped by: Mopes | Drop Chance: 56.10% | "
+ },
+ "Truesight Rifle": {
+  "id": 280083,
+  "tooltip": "Truesight Rifle | Item Level 57 | Binds when picked upRanged | Gun | 57 - 107 Damage | Speed 2.80 | (29.29 damage per second) | +4 Stamina | Durability 75 / 75 | Requires Level 52 | Equip: Improves your chance to get a critical strike by 0.5%. | Equip: +8 Attack Power. | Sell Price: 3 | 17 | 91 | Dropped by: Sabella No-Eyes | Drop Chance: 52.38% | "
+ },
+ "Furbolg Rib Protector": {
+  "id": 280084,
+  "tooltip": "Furbolg Rib Protector | Item Level 57 | Binds when picked upChest | Mail | 338 Armor | +20 Agility | +15 Stamina | Durability 120 / 120 | Requires Level 52 | Equip: Improves your chance to hit by 1.5%. | Sell Price: 2 | 62 | 4 | Dropped by: Sabella No-Eyes | Drop Chance: 44.44% | "
+ },
+ "Tunnelweb Pincer": {
+  "id": 280085,
+  "tooltip": "Tunnelweb Pincer | Item Level 57 | Binds when picked upOne-Hand | Dagger | 42 - 78 Damage | Speed 1.60 | (37.50 damage per second) | +7 Agility | +8 Stamina | Durability 65 / 65 | Requires Level 52 | Equip: Improves your chance to get a critical strike by 0.4%. | Sell Price: 4 | 38 | 27 | Dropped by: Tunnelweb Matriarch | Drop Chance: 46.61% | "
+ },
+ "Octofinger Gauntlets": {
+  "id": 280086,
+  "tooltip": "Octofinger Gauntlets | Item Level 57 | Binds when picked upHands | Plate | 373 Armor | +16 Stamina | Durability 45 / 45 | Requires Level 52 | Equip: Increases your chance to Dodge an attack by 1.0%. | Equip: Improves your chance to hit by 0.8%. | Sell Price: 1 | 54 | 82 | Dropped by: Tunnelweb Matriarch | Drop Chance: 51.39% | "
+ },
+ "Reliquary of Tyr": {
+  "id": 286415,
+  "tooltip": "Reliquary of Tyr | Item Level 1 | Quest Item | UniqueClasses: Paladin | Dropped by: Elder Shaman Bloodmane | Drop Chance: 2.03% | "
+ }
+}

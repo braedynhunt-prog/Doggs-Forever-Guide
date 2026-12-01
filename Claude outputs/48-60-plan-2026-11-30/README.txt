@@ -17,9 +17,23 @@ specs/                research specs: shendralas.md and one file per dungeon (Su
 zone_diff.py, chapter_xp.py, hashcheck.py   helpers used on 30 Nov (zone pull against the stored files; quest XP per chapter from its own
                       tags; length and hash of a browser download)
 
+State at the end of 30 Nov 2026: decide_r3.py and overrides_r3.tsv carry Braedyn's ruling of that day (a 30-60% drop quest is PLAIN,
+marked "DROP30-60"; plan_r3.py keeps it required only up to quest level 56). make_chapters.py holds chapters 58-61 as they were
+written (explicit ids) and the draft rules for 62-82; chapter 56 is counted to Tier A only. route_r3.txt is the current 42-60
+route file and route_r3.out its route_xp.py output (56 findings left for the chapter specs). writer-brief-common.md is the
+common brief every chapter writer reads; the chapter-specific part is in the main session's Agent call (see the audit, part 3).
+fix_totals.py, housekeeping_47b.py, wire_wave1.py and wire_61.py are the main session's exact-match edit scripts of that day.
+
 To rebuild after a ruling changes (from the repo root; R = this folder, with the three lists copied to R/spec_dun_a|b|c/lists.json):
   python "R/pool_r3.py" . "R/pool" 44 60
   python "R/decide_r3.py" . "R/pool" data/browser/r3_pages_2026-11-30.tsv
   python "R/make_chapters.py" . "R" "R/chapters_r3.json"
   python "R/plan_r3.py" . "R/pool" "R/chapters_r3.json" "R/route_r3.txt" --list
   python tooling/route_xp.py "R/route_r3.txt" --written
+
+Night of 30 Nov 2026: all chapters 58-82 are written. route_from_chapters.py builds docs/42-60-route-2026-11-30.txt from the
+chapter files themselves (plain [QT] = required) and replaces route_r3.txt as the route of record; chapter_xp.py sums a
+chapter range. wire_wave2.py to wire_wave5.py, wire_78_carried.py, fix_74_menethil.py and close_round.py are the main
+session edit scripts of the later waves (exact-match, run once). specs/ also holds mount_hyjal.md with lists_hyjal.json and
+three live boss-loot tooltip pulls the writers scored from (Blackrock Depths, Blackmaw Hold, Dire Maul). The record is
+docs/audit-2026-11-30.md, parts 4 to 7.

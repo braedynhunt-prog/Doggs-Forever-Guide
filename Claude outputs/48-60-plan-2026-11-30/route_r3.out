@@ -15,122 +15,117 @@ chapter                                          n  quest XP     money    cum XP
 53 Tanaris II and Uldum                         11    41,580 4g 54s 63c   312,775  45.3  45.7      45    3,550  UNDER: wants 47, enters at 45.3
 54 Maraudon (dungeon)                            6    31,600 1g 95s 25c   344,375  45.7  46.2      45    8,700  +20,000 kill XP  UNDER: wants 48, enters at 45.7
 55 Darnassus and Azshara                        22    84,335 10g 49s 05c   428,710  46.2  47.1      47   44,570  UNDER: needs 47, enters at 46.2 (9 quests: [88821, 88884, 88917, 89037, 3601, 86746, 89038, 89053])
-56 Un'Goro Crater                               13    48,580 9g 57s 90c   477,290  47.1  47.5      48    5,650  UNDER: needs 48, enters at 47.1 (5 quests: [3883, 3881, 4243, 4290, 4291])
-57 Ironforge: the round's hand-ins               3    12,770 1g 46s 42c   490,060  47.5  47.7      45        0  UNDER: wants 48, enters at 47.5
-58 Loose ends at 48: Theramore, Feralas, Tanar  14    51,650 3g 73s 82c   541,710  47.7  48.1      46        0  UNDER: wants 48, enters at 47.7
-59 Felwood I                                    36    43,040 3g 42s 07c   584,750  48.1  48.5      48    5,650  UNDER: wants 50, enters at 48.1
-60 Un'Goro II and the Morrowgrain errands       20    59,730 4g 26s 56c   644,480  48.5  49.1      55    3,550  UNDER: needs 55, enters at 48.5 (8 quests: [3882, 4491, 4492, 4501, 87492, 974, 980, 92020])
-61 Sunken Temple (dungeon)                       8    44,250 5g 09s 88c   688,730  49.1  49.6      48   26,250  +20,000 kill XP  UNDER: wants 52, enters at 49.1
-62 Burning Steppes                               7    27,040 7g 56s 19c   715,770  49.6  49.9      50    5,250  UNDER: needs 50, enters at 49.6 (3 quests: [4296, 3701, 3702])
-63 Alcaz Prison (new dungeon)                   11    37,950 4g 66s 71c   753,720  49.9  50.3      48        0  +20,000 kill XP  UNDER: wants 52, enters at 49.9
-64 Western Plaguelands I                        22    71,310 14g 09s 85c   825,030  50.3  50.9      52      560  UNDER: needs 52, enters at 50.3 (2 quests: [4984, 5060])
-65 Blackrock Depths, first run (dungeon)        10    41,720 10g 75s 83c   866,750  50.9  51.5      50   55,670  +35,000 kill XP  UNDER: wants 53, enters at 50.9
-66 Felwood II and Winterspring I                21    83,100 10g 35s 93c   949,850  51.5  52.2      55    6,940  UNDER: needs 55, enters at 51.5 (10 quests: [5082, 5083, 5084, 5085, 6603, 5244, 5245, 5249])
-67 Blasted Lands and the Swamp of Sorrows       14    50,265 10g 48s 58c 1,000,115  52.2  52.6      55        0  UNDER: needs 55, enters at 52.2 (1 quests: [91882])  SCALED: 1 quests 6+ levels under the entry level pay 1,305 less ([93464])
-68 Western Plaguelands II and Eastern Plaguela  30   106,470 15g 93s 11c 1,106,585  52.6  53.4      55      560  UNDER: needs 55, enters at 52.6 (11 quests: [4971, 4972, 4973, 5246, 5247, 7790, 8152, 97986])
-69 Mount Hyjal I (new zone)                     39   108,570 10g 95s 12c 1,215,155  53.4  54.2      54   23,800  UNDER: needs 54, enters at 53.4 (39 quests: [90750, 91754, 92008, 92009, 92015, 92064, 92328, 92594])
-70 Blackrock Depths, second run (dungeon)        2    17,700 4g 96s 44c 1,232,855  54.2  54.5      50   36,100  +35,000 kill XP  UNDER: wants 56, enters at 54.2
-71 Blackmaw Hold (new dungeon)                   6    31,060 3g 61s 32c 1,263,915  54.5  54.9      52   12,250  +25,000 kill XP  UNDER: wants 56, enters at 54.5
-72 Dire Maul East (dungeon)                      5    31,700    5g 43s 1,295,615  54.9  55.2      56        0  +25,000 kill XP  UNDER: needs 56, enters at 54.9 (2 quests: [5526, 5527])
-73 Mount Hyjal II                               33   127,530 14g 07s 66c 1,423,145  55.2  56.1      56   10,850  UNDER: needs 56, enters at 55.2 (3 quests: [96979, 93197, 93567])
-74 Lower Blackrock Spire (dungeon)              11    67,410 14g 62s 25c 1,490,555  56.1  56.7      57   39,300  +30,000 kill XP  UNDER: needs 57, enters at 56.1 (3 quests: [4764, 4765, 4766])
-75 Stratholme, live side (dungeon)              14    89,380 22g 77s 50c 1,579,935  56.7  57.5      55    6,600  +30,000 kill XP  UNDER: wants 58, enters at 56.7
-76 Stratholme, undead side (dungeon)             4    34,800    7g 17s 1,614,735  57.5  57.8      55   34,700  +30,000 kill XP  UNDER: wants 59, enters at 57.5
-77 Dire Maul West (dungeon)                      3    18,910 9g 07s 50c 1,633,645  57.8  58.1      56   13,200  +25,000 kill XP  UNDER: wants 58, enters at 57.8
-78 Dire Maul North (dungeon)                     1     8,300       00s 1,641,945  58.1  58.3      56    6,600  +25,000 kill XP
-79 Mount Hyjal III                              26   106,630 11g 96s 56c 1,748,575  58.3  58.9      57   16,000  UNDER: wants 59, enters at 58.3
-80 Scholomance (dungeon)                        14    79,190 15g 87s 93c 1,827,765  58.9  59.5      58   14,900  +30,000 kill XP  UNDER: wants 59, enters at 58.9  SCALED: 1 quests 6+ levels under the entry level pay 1,020 less ([5092])
-81 Scholomance, second visit (only if the chai   5    34,750    7g 44s 1,862,515  59.5  59.7      57        0  UNDER: wants 60, enters at 59.5
-82 The Shaper's Terrace (new dungeon)            2    13,200       90s 1,875,715  59.7  59.9      55    6,600  +25,000 kill XP
-83 Upper Blackrock Spire (dungeon)               9    45,130   11g 71s 1,920,845  59.9  60.0      57   37,010  +30,000 kill XP  UNDER: wants 60, enters at 59.9  SCALED: 1 quests 6+ levels under the entry level pay 2,040 less ([4726])
+56 Un'Goro Crater                                8    25,080 4g 93s 72c   453,790  47.1  47.3      47    5,650  UNDER: wants 48, enters at 47.1
+57 Ironforge: the round's hand-ins               3    12,770 1g 46s 42c   466,560  47.3  47.4      45        0  UNDER: wants 48, enters at 47.3
+58 Loose Ends                                    9    31,550 3g 73s 82c   498,110  47.4  47.7      46   15,400
+59 Felwood                                       6    22,110 3g 42s 07c   520,220  47.7  47.9      48        0  UNDER: needs 48, enters at 47.7 (4 quests: [5155, 5157, 4101, 86611])
+60 Sunken Temple (dungeon)                       5    27,450   91s 88c   547,670  47.9  48.4      48        0  +20,000 kill XP  UNDER: needs 48, enters at 47.9 (1 quests: [3373])
+61 Un'Goro Crater II                            14    70,900 9g 18s 51c   618,570  48.4  49.0      50        0  UNDER: needs 50, enters at 48.4 (6 quests: [3882, 4491, 4492, 4501, 87492, 4503])
+62 Alcaz Prison (new dungeon)                   11    37,950 4g 66s 71c   656,520  49.0  49.5      48        0  +20,000 kill XP  UNDER: wants 52, enters at 49.0
+63 Western Plaguelands I                        23    71,870 14g 09s 85c   728,390  49.5  50.1      52        0  UNDER: needs 52, enters at 49.5 (20 quests: [5066, 5090, 5091, 5021, 5022, 5048, 5050, 5215])
+64 Burning Steppes and Blackrock Depths, first  17    71,310 19g 03s 58c   799,700  50.1  51.0      50   55,670  +35,000 kill XP  UNDER: wants 53, enters at 50.1
+65 Felwood II and Winterspring I                26   100,360 13g 15s 12c   900,060  51.0  51.8      55    1,140  UNDER: needs 55, enters at 51.0 (12 quests: [4842, 5082, 5083, 5084, 5085, 5086, 6603, 5244])
+66 Blasted Lands and the Swamp of Sorrows       19    73,765 10g 48s 58c   973,825  51.8  52.4      55        0  UNDER: needs 55, enters at 51.8 (1 quests: [91882])  SCALED: 1 quests 6+ levels under the entry level pay 1,305 less ([93464])
+67 Western Plaguelands II and Eastern Plaguela  31   107,030 15g 93s 11c 1,080,855  52.4  53.2      55        0  UNDER: needs 55, enters at 52.4 (11 quests: [4971, 4972, 4973, 5246, 5247, 7790, 8152, 97986])
+68 Mount Hyjal I (new zone)                     40   114,370 12g 56s 79c 1,195,225  53.2  54.0      54   18,000  UNDER: needs 54, enters at 53.2 (40 quests: [90750, 91754, 91755, 92008, 92009, 92015, 92064, 92328])
+69 Blackrock Depths, second run (dungeon)        2    17,700 4g 96s 44c 1,212,925  54.0  54.4      50   36,100  +35,000 kill XP  UNDER: wants 56, enters at 54.0
+70 Blackmaw Hold (new dungeon)                   6    31,060 3g 61s 32c 1,243,985  54.4  54.7      52   12,250  +25,000 kill XP  UNDER: wants 56, enters at 54.4
+71 Dire Maul East (dungeon)                      5    31,700    5g 43s 1,275,685  54.7  55.1      56        0  +25,000 kill XP  UNDER: needs 56, enters at 54.7 (2 quests: [5526, 5527])
+72 Mount Hyjal II                               33   127,530 14g 07s 66c 1,403,215  55.1  56.0      56   10,850  UNDER: needs 56, enters at 55.1 (3 quests: [96979, 93197, 93567])
+73 Lower Blackrock Spire (dungeon)              11    67,410 14g 62s 25c 1,470,625  56.0  56.6      57   39,300  +30,000 kill XP  UNDER: needs 57, enters at 56.0 (3 quests: [4764, 4765, 4766])
+74 Stratholme, live side (dungeon)              14    89,380 22g 77s 50c 1,560,005  56.6  57.3      55    6,600  +30,000 kill XP  UNDER: wants 58, enters at 56.6
+75 Stratholme, undead side (dungeon)             4    34,800    7g 17s 1,594,805  57.3  57.7      55   34,700  +30,000 kill XP  UNDER: wants 59, enters at 57.3
+76 Dire Maul West (dungeon)                      3    18,910 9g 07s 50c 1,613,715  57.7  58.0      56   13,200  +25,000 kill XP  UNDER: wants 58, enters at 57.7
+77 Dire Maul North (dungeon)                     1     8,300       00s 1,622,015  58.0  58.1      56    6,600  +25,000 kill XP  UNDER: wants 58, enters at 58.0
+78 Mount Hyjal III                              26   106,630 11g 96s 56c 1,728,645  58.1  58.8      57   16,000  UNDER: wants 59, enters at 58.1
+79 Scholomance (dungeon)                        14    79,190 15g 87s 93c 1,807,835  58.8  59.4      58   14,900  +30,000 kill XP  UNDER: wants 59, enters at 58.8  SCALED: 1 quests 6+ levels under the entry level pay 1,020 less ([5092])
+80 Scholomance, second visit (only if the chai   5    34,750    7g 44s 1,842,585  59.4  59.6      57        0  UNDER: wants 60, enters at 59.4
+81 The Shaper's Terrace (new dungeon)            2    13,200       90s 1,855,785  59.6  59.8      55    6,600  +25,000 kill XP
+82 Upper Blackrock Spire (dungeon)               9    45,130   11g 71s 1,900,915  59.8  60.0      57   37,010  +30,000 kill XP  UNDER: wants 60, enters at 59.8  SCALED: 1 quests 6+ levels under the entry level pay 2,040 less ([4726])
 
-required quest XP 1,920,845; quest money 282g 23s 44c; optional XP listed 516,840; kill XP given on chapter lines 436,000; ends at 60.0
-with required levels enforced: ends at 53.2; 280 quests (1,093,570 XP) cannot be accepted when their chapter is played:
+required quest XP 1,900,915; quest money 283g 45s 63c; optional XP listed 478,820; kill XP given on chapter lines 436,000; ends at 60.0
+with required levels enforced: ends at 51.7; 295 quests (1,259,590 XP) cannot be accepted when their chapter is played:
   55 Darnassus and Azshara: 88821 (needs 47), 88884 (needs 47), 88917 (needs 47), 89037 (needs 47), 3601 (needs 47), 86746 (needs 47), 89038 (needs 47), 89053 (needs 47), 89470 (needs 47)
-  56 Un'Goro Crater: 3844 (needs 47), 3845 (needs 47), 4284 (needs 47), 4285 (needs 47), 4287 (needs 47), 4288 (needs 47), 4321 (needs 47), 3883 (needs 48), 3881 (needs 48), 4243 (needs 48), 4290 (needs 48), 4291 (needs 48)
-  59 Felwood I: 5155 (needs 48), 5157 (needs 48), 5158 (needs 48), 5159 (needs 48), 996 (needs 48), 998 (needs 48), 1514 (needs 48), 2523 (needs 48), 2878 (needs 48), 3363 (needs 48), 4113 (needs 48), 4114 (needs 48), 4115 (needs 48), 4116 (needs 48), 4117 (needs 48), 4119 (needs 48), 4221 (needs 48), 4343 (needs 48), 4401 (needs 48), 4403 (needs 48), 4443 (needs 48), 4444 (needs 48), 4445 (needs 48), 4446 (needs 48), 4447 (needs 48), 4448 (needs 48), 4461 (needs 48), 4462 (needs 48), 4464 (needs 48), 4465 (needs 48), 4466 (needs 48), 5165 (needs 48), 86611 (needs 48)
-  60 Un'Goro II and the Morrowgrain errands: 4292 (needs 48), 3882 (needs 49), 4501 (needs 49), 4491 (needs 50), 4492 (needs 50), 87492 (needs 50), 974 (needs 51), 980 (needs 51), 92020 (needs 55)
-  62 Burning Steppes: 4296 (needs 50), 3701 (needs 50), 3702 (needs 50)
-  64 Western Plaguelands I: 5066 (needs 50), 5090 (needs 50), 5091 (needs 50), 5021 (needs 50), 5022 (needs 50), 5048 (needs 50), 5050 (needs 50), 5215 (needs 50), 5216 (needs 50), 5217 (needs 50), 5051 (needs 50), 5219 (needs 50), 5220 (needs 50), 5222 (needs 50), 5223 (needs 50), 5401 (needs 50), 5404 (needs 50), 4984 (needs 51), 5060 (needs 52)
-  65 Blackrock Depths, first run (dungeon): 4123 (needs 50), 4126 (needs 50), 4128 (needs 50), 4341 (needs 50), 4342 (needs 50), 4361 (needs 50)
-  66 Felwood II and Winterspring I: 6028 (needs 50), 6030 (needs 50), 4842 (needs 51), 5082 (needs 52), 5083 (needs 52), 5084 (needs 52), 5085 (needs 52), 6603 (needs 52), 5244 (needs 53), 5245 (needs 53), 5249 (needs 53), 93925 (needs 54), 91952 (needs 55)
-  67 Blasted Lands and the Swamp of Sorrows: 91882 (needs 55)
-  68 Western Plaguelands II and Eastern Plaguelands I: 4985 (needs 51), 4986 (needs 51), 4971 (needs 53), 4972 (needs 53), 4973 (needs 53), 5246 (needs 53), 5247 (needs 53), 7790 (needs 53), 8152 (needs 53), 97986 (needs 53), 97987 (needs 53), 98109 (needs 53), 92842 (needs 55)
-  69 Mount Hyjal I (new zone): 90750 (needs 54), 91754 (needs 54), 92008 (needs 54), 92009 (needs 54), 92015 (needs 54), 92064 (needs 54), 92328 (needs 54), 92594 (needs 54), 92702 (needs 54), 93747 (needs 54), 94479 (needs 54), 95218 (needs 54), 95568 (needs 54), 95569 (needs 54), 95766 (needs 54), 96796 (needs 54), 96833 (needs 54), 91697 (needs 54), 91881 (needs 54), 92111 (needs 54), 92189 (needs 54), 92433 (needs 54), 93383 (needs 54), 93615 (needs 54), 93617 (needs 54), 93826 (needs 54), 93828 (needs 54), 93830 (needs 54), 93952 (needs 54), 94504 (needs 54), 95027 (needs 54), 95316 (needs 54), 95318 (needs 54), 95319 (needs 54), 95320 (needs 54), 96262 (needs 54), 96559 (needs 54), 96978 (needs 54), 96992 (needs 54)
-  71 Blackmaw Hold (new dungeon): 97173 (needs 52)
-  72 Dire Maul East (dungeon): 7488 (needs 54), 7494 (needs 54), 7441 (needs 54), 5526 (needs 56), 5527 (needs 56)
-  73 Mount Hyjal II: 90865 (needs 54), 91696 (needs 54), 92011 (needs 54), 92100 (needs 54), 92101 (needs 54), 92102 (needs 54), 92171 (needs 54), 92449 (needs 54), 92500 (needs 54), 93510 (needs 54), 93551 (needs 54), 93773 (needs 54), 93832 (needs 54), 95108 (needs 54), 95378 (needs 54), 95379 (needs 54), 96077 (needs 54), 96131 (needs 54), 96321 (needs 54), 96322 (needs 54), 96435 (needs 54), 96550 (needs 54), 96930 (needs 54), 96931 (needs 54), 96939 (needs 54), 96957 (needs 54), 92959 (needs 55), 96145 (needs 55), 96252 (needs 55), 96296 (needs 55), 96979 (needs 56), 93197 (needs 56), 93567 (needs 56)
-  74 Lower Blackrock Spire (dungeon): 4701 (needs 55), 4729 (needs 55), 4862 (needs 55), 5001 (needs 55), 5002 (needs 55), 4866 (needs 55), 4867 (needs 55), 5089 (needs 55), 4764 (needs 57), 4765 (needs 57), 4766 (needs 57)
-  75 Stratholme, live side (dungeon): 5542 (needs 52), 5543 (needs 52), 5544 (needs 52), 5742 (needs 52), 5781 (needs 52), 5845 (needs 52), 5846 (needs 52), 5848 (needs 52), 5214 (needs 55), 5243 (needs 55), 5251 (needs 55), 5262 (needs 55), 5281 (needs 55), 5282 (needs 55)
-  76 Stratholme, undead side (dungeon): 5125 (needs 55), 5263 (needs 55), 5264 (needs 55), 5265 (needs 55)
-  77 Dire Maul West (dungeon): 7482 (needs 54), 7461 (needs 56), 7877 (needs 56)
-  78 Dire Maul North (dungeon): 7703 (needs 56)
-  79 Mount Hyjal III: 91688 (needs 54), 92335 (needs 54), 92593 (needs 54), 95273 (needs 54), 95793 (needs 54), 96494 (needs 54), 96529 (needs 54), 96676 (needs 54), 96964 (needs 54), 96971 (needs 54), 92329 (needs 54), 93127 (needs 54), 96301 (needs 54), 96303 (needs 54), 99670 (needs 54), 96959 (needs 56), 96991 (needs 56), 97010 (needs 56), 92016 (needs 56), 93584 (needs 56), 96302 (needs 56), 96558 (needs 56), 92591 (needs 57), 93407 (needs 57), 93521 (needs 57), 93547 (needs 57)
-  80 Scholomance (dungeon): 5533 (needs 55), 5537 (needs 55), 5538 (needs 55), 5801 (needs 55), 5529 (needs 55), 5382 (needs 55), 5384 (needs 55), 5505 (needs 55), 5515 (needs 55), 97168 (needs 58), 97169 (needs 58)
-  81 Scholomance, second visit (only if the chain opened): 5461 (needs 57), 5462 (needs 57), 5464 (needs 57), 5465 (needs 57), 5466 (needs 57)
-  82 The Shaper's Terrace (new dungeon): 95924 (needs 55), 95925 (needs 55)
-  83 Upper Blackrock Spire (dungeon): 5081 (needs 55), 5102 (needs 55), 5047 (needs 57), 5160 (needs 57), 5161 (needs 57), 5162 (needs 57), 5164 (needs 57)
+  56 Un'Goro Crater: 3844 (needs 47), 3845 (needs 47), 4284 (needs 47), 4285 (needs 47), 4287 (needs 47), 4288 (needs 47), 4321 (needs 47)
+  59 Felwood: 5155 (needs 48), 5157 (needs 48), 4101 (needs 48), 86611 (needs 48)
+  60 Sunken Temple (dungeon): 3373 (needs 48)
+  61 Un'Goro Crater II: 3881 (needs 48), 3883 (needs 48), 4243 (needs 48), 4290 (needs 48), 4291 (needs 48), 4504 (needs 48), 4292 (needs 48), 3882 (needs 49), 4501 (needs 49), 4503 (needs 49), 4491 (needs 50), 4492 (needs 50), 87492 (needs 50)
+  62 Alcaz Prison (new dungeon): 95194 (needs 48), 95196 (needs 48), 95198 (needs 48), 95262 (needs 48), 95263 (needs 48), 95264 (needs 48), 96335 (needs 48), 96337 (needs 48), 96377 (needs 48), 96381 (needs 48)
+  63 Western Plaguelands I: 5903 (needs 48), 5904 (needs 48), 6389 (needs 48), 5066 (needs 50), 5090 (needs 50), 5091 (needs 50), 5021 (needs 50), 5022 (needs 50), 5048 (needs 50), 5050 (needs 50), 5215 (needs 50), 5216 (needs 50), 5217 (needs 50), 5051 (needs 50), 5219 (needs 50), 5220 (needs 50), 5222 (needs 50), 5223 (needs 50), 5401 (needs 50), 5402 (needs 50), 5404 (needs 50), 4984 (needs 51), 5060 (needs 52)
+  64 Burning Steppes and Blackrock Depths, first run (dungeon): 4296 (needs 50), 3701 (needs 50), 3702 (needs 50), 4123 (needs 50), 4126 (needs 50), 4128 (needs 50), 4341 (needs 50), 4342 (needs 50), 4361 (needs 50)
+  65 Felwood II and Winterspring I: 4421 (needs 49), 4906 (needs 49), 5202 (needs 49), 5203 (needs 49), 5204 (needs 49), 5385 (needs 49), 6028 (needs 50), 6030 (needs 50), 4842 (needs 51), 5082 (needs 52), 5083 (needs 52), 5084 (needs 52), 5085 (needs 52), 5086 (needs 52), 6603 (needs 52), 5244 (needs 53), 5245 (needs 53), 5249 (needs 53), 93925 (needs 54), 91952 (needs 55)
+  66 Blasted Lands and the Swamp of Sorrows: 2783 (needs 50), 91882 (needs 55)
+  67 Western Plaguelands II and Eastern Plaguelands I: 5142 (needs 50), 5149 (needs 50), 5211 (needs 50), 5503 (needs 50), 5508 (needs 50), 5510 (needs 50), 5601 (needs 50), 6021 (needs 50), 6164 (needs 50), 5152 (needs 50), 5153 (needs 50), 5154 (needs 50), 5168 (needs 50), 5210 (needs 50), 5241 (needs 50), 6004 (needs 50), 5181 (needs 50), 6023 (needs 50), 4985 (needs 51), 4986 (needs 51), 4971 (needs 53), 4972 (needs 53), 4973 (needs 53), 5246 (needs 53), 5247 (needs 53), 7790 (needs 53), 8152 (needs 53), 97986 (needs 53), 97987 (needs 53), 98109 (needs 53), 92842 (needs 55)
+  68 Mount Hyjal I (new zone): 90750 (needs 54), 91754 (needs 54), 91755 (needs 54), 92008 (needs 54), 92009 (needs 54), 92015 (needs 54), 92064 (needs 54), 92328 (needs 54), 92594 (needs 54), 92702 (needs 54), 93747 (needs 54), 94479 (needs 54), 95218 (needs 54), 95568 (needs 54), 95569 (needs 54), 95766 (needs 54), 96796 (needs 54), 96833 (needs 54), 91697 (needs 54), 91881 (needs 54), 92111 (needs 54), 92189 (needs 54), 92433 (needs 54), 93383 (needs 54), 93615 (needs 54), 93617 (needs 54), 93826 (needs 54), 93828 (needs 54), 93830 (needs 54), 93952 (needs 54), 94504 (needs 54), 95027 (needs 54), 95316 (needs 54), 95318 (needs 54), 95319 (needs 54), 95320 (needs 54), 96262 (needs 54), 96559 (needs 54), 96978 (needs 54), 96992 (needs 54)
+  69 Blackrock Depths, second run (dungeon): 4362 (needs 50), 4363 (needs 50)
+  70 Blackmaw Hold (new dungeon): 97173 (needs 52)
+  71 Dire Maul East (dungeon): 7488 (needs 54), 7494 (needs 54), 7441 (needs 54), 5526 (needs 56), 5527 (needs 56)
+  72 Mount Hyjal II: 90865 (needs 54), 91696 (needs 54), 92011 (needs 54), 92100 (needs 54), 92101 (needs 54), 92102 (needs 54), 92171 (needs 54), 92449 (needs 54), 92500 (needs 54), 93510 (needs 54), 93551 (needs 54), 93773 (needs 54), 93832 (needs 54), 95108 (needs 54), 95378 (needs 54), 95379 (needs 54), 96077 (needs 54), 96131 (needs 54), 96321 (needs 54), 96322 (needs 54), 96435 (needs 54), 96550 (needs 54), 96930 (needs 54), 96931 (needs 54), 96939 (needs 54), 96957 (needs 54), 92959 (needs 55), 96145 (needs 55), 96252 (needs 55), 96296 (needs 55), 96979 (needs 56), 93197 (needs 56), 93567 (needs 56)
+  73 Lower Blackrock Spire (dungeon): 4701 (needs 55), 4729 (needs 55), 4862 (needs 55), 5001 (needs 55), 5002 (needs 55), 4866 (needs 55), 4867 (needs 55), 5089 (needs 55), 4764 (needs 57), 4765 (needs 57), 4766 (needs 57)
+  74 Stratholme, live side (dungeon): 5542 (needs 52), 5543 (needs 52), 5544 (needs 52), 5742 (needs 52), 5781 (needs 52), 5845 (needs 52), 5846 (needs 52), 5848 (needs 52), 5214 (needs 55), 5243 (needs 55), 5251 (needs 55), 5262 (needs 55), 5281 (needs 55), 5282 (needs 55)
+  75 Stratholme, undead side (dungeon): 5125 (needs 55), 5263 (needs 55), 5264 (needs 55), 5265 (needs 55)
+  76 Dire Maul West (dungeon): 7482 (needs 54), 7461 (needs 56), 7877 (needs 56)
+  77 Dire Maul North (dungeon): 7703 (needs 56)
+  78 Mount Hyjal III: 91688 (needs 54), 92335 (needs 54), 92593 (needs 54), 95273 (needs 54), 95793 (needs 54), 96494 (needs 54), 96529 (needs 54), 96676 (needs 54), 96964 (needs 54), 96971 (needs 54), 92329 (needs 54), 93127 (needs 54), 96301 (needs 54), 96303 (needs 54), 99670 (needs 54), 96959 (needs 56), 96991 (needs 56), 97010 (needs 56), 92016 (needs 56), 93584 (needs 56), 96302 (needs 56), 96558 (needs 56), 92591 (needs 57), 93407 (needs 57), 93521 (needs 57), 93547 (needs 57)
+  79 Scholomance (dungeon): 5343 (needs 52), 5533 (needs 55), 5537 (needs 55), 5538 (needs 55), 5801 (needs 55), 5529 (needs 55), 5382 (needs 55), 5384 (needs 55), 5505 (needs 55), 5515 (needs 55), 97168 (needs 58), 97169 (needs 58)
+  80 Scholomance, second visit (only if the chain opened): 5461 (needs 57), 5462 (needs 57), 5464 (needs 57), 5465 (needs 57), 5466 (needs 57)
+  81 The Shaper's Terrace (new dungeon): 95924 (needs 55), 95925 (needs 55)
+  82 Upper Blackrock Spire (dungeon): 5081 (needs 55), 5102 (needs 55), 5047 (needs 57), 5160 (needs 57), 5161 (needs 57), 5162 (needs 57), 5164 (needs 57)
 
-62 problems:
-  8465 Speak to Salfa (59 Felwood I): prerequisite not met by then: 8461 Deadwood of the North (chapter '66 Felwood II and Winterspring I')
-  3528 The God Hakkar (61 Sunken Temple (dungeon)): prerequisite not met by then: 4787 The Ancient Egg (chapter '61 Sunken Temple (dungeon)', optional)
-  3825 Ogre Head On A Stick = Party (62 Burning Steppes): prerequisite not met by then: 3824 Gor'tesh the Brute Lord (chapter '62 Burning Steppes', optional)
-  5215 The Scourge Cauldrons (64 Western Plaguelands I): prerequisite not met by then: 5092 Clear the Way (chapter '80 Scholomance (dungeon)')
-  4263 Incendius! (65 Blackrock Depths, first run (dungeon)): prerequisite not met by then: 4262 Overmaster Pyron (chapter '65 Blackrock Depths, first run (dungeon)', optional)
-  93925 Beads for Brerufa (66 Felwood II and Winterspring I): prerequisite not met by then: 93952 Balance Through Strength (chapter '69 Mount Hyjal I (new zone)')
-  90750 More Work? (69 Mount Hyjal I (new zone)): prerequisite not met by then: 92449 Blight No More (chapter '73 Mount Hyjal II'); 95026 Blight No More (not in the route)
-  92328 Siegecraft (69 Mount Hyjal I (new zone)): prerequisite not met by then: 92011 Rubble Rummage (chapter '73 Mount Hyjal II')
-  95766 Fine Feathered Friend (69 Mount Hyjal I (new zone)): prerequisite not met by then: 91770 Bark Bite (not in the route)
-  91697 Meet the Elders (69 Mount Hyjal I (new zone)): prerequisite not met by then: 93831 Sweetpaw Jam (not in the route)
-  95316 The Experimental Method (69 Mount Hyjal I (new zone)): prerequisite not met by then: 95380 A Prolific Source (chapter '69 Mount Hyjal I (new zone)', optional)
-  96262 Prickly Pinecones (69 Mount Hyjal I (new zone)): prerequisite not met by then: 95317 Notation, Notation, Notation (chapter '69 Mount Hyjal I (new zone)', optional)
-  96978 Violent Venison (69 Mount Hyjal I (new zone)): prerequisite not met by then: 96931 Heading Up the Mountain (chapter '73 Mount Hyjal II')
-  96992 Resupply (69 Mount Hyjal I (new zone)): prerequisite not met by then: 92014 Fox Hole (chapter '69 Mount Hyjal I (new zone)', optional)
-  91696 Open Season (73 Mount Hyjal II): prerequisite not met by then: 91698 Barkskin Breakout (chapter '73 Mount Hyjal II', optional)
-  93773 The Pact (73 Mount Hyjal II): prerequisite not met by then: 95006 Stolen Power (not in the route)
-  96077 Belle's Ring (73 Mount Hyjal II): prerequisite not met by then: 94832 Belle's Ring (not in the route)
-  96322 A Revenge Now Bitter (73 Mount Hyjal II): prerequisite not met by then: 96255 Amalgamated Marrow (not in the route)
-  92959 The Dying Ancients (73 Mount Hyjal II): prerequisite not met by then: 91770 Bark Bite (not in the route)
-  5125 Aurius' Reckoning (76 Stratholme, undead side (dungeon)): prerequisite not met by then: 5122 The Medallion of Faith (not in the route)
-  97010 Blind Vengeance (79 Mount Hyjal III): prerequisite not met by then: 97009 Maerion's Misery (chapter '79 Mount Hyjal III', optional)
-  92016 Rootwork (79 Mount Hyjal III): prerequisite not met by then: 92017 Cleansing Winds (chapter '79 Mount Hyjal III', optional)
-  96302 Arch Absolution (79 Mount Hyjal III): prerequisite not met by then: 92017 Cleansing Winds (chapter '79 Mount Hyjal III', optional)
-  5505 The Key to Scholomance (80 Scholomance (dungeon)): prerequisite not met by then: 5803 Araj's Scarab (chapter '80 Scholomance (dungeon)', optional)
-  5464 Menethil's Gift (81 Scholomance, second visit (only if the chain opened)): prerequisite not met by then: 5463 Menethil's Gift (chapter '76 Stratholme, undead side (dungeon)', optional)
-  8465 Speak to Salfa (59 Felwood I): ender in zone 618: this chapter does not go there
-  5158 Seeking Spiritual Aid (59 Felwood I): ender in zone 17: this chapter does not go there
-  980 The New Springs (60 Un'Goro II and the Morrowgrain errands): ender in zone 618: this chapter does not go there
-  92020 Hol'anyee's Big Book of Big Lizards (60 Un'Goro II and the Morrowgrain errands): ender in zone 616: this chapter does not go there
-  81900 The Burning Beast (62 Burning Steppes): ender in zone 4: this chapter does not go there
-  5903 A Plague Upon Thee (64 Western Plaguelands I): objective 15043 in zone 139: not visited between the pickup and this chapter
-  3802 Dark Iron Legacy (65 Blackrock Depths, first run (dungeon)): objective 10999 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
-  4136 Ribbly Screwspigot (65 Blackrock Depths, first run (dungeon)): objective 11313 in zone 1585: not visited between the pickup and this chapter
-  4263 Incendius! (65 Blackrock Depths, first run (dungeon)): objective 9017 in zone 1585: not visited between the pickup and this chapter
-  4123 The Heart of the Mountain (65 Blackrock Depths, first run (dungeon)): objective 11309 in zone 1585: not visited between the pickup and this chapter
-  4341 Kharan Mighthammer (65 Blackrock Depths, first run (dungeon)): ender in zone 1585: this chapter does not go there
-  4342 Kharan's Tale (65 Blackrock Depths, first run (dungeon)): giver in zone 1585: no chapter up to this one goes there; objective 9021 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
-  4361 The Bearer of Bad News (65 Blackrock Depths, first run (dungeon)): giver in zone 1585: no chapter up to this one goes there
-  6028 The Everlook Report (66 Felwood II and Winterspring I): ender in zone 28: this chapter does not go there
-  6030 Duke Nicholas Zverenhoff (66 Felwood II and Winterspring I): ender in zone 139: this chapter does not go there
-  5245 Troubled Spirits of Kel'Theril (66 Felwood II and Winterspring I): ender in zone 139: this chapter does not go there
-  93925 Beads for Brerufa (66 Felwood II and Winterspring I): giver in zone 616: no chapter up to this one goes there; ender in zone 616: this chapter does not go there
-  91952 The Source of the Corruption (66 Felwood II and Winterspring I): ender in zone 616: this chapter does not go there
-  93464 The Visiting Mage (67 Blasted Lands and the Swamp of Sorrows): ender in zone 405: this chapter does not go there
-  3512 In Eranikus' Own Words (67 Blasted Lands and the Swamp of Sorrows): ender in zone 618: this chapter does not go there
-  91882 The Grand Alliance (67 Blasted Lands and the Swamp of Sorrows): ender in zone 616: this chapter does not go there
-  4986 Glyphed Oaken Branch (68 Western Plaguelands II and Eastern Plaguelands I): ender in zone 1657: this chapter does not go there
-  5246 Fragments of the Past (68 Western Plaguelands II and Eastern Plaguelands I): objective 13313 in zone 16: not visited between the pickup and this chapter
-  5247 Fragments of the Past (68 Western Plaguelands II and Eastern Plaguelands I): objective 16973 in zone 357: not visited between the pickup and this chapter
-  92842 A Cousin Abroad (68 Western Plaguelands II and Eastern Plaguelands I): ender in zone 616: this chapter does not go there
-  4362 The Fate of the Kingdom (70 Blackrock Depths, second run (dungeon)): objective 9019 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
-  4363 The Princess's Surprise (70 Blackrock Depths, second run (dungeon)): giver in zone 1585: no chapter up to this one goes there
-  7488 Lethtendris's Web (72 Dire Maul East (dungeon)): objective 18426 in zone 10026: not visited between the pickup and this chapter
-  7441 Pusillin and the Elder Azj'Tordin (72 Dire Maul East (dungeon)): objective 18261 in zone 10026: not visited between the pickup and this chapter
-  92101 Lifted by Legacy (73 Mount Hyjal II): ender in zone 400: this chapter does not go there
-  93510 Wake Memories (73 Mount Hyjal II): ender in zone 44: this chapter does not go there
-  96077 Belle's Ring (73 Mount Hyjal II): ender in zone 12: this chapter does not go there
-  7482 Elven Legends (77 Dire Maul West (dungeon)): objective 179544 in zone 10022/10025: not visited between the pickup and this chapter
-  7461 The Madness Within (77 Dire Maul West (dungeon)): giver in zone 10023: no chapter up to this one goes there; objective 11496 in zone 10025: not visited between the pickup and this chapter; objective 11486 in zone 10022/10025: not visited between the pickup and this chapter; ender in zone 10023: this chapter does not go there
-  7877 The Treasure of the Shen'dralar (77 Dire Maul West (dungeon)): giver in zone 10023: no chapter up to this one goes there; ender in zone 10022/10025: this chapter does not go there
-  7703 Unfinished Gordok Business (78 Dire Maul North (dungeon)): giver in zone 10022: no chapter up to this one goes there; objective 18336 in zone 10022/10025: not visited between the pickup and this chapter; ender in zone 10022: this chapter does not go there
-  96529 A Shaw Deal (79 Mount Hyjal III): ender in zone 1519: this chapter does not go there
+56 problems:
+  5215 The Scourge Cauldrons (63 Western Plaguelands I): prerequisite not met by then: 5092 Clear the Way (chapter '79 Scholomance (dungeon)')
+  4263 Incendius! (64 Burning Steppes and Blackrock Depths, first run (dungeon)): prerequisite not met by then: 4262 Overmaster Pyron (chapter '64 Burning Steppes and Blackrock Depths, first run (dungeon)', optional)
+  4842 Strange Sources (65 Felwood II and Winterspring I): prerequisite not met by then: 980 The New Springs (not in the route)
+  93925 Beads for Brerufa (65 Felwood II and Winterspring I): prerequisite not met by then: 93952 Balance Through Strength (chapter '68 Mount Hyjal I (new zone)')
+  90750 More Work? (68 Mount Hyjal I (new zone)): prerequisite not met by then: 92449 Blight No More (chapter '72 Mount Hyjal II'); 95026 Blight No More (not in the route)
+  92328 Siegecraft (68 Mount Hyjal I (new zone)): prerequisite not met by then: 92011 Rubble Rummage (chapter '72 Mount Hyjal II')
+  95766 Fine Feathered Friend (68 Mount Hyjal I (new zone)): prerequisite not met by then: 91770 Bark Bite (not in the route)
+  91697 Meet the Elders (68 Mount Hyjal I (new zone)): prerequisite not met by then: 93831 Sweetpaw Jam (not in the route)
+  95316 The Experimental Method (68 Mount Hyjal I (new zone)): prerequisite not met by then: 95380 A Prolific Source (chapter '68 Mount Hyjal I (new zone)', optional)
+  96262 Prickly Pinecones (68 Mount Hyjal I (new zone)): prerequisite not met by then: 95317 Notation, Notation, Notation (chapter '68 Mount Hyjal I (new zone)', optional)
+  96978 Violent Venison (68 Mount Hyjal I (new zone)): prerequisite not met by then: 96931 Heading Up the Mountain (chapter '72 Mount Hyjal II')
+  96992 Resupply (68 Mount Hyjal I (new zone)): prerequisite not met by then: 92014 Fox Hole (chapter '68 Mount Hyjal I (new zone)', optional)
+  91696 Open Season (72 Mount Hyjal II): prerequisite not met by then: 91698 Barkskin Breakout (chapter '72 Mount Hyjal II', optional)
+  93773 The Pact (72 Mount Hyjal II): prerequisite not met by then: 95006 Stolen Power (not in the route)
+  96077 Belle's Ring (72 Mount Hyjal II): prerequisite not met by then: 94832 Belle's Ring (not in the route)
+  96322 A Revenge Now Bitter (72 Mount Hyjal II): prerequisite not met by then: 96255 Amalgamated Marrow (not in the route)
+  92959 The Dying Ancients (72 Mount Hyjal II): prerequisite not met by then: 91770 Bark Bite (not in the route)
+  5125 Aurius' Reckoning (75 Stratholme, undead side (dungeon)): prerequisite not met by then: 5122 The Medallion of Faith (not in the route)
+  97010 Blind Vengeance (78 Mount Hyjal III): prerequisite not met by then: 97009 Maerion's Misery (chapter '78 Mount Hyjal III', optional)
+  92016 Rootwork (78 Mount Hyjal III): prerequisite not met by then: 92017 Cleansing Winds (chapter '78 Mount Hyjal III', optional)
+  96302 Arch Absolution (78 Mount Hyjal III): prerequisite not met by then: 92017 Cleansing Winds (chapter '78 Mount Hyjal III', optional)
+  5505 The Key to Scholomance (79 Scholomance (dungeon)): prerequisite not met by then: 5803 Araj's Scarab (chapter '79 Scholomance (dungeon)', optional)
+  5464 Menethil's Gift (80 Scholomance, second visit (only if the chain opened)): prerequisite not met by then: 5463 Menethil's Gift (chapter '75 Stratholme, undead side (dungeon)', optional)
+  5903 A Plague Upon Thee (63 Western Plaguelands I): objective 15043 in zone 139: not visited between the pickup and this chapter
+  3802 Dark Iron Legacy (64 Burning Steppes and Blackrock Depths, first run (dungeon)): objective 10999 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
+  4136 Ribbly Screwspigot (64 Burning Steppes and Blackrock Depths, first run (dungeon)): objective 11313 in zone 1585: not visited between the pickup and this chapter
+  4263 Incendius! (64 Burning Steppes and Blackrock Depths, first run (dungeon)): objective 9017 in zone 1585: not visited between the pickup and this chapter
+  4123 The Heart of the Mountain (64 Burning Steppes and Blackrock Depths, first run (dungeon)): objective 11309 in zone 1585: not visited between the pickup and this chapter
+  4341 Kharan Mighthammer (64 Burning Steppes and Blackrock Depths, first run (dungeon)): ender in zone 1585: this chapter does not go there
+  4342 Kharan's Tale (64 Burning Steppes and Blackrock Depths, first run (dungeon)): giver in zone 1585: no chapter up to this one goes there; objective 9021 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
+  4361 The Bearer of Bad News (64 Burning Steppes and Blackrock Depths, first run (dungeon)): giver in zone 1585: no chapter up to this one goes there
+  5158 Seeking Spiritual Aid (65 Felwood II and Winterspring I): ender in zone 17: this chapter does not go there
+  6028 The Everlook Report (65 Felwood II and Winterspring I): ender in zone 28: this chapter does not go there
+  6030 Duke Nicholas Zverenhoff (65 Felwood II and Winterspring I): ender in zone 139: this chapter does not go there
+  5245 Troubled Spirits of Kel'Theril (65 Felwood II and Winterspring I): ender in zone 139: this chapter does not go there
+  93925 Beads for Brerufa (65 Felwood II and Winterspring I): giver in zone 616: no chapter up to this one goes there; ender in zone 616: this chapter does not go there
+  91952 The Source of the Corruption (65 Felwood II and Winterspring I): ender in zone 616: this chapter does not go there
+  93464 The Visiting Mage (66 Blasted Lands and the Swamp of Sorrows): ender in zone 405: this chapter does not go there
+  3512 In Eranikus' Own Words (66 Blasted Lands and the Swamp of Sorrows): ender in zone 618: this chapter does not go there
+  91882 The Grand Alliance (66 Blasted Lands and the Swamp of Sorrows): ender in zone 616: this chapter does not go there
+  4986 Glyphed Oaken Branch (67 Western Plaguelands II and Eastern Plaguelands I): ender in zone 1657: this chapter does not go there
+  5246 Fragments of the Past (67 Western Plaguelands II and Eastern Plaguelands I): objective 13313 in zone 16: not visited between the pickup and this chapter
+  5247 Fragments of the Past (67 Western Plaguelands II and Eastern Plaguelands I): objective 16973 in zone 357: not visited between the pickup and this chapter
+  92842 A Cousin Abroad (67 Western Plaguelands II and Eastern Plaguelands I): ender in zone 616: this chapter does not go there
+  4362 The Fate of the Kingdom (69 Blackrock Depths, second run (dungeon)): objective 9019 in zone 1585: not visited between the pickup and this chapter; ender in zone 1585: this chapter does not go there
+  4363 The Princess's Surprise (69 Blackrock Depths, second run (dungeon)): giver in zone 1585: no chapter up to this one goes there
+  7488 Lethtendris's Web (71 Dire Maul East (dungeon)): objective 18426 in zone 10026: not visited between the pickup and this chapter
+  7441 Pusillin and the Elder Azj'Tordin (71 Dire Maul East (dungeon)): objective 18261 in zone 10026: not visited between the pickup and this chapter
+  92101 Lifted by Legacy (72 Mount Hyjal II): ender in zone 400: this chapter does not go there
+  93510 Wake Memories (72 Mount Hyjal II): ender in zone 44: this chapter does not go there
+  96077 Belle's Ring (72 Mount Hyjal II): ender in zone 12: this chapter does not go there
+  7482 Elven Legends (76 Dire Maul West (dungeon)): objective 179544 in zone 10022/10025: not visited between the pickup and this chapter
+  7461 The Madness Within (76 Dire Maul West (dungeon)): giver in zone 10023: no chapter up to this one goes there; objective 11496 in zone 10025: not visited between the pickup and this chapter; objective 11486 in zone 10022/10025: not visited between the pickup and this chapter; ender in zone 10023: this chapter does not go there
+  7877 The Treasure of the Shen'dralar (76 Dire Maul West (dungeon)): giver in zone 10023: no chapter up to this one goes there; ender in zone 10022/10025: this chapter does not go there
+  7703 Unfinished Gordok Business (77 Dire Maul North (dungeon)): giver in zone 10022: no chapter up to this one goes there; objective 18336 in zone 10022/10025: not visited between the pickup and this chapter; ender in zone 10022: this chapter does not go there
+  96529 A Shaw Deal (78 Mount Hyjal III): ender in zone 1519: this chapter does not go there

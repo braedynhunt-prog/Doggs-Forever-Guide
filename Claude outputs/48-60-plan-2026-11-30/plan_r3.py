@@ -46,6 +46,8 @@ for ch in cfg["chapters"]:
             qs.append({"id": i, "v": "PLAIN", "lv": p.get("lv", 0), "rq": p.get("rq", 0), "xp": p.get("xp", 0), "name": p.get("name", "(outside the pool)"), "cat": p.get("cat", 0)})
     used |= {q["id"] for q in qs}
     key = lambda q: (q["rq"], q["lv"], q["id"])
+    for q in qs:                                       # 30 Nov ruling: 30-60% drop quests are plain steps in the 48-56 chapters only
+        if str(q.get("why", "")).startswith("DROP30-60") and q.get("lv", 0) > 56: forced_opt.add(q["id"])
     req = sorted([q for q in qs if q["v"] in REQ and q["id"] not in forced_opt], key=key)
     opt = sorted([q for q in qs if q["v"] in OPT or q["id"] in forced_opt], key=key)
     lines.append("== %s %s | wants %s%s | zones %s" % (ch["n"], ch["title"], ch["wants"], (" | kill %d" % ch["kill"]) if ch.get("kill") else "", " ".join(str(z) for z in ch.get("visits", []))))

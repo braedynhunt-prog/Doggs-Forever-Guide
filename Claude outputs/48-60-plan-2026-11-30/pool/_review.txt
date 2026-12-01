@@ -38,21 +38,6 @@
 2717 6644 Favor Amongst the Brotherhood, Lava Core L60 req60 xp 0 | Lava Core no rate
 
 == OPT?
-139 5510 Minion's Scourgestones L55 req50 xp 560 | Minion's Scourgestone 34.8% (drop_rates.json)
-139 5544 Carrion Grubbage L56 req52 xp 5800 | Slab of Carrion Worm Meat 50.3% (2 droppers, best Carrion Grub 51% of 9596)
-28 5402 Minion's Scourgestones L55 req50 xp 560 | Minion's Scourgestone 34.8% (drop_rates.json)
-361 4101 Cleansing Felwood L55 req48 xp 5650 | Blood Amber 53.9% (drop_rates.json)
-46 3824 Gor'tesh the Brute Lord L53 req48 xp 5250 | Gor'tesh's Lopped Off Head 33.3% (drop_rates.json)
-51 4450 Ledger from Tanaris L46 req43 xp 5050 | Solid Crystal Leg Shaft 33.88% (drop_rates.json) | best reward: Waist 24.0 Girdle of Reprisal [Mail] +12 Str
-616 91698 Barkskin Breakout L58 req54 xp 4650 | Deadwood Key 34.31% (drop_rates.json)
-616 91755 Leaves to Ligatures L56 req54 xp 5800 | Verdant Leaves 57.61% (drop_rates.json)
-616 91883 Spear of the Skylord L59 req55 xp 4800 | Omnuron's Spear 55.2% (1 droppers, best Zarrat Wormwing 55% of 934)
-616 92017 Cleansing Winds L59 req56 xp 4800 | Grand Hippogryph Feather 43.07% (drop_rates.json)
-616 92147 Highfeather Helper L58 req55 xp 6200 | Wormwing Pinfeather 55.3% (5 droppers, best Wormwing Fledgling 73% of 362)
-616 95317 Notation, Notation, Notation L57 req54 xp 6000 | Fel Ash Experimentation Notes 39.19% (drop_rates.json)
-616 95380 A Prolific Source L57 req54 xp 6000 | Fel-Slime Ooze 35.7% (1 droppers, best Noxious Slime 36% of 12989)
-616 97009 Maerion's Misery L59 req56 xp 6400 | Felhound Spike 35.34% (drop_rates.json)
-618 5086 Toxic Horrors L56 req52 xp 5800 | Toxic Horror Droplet 39.71% (drop_rates.json)
 
 == GROUP?
 -368 9085 Shadows of Doom L60 req50 xp 0 | elite target outside a dungeon
