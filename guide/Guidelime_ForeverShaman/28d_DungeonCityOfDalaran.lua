@@ -18,7 +18,7 @@ At [TAR247264 Emissary Jacques] of the Kirin Tor, [QA92432 An Alarming Request] 
 [OC]|cffffffffTo the crater|r  -  on foot from Southshore, Dalaran has no flight point. Keep WEST of the road north: Tarren Mill in the north-east is a Horde town. Cross the Hillsbrad Fields, then take the pass in the north-west corner into Alterac and down into the crater
 Leave Southshore north-west to the Hillsbrad Fields [G33,42 Hillsbrad Foothills]
 Go on north-west through the pass into the Alterac Mountains [G18,72 Alterac Mountains]
-At the [TAR269127 Image of Archmage Modera] outside the city, [QT92432] (660 XP) [QA92457 Starving Arcane] [QA92458 Heart of Disruption] (3,950 XP each, requires level 24; both done inside - Heart of Disruption hands you the Dalaran Sewer Key) [G14.3,59.6 Alterac Mountains]
+At the [TAR269127 Image of Archmage Modera] outside the city, [QT92432] (660 XP) [QA92457 Starving Arcane] [QA92458 Heart of Disruption] (3,950 XP each, requires level 24; both done inside - Heart of Disruption hands you the Dalaran Sewer Key) [G68.6,45.1 Silverpine Forest]
 [OC]|cffffcc00Entrance (unverified):|r the sources disagree. Method: north-west outside the city, opened with the Dalaran Sewer Key from Heart of Disruption. foreverdb: through the Underbelly, no key. The pin below (8.5,59.2) is from an earlier note with no data behind it. Follow your tank if they know the way in. QuestieDB 1.1.1 has two portals a few steps north of Modera, to The Purple Parlor (14.4,57.5) and to The Violet Citadel (15.1,55.6) - neither is confirmed as the way in
 |cFFFF0000GROUP 5|r Enter the City of Dalaran (entrance unverified, see above) [G8.5,59.2 Alterac Mountains]
 
@@ -39,10 +39,10 @@ Kill [TAR246016 Arcanic Enigma], the Mana Elemental [QC92489] [G21.2,63.1 Altera
 [OC]|cffffcc00Leaving:|r walk out the way you came, back to Modera outside the city
 
 [OC]|cffffffffHand-ins outside|r  -  Modera and Archmage Celindra stand a few steps apart
-At [TAR269127 Image of Archmage Modera], [QT92457] (3,950 XP) - |cffffcc00Gear:|r Fallen Guard's Pendant (+3 Str) or the Arcane Infused Rod (off-hand, no use with a two-hander): vendor either [G14.3,59.6 Alterac Mountains]
-[O]At [TAR269127 Image of Archmage Modera], [QT92458] (3,950 XP, only with the Arcane Mote) - |cffffcc00Gear:|r |cff66ff66Defender of Dalaran|r (2H mace 31.21 dps +9 Str +13 Sta +9 Int, 465.2 on the weights) beats Heavehammer and the Crowd Pummeler, unless you won Thermaplugg's Left Arm (476.8); then Renewing Footpads (leather boots +5 Sta +11 Int, 20.5) only if your boots score under that (Disjointed Shoes are 22.0). Spellguard Pauldrons are mail [G14.3,59.6 Alterac Mountains]
-[O]No Arcane Mote dropped: abandon Heart of Disruption here, do not re-run [QS92458] [G14.3,59.6 Alterac Mountains]
-[O]At [TAR269127 Image of Archmage Modera], [QA92459 Friend of the Kirin Tor] (only offered once Heart of Disruption is handed in) [G14.3,59.6 Alterac Mountains]
+At [TAR269127 Image of Archmage Modera], [QT92457] (3,950 XP) - |cffffcc00Gear:|r Fallen Guard's Pendant (+3 Str) or the Arcane Infused Rod (off-hand, no use with a two-hander): vendor either [G68.6,45.1 Silverpine Forest]
+[O]At [TAR269127 Image of Archmage Modera], [QT92458] (3,950 XP, only with the Arcane Mote) - |cffffcc00Gear:|r |cff66ff66Defender of Dalaran|r (2H mace 31.21 dps +9 Str +13 Sta +9 Int, 465.2 on the weights) beats Heavehammer and the Crowd Pummeler, unless you won Thermaplugg's Left Arm (476.8); then Renewing Footpads (leather boots +5 Sta +11 Int, 20.5) only if your boots score under that (Disjointed Shoes are 22.0). Spellguard Pauldrons are mail [G68.6,45.1 Silverpine Forest]
+[O]No Arcane Mote dropped: abandon Heart of Disruption here, do not re-run [QS92458] [G68.6,45.1 Silverpine Forest]
+[O]At [TAR269127 Image of Archmage Modera], [QA92459 Friend of the Kirin Tor] (only offered once Heart of Disruption is handed in) [G68.6,45.1 Silverpine Forest]
 [O]At [TAR252085 Archmage Celindra] beside her, [QT92459] (265 XP, no reward) [G14.2,60.0 Alterac Mountains]
 
 [OC]|cffffffffBack to Stormwind|r  -  hearth if yours is bound in the south (from Sentinel Hill, Thor flies to Stormwind); otherwise walk back to Southshore the way you came and fly from Darla Harris (49.3,52.3)

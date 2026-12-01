@@ -10,7 +10,7 @@ Guidelime.registerGuide([[
 [OC]|cffffffffTo the crater|r  -  on foot from Southshore. Dalaran has no flight point
 Leave Southshore north-west to the Hillsbrad Fields [G33,42 Hillsbrad Foothills]
 Go on north-west through the pass into the Alterac Mountains [G18,72 Alterac Mountains]
-Meet your group at the [TAR269127 Image of Archmage Modera] outside the city [G14.3,59.6 Alterac Mountains]
+Meet your group at the [TAR269127 Image of Archmage Modera] outside the city [G68.6,45.1 Silverpine Forest]
 [OC]|cffffcc00Entrance (unverified):|r the sources disagree. Method: north-west outside the city, opened with the Dalaran Sewer Key from Heart of Disruption. foreverdb: through the Underbelly, no key. The pin below (8.5,59.2) is from an earlier note with no data behind it. Follow your tank if they know the way in
 |cFFFF0000GROUP 5|r Enter the City of Dalaran (entrance unverified, see above) [G8.5,59.2 Alterac Mountains]
 
@@ -31,10 +31,10 @@ Kill [TAR246016 Arcanic Enigma], the Mana Elemental [QC92489] [G21.2,63.1 Altera
 [OC]|cffffcc00Leaving:|r walk out the way you came, back to Modera outside the city
 
 [OC]|cffffffffHand-ins outside|r  -  Modera and Archmage Celindra stand a few steps apart
-At [TAR269127 Image of Archmage Modera], [QT92457] (3,950 XP) - |cffffcc00Gear:|r Fallen Guard's Pendant (+3 Str) or the Arcane Infused Rod (off-hand, no use with a two-hander): vendor either [G14.3,59.6 Alterac Mountains]
-[O]At [TAR269127 Image of Archmage Modera], [QT92458] (3,950 XP, only with the Arcane Mote) - |cffffcc00Gear:|r |cff66ff66Defender of Dalaran|r (2H mace 31.21 dps +9 Str +13 Sta +9 Int, 465.2 on the weights) beats Heavehammer and the Crowd Pummeler, unless you won Thermaplugg's Left Arm (476.8); then Renewing Footpads (leather boots +5 Sta +11 Int, 20.5) only if your boots score under that (Disjointed Shoes are 22.0). Spellguard Pauldrons are mail [G14.3,59.6 Alterac Mountains]
-[O]No Arcane Mote dropped: abandon Heart of Disruption here, do not re-run [QS92458] [G14.3,59.6 Alterac Mountains]
-[O]At [TAR269127 Image of Archmage Modera], [QA92459 Friend of the Kirin Tor] (only offered once Heart of Disruption is handed in) [G14.3,59.6 Alterac Mountains]
+At [TAR269127 Image of Archmage Modera], [QT92457] (3,950 XP) - |cffffcc00Gear:|r Fallen Guard's Pendant (+3 Str) or the Arcane Infused Rod (off-hand, no use with a two-hander): vendor either [G68.6,45.1 Silverpine Forest]
+[O]At [TAR269127 Image of Archmage Modera], [QT92458] (3,950 XP, only with the Arcane Mote) - |cffffcc00Gear:|r |cff66ff66Defender of Dalaran|r (2H mace 31.21 dps +9 Str +13 Sta +9 Int, 465.2 on the weights) beats Heavehammer and the Crowd Pummeler, unless you won Thermaplugg's Left Arm (476.8); then Renewing Footpads (leather boots +5 Sta +11 Int, 20.5) only if your boots score under that (Disjointed Shoes are 22.0). Spellguard Pauldrons are mail [G68.6,45.1 Silverpine Forest]
+[O]No Arcane Mote dropped: abandon Heart of Disruption here, do not re-run [QS92458] [G68.6,45.1 Silverpine Forest]
+[O]At [TAR269127 Image of Archmage Modera], [QA92459 Friend of the Kirin Tor] (only offered once Heart of Disruption is handed in) [G68.6,45.1 Silverpine Forest]
 [O]At [TAR252085 Archmage Celindra] beside her, [QT92459] (265 XP, no reward) [G14.2,60.0 Alterac Mountains]
 |cFFfff8a3Hearth to [H Southshore]|r
 [OC]|cffffcc00Check:|r handed in here: Starving Arcane (92457) and, if the Mote dropped, Heart of Disruption (92458) and Friend of the Kirin Tor (92459); otherwise 92458 is abandoned. A Green Sample (92456) and Power Overwhelming (92489) are complete and ride to chapter 30's Stormwind opening (Shylamiir 31.5,62.6 and Andromath 48.7,87.6). Carried on unchanged from chapter 27: 707, 1453, 1050, 96800, 98463 and 79192. Next: Arathi Highlands

@@ -1,6 +1,6 @@
 # WoW Forever Atlas
 
-Braedyn's levelling guide for his Dwarf Shaman (2H Enhancement) on WoW Forever, Alliance, built as a Guidelime addon, plus the data and tooling that produce it. The guide covers 1 to about 48-49 since 13 Nov 2026: chapters `00a`-`26` (group "Forever Shaman 1-30") and `27`-`57` (group "Forever Shaman 30-60": round 1 is `27`-`41`, record `docs/30-40-build-2026-11-11.md`; round 2 is `42`-`57`, record `docs/40-50-build-2026-11-13.md`). Round 3 (to 60) is next and starts from the open ends the round-2 record lists.
+Braedyn's levelling guide for his Dwarf Shaman (2H Enhancement) on WoW Forever, Alliance, built as a Guidelime addon, plus the data and tooling that produce it. The guide covers 1 to 60 since 30 Nov 2026: chapters `00a`-`26` (group "Forever Shaman 1-30") and `27`-`82` (group "Forever Shaman 30-60": round 1 is `27`-`41`, record `docs/30-40-build-2026-11-11.md`; round 2 is `42`-`57`, record `docs/40-50-build-2026-11-13.md`). Round 3 (to 60) was written on 30 Nov 2026: `47b` (Shen'dralas) and `58`-`82`, so the guide runs to 60 (record `docs/audit-2026-11-30.md`, seven parts; route file `docs/42-60-route-2026-11-30.txt`; research specs and working papers in `Claude outputs/48-60-plan-2026-11-30/`; rulings in RULES.md rule 15). Chapters 58-82 are unplayed.
 
 Owner: Braedyn. He plays the guide and reports what breaks; you keep the files correct.
 

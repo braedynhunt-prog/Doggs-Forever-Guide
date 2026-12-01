@@ -21,6 +21,8 @@ questnpc  43_KroldokStronghold.lua:40  [QA94980] Krol'dok Moulding: starter in t
 questnpc  52_SearingGorge.lua:97  [QA4451] The Key to Freedom: starter in the DB is item 11818; line has [TAR5844 Dark Iron Slaver] (fine if the TAR is just the nearby NPC)
 questnpc  56_UnGoro.lua:56  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
 questnpc  56_UnGoro.lua:83  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
+questnpc  61_UnGoroII.lua:56  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
+questnpc  61_UnGoroII.lua:85  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
 tar  05_Westfall.lua:46  Defias Trapper [G44.0,33.0] is 4.6 from the nearest spawn 46.4,36.9
 tar  05_Westfall.lua:78  Odd Child [G41.2,79.0] is 6.4 from the nearest spawn 42.8,72.8
 tar  05_Westfall.lua:87  Murloc Oracle [G28.0,65.0] is 3.8 from the nearest spawn 27.7,68.8
@@ -63,3 +65,26 @@ money  24_Gnomeregan.lua:60  quest: "3 silver" quoted but 2951 The Sparklematic 
 money  02_LochModan.lua:41  vendor: "10c" for Mild Spices: tooltip sell price 1c gives 4c - 7c
 money  19_Wetlands2.lua:57  vendor: tooltip for Dragonslayer's Lance has no sell price, "75 silver" unchecked
 money  02_LochModan.lua:53  trainer: Buliwyf Stonehand (11865) is not in tooling/trainer_costs.json
+questnpc  62_AlcazPrison.lua:51  [QT95262] The Secret Prison: DB lists no finisher at all; line has [TAR260271 Sully McCleary]
+tar  63_BurningSteppesBRD.lua:82  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  63_BurningSteppesBRD.lua:94  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  63_BurningSteppesBRD.lua:99  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
+questnpc  67_PlaguelandsII.lua:101  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
+tar  69_BlackrockDepthsII.lua:36  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:51  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:53  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:67  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  71_MountHyjalII.lua:28  Deadwood Den Guardian [G23.3,66.5] is 14.7 from the nearest spawn 37.9,68.4
+tar  71_MountHyjalII.lua:82  Deadwood Totemic [G23.3,66.5] is 10.3 from the nearest spawn 33.1,69.8
+questnpc  73_StratholmeLive.lua:96  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
+questnpc  81_ShapersTerrace.lua:13  [QA95790] Digestible Research: DB lists no starter at all; line has [TAR8256 Curator Thorius]
+tar  72_LowerBlackrockSpire.lua:47  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:57  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:74  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  74_StratholmeUndead.lua:23  Ezra Grimm (11058) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:15  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:17  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:20  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
+tar  77_DireMaulWest.lua:36  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
+tar  77_DireMaulWest.lua:45  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
+tar  82_UpperBlackrockSpire.lua:45  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)

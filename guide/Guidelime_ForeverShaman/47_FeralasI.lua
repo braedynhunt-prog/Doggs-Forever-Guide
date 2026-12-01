@@ -1,6 +1,6 @@
 Guidelime.registerGuide([[
 [N 43-44 Feralas]
-[D Forever Shaman 30-60 (Braedyn)\\Feralas from the east: the road from Gadgetzan through Thousand Needles to Thalanaar, the boat to Feathermoon Stronghold (flight point, bind), the Ruins of Solarsal, the Gordunni ogres of the High Wilderness, the Missing Courier chain to the Woodpaw gnoll camps, Yeh'kinya's screecher spirits and Rhapsody's bear and ape livers. Ends at Thalanaar for the flight to Theramore.]
+[D Forever Shaman 30-60 (Braedyn)\\Feralas from the east: the road from Gadgetzan through Thousand Needles to Thalanaar, the boat to Feathermoon Stronghold (flight point, bind), the Ruins of Solarsal, the Gordunni ogres of the High Wilderness, the Missing Courier chain to the Woodpaw gnoll camps, Yeh'kinya's screecher spirits and Rhapsody's bear and ape livers. Ends at Thalanaar for the flight to Nijel's Point.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 43. Every quest needs only 39-40, but the Gordunni ogres run 42-45 (Brutes 42-43, Warlocks 43-44, Shaman 44-45) and the Rogue Vale Screechers 44-46. Under 43: in the ogre camp kill the Brutes and Warlocks first and leave the Shaman for last, after the apes and the screechers, and take the spirits from the low Vale Screechers (41-43)
 [OC]|cffffffffFeralas|r  -  the Alliance hub is Feathermoon Stronghold on Sardor Isle off the west coast; Thalanaar is the night elf outpost on the east border. You arrive from Gadgetzan with hearth = Gadgetzan. About 18,700 quest XP from 12 hand-ins and 1g 75s of quest money. Camp Mojache (75,44) is a Horde town with level-55 guards between Thalanaar and the rest of the zone: every leg goes round it to the south
@@ -55,7 +55,7 @@ At the Large Leather Backpacks in the Woodpaw camp, [QT4131] (2,800 XP); loot th
 At [TAR4048 Falfindel Waywarder] in Thalanaar, [QT4281] (2,800 XP + 65s) [G89.6,46.6 Feralas]
 [OC]|cffffcc00Gold check:|r this chapter's quests pay 1g 75s in all, plus 55s for The Old Key if you took it
 [OC]|cffffcc00Check:|r handed in here: From Port to Port (95219), The High Wilderness (2982), The Ruins of Solarsal (2866), Return to Feathermoon Stronghold (2867), Against the Hatecrest (3130), The Missing Courier (4124, 4125), Boat Wreckage (4127), The Knife Revealed (4129), Psychometric Reading (4130), The Woodpaw Gnolls (4131), Thalanaar Delivery (4281); if taken, The Old Key (95599). Carried out: Rhapsody's Kalimdor Kocktail (1452: 3 Roc Gizzards, 3 Ironfur Livers, 3 Groddoc Livers) to Rhapsody Shindigger at Aerie Peak, chapter 48; Screecher Spirits (3520, 3 spirits) to Yeh'kinya at Steamwheedle Port, chapter 51. Hearth = Feathermoon. New flight paths: Thalanaar, Feathermoon
-[OC]|cffffffffNext|r  -  Feralas I is done (about level 43.4 on quest XP). Chapter 48 starts here at Thyssiana with the flight Thalanaar - Theramore
+[OC]|cffffffffNext|r  -  Feralas I is done (about level 43.1 on quest XP). Chapter 47b starts here at Thyssiana with the flight Thalanaar - Nijel's Point
 
-[NX 43-44 The Hinterlands]
+[NX 43-44 Shen'dralas]
 ]], "Forever Shaman 30-60")

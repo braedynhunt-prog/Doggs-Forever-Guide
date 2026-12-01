@@ -21,7 +21,7 @@ Kill [TAR2406 Mountain Lion] (32-33) for 8 [QC564] - 22 of the 28 spawns are in 
 
 [OC]|cffffffffThe Dalaran crater|r  -  the Kirin Tor stand outside the city; the dungeon itself is chapter 28
 Walk west through the north-west pass into the Dalaran crater [G18,72 Alterac Mountains]
-At [TAR269127 Image of Archmage Modera], [QT92432] (660 XP) [QA92457 Starving Arcane] [QA92458 Heart of Disruption] (3,950 XP each, requires level 24; both done in the City of Dalaran, chapter 28 - Heart of Disruption hands you the Dalaran Sewer Key) [G14.3,59.6 Alterac Mountains]
+At [TAR269127 Image of Archmage Modera], [QT92432] (660 XP) [QA92457 Starving Arcane] [QA92458 Heart of Disruption] (3,950 XP each, requires level 24; both done in the City of Dalaran, chapter 28 - Heart of Disruption hands you the Dalaran Sewer Key) [G68.6,45.1 Silverpine Forest]
 At [TAR264265 Magus Olvek], [QA96800 Past Due] (2,850 XP + 45s, requires level 30: The Lost Magic of the Runemasters from the Scarlet Monastery Library - carried to chapter 34, handed in to Olvek on a later crater visit) [G9.8,63.4 Alterac Mountains]
 [OC]|cffffcc00Group ready now?|r Chapter 28 (the City of Dalaran) can start from here: its first leg is only the walk from Southshore
 [OC]Back to Southshore: the hearth, or Astral Recall (same bind)

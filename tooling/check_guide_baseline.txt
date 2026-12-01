@@ -17,10 +17,8 @@
 43_KroldokStronghold.lua:40: optional quest step without [G]: [O]Luck: if [TAR259256 Tunk] drops the Krol'dok Moulding (Wowhead 48%,
 43_KroldokStronghold.lua:42: optional quest step without [G]: [O]Only with Krol'dok No More!: hand it in where the escort ends (the 
 51_ZulFarrak.lua:40: optional quest step without [G]: [O]Only with the mallet: strike the Gong of Zul'Farrak and kill [TAR72
-54_Maraudon.lua:44: optional quest step without [G]: [O]Kill [TAR12218 Vile Larva], [TAR12220 Constrictor Vine], [TAR12219 
-54_Maraudon.lua:66: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
-49_StranglethornCape.lua:15: [QA1475] Into The Temple of Atal'Hakkar is never turned in or skipped
-49_StranglethornCape.lua:37: [QA624] Cortello's Riddle is never turned in or skipped (optional)
-54_Maraudon.lua:66: [QA7066] Seed of Life is never turned in or skipped (optional)
-56_UnGoro.lua:26: [QA3908] It's a Secret to Everybody is never turned in or skipped (optional)
+54_Maraudon.lua:45: optional quest step without [G]: [O]Kill [TAR12218 Vile Larva], [TAR12220 Constrictor Vine], [TAR12219 
+54_Maraudon.lua:68: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
+81_ShapersTerrace.lua:29: optional quest step without [G]: [O]Kill [TAR253214 Ravasaur Hunter], [TAR262696 Ravasaur Juvenile] and
+66_BlastedLands.lua:64: [QA3512] In Eranikus' Own Words is never turned in or skipped (optional)
 12_Ashenvale.lua:35: [QT945] Therylune's Escape before any [QA] (and it is not item-started)

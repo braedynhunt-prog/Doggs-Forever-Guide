@@ -2,8 +2,8 @@ Guidelime.registerGuide([[
 [N 46-48 Azshara]
 [D Forever Shaman 30-60 (Braedyn)\\Darnassus and Rut'theran hand-ins, then Azshara from Talrendis Point (new flight path and bind): Loh'atu, Berdun and Truesong at 45, then at 47 Saria Fairmoon's chain through the Ruins of Eldarath, Ekkal, Kim'jael, Tymor's runes and Pilot Xiggs on his island. Ends at Talrendis Point's hippogryph master.]
 [GA Alliance]
-[OC]|cffffffffLevel check|r  -  this chapter wants level 47: nine Azshara quests need it (Making Contact, Saria Fairmoon's five, Kim'jael Indeed!, The Legashi Threat, Ill Tidings). Darnassus, Rut'theran and the level-45 Talrendis quests come first, but on quest XP alone you are about 7,300 XP short of 47 when the level-45 quests are done: kill Mosshoof Runners and the Spitelash of the open quests until you turn 47; do not accept the level-47 quests before. Past Talrendis the mobs run 48-55: Warlord Krellian at the Ruins of Eldarath is 55, the giants on the south and east coasts are 52-55 elites
-[OC]|cffffffffDarnassus and Azshara|r  -  you start at Nijel's Point in Desolace (end of chapter 54), hearth = Gadgetzan; it moves to Talrendis Point in this chapter. About 84,300 quest XP from 22 required hand-ins and 5g 3s of quest money; the lines marked "only if" are not counted
+[OC]|cffffffffLevel check|r  -  this chapter wants level 47: nine Azshara quests need it (Making Contact, Saria Fairmoon's five, Kim'jael Indeed!, The Legashi Threat, Ill Tidings). Darnassus, Rut'theran and the level-45 Talrendis quests come first, but on the required quests alone you are about 45,000 XP short of 47 when the level-45 quests are done (the optional dungeon quests of chapters 43, 51, 52 and 54 are worth about twice that, so you may well be 47 by now). If you are not: kill Mosshoof Runners and the Spitelash of the open quests until you turn 47; do not accept the level-47 quests before. Past Talrendis the mobs run 48-55: Warlord Krellian at the Ruins of Eldarath is 55, the giants on the south and east coasts are 52-55 elites. Short of the level: one more dungeon run with a group (Zul'Farrak from 44, Maraudon from 46; Krol'dok Stronghold or Uldaman before that) is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
+[OC]|cffffffffDarnassus and Azshara|r  -  you start at Nijel's Point in Desolace (end of chapter 54), hearth = Gadgetzan; it moves to Talrendis Point in this chapter. About 84,300 quest XP from 22 required hand-ins and 10g 49s of quest money; the lines marked "only if" are not counted
 [OC]|cffffcc00Sources:|r givers, hand-ins, mobs and the runes come from the DB; the Rut'theran portal, the Astranaar - Talrendis road, the Wasp Nests, the staff's container, the three tablets and the Mark of the Queen are not in it. The Ursolan furbolg quests have givers and enders in the DB since QuestieDB 1.1.7; whether they are offered to Alliance is unverified (said on each line)
 [OC]|cffffcc00Carried in:|r Doling Justice (2972), Rise of the Silithid (4267) and In Search of Knowledge (2939) from chapter 50; Rise of the Silithid (162) and Handle With Care (3022, the crate) from chapter 53; Arcane Runes (3449) from chapter 52 with the Drawing Kit and the Standard Issue Flare Gun in the bags
 
@@ -44,7 +44,7 @@ Kill 8 [TAR6190 Spitelash Warrior] and 8 [TAR6193 Spitelash Screamer] [QC88807] 
 
 [OC]|cffffffffBack to Talrendis Point|r
 At [TAR11548 Loh'atu], [QT5535] (4,200 XP + 50s) [QT5536] (4,200 XP + 70s) [G11.4,78.2 Azshara]
-At [TAR239822 Commander Truesong], [QT88857] (4,200 XP + 50s) [QT88807] (4,400 XP + 70s) [G11.8,78.4 Azshara]
+At [TAR239822 Commander Truesong], [QT88857] (4,200 XP + 50s) [QT88807] (4,400 XP + 83s 50c) [G11.8,78.4 Azshara]
 At [TAR240482 Berdun Cliffbrew], [QT89001] (4,400 XP) [QA89013 Gettin' Buzzed] (4,400 XP: 5 Wild Honey; he gives you a Pellet Gun) [G12.6,77.4 Azshara]
 Ride back north (about 24 units) to the wasps west of the Haldarr Encampment: shoot the Wasp Nests with the [UI238501 Pellet Gun] and kill the [TAR236028 Honey Wasp] (47-49) for 5 Wild Honey [QC89013] (~60% - budget ~9 kills; the nests are not in the data, and that they release the wasps is unverified). Under 47, kill the Mosshoof Runners on the way too [G19.3,54.8 Azshara]
 Back at Talrendis Point, at [TAR240482 Berdun Cliffbrew], [QT89013] (4,400 XP) [G12.6,77.4 Azshara]
@@ -62,7 +62,7 @@ Make a rubbing of the Rune of Sael'hai, south of the ruins [CI10566,1] [G42.4,64
 [OC]Arcane Runes is handed in at Pilot Xiggs Fuselighter on his island off the southern peninsula, on the Ravencrest trip later in the chapter
 
 [OC]|cffffffffEkkal and the Shattered Strand|r  -  north-east to Ekkal, then east to Saria Fairmoon. Ursolan's furbolgs (Timbermaw and Blackmaw, 50-52) live round 38-51,18-34; the elite Blackmaw Thralls (55-57) stand at x35-55 y24-36: go round them
-At [TAR235903 Ekkal], [QA86746 The Legashi Threat] (5,250 XP + 80s: 5 Legashi Satyrs, 5 Rogues and 5 Hellcallers) [G42.0,38.9 Azshara]
+At [TAR235903 Ekkal], [QA86746 The Legashi Threat] (5,250 XP + 1g 39s 90c: 5 Legashi Satyrs, 5 Rogues and 5 Hellcallers) [G42.0,38.9 Azshara]
 [O]Only if Ekkal offers it to Alliance (Wowhead gives it no side; its DB row names Ekkal and no faction): at [TAR235903 Ekkal], [QA86752 Report to Rageroar] (530 XP: speak with Gatekeeper Rageroar at Ursolan) [G42.0,38.9 Azshara]
 At [TAR239831 Saria Fairmoon], [QT88821] (490 XP) [QA88917 Slithering Looters] (5,100 XP: the Staff of Archmage Selwyn from the Ruins of Eldarath, and Lady Sesspira's Key) [G50.6,42.7 Azshara]
 [OC]Saria's quests are one chain in the DB (QuestieDB 1.1.1): Making Contact, Slithering Looters, Highborne Tablets, Murloc Thieves, A Monumental Task, Your Final Reward, Ill Tidings, each offered when the one before is handed in; Making Contact itself needs Slay the Spitelash. The lines below take them in that order
@@ -91,9 +91,9 @@ Kill 5 [TAR6200 Legashi Satyr], 5 [TAR6201 Legashi Rogue] and 5 [TAR6202 Legashi
 [O]Only with Master Feardred done: at [TAR236770 Korsa], [QT86777] (5,250 XP) [QA86792 Thinning Their Forces] (5,450 XP: 6 Legashi Hellraisers, 4 Soulstealers and 2 Blackguards outside Legashi Stronghold) [G62.5,22.0 Azshara]
 [OC][A Shaman] |cffffcc00Gear (86777):|r take Rageroar's Best Club (2H mace, 40.30 dps, +15 Str +15 Spi, 631.7): it beats Bigger Rock on Bigger Stick (604.5) - wear it. Feardred's Cleansed Amulet (neck, 38.0) is the runner-up
 [O]Only with Thinning Their Forces: kill 6 [TAR236874 Legashi Hellraiser], 4 [TAR236867 Legashi Soulstealer] and 2 [TAR236876 Legashi Blackguard] (all 53-54) outside Legashi Stronghold [QC86792] [G65.5,18.5 Azshara]
-[O]Only with Thinning Their Forces done: at [TAR236770 Korsa], [QT86792] (5,450 XP + 40s) [G62.5,22.0 Azshara]
+[O]Only with Thinning Their Forces done: at [TAR236770 Korsa], [QT86792] (5,450 XP + 1g 37s 63c) [G62.5,22.0 Azshara]
 [O]Only if Korsa sends you on: find [TAR237007 Graal] inside Legashi Stronghold (one DB spawn, at 66.6,14.6), [QA86796 Later, Satyr] (5,450 XP: help him break out) and get him out [QC86796] [G66.6,14.6 Azshara]
-[O]Only with Later, Satyr done: at [TAR236770 Korsa], [QT86796] (5,450 XP + 60s) [QA86797 Return to Rageroar] (530 XP: back to Gatekeeper Rageroar at Ursolan) [G62.5,22.0 Azshara]
+[O]Only with Later, Satyr done: at [TAR236770 Korsa], [QT86796] (5,450 XP + 1g 45s 13c) [QA86797 Return to Rageroar] (530 XP: back to Gatekeeper Rageroar at Ursolan) [G62.5,22.0 Azshara]
 [O]Only if Furze offers it to Alliance: at [TAR235909 Furze], [QA86799 Encroaching Corruption] (530 XP: speak to Elder Bramblesnap about Furze's illness) [G45.3,22.3 Azshara]
 [O]Only with Encroaching Corruption: at [TAR235906 Elder Bramblesnap], [QT86799] (530 XP) [QA86804 An Unlikely Source] (3,950 XP: Legashi Firewater from the Legashi Encampment) [G42.1,20.9 Azshara]
 [O]Only with An Unlikely Source: at the Legashi Cauldron in the Legashi Encampment (the DB hands it in there since QuestieDB 1.1.7), [QT86804] (3,950 XP) [QA86925 Toil and Trouble] (5,250 XP: a Legashi Firewater Recipe from the satyrs) [G57.7,21.0 Azshara]
@@ -113,7 +113,7 @@ Kill [TAR239971 Razorgill] (level 52) for the Memory Crystal [QC89037] (~88%) [G
 [O]Only with Potential Panacea: give Bramblesnap's Panacea to [TAR235909 Furze] [QC86813] [G45.3,22.3 Azshara]
 [O]Only with the panacea given: at [TAR235906 Elder Bramblesnap], [QT86813] (2,650 XP) [G42.1,20.9 Azshara]
 [OC][A Shaman] |cffffcc00Gear (86813):|r take the Amice of Sorrow (cloth shoulder, +14 Int, +9 spell power, 34.7) if your shoulder scores under 34.7; Timbermaw Prayer Beads (neck, 23.8) otherwise; the Mourner's Shroud (14.0) is the weakest
-At [TAR235903 Ekkal], [QT86746] (5,250 XP + 80s) [G42.0,38.9 Azshara]
+At [TAR235903 Ekkal], [QT86746] (5,250 XP + 1g 39s 90c) [G42.0,38.9 Azshara]
 At [TAR239831 Saria Fairmoon], [QT89037] (5,100 XP) [QA89038 A Monumental Task] (5,650 XP: the Mark of the Queen from the ruins of the Ravencrest Monument) [G50.6,42.7 Azshara]
 [OC][A Shaman] |cffffcc00Gear (89037):|r take the Elunar Belt (leather waist, +11 Spi, +13 spell power, 53.5): wear it over any belt you have. The Scout's Dagger (one-hand, 31.11 dps) fits only a shield set; Sentinel's Plate is plate
 
@@ -122,7 +122,7 @@ Find the Mark of the Queen among the ruins of the Ravencrest Monument [CI238517,
 [OC]|cFFFF0000Danger:|r Mammoth Sharks (level 54, elite) swim this coast, and the shore round Xiggs's island holds Great Wavethrashers (53-54) and Makrinni Razorclaws (54-55): swim straight across
 Swim to the small island off the southern peninsula and fire the [UI10444 Standard Issue Flare Gun] to call Pilot Xiggs Fuselighter (that he appears on the flare is unverified) [G77.8,91.4 Azshara]
 At [TAR8392 Pilot Xiggs Fuselighter], [QT3449] (2,550 XP) [QA3461 Return to Tymor] (7,600 XP at the hand-in: the Drawing Kit to Tymor in Ironforge, chapter 57) [G77.8,91.4 Azshara]
-At [TAR239831 Saria Fairmoon], [QT89038] (5,650 XP + 40s) [QA89053 Your Final Reward] (5,650 XP: see what Saria has to show you) [G50.6,42.7 Azshara]
+At [TAR239831 Saria Fairmoon], [QT89038] (5,650 XP + 1g 50s 2c) [QA89053 Your Final Reward] (5,650 XP: see what Saria has to show you) [G50.6,42.7 Azshara]
 At Saria's Knapsack beside her, [QT89053] (5,650 XP) [QA89470 Ill Tidings] (2,800 XP at the hand-in: the knapsack to Commander Truesong) [G49.4,41.9 Azshara]
 [OC][A Shaman] |cffffcc00Gear (89053):|r take the Staff of Archmage Selwyn (2H staff, 31.60 dps, +16 Sta +16 Int, +48 spell power, 557.4) if your two-hander scores under it (Rage of the Storm 529.8, Resurgence Rod 551.1, Staff of Lore 517.1). If you wield Bigger Rock on Bigger Stick (604.5), Bonebiter (583.5) or Rageroar's Best Club, take the Highborne Research Tablet instead (trinket, chance on hit 69-81 Arcane, double on naga and satyrs; the weights do not score the proc). The Highborne Memory Crystal is an off-hand
 
@@ -130,7 +130,7 @@ At Saria's Knapsack beside her, [QT89053] (5,650 XP) [QA89470 Ill Tidings] (2,80
 |cFFfff8a3Hearth to [H Talrendis Point]|r (on cooldown: Astral Recall uses the same bind) [G49.4,41.9 Azshara]
 At [TAR239822 Commander Truesong], [QT89470] (2,800 XP + 85s) [G11.8,78.4 Azshara]
 [O]Holding an Ursolan quest you cannot finish now: abandon it before you fly [QS86796] [QS86797] [QS86812] [QS86813] [QS86925] [QS86926] [QS86927] [G11.8,78.4 Azshara]
-[OC]|cffffcc00Gold check:|r this chapter's required quests pay 5g 3s, plus 1g for Korsa's quests if you did them
+[OC]|cffffcc00Gold check:|r this chapter's required quests pay 10g 49s, plus 2g 83s for Korsa's quests if you did them
 [OC]|cffffcc00Check:|r handed in here: In Search of Knowledge (2939), Feralas: A History (2940), Handle With Care (3022), Doling Justice (2972), both Rise of the Silithid (4267, 162), Spiritual Unrest (5535), A Land Filled with Hatred (5536), Saving a Sentinel (88857), Slay the Spitelash (88807), Home on the Range (89001), Gettin' Buzzed (89013), Arcane Runes (3449), Making Contact (88821), Slithering Looters (88917), Highborne Tablets (88884), Kim'jael Indeed! (3601), The Legashi Threat (86746), Murloc Thieves (89037), A Monumental Task (89038), Your Final Reward (89053), Ill Tidings (89470); the "only if" quests you took, or abandoned above. In the log for later: The Borrower (2941, Curgle Cranklehop in Gadgetzan, chapter 56), Return to Tymor (3461, Ironforge, chapter 57), Return to Ironforge (2977, chapter 57, untouched here); for the next round, Into The Temple of Atal'Hakkar (1475), Cortello's Riddle (624) and, if you took it, 7066. Hearth = Talrendis Point; chapter 56 rebinds
 Walk to the hippogryph master [TAR12577 Jarrodenus]; chapter 56 starts here with the flight to Theramore and Gadgetzan [G11.9,77.6 Azshara]
 
