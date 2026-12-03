@@ -55,7 +55,9 @@ def base_health(level): return max(40.0, _hp_f(level))
 # foreverdb.net/stats/shaman, verified on the character sheet at L21 (9.6% = 0.46 base + 39 Agi / 9.4 + 5% TS).
 # Was vmangos/XPOff/wowsims anchors (4.6 @1, 7.7 @19, 10.3 @25), 10-15% too generous below 25.
 # 11 Nov 2026: re-read at build 1.60.1.70888 (rows unchanged); 35 and 40 added for the level-40 band (40 was 13.95).
-_AGI_PER_CRIT = [(1, 6.1), (5, 6.7), (10, 7.3), (15, 8.2), (20, 9.4), (25, 10.3), (30, 11.5), (35, 12.7), (40, 13.9), (60, 19.7)]
+# 3 Dec 2026: 45 / 50 / 55 added for the level-50 band (build 1.60.1.71139; the 40-60 line read 15.35 / 16.8 / 18.25).
+_AGI_PER_CRIT = [(1, 6.1), (5, 6.7), (10, 7.3), (15, 8.2), (20, 9.4), (25, 10.3), (30, 11.5), (35, 12.7), (40, 13.9),
+                 (45, 15.2), (50, 16.7), (55, 18.2), (60, 19.7)]
 def agi_per_crit(level):
     for (l0, v0), (l1, v1) in zip(_AGI_PER_CRIT, _AGI_PER_CRIT[1:]):
         if l0 <= level <= l1:
@@ -64,8 +66,9 @@ def agi_per_crit(level):
 # Intellect -> spell crit: same client table (Int per 1%: 7.8 @1, 10.4 @10, 14.8 @15, 19.3 @20, 23.7 @25, 28.2 @30,
 # 59.2 @60), verified at L21 (9.55% = 2.3 base + 45 Int / 20.0 + 5% TS).
 # 11 Nov 2026: 35 (33.0) and 40 (38.2) added; the 30-60 interpolation gave 34.2 at 40.
+# 3 Dec 2026: 45 (42.9), 50 (48.1) and 55 (53.8) added for the level-50 band (build 1.60.1.71139).
 _INT_CRIT = [(1, 1 / 7.8), (10, 1 / 10.4), (15, 1 / 14.8), (20, 1 / 19.3), (25, 1 / 23.7), (30, 1 / 28.2), (35, 1 / 33.0),
-             (40, 1 / 38.2), (60, 1 / 59.2)]
+             (40, 1 / 38.2), (45, 1 / 42.9), (50, 1 / 48.1), (55, 1 / 53.8), (60, 1 / 59.2)]
 def crit_per_int(level):
     for (l0, v0), (l1, v1) in zip(_INT_CRIT, _INT_CRIT[1:]):
         if l0 <= level <= l1:
@@ -88,7 +91,10 @@ MELEE_AP_BASE = lambda level, strength: 2 * level + 2 * strength - 20   # vmango
 # = the floor column, and the cast tooltips are rendered for a level-60 viewer (118 / 194 / 355) = the max column. So the
 # AP does scale with level; how fast inside a rank is still the convention below. The level-34 rank was (211, 260): the
 # 260 was a guess, the tooltip says 355.
-ROCKBITER = [(1, 29, 50), (8, 58, 79), (16, 88, 118), (24, 129, 194), (34, 211, 355)]
+# 3 Dec 2026: the level-44 and level-54 ranks (cast tooltips 16315 / 16316 at a level-60 viewer: 522 / 686). Their
+# values at the rank's level were NOT read (the passive auras are on the Wowhead spell pages, browser only): 365 and 560
+# are ESTIMATES from how far below the tooltip the earlier ranks start (88/118, 129/194, 211/355).
+ROCKBITER = [(1, 29, 50), (8, 58, 79), (16, 88, 118), (24, 129, 194), (34, 211, 355), (44, 365, 522), (54, 560, 686)]
 def rockbiter_ap(level, frac=None):
     ranks = [r for r in ROCKBITER if r[0] <= level]
     lvl, lo, hi = ranks[-1]
@@ -101,7 +107,10 @@ def rockbiter_ap(level, frac=None):
 # (R1, level 30) +46 AP and 8236 (R2, level 40) +119 AP; cast tooltips 8232 / 8235 at a level-60 viewer +104 / +221. Same
 # floor/max reading and within-rank convention as Rockbiter. Elemental Weapons adds 13/27/40% to this AP (WCLBox, build
 # 1.60.1.70888). R3 (50) max 315, R4 (60) max 433: floors not read yet.
-WINDFURY = [(30, 46, 104), (40, 119, 221)]
+# 3 Dec 2026: R3 (level 50, tooltip 10486: 315) and R4 (level 60, tooltip 16362: 433). R3's value at level 50 was NOT
+# read (nether tooltip 10484, the passive, shows no number): 220 is an ESTIMATE (R1 starts at 44% of its tooltip, R2 at
+# 54%; anything from about 170 to 300 fits what is known). Braedyn's spellbook tooltip at 50 settles it.
+WINDFURY = [(30, 46, 104), (40, 119, 221), (50, 220, 315), (60, 433, 433)]
 WINDFURY_PROC = 0.20
 def windfury_ap(level, frac=None):
     ranks = [r for r in WINDFURY if r[0] <= level]
@@ -151,7 +160,8 @@ def heal_hp_per_mana(level):
 #   mind   Mindfulness 0-3 (Restoration): 17 / 33 / 50% mana regeneration while casting
 #   ils    Improved Lightning Shield 0-3: +5% Lightning Shield damage per rank
 #   mq     Mental Quickness 0-2: spell damage +15% of Intellect per rank
-TALENT_KEYS = ("ts", "md", "sf", "ew", "ak", "ss", "iss", "flurry", "ant", "tf", "mind", "ils", "mq")
+#   mw     Maelstrom Weapon 0-5 (3 Dec 2026): see MAELSTROM_PPM below
+TALENT_KEYS = ("ts", "md", "sf", "ew", "ak", "ss", "iss", "flurry", "ant", "tf", "mind", "ils", "mq", "mw")
 ISS_CHANCE = {0: 0.0, 1: 0.5, 2: 1.0}
 MINDFULNESS = {0: 0.0, 1: 0.17, 2: 0.33, 3: 0.50}
 FLURRY_PER_RANK = 0.06
@@ -169,6 +179,29 @@ SS_NORMALIZED_SPEED = 3.3
 # extra attack power; R1 level 32 "95", R2 level 42 "179" as a level-60 viewer sees them (the value at the rank's level
 # was not read). Off unless Scenario.wf_totem_ap is set; applied to white swings only.
 WINDFURY_TOTEM_PROC = 0.20
+
+# 3 Dec 2026, the level-50 band. All read 3 Dec 2026 at client build 1.60.1.71139.
+# Lightning Bolt (nether tooltips 403 ... 15208, level-60 viewer): (level learned, mean damage, mana). 2.5 s cast from
+# the level-14 rank on. Spell damage share: 2.5 / 3.5 = 0.714 by the cast-time rule; Forever's own number was NOT read
+# (Wowhead spell page, browser only) - Scenario.lb_coef_scale flexes it.
+LIGHTNING_BOLT = [(1, 16.5, 15), (8, 30.5, 30), (14, 53.5, 45), (20, 75.5, 60), (26, 112.5, 85), (32, 153.0, 110),
+                  (38, 199.0, 135), (44, 247.5, 160), (50, 303.0, 190), (56, 363.5, 220)]
+LB_COEF = 0.714
+def lightning_bolt(level):
+    r = [r for r in LIGHTNING_BOLT if r[0] <= level][-1]
+    return dict(dmg=r[1], mana=r[2])
+# Maelstrom Weapon (talent 408498, tier 6): each melee attack that deals damage has a weapon speed x 10 / 11.7 / 13.3 /
+# 15 / 16.7% chance by rank (WCLBox talent page) = 6 / 7 / 8 / 9 / 10 activations a minute (Blizzard notes of 10 Nov)
+# of one stack: -20% cast time and mana on the next Lightning Bolt, 5 stacks, 30 s. Modelled as one instant, free
+# Lightning Bolt per 5 stacks; stacks are carried from fight to fight (a drink longer than 30 s loses them: ignored).
+MAELSTROM_PPM = {0: 0.0, 1: 6.0, 2: 7.0, 3: 8.0, 4: 9.0, 5: 10.0}
+# Water Shield (talent 408510, Restoration tier 3): 3 globes, no mana cost, 10 min; each hit taken (or own spell crit)
+# returns 2% of maximum mana and spends a globe, one globe per 3.5 s. Recast between fights. Spell crits are left out.
+WATER_SHIELD_GLOBES = 3.0
+WATER_SHIELD_ICD = 3.5
+WATER_SHIELD_RETURN = 0.02
+# Rage of the Farseer (talent 425336, tier 7): +30% attack speed for 25 s, 3 min cooldown. Averaged over the cooldown.
+ROTF_HASTE, ROTF_DURATION, ROTF_COOLDOWN = 0.30, 25.0, 180.0
 
 # Expertise: Forever client = rating, 10 rating per 1% at 60 (wowsims/forever #34).  Below 60 the
 # TBC/Wrath rating curve is assumed: rating-per-1% = base60 * (L-8)/52 for 10<=L<=60.  UNCERTAIN.
@@ -216,6 +249,12 @@ class Scenario:
     policy_shocks: object = "max"                  # "max" = one every 6 s, or an integer n per fight (1 = pull only)
     policy_ls: bool = True                         # keep Lightning Shield up
     spirit_regen_scale: float = 1.0                # 1.0 = Forever as read on the sheet 8 Nov 2026 (1.25 x Spirit per 5 s)
+    # 3 Dec 2026 (level-50 band); the defaults leave every earlier band exactly as it was
+    shield: str = "lightning"                      # "lightning" | "water" (Water Shield; policy_ls = the shield is kept up)
+    rotf: bool = False                             # Rage of the Farseer used on cooldown, averaged
+    lb_coef_scale: float = 1.0                     # multiply Lightning Bolt's spell damage share (Forever value not read)
+    drink_mult: float = 1.0                        # 1.25 = the 1 Dec 2026 hotfix (drinks give 25% more mana)
+    mob_damage_mult: float = 1.0                   # 1.2 = the 1 Dec 2026 hotfix (outdoor enemies deal 20% more damage)
 
     def drink(self):
         if self.drink_rate is not None: return self.drink_rate
@@ -267,6 +306,8 @@ def kills_per_hour(s: Scenario, verbose=False):
     # 11 Nov 2026. Flurry: a swing is hasted when any of the previous 3 swings crit. Windfury: expected extra damage per
     # landed hit = 20% x 2 attacks, each a white swing with the rank's AP added; the extra attacks do not proc again.
     haste = 1.0 + FLURRY_PER_RANK * t["flurry"] * (1 - (1 - crit / 100) ** 3)
+    if s.rotf:   # 3 Dec 2026: Rage of the Farseer averaged over its cooldown (white swings and what they proc)
+        haste *= 1.0 + ROTF_HASTE * ROTF_DURATION / ROTF_COOLDOWN
     white_dps = white_dps * haste
     p_land = (100 - miss - dodge - parry) / 100
     swing = s.weapon_dps * s.weapon_speed + ap * s.weapon_speed / 14.0
@@ -299,9 +340,18 @@ def kills_per_hour(s: Scenario, verbose=False):
     es_dmg = (es["dmg"] + sp * es["coef"] * s.shock_coef_scale) * (1 + 0.5 * spell_crit / 100) * spell_hit
     es_cost = es["mana"] * (0.55 if t["sf"] else 1.0)
     ls = lightning_shield(L)
-    ls_on = s.policy_ls and ls["dmg"] > 0
+    ls_on = s.policy_ls and ls["dmg"] > 0 and s.shield == "lightning"
     ls_dmg_per_fight = (3 * (ls["dmg"] + sp * s.ls_coef) * (1 + 0.5 * spell_crit / 100) * (1 + 0.05 * t["ils"])) if ls_on else 0.0
     ls_cost = (ls["mana"] * (0.55 if t["sf"] else 1.0)) if ls_on else 0.0
+    # 3 Dec 2026. Maelstrom Weapon: one instant, free Lightning Bolt per 5 stacks (see MAELSTROM_PPM).
+    lb = lightning_bolt(L)
+    lb_hit = (lb["dmg"] + sp * LB_COEF * s.lb_coef_scale) * (1 + 0.5 * spell_crit / 100) * spell_hit
+    mw_chance = min(1.0, s.weapon_speed * MAELSTROM_PPM[t["mw"]] / 60.0)
+    def maelstrom_bolts(T, n_ss):
+        if not t["mw"]: return 0.0
+        melee_hits = (haste / s.weapon_speed * T + n_ss) * p_land     # white swings and Stormstrikes that land
+        if wf: melee_hits *= 1 + WINDFURY_PROC * 2 * p_land            # Windfury's extra attacks
+        return melee_hits * mw_chance / 5.0
 
     # --- fight ---
     a, bcoef = s.mob_hp_per_level
@@ -317,10 +367,11 @@ def kills_per_hour(s: Scenario, verbose=False):
         # 2026: the cap matters only now that the 8 s cooldown is longer than Earth Shock's 6 s).
         n_ss = (T / SS_COOLDOWN + 0.5) if t["ss"] else 0.0
         ss_shock = (0.2 * es_dmg * min(max(0.0, shocks - 1.0), n_ss)) if t["ss"] else 0.0
-        dmg_fight = white_dps * T + shocks * es_dmg + ls_dmg_per_fight + n_ss * ss_dmg + ss_shock
+        dmg_fight = white_dps * T + shocks * es_dmg + ls_dmg_per_fight + n_ss * ss_dmg + ss_shock + maelstrom_bolts(T, n_ss) * lb_hit
         T = T * mob_hp / dmg_fight
     shocks = (T + 6.0) / 6.0 if s.policy_shocks == "max" else min(float(s.policy_shocks), (T + 6.0) / 6.0)
     n_ss = (T / SS_COOLDOWN + 0.5) if t["ss"] else 0.0
+    n_lb = maelstrom_bolts(T, n_ss)
 
     # --- mana / health economy ---
     mana_fight = shocks * es_cost + ls_cost + n_ss * ss_cost   # LS recast every fight (3 orbs used)
@@ -339,7 +390,7 @@ def kills_per_hour(s: Scenario, verbose=False):
     regen_fight = spirit_regen * cast_regen * (T + min(5.0, s.walk_seconds))
     hp = base_health(L) + 20 + max(0.0, Sta - 20) * 10.0
     dodge_me = min(30.0, Agi * dodge_per_agi(L) + 2.0 * t["ant"]) / 100   # Anticipation
-    incoming = s.mob_dps_per_level * L * (1 - dodge_me) * T
+    incoming = s.mob_dps_per_level * s.mob_damage_mult * L * (1 - dodge_me) * T
     hp_regen_walk = (0.11 * Spi + 7) / 2.0 * s.walk_seconds
 
     # Steady-state grind: every fight's net HP loss is eventually healed with mana (Healing Wave, ~1.8 HP per
@@ -349,11 +400,16 @@ def kills_per_hour(s: Scenario, verbose=False):
     # to meal frequency, a second-order effect that swamped the numbers in an earlier version.)
     loss = max(0.0, incoming - hp_regen_walk)              # HP lost per fight net of walking regen
     heal_mana = loss / heal_hp_per_mana(L) * (1 - 0.01 * t["tf"])   # mana per fight to heal it back (Tidal Focus)
-    net_mana = mana_fight + heal_mana - regen_walk - regen_fight   # per fight, >0 means the pool drains
+    # 3 Dec 2026. Water Shield: up to 3 globes a fight, one per 3.5 s while the mob is hitting you, 2% of the pool each.
+    # This is the one place where the size of the pool (Intellect) enters the steady state.
+    ws_mana = 0.0
+    if s.shield == "water" and s.policy_ls and not s.from_behind and s.mob_dps_per_level > 0:
+        ws_mana = min(WATER_SHIELD_GLOBES, 1.0 + T / WATER_SHIELD_ICD) * WATER_SHIELD_RETURN * pool
+    net_mana = mana_fight + heal_mana - regen_walk - regen_fight - ws_mana   # per fight, >0 means the pool drains
     heal_mana_cycle = heal_mana
     avail = pool - es_cost * 1.5
     k = avail / net_mana if net_mana > 0 else 1e9          # fights per drink (reported only)
-    drink_per_fight = max(0.0, net_mana) / (s.drink() + spirit_regen)
+    drink_per_fight = max(0.0, net_mana) / (s.drink() * s.drink_mult + spirit_regen)
     drink_time = drink_per_fight * min(k, 1e6)
     cycle = min(k, 1e6) * (T + s.walk_seconds + drink_per_fight)
     kph = 3600 / (T + s.walk_seconds + drink_per_fight)
@@ -365,6 +421,7 @@ def kills_per_hour(s: Scenario, verbose=False):
                     Str=Str, Agi=Agi, Sta=Sta, Int=Int, Spi=Spi, rockbiter=rb, spell_crit=spell_crit,
                     drink_time=drink_time, loss=loss, buffer=buffer, imbue=s.imbue, haste=haste, wf_dps=wf_dps, wf_ap=wf_ap,
                     n_ss=n_ss, ss_dmg=ss_dmg, regen_fight=regen_fight, net_mana=net_mana, miss=miss,
+                    n_lb=n_lb, lb_dmg=lb_hit, ws_mana=ws_mana,
                     cycle_fight_share=(k * (T + s.walk_seconds)) / cycle)
     return kph
 
@@ -441,6 +498,34 @@ def scenario_40(weapon="Rage of the Storm", imbue="rockbiter", talents=None):
                     talents=dict(SHEET_TALENTS[40] if talents is None else talents), imbue=imbue,
                     ss_item_bonus=w["ss_item_bonus"])
 
+# 3 Dec 2026: level 50. Talents = the sheet's 41 points at 50: the level-40 set, Improved Healing Wave 2 (41-42, no
+# term), Water Shield (43, Scenario.shield), Flurry 5/5 (44-46), Mental Quickness 2/2 (47-48; WCLBox calls it Mental
+# Agility), Maelstrom Weapon 2/5 (49-50). Rage of the Farseer comes at 51 and is not in the band.
+SHEET_TALENTS[50] = dict(SHEET_TALENTS[40], flurry=5, mq=2, mw=2)
+# Gear = what Braedyn wore on 2 Dec 2026 at level 41 (RoadToSixty.lua gear list), weapon aside: Electromagnetic Gigaflux
+# Reactivator, Archmagister's Faceted Pendant, Executioner Mantle, Civinad Robes, Sentinel Girdle of the Gorilla (+7 Str
+# +7 Int), Infiltrator Pants of the Tiger (+9 Str +9 Agi), Renewing Footpads, Branded Leather Bracers, Seawolf Gloves,
+# Seal of Wrynn, Purified Ring, Drape of Shifting Energy; nothing from the two trinkets and the totem. Stats from
+# weights/tooltips/2026-11-30.json and three live tooltips of 3 Dec (the two green suffixes, Worgenbane Talisman).
+GEAR_50 = dict(str=30, agi=15, sta=22, int=48, spi=40, ap=54, sp=26)
+# Bigger Rock on Bigger Stick 112-168, speed 3.40, +14 Str: the one two-hander of the sheet's ladder that is a quest
+# reward before 50 (chapter 43). "46 dps drop" = Princess Theradras' Scepter's dps; its speed was not read.
+WEAPONS_50 = {
+    "Bigger Rock on Bigger Stick": dict(weapon_dps=41.18, weapon_speed=3.4, gear=dict(str=14)),
+    "46 dps drop": dict(weapon_dps=46.47, weapon_speed=3.4, gear=dict()),
+}
+
+def scenario_50(weapon="Bigger Rock on Bigger Stick", imbue="windfury", shield="water", talents=None, level=50,
+                hotfix=True, gear_scale=1.0):
+    """Level 50 as Braedyn plays it: Windfury Weapon (his decision of 11 Nov), Water Shield (the sheet), the 1 Dec hotfix."""
+    w = WEAPONS_50[weapon]
+    gear = {k: v * gear_scale for k, v in GEAR_50.items()}
+    for k, v in w["gear"].items():
+        gear[k] = gear.get(k, 0) + v
+    return Scenario(level=level, weapon_dps=w["weapon_dps"], weapon_speed=w["weapon_speed"], gear=gear,
+                    talents=dict(SHEET_TALENTS[50] if talents is None else talents), imbue=imbue, shield=shield,
+                    drink_mult=1.25 if hotfix else 1.0, mob_damage_mult=1.2 if hotfix else 1.0)
+
 def band_scenarios():
     return {
         10: Scenario(level=10, weapon_dps=8.33, weapon_speed=2.7,
@@ -463,6 +548,8 @@ def band_scenarios():
                      talents=dict(SHEET_TALENTS[30])),                                # Serra'kis, Thresher Cape + the rest of the 25 set
         # 11 Nov 2026: level 40, Rage of the Storm + Rockbiter (the model's pick, see the tables this file prints).
         40: scenario_40(),
+        # 3 Dec 2026: level 50 (see scenario_50). weights/profiles.py BANDS stops at 40, so the guide tooling does not use it.
+        50: scenario_50(),
     }
 
 def with_imbue(sc, imbue, frac=None):
@@ -482,16 +569,17 @@ def compare_row(label, sc):
 
 if __name__ == "__main__":
     for lvl, sc in band_scenarios().items():
+        shield_name = "Water Shield" if sc.shield == "water" else "Lightning Shield"   # 3 Dec 2026: band 50 carries Water Shield
         for pol in ("max", "best"):
             if pol == "max":
                 w, kph = weights(sc, optimise_policy=False)
                 v = kills_per_hour(sc, verbose=True)
-                print(f"\n=== Level {lvl} === policy: shock every 6 s + Lightning Shield")
+                print(f"\n=== Level {lvl} === policy: shock every 6 s + {shield_name}")
             else:
                 w, kph = weights(sc, optimise_policy=True)
                 s3 = copy.deepcopy(sc); s3.policy_shocks, s3.policy_ls = w["_policy"]
                 v = kills_per_hour(s3, verbose=True)
-                print(f"--- Level {lvl} --- policy: kill-speed optimum = shocks/fight {w['_policy'][0]}, Lightning Shield {w['_policy'][1]}")
+                print(f"--- Level {lvl} --- policy: kill-speed optimum = shocks/fight {w['_policy'][0]}, {shield_name} {w['_policy'][1]}")
             print(f"   kills/h {kph:.0f}  fight {v['T']:.1f}s  white dps {v['white_dps']:.1f}  AP {v['ap']:.0f} "
               f"(Rockbiter {v['rockbiter']:.0f})  crit {v['crit']:.1f}%  ES {v['es_dmg']:.0f} x{v['shocks']:.1f}/fight  "
               f"pool {v['pool']:.0f}  fights/drink {v['k']:.1f}  fight-share {v['cycle_fight_share']:.2f}  heal mana/cycle {v['heal_mana_cycle']:.0f}")
@@ -527,3 +615,56 @@ if __name__ == "__main__":
                 k1 = optimum(s2)[0]
                 row.append(f"totem AP {tap:2.0f}: {k1:6.1f} ({100 * (k1 / k0 - 1):+.1f}%)")
             print(f"   L{lvl} {imbue:9s} no totem {k0:6.1f}   " + "   ".join(row))
+
+    # 3 Dec 2026: the level-50 band. Braedyn shocks on cooldown ("Every cooldown"), so that row is the one his Pawn
+    # numbers are read from; Spirit is held at 1 in his scale by his word whatever this prints.
+    def row50(label, sc, policy=("max", True)):
+        s2 = copy.deepcopy(sc); s2.policy_shocks, s2.policy_ls = policy
+        w, kph = weights(s2, optimise_policy=False)
+        v = kills_per_hour(s2, verbose=True)
+        print(f"   {label:58s} {kph:6.1f}  " + "  ".join(f"{k}={w[k]:5.2f}" for k in ["wdps", "int", "agi", "spi", "sp", "hitpct", "critpct"])
+              + f"  | fight {v['T']:4.1f}s  bolts {v['n_lb']:.2f}  crit {v['crit']:4.1f}%")
+    b50 = scenario_50()
+    print("\n##### level 50 (3 Dec 2026): Bigger Rock on Bigger Stick, Windfury Weapon 3 (220 AP, estimated), sheet talents, #####")
+    print("##### the gear worn on 2 Dec (Str 30 Agi 15 Sta 22 Int 48 Spi 40 AP 54 SP 26), 1 Dec hotfix; kills/h, weights (AP = 1) #####")
+    print("   -- shield and shock policy")
+    row50("Water Shield, shock on cooldown  <- his Pawn row", b50)
+    row50("Water Shield, one shock per fight", b50, (1, True))
+    row50("Water Shield, no shock", b50, (0, True))
+    row50("Lightning Shield, shock on cooldown", scenario_50(shield="lightning"))
+    row50("Lightning Shield, one shock per fight", scenario_50(shield="lightning"), (1, True))
+    row50("no shield kept up, shock on cooldown", b50, ("max", False))
+    print("   -- imbue (the level-50 values of Windfury 3 and Rockbiter 6 are estimates)")
+    row50("Windfury 3 at its tooltip value (315)", with_imbue(b50, "windfury", 1.0))
+    row50("Rockbiter (rank of 44, model growth)", with_imbue(b50, "rockbiter"))
+    row50("Rockbiter at its rank floor (365, estimated)", with_imbue(b50, "rockbiter", 0.0))
+    print("   -- Maelstrom Weapon and the levels after 50")
+    for pts in (0, 2, 5):
+        row50(f"Maelstrom Weapon {pts}/5 at 50", scenario_50(talents=dict(SHEET_TALENTS[50], mw=pts)))
+    s54 = scenario_50(talents=dict(SHEET_TALENTS[50], mw=5), level=54); s54.rotf = True
+    row50("level 54: Maelstrom Weapon 5/5, Rage of the Farseer", s54)
+    row50("level 54, one shock per fight", s54, (1, True))
+    print("   -- uncertain inputs")
+    for scale in (0.5, 1.5):
+        s2 = scenario_50(); s2.lb_coef_scale = scale
+        row50(f"Lightning Bolt spell damage share x{scale}", s2)
+    row50("armour stats x1.3 (better gear by 50)", scenario_50(gear_scale=1.3))
+    row50("46 dps drop in place of the quest mace", scenario_50(weapon="46 dps drop"))
+    for d in (1, 2, 3):
+        s2 = scenario_50(); s2.mob_level_delta = d
+        row50(f"mobs +{d} level{'s' if d > 1 else ''}", s2)
+    row50("without the 1 Dec hotfix", scenario_50(hotfix=False))
+    s2 = scenario_50(); s2.from_behind = True; s2.mob_dps_per_level = 0.0; s2.mob_level_delta = 2
+    row50("in a group: behind the mob, no damage taken, mobs +2", s2)
+    print("   -- levels 43-48: Water Shield from 43, the sheet's talents of that level, same gear and mace (his 43-49 Pawn row)")
+    for lvl, fl, mq in ((43, 2, 0), (45, 4, 0), (48, 5, 2)):
+        t = dict(SHEET_TALENTS[40], flurry=fl, mq=mq)
+        row50(f"level {lvl}, Water Shield, shock on cooldown", scenario_50(talents=t, level=lvl))
+        row50(f"level {lvl}, no shield kept up", scenario_50(talents=t, level=lvl), ("max", False))
+    for d in (1, 2):
+        s2 = scenario_50(talents=dict(SHEET_TALENTS[40], flurry=4), level=45); s2.mob_level_delta = d
+        row50(f"level 45, mobs +{d}", s2)
+    print("   -- level 40 as he plays it now (Bonebiter, Windfury Weapon, Lightning Shield), with the 1 Dec hotfix")
+    s40 = scenario_40("Bonebiter", "windfury"); s40.drink_mult, s40.mob_damage_mult = 1.25, 1.2
+    row50("level 40, shock on cooldown", s40)
+    row50("level 40, one shock per fight", s40, (1, True))

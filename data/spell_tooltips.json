@@ -2,6 +2,7 @@
  "pulled": "2026-11-29",
  "endpoint": "https://nether.wowhead.com/forever/tooltip/spell/<id>",
  "note": "Cast tooltips are rendered for a level-60 viewer (Rockbiter 194 / 355, Windfury 104 / 221 are the level-60 values). 16281-16284 (Flurry ranks) return 404. 13 Nov 2026: re-pulled after the class tuning that went live 12 Nov - Stormstrike 17364 reads 100% weapon damage / 8 sec cooldown (was 150% / 6), the four Windfury Weapon tooltips lost the line about disabling the Windfury Totem benefit, Windfury Totem 8512 / 10613 / 10614 added; the other 23 are unchanged.",
+ "added_2026-12-03": "15 tooltips pulled 3 Dec 2026 for the level-50 band (the other 31 are of 29 Nov): Lightning Bolt 403-15208 (Forever learns the ranks at 1/8/14/20/26/32/38/44/50/56), Maelstrom Weapon 408498, Water Shield 408510, Rage of the Farseer 425336, Mental Quickness 30812, and 10484 (the Windfury Weapon 3 passive: its tooltip shows no value, so the rank-3 attack power at level 50 is still unread).",
  "spell_pages": {
   "note": "Read in Chrome from www.wowhead.com/forever/spell=<id> (Spell Details table) on 2026-11-11.",
   "15568": "Rockbiter passive (rank learned at 16): Mod Melee Attack Power, value 88",
@@ -137,6 +138,66 @@
   "10614": {
    "name": "Windfury Totem",
    "tooltip": "Windfury Totem 250 Mana Instant Requires Shaman Requires level 52 Tools: Air Totem Summons a Windfury Totem with 5 health at the feet of the caster. The totem enhances the melee attacks of all party or raid members within 30 yards. Each main hand hit has a 20% chance of granting the attacker 1 extra attack with (246 * 1) extra melee attack power. Lasts 5 min."
+  },
+  "403": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 15 Mana 30 yd range 1.5 sec cast Requires Shaman Requires level 1 Casts a bolt of lightning at the target for 15 to 18 Nature damage."
+  },
+  "529": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 30 Mana 30 yd range 2 sec cast Requires Shaman Requires level 8 Casts a bolt of lightning at the target for 28 to 33 Nature damage."
+  },
+  "548": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 45 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 14 Casts a bolt of lightning at the target for 49 to 58 Nature damage."
+  },
+  "915": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 60 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 20 Casts a bolt of lightning at the target for 71 to 80 Nature damage."
+  },
+  "943": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 85 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 26 Casts a bolt of lightning at the target for 105 to 120 Nature damage."
+  },
+  "6041": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 110 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 32 Casts a bolt of lightning at the target for 144 to 162 Nature damage."
+  },
+  "10391": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 135 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 38 Casts a bolt of lightning at the target for 188 to 210 Nature damage."
+  },
+  "10392": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 160 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 44 Casts a bolt of lightning at the target for 234 to 261 Nature damage."
+  },
+  "15207": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 190 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 50 Casts a bolt of lightning at the target for 286 to 320 Nature damage."
+  },
+  "15208": {
+   "name": "Lightning Bolt",
+   "tooltip": "Lightning Bolt Level 60 220 Mana 30 yd range 2.5 sec cast Requires Shaman Requires level 56 Casts a bolt of lightning at the target for 344 to 383 Nature damage."
+  },
+  "408498": {
+   "name": "Maelstrom Weapon",
+   "tooltip": "Maelstrom Weapon Talent Requires Shaman Requires level 1 When you deal damage with a melee attack, you have a [(Mainhand weapon min base speed * 2 / 60) * 100]% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
+  },
+  "408510": {
+   "name": "Water Shield",
+   "tooltip": "Water Shield Talent Instant Requires Shaman Requires level 20 The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds. Lasts 10 min. Only one Elemental Shield can be active on the Shaman at any one time. (3.5s cooldown)"
+  },
+  "425336": {
+   "name": "Rage of the Farseer",
+   "tooltip": "Rage of the Farseer Talent Instant 3 min cooldown Requires Shaman Requires level 1 Increases your attack speed by 30% for 25 sec."
+  },
+  "30812": {
+   "name": "Mental Quickness",
+   "tooltip": "Mental Quickness Talent Requires Shaman Increases your spell damage and healing by up to 30% of your Intellect."
+  },
+  "10484": {
+   "name": "Windfury Weapon",
+   "tooltip": "Windfury Weapon 100 yd range Instant Requires Shaman Requires level 50"
   }
  }
 }

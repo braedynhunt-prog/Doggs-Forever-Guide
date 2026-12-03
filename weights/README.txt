@@ -50,3 +50,13 @@ formula, crit per Agi / Int, base crit, Earth Shock and Lightning Shield ranks. 
   score_items.py        --band N scores with that band's weights and rules (Mail from 40); no flag = level 20 as before
   weights_2026-11-11.txt the run: model, talent check, sensitivity. Write-up: docs/forever-enh-stat-weights.md, 11 Nov section.
   Spell data behind it: data/spell_tooltips.json (manifest row spell_tooltips).
+
+3 Dec 2026: level-50 band
+  enh_weights.py        band 50 (scenario_50): the gear Braedyn wore on 2 Dec, Bigger Rock on Bigger Stick, Windfury Weapon 3,
+                        Water Shield, the sheet's 41 talent points, the 1 Dec hotfix. New terms, all off in the older bands:
+                        Maelstrom Weapon (talent key mw), Scenario.shield ("water"), Scenario.rotf (Rage of the Farseer),
+                        drink_mult / mob_damage_mult, Lightning Bolt and the crit rows of 45 / 50 / 55. Bands 10-40 print what
+                        they printed on 13 Nov. The level-50 values of Windfury Weapon 3 (220) and Rockbiter 6 (365) are estimates.
+  profiles.py           unchanged: BANDS stops at 40, so score_items, gear_calls, dungeon_loot and verify do not see band 50.
+  weights_2026-12-03.txt the run. Write-up and Braedyn's Pawn numbers: docs/forever-enh-stat-weights.md, 3 Dec section.
+  His Pawn scale is not the "recommended" set above: Spirit 1 by his word, shocks on cooldown (docs/forever-addons.md).

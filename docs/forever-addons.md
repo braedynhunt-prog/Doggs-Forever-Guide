@@ -55,8 +55,19 @@ Struck 2 Nov 2026 after reading the installed .toc/Lua files and the project pag
 
 Weights: weapon DPS 14, Str 2, AP 1, Int 1.15 (13 Nov 2026: Mental Dexterity is 100% of Int again since the 12 Nov hotfix; it was 1.65 at 150%; docs/audit-2026-11-13.md), Agi 0.8 (0.6 at 15), Spirit 2.5, Sta 0.25 floor, spell damage 2.0, expertise 7 per 1%, +1% hit or crit 6. (8 Nov 2026: Spirit 1.0 -> 2.5, spell damage 1.5 -> 2.0, Int 1.55 -> 1.65, Agi 0.85 -> 0.8 from the level-21 character sheet: mana regen is 1.25 x Spirit per 5 s with no Int term; docs/audit-2026-11-08.md.) Stat names verified 4 Nov 2026 against Pawn 2.14.1 (TooltipParsing.lua, Localization.lua) and live Forever tooltips: hit is "Improves your chance to hit by 0.4%" -> HitRating in percent; crit "Improves your chance to get a critical strike by 1.0%" -> CritRating in percent; expertise has its own Forever regex, "Reduces chance to be Dodged or Parried by 0.6%" -> ExpertiseRating in percent (so the weight is per 1%, not per rating point: the model priced 6 points = 2.6% at 18, about 7 per 1%); spell damage lines -> SpellDamage. Pawn merges melee and spell hit/crit weights on Forever, and the import starts from an empty scale (no template weights, 2H upgrades not hidden). Whether the expertise percent shown changes with level is still an in-game check. The weapon DPS weight assumes Rockbiter; redo at 30 when Windfury makes speed matter. Pawn keeps scales in the account SavedVariables, so paste this in Pawn > Scale > Import after the first login.
 
+**3 Dec 2026: the lines Braedyn uses.** The paragraph above is the model's kill-speed set for 15-20 and its string was `"Forever 2H Enh 15-20"` (Spirit 2.5, spell damage 2, hit 6, crit 6); it is kept for the stat names. His own scale holds Spirit at 1 ("I want dps. If it happens to have spirit too thats a bonus but I dont mind drinking once and a while"), he shocks on cooldown, has Tidal Focus 5/5 and switches to Water Shield at 43; the numbers are in `docs/forever-enh-stat-weights.md`, 3 Dec section. On 3 Dec his game held a scale named "Forever 2H Enh 30 dps" (Spirit 1.5, spell damage 1, hit 8, crit 9.5, Agility 0.95), which no repo file records. Pawn > Scale > Import, one line at a time; Pawn 2.14.11 refuses a line whose name already exists (Pawn.lua, PawnImportScale), so each has its own name, and the old scale is hidden or deleted afterwards. The exclusions at the end are the ones his scale carried.
+
+40-42, Lightning Shield (given to him on 3 Dec under the name "40-49", before he chose Water Shield from 43):
 ```
-( Pawn: v1: "Forever 2H Enh 15-20": Class=Shaman, Spec=Enhancement, Dps=14, Strength=2, Ap=1, Intellect=1.15, Agility=0.8, Spirit=2.5, Stamina=0.25, SpellDamage=2, ExpertiseRating=7, HitRating=6, CritRating=6 )
+( Pawn: v1: "Forever 2H Enh 40-49": Class=Shaman, Spec=Enhancement, Dps=14, Strength=2, Ap=1, Intellect=1.15, Agility=0.9, Spirit=1, Stamina=0.25, SpellDamage=1.7, ExpertiseRating=7, HitRating=4, CritRating=11, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
+```
+43-49, from the level Water Shield replaces Lightning Shield:
+```
+( Pawn: v1: "Forever 2H Enh 43-49": Class=Shaman, Spec=Enhancement, Dps=14, Strength=2, Ap=1, Intellect=1.4, Agility=1, Spirit=1, Stamina=0.25, SpellDamage=0.8, ExpertiseRating=7, HitRating=5, CritRating=15, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
+```
+50 and up:
+```
+( Pawn: v1: "Forever 2H Enh 50+": Class=Shaman, Spec=Enhancement, Dps=14, Strength=2, Ap=1, Intellect=1.7, Agility=1.1, Spirit=1, Stamina=0.25, SpellDamage=1, ExpertiseRating=7, HitRating=6, CritRating=17, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
 ```
 
 ## Sources (checked 1 Nov 2026)

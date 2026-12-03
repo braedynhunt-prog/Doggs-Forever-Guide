@@ -190,3 +190,55 @@ Only Intellect moves: **central Int 1.65 -> 1.15** (one attack power per point p
 3. Stormstrike in the talent pane: 100% weapon damage, 8 sec cooldown.
 4. Mental Dexterity 3/3: attack power on the character sheet rises by 1 per point of Intellect.
 5. Maelstrom Weapon rank 1 tooltip: the chance shown for a 3.4-3.6 speed two-hander (6 per minute should read about 34-36%).
+
+## 3 Dec 2026 update - a level-50 band, and Braedyn's Pawn numbers (Spirit 1 by his word)
+Run: `weights/weights_2026-12-03.txt`. Record: `docs/audit-2026-12-03.md`. Read 3 Dec at client build 1.60.1.71139: foreverdb.net/stats/shaman (crit rows), the WCLBox talent page, 15 Wowhead spell tooltips (added to `data/spell_tooltips.json`), the Blizzard hotfix thread (last post 1 Dec; no shaman tuning since 12 Nov), his save files of 2 Dec (level 41, worn gear).
+
+**His rulings, which the Pawn numbers follow and the model does not.**
+- "I think spirit should drop if anything. Im seeing cloth gear that gives a bit better spirit than my mail showing as an upgrade. I want dps. If it happens to have spirit too thats a bonus but I dont mind drinking once and a while" and then "lets put spirit to 1". Spirit is 1 in his Pawn scale at every level. The model prices Spirit by drinking time saved (3.1 at 50) and he does not count that time.
+- He Earth Shocks every cooldown, so his rows are read from the shock-on-cooldown policy.
+- He has Tidal Focus 5/5, and from 43 he keeps Water Shield up in place of Lightning Shield.
+- The guide's gear recommendations "should be removed. They serve nothing" (not yet done). The central set above (Spirit 2.5, spell damage 2.0) is what the guide's lines were scored with; it is no longer what he plays by.
+
+**Model changes (`weights/enh_weights.py`), all off in the older bands.** Bands 10-40, the talent check and the sensitivity run print what they printed on 13 Nov (compared line by line). New: crit rows for 45 / 50 / 55 (15.2 / 16.7 / 18.2 Agility and 42.9 / 48.1 / 53.8 Intellect per 1%); Windfury Weapon 3 and 4, Rockbiter's ranks of 44 and 54; Lightning Bolt (Forever learns the ranks at 1 / 8 / 14 / 20 / 26 / 32 / 38 / 44 / 50 / 56); talent key `mw` for Maelstrom Weapon (6 / 7 / 8 / 9 / 10 activations a minute by rank, one instant free Lightning Bolt per 5 stacks); `Scenario.shield = "water"` (3 globes, 2% of maximum mana each, one per 3.5 s while being hit, no cost); `Scenario.rotf` (Rage of the Farseer averaged over its cooldown); `drink_mult` and `mob_damage_mult` for the 1 Dec hotfix (1.25 and 1.2). `scenario_50()`: level 50, the gear he wore on 2 Dec (Str 30, Agi 15, Sta 22, Int 48, Spi 40, AP 54, SP 26), Bigger Rock on Bigger Stick (41.18 dps, the quest two-hander of chapter 43), Windfury Weapon, Water Shield, the sheet's 41 talent points (the level-40 set, Flurry 5/5, Mental Quickness 2/2, Maelstrom Weapon 2/5), the hotfix on. `weights/profiles.py` is unchanged: `BANDS` stops at 40, so no guide tool sees the new band.
+
+**Level 50 (AP = 1, kills/hour).**
+
+| case | kills/h | Int | Agi | Spi | SP | +1% hit | +1% crit |
+|---|---|---|---|---|---|---|---|
+| Water Shield, shock on cooldown (his row) | 174.9 | 2.27 | 1.13 | 3.11 | 0.97 | 0.00 | 17.28 |
+| Water Shield, one shock per fight | 153.1 | 1.67 | 1.13 | 1.86 | 0.40 | 0.00 | 17.44 |
+| Lightning Shield, shock on cooldown | 175.8 | 1.75 | 1.12 | 3.97 | 1.82 | 0.00 | 17.11 |
+| no shield kept up, shock on cooldown | 165.5 | 1.44 | 1.13 | 3.37 | 0.97 | 0.00 | 17.27 |
+| level 54: Maelstrom Weapon 5/5, Rage of the Farseer | 163.9 | 2.22 | 1.12 | 3.07 | 1.02 | 0.00 | 18.23 |
+| level 40 as he plays it now, hotfix on | 198.0 | 1.15 | 0.89 | 3.44 | 1.72 | 0.00 | 11.02 |
+
+Weapon dps is 14.1 and Strength 2.0 in every row.
+- **Crit** goes from 11 to 17 per 1%: Flurry 5/5 (30% attack speed after a crit) is the reason. Agility follows it only to 1.1, because a point of Agility buys less crit at 50 (16.7 per 1%).
+- **Hit** is worth nothing against a same-level mob with Tidal Focus 5/5; 4.4 per 1% against +1, 9.2 against +2, 15.0 against +3.
+- **The shield decides spell damage.** Lightning Shield's three orbs scale with it, Water Shield has nothing that does: 1.8 against 1.0. Kill speed is level (175.8 against 174.9); the Lightning Shield fight is shorter (7.9 s against 9.7 s) and drinks more.
+- **Intellect** is 1.44 without a shield: one attack power from Mental Dexterity and 30% of it as spell damage from Mental Quickness. Water Shield adds 0.83 on the model because its globes return a share of the pool.
+- **Maelstrom Weapon** is small: 167.8 / 174.9 / 177.8 kills an hour at 0 / 2 / 5 points, about one bolt every second fight. Level 54 moves no weight by more than 0.1, apart from crit (+1).
+- **Windfury against Rockbiter at 50** cannot be called: 174.9 against 175.4, with both level-50 imbue values estimated (see below).
+
+**His Pawn numbers.** Weapon dps 14, Strength 2, attack power 1, Spirit 1, Stamina 0.25 and Expertise 7 at every level.
+
+| level | crit | hit | Agi | Int | spell damage | read from |
+|---|---|---|---|---|---|---|
+| 40-42 (Lightning Shield) | 11 | 4 | 0.9 | 1.15 | 1.7 | the level-40 row above |
+| 43-49 (Water Shield) | 15 | 5 | 1.0 | 1.4 | 0.8 | the level-45 rows of the run (crit 13.0 at 43, 16.5 at 48) |
+| 50 and up | 17 | 6 | 1.1 | 1.7 | 1.0 | the level-50 row |
+
+Two of these are my reading, not the model's printed number. Hit is set between the +1 and +2 rows (he quests on mobs at or above his level and runs dungeons). Intellect with Water Shield takes the pool share at the same discount he gave Spirit: Int = Int without a shield + (Int with Water Shield - Int without) / the model's Spirit weight, so 1.10 + 0.66 / 2.42 = 1.37 at 45 and 1.44 + 0.83 / 3.11 = 1.71 at 50. The copy-paste lines are in `docs/forever-addons.md`.
+
+**Estimated, not read.**
+- Windfury Weapon 3's attack power at level 50: 220 used (rank 1 starts at 44% of its level-60 tooltip, rank 2 at 54%; 170 to 300 fits what is known). At the tooltip's 315 no weight moves by more than 0.5 (crit 17.8). The passive's tooltip (10484) shows no number and the Chrome extension was not connected.
+- Rockbiter's values at 44 and 54 (365 and 560 against tooltips of 522 and 686).
+- Lightning Bolt's spell damage share: 0.714 from its 2.5 s cast (the plan said 0.79, the figure for Classic's 3 s bolt). Halving or adding half moves spell damage by 0.11.
+- The gear is what he wore at 41. With the armour stats 30% higher, crit is 17.9 and nothing else moves by more than 0.05.
+
+**In-game test list (additions).**
+1. Now: the attack power the Windfury Weapon spellbook tooltip shows at his level (settles how a rank grows).
+2. At 43: the Water Shield tooltip (globes, mana back, cost), and whether three globes go in one fight.
+3. At 49: the Maelstrom Weapon tooltip (the chance for his weapon, how long stacks last).
+4. At 50: the Windfury Weapon 3 tooltip.
