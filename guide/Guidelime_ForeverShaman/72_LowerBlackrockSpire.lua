@@ -45,27 +45,21 @@ Ride west past the Ruins of Thaurissan to Blackrock Mountain and in by its Burni
 At [TAR10799 Warosh] (60, friendly), [QA4867 Urok Doomhowl] (9,950 XP at the hand-in: Warosh's Mojo from Urok Doomhowl)
 Kill [TAR9196 Highlord Omokk] (59 elite) for [CI12534,1 Omokk's Head] (it summons Urok; the rate is not in the data)
 [O]Only with Seal of Ascension: from Omokk, the [CI12336,1 Gemstone of Spirestone] (one kill only; Wowhead 32.95% over all kills) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Boss loot (Omokk):|r |cff66ff66Boots of Elements|r (mail feet +9 Agi +17 Spi +14 spell damage, requires 54; 80.7 on the weights, Wowhead 16.20%): the shaman set piece - roll Need unless your feet score higher. The rest of his loot is not in the tooltip file and is not scored here
 At [TAR10257 Bijou] (58 elite, friendly), [QA5001 Bijou's Belongings] (6,400 XP + 1g 84s)
 Loot Bijou's Belongings from their chest [QC5001]
 At [TAR10257 Bijou], [QT5001] (6,400 XP + 1g 84s) [QA5002 Message to Maxwell] (6,400 XP at the hand-in: Marshal Maxwell at Morgan's Vigil)
-[OC][A Shaman] |cffffcc00Boss loot (Shadow Hunter Vosh'gajin, 58 elite):|r Shadowcraft Gloves (leather hands +9 Str +14 Agi +10 Sta +11 Spi, requires 54; 61.3 on the weights, Wowhead 17.14%): roll only if no rogue in the group needs them and your hands score lower
 [O]Only with Seal of Ascension: kill [TAR9237 War Master Voone] (58 elite) for the [CI12335,1 Gemstone of Smolderthorn] (one kill only; Wowhead 33.02% over all kills) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Boss loot (Voone):|r Beaststalker's Gloves (mail hands +14 Agi +10 Sta +10 Int +10 Spi, requires 54; 52.7 on the weights, Wowhead 15.31%): roll only if no hunter needs them and your hands score lower
 Loot 15 Spire Spider Eggs from the egg sacs in the spider tunnels [QC4862] (the count is the spec's; the DB leaves it blank)
 Let [TAR10596 Mother Smolderweb] (59 elite) poison you before she dies, and keep the poison on you: do not cure it (Mother's Milk; how long it lasts is |cffffcc00unverified|r)
-[OC][A Shaman] |cffffcc00Boss loot (Mother Smolderweb):|r Wildheart Boots (leather feet +10 Sta +9 Int +17 Spi +4 spell damage, requires 54; 61.2 on the weights, Wowhead 14.73%): below the Boots of Elements; roll only if no druid needs them and your feet score lower
 Put Omokk's Head on the Roughshod Pike and kill [TAR10584 Urok Doomhowl] (60 rare elite) when he comes, for Warosh's Mojo [QC4867] (one kill only; Wowhead 22.39% over all kills, quest or not)
 At [TAR10799 Warosh], [QT4867] (9,950 XP)
 Kill [TAR10220 Halycon] (59 elite) [QC4701]
 Use the [UI12262 Empty Worg Pup Cage] on a [TAR10221 Bloodaxe Worg Pup] (52-53) to catch it [QC4729] (Classic puts the pups with Halycon, |cffffcc00unverified|r)
-[OC][A Shaman] |cffffcc00Boss loot (Gizrul the Slavener, 60 elite):|r Wildheart Spaulders (leather shoulder +9 Sta +18 Int +8 Spi +7 spell damage, requires 55; 55.4 on the weights, Wowhead 18.75%): roll only if no druid needs them and your shoulder scores lower
 [O]Only with Doomrigger's Clasp: open Doomrigger's Coffer for Doomrigger's Clasp [QC4764] [G29.0,28.9 Burning Steppes]
 [OC]No General Drakkisath's Command from Wyrmthalak: tick off the two Command lines below and the Maxwell hand-in by hand; the quest starts from the item, so there is nothing to abandon, and chapter 82 has no Drakkisath's Demise for you
 Kill [TAR9568 Overlord Wyrmthalak] (60 elite) for the [CI12780,1 General Drakkisath's Command] (one kill only; Wowhead 8.40% over all kills, quest or not)
 Right-click the [UI12780 General Drakkisath's Command] in your bags: [QA5089 General Drakkisath's Command] (6,600 XP + 1g 98s at Marshal Maxwell, requires level 55)
 [O]Only with Seal of Ascension: from Wyrmthalak, the [CI12337,1 Gemstone of Bloodaxe] (one kill only; Wowhead 36.17% over all kills) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Boss loot (Wyrmthalak):|r Beaststalker's Mantle (mail shoulder +11 Agi +17 Sta +7 Int +7 Spi, requires 55; 38.3 on the weights, Wowhead 12.80%): roll only if no hunter needs it and your shoulder scores lower. The rest of his loot is not in the tooltip file and is not scored here
 [O]Only with all three gemstones and the Unadorned Seal: back at [TAR10299 Scarshield Infiltrator], [QT4742] (8,300 XP + 2g 49s) [QA4743 Seal of Ascension] (9,950 XP at the hand-in: he gives you Vaelan's Gift; the Seal is forged at Emberstrife in Dustwallow Marsh and brought back to him - chapter 82) [G29.0,28.9 Burning Steppes]
 [O]Short of a gemstone or the Unadorned Seal after the run: abandon Seal of Ascension [QS4742]. No re-run [G29.0,28.9 Burning Steppes]
 [O]Urok did not come or no Mojo dropped: abandon Urok Doomhowl [QS4867] [G29.0,28.9 Burning Steppes]

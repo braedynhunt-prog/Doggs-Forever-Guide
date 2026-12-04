@@ -14,19 +14,14 @@ Guidelime.registerGuide([[
 
 [OC]|cffffffffThe Capital Gardens|r
 At [TAR14358 Shen'dralar Ancient] (60, friendly), [QA7461 The Madness Within] (9,950 XP + 2g 98s 50c at the hand-in, requires level 56: Immol'thar and Prince Tortheldrin)
-[OC][A Shaman] |cffffcc00Boss loot (Tendris Warpwood):|r |cff66ff66Tanglemoss Leggings|r (leather legs +12 Sta +19 Spi +10 spell damage, +1% crit, requires 57; 67.5 on the weights, the crit not counted, Wowhead 23.05%): roll unless your legs score higher. The Stoneflower Staff (2H staff 38.83 dps, +24 Int +70 spell damage, requires 56; 712.2) is a healer's staff: roll only if no caster needs it and your two-hander scores less
-[OC][A Shaman] |cffffcc00Boss loot (Illyanna Ravenoak):|r |cff66ff66Gauntlets of Accuracy|r (mail hands +15 Agi +13 Spi, +1% hit, requires 56; 49.5 on the weights, the hit not counted, Wowhead 21.68%): roll unless your hands score higher. The Well Balanced Axe is a one-hander
 
 [OC]|cffffffffThe Court of the Highborne|r
-[OC][A Shaman] |cffffcc00Boss loot (Magister Kalendris):|r |cff66ff66Amplifying Cloak|r (+14 Spi +15 spell damage, requires 56; 65.0 on the weights, Wowhead 18.30%) and the |cff66ff66Elder Magus Pendant|r (neck +10 Int +7 Spi +7 spell damage, requires 56; 43.4, Wowhead 19.86%): roll unless your back or neck scores higher. Flamescarred Shoulders (leather +11 Str +12 Agi +10 Sta, 35.6) only if your shoulders score lower. Tsu'zee (59, rare): Threadbare Trousers (cloth legs +18 Sta +23 spell damage, 46.0) only if your legs score lower
 
 [OC]|cffffffffThe Prison of Immol'thar|r  -  Classic: each of the five pylons has guardians round it; with all five pylons down the prison opens (|cffffcc00unverified|r on Forever)
 Kill [TAR11496 Immol'thar] (61 elite) when the prison opens [QC7461]
-[OC][A Shaman] |cffffcc00Boss loot (Immol'thar):|r Quickdraw Gloves (leather hands +7 Str +8 Agi +10 Sta +9 Int, 33.8) only if your hands score lower. The Robe of Everlasting Night (cloth chest +13 Int +5 Spi +27 spell damage, 82.0) only if no caster needs it and your chest scores lower; the Bile-etched Spaulders are plate
 
 [OC]|cffffffffThe Athenaeum|r  -  the Prince and his chest, the Lorekeepers, Telmius's remains and the treasure
 Kill [TAR11486 Prince Tortheldrin] (60-61 elite) [QC7461]
-[OC][A Shaman] |cffffcc00Boss loot (Prince):|r |cff66ff66Silvermoon Leggings|r (mail legs +6 Agi +16 Sta +16 Int +10 Spi +18 spell damage, requires 57; 86.8 on the weights, Wowhead 20.55%) and the |cff66ff66Chestplate of Tranquility|r (leather chest +10 Sta +20 Int +6 Spi +23 spell damage, requires 57; 84.8, Wowhead 20.82%): roll unless your legs or chest score higher. Emerald Flame Ring (+7 Sta +12 Int +8 Spi +5 spell damage, 44.3) unless both rings score higher; Bracers of the Eclipse (leather wrist, 35.3) only if your wrist scores lower. The Timeworn Mace is a one-hander, Mind Carver a sword
 [O]Only if you hold Unfinished Gordok Business: open The Prince's Chest beside Prince Tortheldrin for the Gauntlet of Gordok Might [QC7703] [G58.0,44.5 Feralas]
 Find the Skeletal Remains of Telmius Dreamseeker in the Athenaeum [QC7482]
 [O]If a Dusty Tome in the Athenaeum gives you Frost Shock and You, right-click the [UI18363 Frost Shock and You]: [QA7505 Frost Shock and You] (6,600 XP at the hand-in, requires level 54) [G58.0,44.5 Feralas]

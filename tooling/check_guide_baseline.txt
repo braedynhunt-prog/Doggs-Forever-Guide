@@ -18,7 +18,7 @@
 43_KroldokStronghold.lua:38: optional quest step without [G]: [O]Only with Krol'dok No More!: hand it in where the escort ends (the 
 51_ZulFarrak.lua:37: optional quest step without [G]: [O]Only with the mallet: strike the Gong of Zul'Farrak and kill [TAR72
 54_Maraudon.lua:42: optional quest step without [G]: [O]Kill [TAR12218 Vile Larva], [TAR12220 Constrictor Vine], [TAR12219 
-54_Maraudon.lua:65: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
+54_Maraudon.lua:59: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
 81_ShapersTerrace.lua:26: optional quest step without [G]: [O]Kill [TAR253214 Ravasaur Hunter], [TAR262696 Ravasaur Juvenile] and
 66_BlastedLands.lua:60: [QA3512] In Eranikus' Own Words is never turned in or skipped (optional)
 12_Ashenvale.lua:32: [QT945] Therylune's Escape before any [QA] (and it is not item-started)

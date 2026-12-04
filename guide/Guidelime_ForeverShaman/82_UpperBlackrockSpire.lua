@@ -44,14 +44,10 @@ Kill [TAR9237 War Master Voone] (58 elite), [TAR9196 Highlord Omokk] (59 elite) 
 [O]Only with Doomrigger's Clasp: open Doomrigger's Coffer for Doomrigger's Clasp [QC4764] [G29.0,28.9 Burning Steppes]
 [OC]|cffffcc00The upper door:|r it needs a Seal of Ascension (Classic: one in the group is enough, |cffffcc00unverified|r). No Seal in the group: the upper spire is shut - abandon General Drakkisath's Demise on the next line and skip every line up to "Back east"; Pip's and Awbee's quests are never offered
 [O]No Seal of Ascension in the group: abandon General Drakkisath's Demise [QS5102] (and Egg Freezing [QS4734] if you hold it) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Boss loot (Pyroguard Emberseer):|r |cff66ff66Gauntlets of Elements|r (mail hands +4 Sta +10 Int +16 Spi +6 spell damage, +0.9% hit, requires 54; 63.9 on the weights without the hit, Wowhead 18.96%): the shaman set piece - roll Need unless your hands score higher
-[OC][A Shaman] |cffffcc00Boss loot (Solakar Flamewreath):|r Devout Mantle (cloth shoulder +4 Sta +21 Int +9 Spi +4 spell damage, requires 55; 55.5 on the weights, Wowhead 17.73%): roll only if no priest in the group needs it and your shoulder scores lower
 [O]Only with Egg Freezing: in the Rookery, use the [UI12286 Eggscilloscope Prototype] on a Rookery Egg [QC4734] (Classic: the Rookery Guardians and whelps wake when an egg is touched, |cffffcc00unverified|r) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Boss loot (Gyth):|r Pauldrons of Elements (mail shoulder +5 Str +14 Sta +15 Int +6 Spi, requires 55; 42.8 on the weights, Wowhead 18.93%): the shaman set piece - roll unless your shoulder scores higher. Rend and The Beast drop plate set pieces here; the rest of their loot is not in the tooltip file and is not scored
 After [TAR10430 The Beast] (62, boss) dies, at [TAR10776 Pip Quickwit] (60 elite, friendly), [QA5047 Pip Quickwit, At Your Service!] (6,600 XP + 1g 98s at the hand-in: the Glowing Hunk of the Beast's Flesh to Malyfous Darkhammer in Everlook)
 At [TAR10740 Awbee] (57 elite, friendly; where she stands is not in the data), [QA5160 The Matron Protectorate] (6,600 XP + 1g 98s at the hand-in: Awbee's scale to Haleh in Winterspring)
 Kill [TAR10363 General Drakkisath] (62, boss) [QC5102]
-[OC][A Shaman] |cffffcc00Boss loot (Drakkisath, set chests, all require 58):|r Wildheart Vest (leather, 81.8 on the weights), Devout Robe (cloth, 80.1), Magister's Robes (cloth, 77.3) and Beaststalker's Tunic (mail, 70.2), each Wowhead 9-11%: roll only if no druid, priest, mage or hunter in the group needs the piece and your chest scores lower
 [O]The group could not kill Drakkisath: abandon General Drakkisath's Demise [QS5102] and skip its Maxwell hand-in. No re-run [G29.0,28.9 Burning Steppes]
 [O]The Rookery eggs could not be reached: abandon Egg Freezing [QS4734] and skip the Tinkee line below [G29.0,28.9 Burning Steppes]
 

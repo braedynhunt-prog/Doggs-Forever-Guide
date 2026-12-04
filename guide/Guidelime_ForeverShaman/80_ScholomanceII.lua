@@ -28,7 +28,6 @@ Ride east to Caer Darrow; at [TAR11286 Magistrate Marduke], [QT5465] (4,950 XP +
 [OC]|cffffcc00?|r The Lich, Ras Frostwhisper (5466) - use the Soulbound Keepsake on him, then kill him for the Human Head of Ras Frostwhisper - |cff66ff66normal|r, one kill (Wowhead reads 1.45% because it counts every kill, quest or not; the head can only drop once the Keepsake has turned him mortal, the quest text says). 9,950 XP at Magistrate Marduke
 |cFFFF0000GROUP 5|r Enter Scholomance with the Skeleton Key (the door as in chapter 79) [G70.2,73.7 Western Plaguelands]
 Use the [UI13752 Soulbound Keepsake] on [TAR10508 Ras Frostwhisper] (62 elite), then kill him for the Human Head of Ras Frostwhisper [QC5466] (one kill only)
-[OC][A Shaman] |cffffcc00Boss loot (Ras):|r Alanna's Embrace (cloth chest +20 Sta +20 Int +23 spell damage, requires 57; 69.8 on the weights, Wowhead 2.32%) only if no caster needs it and your chest scores lower; the Lich's Index Finger is a crafting reagent
 [O]No head from Ras: abandon The Lich, Ras Frostwhisper [QS5466] and skip the Marduke line below. No re-run [G70.2,73.7 Western Plaguelands]
 At [TAR11286 Magistrate Marduke], [QT5466] (9,950 XP) [G70.6,74.1 Western Plaguelands]
 

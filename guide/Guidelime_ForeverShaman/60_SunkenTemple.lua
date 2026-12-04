@@ -35,12 +35,9 @@ Ride east along the south of the Swamp to the Pool of Tears and the Adventurer's
 Loot the Atal'ai Tablets as the run passes them until you have 10 [QC1475]
 [OC]|cffffcc00Statue circle:|r light the Atal'ai Statues of the circle in their order (the order is Classic knowledge: ask the group, |cffffcc00unverified|r); Atal'alarion (50 elite) comes out: kill him with the group
 At the Idol of Hakkar, [QT3447] (6,100 XP)
-[OC][A Shaman] |cffffcc00Boss loot (Atal'alarion):|r |cff66ff66Stonerender Gauntlets|r (mail hands +20 Str +11 Sta +7 Int +9 spell damage, binds when equipped, requires 46; 66.3 on the weights; the DB gives Atal'alarion as the dropper): roll unless your hands score higher. Headspike is a polearm and the Tusk Ring here is plate: pass
 At the Altar of Hakkar in the central chamber, [QT3446] (4,900 XP + 91s 88c)
-[OC][A Shaman] |cffffcc00Boss loot (Spawn of Hakkar):|r Slitherscale Boots (leather feet +5 Str +12 Sta +10 Spi, 35.0) and the Wingveil Cloak (+11 Spi +2 spell damage, 31.5): roll only if your feet or back score lower
 [OC]|cffffcc00Balconies:|r Zolo, Gasher, Loro, Hukku, Zul'Lor and Mijan hold no quest item of yours; in Classic the six open the way to Jammal'an (|cffffcc00unverified|r): kill them with the group
 Kill [TAR5710 Jammal'an the Prophet] (54 elite) for the Head of Jammal'an [QC1446] (one kill only; the drop chance is not in the data - if it does not drop, abandon the quest after the run)
-[OC][A Shaman] |cffffcc00Boss loot (Jammal'an):|r |cff66ff66Vestments of the Atal'ai Prophet|r (cloth chest +22 Spi +13 spell damage, requires 50; 81.0 on the weights, Wowhead 31.43%): roll only if no caster in the group needs it, and wear it at 50 unless your chest scores higher. The Kilt of the Atal'ai Prophet (cloth legs, 72.4) is below the Rainstrider Leggings of his quest (77.0); the Gloves of the Atal'ai Prophet (cloth hands +6 Sta +20 Spi +4 spell damage, requires 50; 58.0) only if your hands score lower. Ogom's Eater of the Dead is a one-hander: pass
 Kill [TAR5709 Shade of Eranikus] (55 elite) for the [CI10454,1 Essence of Eranikus] (one kill only; Wowhead 54.40%)
 [OC]No Essence of Eranikus from the Shade: tick off the two lines below by hand; the quest starts from the item, so there is nothing to abandon
 Right-click the [UI10454 Essence of Eranikus] in your bags: [QA3373 The Essence of Eranikus] (2,800 XP, requires level 48)

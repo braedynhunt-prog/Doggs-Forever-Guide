@@ -58,7 +58,6 @@ At [TAR270263 Farseer Maret Firetend], [QA86616 Repurposed Totems] (4,400 XP + 8
 Pick up the Vilebranch Totems on the ground and kill [TAR4467 Vilebranch Soothsayer] on the lower slopes for the rest: 12 Vilebranch Totems [QC86616] (8 ground spawn points and 15 Soothsayers here; the drop rate is not in the data - budget ~20 Soothsayer kills, then top up at Shaol'watha) [G47.0,65.5 The Hinterlands]
 [OC]|cffffffffCortello's Treasure|r  -  only with Cortello's Riddle (626): about 39 units north-east to the coast. Saltwater Snapjaws (49-50; the DB marks them not hostile, |cffffcc00unverified|r) and the rare Ironback (51) at 81.5,49.2 stand round the chest; a Silvermane Stalker (47-48) prowls near. Whether anything guards the chest is |cffffcc00unverified|r
 [O]Only with Cortello's Riddle: at Cortello's Treasure on the coast, [QT626] (6,100 XP) [G80.8,46.8 The Hinterlands]
-[OC][A Shaman] |cffffcc00Reward (626):|r the Explorer's Knapsack, a 14-slot bag: put it on in place of your smallest bag
 Ride back west to Aerie Peak; at [TAR270263 Farseer Maret Firetend], [QT86616] (4,400 XP + 83s 50c) [G14.4,42.6 The Hinterlands]
 |cFFfff8a3Hearth to [H Gadgetzan]|r (or Astral Recall, same bind; neither ready: fly to Menethil and take the Theramore boat) [G14.4,42.6 The Hinterlands]
 
