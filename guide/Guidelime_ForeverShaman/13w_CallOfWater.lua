@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 26-26 Call of Water]
 [D Forever Shaman 1-30 (Braedyn)\\Shaman only: the rest of Call of Water in one trip from the Blackfathom hearth - Stonewatch Falls, Hervdana's cave, Astranaar and back, Norric, the Forgotten Shrine in Westfall - ending in Ironforge with the Water Totem and Mana Spring Totem trained.]
 [GA Alliance]
-[OC][A Shaman] |cffffffffCall of Water in one trip|r  -  you stand at Sentinel Hill after the Blackfathom hearth with Call of Water (94499) in the log. Six hand-ins, 7,495 quest XP and the Water Totem, plus Knowledge in the Deeps (2,750 XP) handed in at the end; about 75 minutes, most of it birds, boats and running. The quests need level 20; the chapter sits at 26 because Mana Spring Totem is a level-26 spell. Hearth = Sentinel Hill and it stays there
-[OC][A Shaman] |cffffcc00What you need:|r the flight paths of Lakeshire, Thelsamar, Menethil Harbor, Auberdine and Astranaar (chapters 06-12) and silver for the trainer at the end (Mana Spring Totem alone is 40s). The only fight the chain asks for is one level-22 elemental
 [OC][A Shaman] |cffffcc00Red Waterskin already full?|r Chapter 10 fills it at Stonewatch Falls. If yours is full, skip the Redridge block by hand and fly from Thor to Thelsamar
 
 [OC][A Shaman] |cffffffffRedridge: Stonewatch Falls|r  -  the falls are in the east, 10 units south of the Tower of Ilgalar. Stonewatch Keep (x 60-66, y 52-60) is all elites: stay on the road north of it. The Shadowhide gnolls on the east road are 22-26 and Morganth's tower (75.0,49.5) is thick with them: the statue lies east of it, walk south from there
@@ -48,6 +46,5 @@ Guidelime.registerGuide([[
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train |cff66ff66Mana Spring Totem|r (level 26, 40s) first, then the rest of your level 24 and 26 rows, which chapter 15 would otherwise buy (sheet: Rockbiter 4, Earth Shock 4, Lightning Shield 3 are musts, Strength of Earth 2 and Healing Wave 5 buys - 35s each; Magma Totem 40s; Lightning Bolt 5 (40s) when gold is easy; 2g 55s for the lot, against about 8g of quest money by now). Still 25? Buy the 24 row; chapter 15 comes back for the rest [G47.1,13.8 Ironforge]
 [A Shaman] Two steps away at [TAR2786 Gerrig Bonegrip], [QT971] (2,750 XP) - |cffffcc00Gear:|r Sustaining Ring (+4 Sta, 4 health per 5 sec) only for an empty ring slot [G50.8,5.6 Ironforge]
 [A Shaman] At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Sentinel Hill]|r [G55.5,47.7 Ironforge]
-[OC][A Shaman] |cffffcc00Check:|r Call of Water is finished, the Water Totem is in your bags and Knowledge in the Deeps (971) is handed in. Chapter 15's Ironforge hop is now optional for you. Next: walk from Sentinel Hill into Duskwood
 [NX 25-26 Duskwood: Darkshire]
 ]], "Forever Shaman 1-30")

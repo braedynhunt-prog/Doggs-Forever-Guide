@@ -3,26 +3,21 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Hand-in run at level 29: the Auberdine dock, Darnassus (Blackfathom, the fossil, Thundris), the Astranaar and Illiyana pickups, and an optional Stonetalon dip for the Gnomeregan quest chain.]
 [GA Alliance]
 [OC]|cffffffffLevel 29|r  -  you step off the Menethil boat onto the Auberdine dock at about level 29; hearth = Sentinel Hill and it stays there (chapter 26 hearths to it). This is a hand-in chapter with almost no killing: five turn-ins worth ~10,600 quest XP (Researching the Corruption, Bloom of the Heavens, Blackfathom Villainy, Twilight Falls, The Absent Minded Prospector), then pickups in Astranaar and at Illiyana's camp, then the optional Stonetalon dip. Level 30 is expected somewhere between here and the end of chapter 21
-[OC]|cffffcc00Order:|r dock (Gershala, Thundris) > boat to Rut'theran Village and the portal up to Darnassus (Selgorm, Manados, Mathiel, Greywhisker) > flight to Astranaar > Illiyana's camp > optional Stonetalon dip > back to Astranaar. The Blackfathom quests (1275, 1199, 1200) and the Prospector's fossil (741) all clear here
 
 [OC]|cffffffffAuberdine dock|r
 At [TAR8997 Gershala Nightwhisper], [QT1275] (2,400 XP, the 8 brain stems from Blackfathom) [G38.3,43.0 Darkshore]
-[OC]|cffffcc00Gear (1275):|r |cff66ff66Staghide Armguards|r (leather bracers +3 Agi +3 Sta) for both of you; a shaman who already wears Bands of Serra'kis (+6 Str +3 Sta) keeps them. Beetle Clasps are mail and the Prelacy Cape is a healer's cloak - pass
 At [TAR3649 Thundris Windweaver], [QT98209] [QT97926 Making Do] (1,200 XP, the Nord'el you carried from Sylessa in Menethil; no reward is listed in the DB. Wowhead lists this quest without Human, so a Human hunter will not hold it - skip the line. Making Do pays the Shipwright's Satchel, a 6-slot reagent bag: equip it for your cooking and fishing mats) [G37.4,40.1 Darkshore]
 |cFFfff8a3Board the boat to Rut'theran Village|r (about 5 minutes; if it has just left, flight master Caylais Moonfeather also flies there - you took that flight path in chapter 11) [G38.3,43 Darkshore]
 [OC]On arrival walk into the portal in the village: it leads up to Darnassus
 
 [OC]|cffffffffDarnassus|r  -  the portal arrives west of the bank (Classic-era spot 30,41, unverified on Forever). Route: north-east to Selgorm and Manados, south to Mathiel, the far south-west for Greywhisker, then back to the portal. No fighting anywhere in the city
 At [TAR4783 Dawnwatcher Selgorm], [QT1200] (3,300 XP, the Head of Kelris) [G56.2,24.4 Darnassus]
-[OC]|cffffcc00Gear (1200):|r Gravestone Scepter is a wand and Arctic Buckler a shield - neither of you can use either: vendor whichever you pick
 At [TAR4784 Argent Guard Manados], [QT1199] (2,550 XP, the 10 Twilight Pendants; both rewards are fixed) [G55.2,24.0 Darnassus]
-[OC]|cffffcc00Gear (1199):|r Heartwood Girdle (leather belt +5 Sta, +6 spell damage) is worth wearing only if your belt is bare - Moss Cinch from Aku'mai beats it. Nimbus Boots are cloth: vendor
 [O][A Hunter] Level 30 already? At [TAR4146 Jocaste], [T] train your level 30 spells (Jocaste is in the far north, about 20 map units from Selgorm and Manados) [G40.4,8.6 Darnassus]
 [OC][A Shaman] Darnassus has no shaman trainer: level 30 waits for Ironforge (chapter 24)
 At [TAR6142 Mathiel], [QA2925 Klockmort's Essentials] (a 245-XP breadcrumb to Klockmort Spannerspan in Ironforge; it opens Essential Artificials, 3,050 XP, which is a Gnomeregan quest - chapter 24) [G59.5,45.4 Darnassus]
 [O][A Hunter] Bow users: [TAR4173 Landria], the Bow Merchant, is the Darnassus arrow stop on the way south (her stock is not in the DB, so check for the level-25 Razor Arrow) [G63.3,66.3 Darnassus]
 At [TAR2912 Chief Archaeologist Greywhisker] in the south-west corner, [QT741] [QA942 The Absent Minded Prospector] (the fossil goes on to Archaeologist Flagongut in Menethil Harbor, chapter 22. 741 is a level-20 quest, so it pays only 10-20 percent of its 1,150 XP at your level - the gloves are the point) [G31.2,84.5 Darnassus]
-[OC]|cffffcc00Gear (741):|r shaman - keep the Zodiac Gloves from Duskwood (or Gold-flecked / Naga Battle Gloves); without them take |cff66ff66Windfelt Gloves|r (leather +3 Int +4 spell damage, Int feeds Mental Dexterity), they beat Hammerfist Gloves; hunter - |cff66ff66Hammerfist Gloves|r (leather +3 Str +3 Agi) unless you wear the Naga Battle Gloves from Blackfathom. The Relic Hunter Belt is cloth - pass
 [OC]|cffffcc00Not for now:|r two more hand-ins live in Darnassus that this guide never routes back to. Thyn'tel Bladeweaver (61.8,39.2) takes Answered Questions (1044, 3,050 XP), the last step of the long Howling Vale chain through the Barrens, Stranglethorn and Darkshire, and Treshala Fallowbrook (69.5,67.8) takes Mortality Wanes (1142, 3,050 XP) from Razorfen Kraul. Skip both unless you hold the quest and want a second trip
 Walk back to the portal to Rut'theran Village, west of the bank (Classic-era spot, unverified) [G30,41 Darnassus]
 At flight master [TAR3838 Vesprystus], |cFFfff8a3Fly to [F Astranaar]|r (the game routes it through Auberdine - stay on the bird; if the map offers only Auberdine, fly there and take the Astranaar bird from Caylais Moonfeather) [G58.4,94 Teldrassil]
@@ -55,6 +50,5 @@ At [TAR3901 Illiyana], [QA1021 Vile Satyr! Dryads in Danger!] (a 2,550-XP breadc
 
 [OC]|cffffffffAstranaar, last pass|r  -  nothing to hand in. Pelturas' Fallen Sky Lake (1035) stays open: the Fallen Moonstone drops from a Shadethicket Oracle (level 30, 66.7,82.2) in the far south-east, which chapter 21 picks up. Restock food and water at Innkeeper Kimlya (inn at 37,49) before the east loop
 [OC][A Hunter] Count your ammo: the DB shows no ammo vendor in Astranaar, so chapters 20 and 21 run on what you carry (bow users: Landria in Darnassus) until Menethil Harbor, right before the Excavation Site
-[OC]|cffffcc00Check:|r new in the log: The Absent Minded Prospector (942), Klockmort's Essentials (2925), Seeking Caitlin (95737), Vile Satyr! Dryads in Danger! (1021) and, if you took them, The Howling Vale (1022) and Castpipe's Task (2931). Still carried from chapter 12: Raene's Cleansing (1024), Kayneth Stillwind (4581), Fallen Sky Lake (1035) and, if you took it, The Tower of Althalaxx (1140). Next: the east of Ashenvale
 [NX 29-30 Ashenvale: the East]
 ]], "Forever Shaman 1-30")

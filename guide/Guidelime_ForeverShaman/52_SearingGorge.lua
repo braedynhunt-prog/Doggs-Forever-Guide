@@ -3,15 +3,12 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\The eastern trip at 45: Tiara of the Deep to Tabetha, the Menethil boat, The Witch Doctor's Head at the Dalaran crater, Nekrum's Medallion and the Divination at Nethergarde Keep, the second Uldaman run on the way only if a chain opened in chapter 39e, then the Searing Gorge by the Badlands road (Dorius, the outhouse, the Thorium Brotherhood board and Hansel's three hunts) and the Explorers' League in Ironforge.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 45: the Thorium Brotherhood board and Hansel's quests (7729, 7723, 7724, 7727, 7722) and the four Explorers' League pickups (2963, 3448, 3450, 3451) cannot be accepted below 45; their mobs are 45-49. You arrive at about 44.6. The hand-ins on the way (Tabetha, the crater, Nethergarde) and the Gorge quests that need 40-43 (Dorius, Caught!, Kalaran) come first and should carry you to 45 before the board. Still 44 at Thorium Point: kill Dark Iron Slavers (45-46) on the Cauldron's north rim until 45 (they count for the board quest once you have it, and the Outhouse Key can drop from them). Never accept a pickup under its level. Short of the level: one more dungeon run with a group (Zul'Farrak from 44; Krol'dok Stronghold or Uldaman before that) is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
-[OC]|cffffffffThe eastern trip|r  -  you start at Bera Stonehammer in Gadgetzan where chapter 51 ended, hearth = Gadgetzan; it moves to Ironforge here. 18 quests, 60,540 XP and 8g 65s of quest money, plus the optional second Uldaman run (up to 10 quests, 35,580 XP and 3g 55s; the quests need 35-38). Thorium Point's flight point is new: the way into the Gorge is on foot through the Badlands
-[OC]|cffffcc00Carried in:|r Tiara of the Deep (2846), The Witch Doctor's Head (96770) and Nekrum's Medallion (2991), each complete from Zul'Farrak - or abandoned in chapter 51 if its boss item did not drop: then skip that quest's leg below (the note in front of each leg says how). Portents of Uldum at the end needs The Platinum Discs (2439, chapter 39e). From chapter 39e, only if they opened: Lore for a Price (2199), An Ambassador of Evil (762) and Power Stones (2418) for the second Uldaman run. Bring 15 Silk Cloth for the outhouse (bank or auction house in Ironforge)
 
 [OC]|cffffffffTheramore and Tabetha|r  -  flight to Theramore, Tabetha, then the boat
 At [TAR7823 Bera Stonehammer], |cFFfff8a3Fly to [F Theramore]|r [G51.0,29.3 Tanaris]
 [OC]|cffffffffTabetha|r  -  only if you hold Tiara of the Deep; if it was abandoned in chapter 51, skip the next three lines and go straight to the boat. West out of Theramore by road, about 23 units (road unverified, as in chapter 50)
 Ride west out of Theramore to Tabetha's farm (road unverified) [G46.1,57.1 Dustwallow Marsh]
 At [TAR6546 Tabetha], [QT2846] (6,050 XP + 65s) [G46.1,57.1 Dustwallow Marsh]
-[OC][A Shaman] |cffffcc00Gear (2846):|r take the Gemshale Pauldrons (plate, cannot wear) to vendor (1g 6s 95c); the Dank Shoulderpads (leather, +4 Agi +13 Sta, 4.5) only if your shoulder slot is empty - every shoulder of round 1 beats them. The Spellshifter Rod (fixed, 486.5) is below Rage of the Storm, Bonebiter and Bigger Rock on Bigger Stick: vendor it (2g 55s 14c)
 Ride back to Theramore and take the boat to Menethil Harbor from the east dock (boat or portal is |cffffcc00unverified|r, as in chapter 32) [G71.5,55.5 Dustwallow Marsh]
 
 [OC]|cffffffffThe Dalaran crater|r  -  only if you hold The Witch Doctor's Head; if it was abandoned in chapter 51, fly from Shellei Brondir straight to Ironforge instead and go on at the Ironforge leg. On foot from Southshore, as in chapters 27 and 43 (no flight point; the path is |cffffcc00unverified|r)
@@ -50,7 +47,6 @@ At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Thelsamar]|r [G55.5,47.7 Ironfor
 [O]Only with Badlands Reagent Run complete: back north to Thelsamar, at [TAR1470 Ghak Healtouch], [QT2500] (3,000 XP + 45s) [QA17 Uldaman Reagent Run] (3,450 XP at the hand-in: 12 Magenta Fungus Caps in the Uldaman outer cave) [G37.1,49.4 Loch Modan]
 [O]Badlands Reagent Run not complete: abandon it [QS2500] [G37.1,49.4 Loch Modan]
 [O]Only with Ambassador Infernus' Bracer: at [TAR1572 Thorgrum Borrelson], |cFFfff8a3Fly to [F Ironforge]|r (Astral Recall is quicker if it is ready; the hearth went at Nethergarde) [G33.9,51.0 Loch Modan]
-[OC][A Shaman] |cffffcc00Gear (762, choice):|r Ironforge Agent's Gloves (leather hands +7 Str +11 Agi), Thane's Hammer (1H mace +8 Int, +38 spell damage) or Dwarf Captain's Sword (1H sword): not scored; the gloves only if they beat your pair, else the Sword for the vendor (1g 55s 84c)
 [O]Only with the bracer: at [TAR2918 Advisor Belgrum] in the Hall of Explorers, [QT762] (4,650 XP + 1g 25s) [QA1139 The Lost Tablets of Will] (5,850 XP at the hand-in: the Tablet of Will from Uldaman, back to him) [G77.3,9.7 Ironforge]
 [O]Only with The Lost Tablets of Will: at [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Thelsamar]|r [G55.5,47.7 Ironforge]
 [OC]|cffffffffThe outer cave and the dungeon|r  -  south through the Loch Modan pass to the dig at the gate, as in chapter 39e. The DB has no positions inside the instance, so the dungeon lines carry the portal's pin
@@ -67,7 +63,6 @@ At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Thelsamar]|r [G55.5,47.7 Ironfor
 [O]Only with Restoring the Necklace: kill [TAR2748 Archaedas] (47 elite) for the Shattered Necklace Power Source [QC2204] (~15% - one kill only, then abandon) [G37.9,10.6 Badlands]
 [O]No power source from Archaedas: abandon Restoring the Necklace [QS2204] [G37.9,10.6 Badlands]
 [O]Only with Uldaman Reagent Run complete: ride back north to Thelsamar; at [TAR1470 Ghak Healtouch], [QT17] (3,450 XP + 55s), then ride south again for the Gorge [G37.1,49.4 Loch Modan]
-[OC][A Shaman] |cffffcc00Gear (2418, choice):|r Duracin Bracers (mail wrist +5 Agi +5 Sta +3 Spi), Charged Leather Bracers (leather wrist +4 Agi +4 Sta +4 Spi), Everlast Boots (cloth feet +9 Spi, +10 healing and +3 spell damage) or the Energized Stone Circle (shield): not scored; take whichever beats the piece you wear
 [O]Only with all 16 Power Stones: on the road south, at [TAR2817 Rigglefuzz], [QT2418] (3,500 XP; that the Gorge road passes his camp is |cffffcc00unverified|r) [G42.4,52.9 Badlands]
 [O]Power Stones still short after the run: abandon it [QS2418] [G42.4,52.9 Badlands]
 
@@ -103,7 +98,6 @@ Loot the Secret Plans: Fiery Flux in the Slag Pit [QC7722]. |cFFFF0000Danger:|r 
 [OC]|cffffffffThorium Point|r  -  the hand-ins, then the outhouse
 At [TAR14626 Taskmaster Scrange], [QT7729] (4,400 XP + 1g 18s 50c) [G39.0,27.5 Searing Gorge]
 At [TAR14627 Hansel Heavyhands], [QT7723] [QT7724] [QT7727] (4,550 XP + 70s each) [G38.6,27.8 Searing Gorge]
-[OC][A Shaman] |cffffcc00Gear (7723, 7724, 7727):|r all fixed. Slagplate Gauntlets (plate, cannot wear): vendor (44s 51c). Seared Mail Girdle (mail waist, +12 Agi +7 Sta, 13.6) is below the Violet Sash and the Deathmage Sash: vendor (66s 52c) unless your waist is empty. Luffa (trinket, no stats; removes a Bleed): keep it only for an empty trinket slot, else vendor (93s 47c)
 At [TAR14624 Master Smith Burninate], [QT7722] (4,700 XP + 1g 4s 13c) [G38.8,28.5 Searing Gorge]
 Ride east back to the Wooden Outhouse, [QT4451] (5,250 XP) [G65.6,62.2 Searing Gorge]
 |cFFfff8a3Hearth to [H Ironforge]|r (or cast Astral Recall; neither ready: ride back to Lanie Reed at Thorium Point and fly to Ironforge) [G65.6,62.2 Searing Gorge]
@@ -112,16 +106,13 @@ Ride east back to the Wooden Outhouse, [QT4451] (5,250 XP) [G65.6,62.2 Searing G
 At [TAR8256 Curator Thorius], [QT3368] (4,400 XP + 1g 1s) [G71.5,15.7 Ironforge]
 At [TAR5387 High Explorer Magellas], [QA2963 Portents of Uldum] (470 XP: speak with Historian Karnik). He offers it only if The Platinum Discs (2439) was done in chapter 39e; if not, skip it and Seeing What Happens below [G69.9,18.6 Ironforge]
 At [TAR2916 Historian Karnik], [QT2963] (470 XP) [QA2946 Seeing What Happens] (4,700 XP at the hand-in: the Uldum Pedestal in Tanaris - chapter 53) [QA3448 Passing the Burden] (510 XP: speak to Tymor) [G77.5,11.8 Ironforge]
-[OC][A Shaman] |cffffcc00Gear (1139, choice):|r Medal of Valor (neck +12 AP, 2 mana per 5 sec) or Medal of Courage (neck +9 Sta): not scored; the Valor unless your neck is better
 [O]Only with the Tablet of Will: at [TAR2918 Advisor Belgrum] beside Karnik, [QT1139] (5,850 XP + 1g 30s) [G77.3,9.7 Ironforge]
 At [TAR8507 Tymor] in the Mystic Ward, [QT3448] (510 XP) [QA3449 Arcane Runes] (2,550 XP at the hand-in: four rune rubbings in Azshara - chapter 55), then [QA3450 An Easy Pickup] (510 XP: speak to Xiggs Fuselighter; take Arcane Runes first) [G31.0,4.8 Ironforge]
 [O]Only with the Power Source: in the Mystic Ward at [TAR6826 Talvash del Kissel], [QT2204] (930 XP) [QA2361 Restoring the Necklace] (5,600 XP: he restores the necklace on the spot) [G36.4,3.6 Ironforge]
-[OC][A Shaman] |cffffcc00Gear (2361):|r Talvash's Enhancing Necklace (neck +10 Sta +1 Int, +12 spell damage) is the fixed reward: wear it if it beats your neck; not scored
 [O]Only with the necklace restored: at [TAR6826 Talvash del Kissel], [QT2361] (5,600 XP) [G36.4,3.6 Ironforge]
 At [TAR8517 Xiggs Fuselighter], [QT3450] (510 XP) [QA3451 Signal for Pickup] (510 XP: get a flare gun from him) [G70.9,94.6 Ironforge]
 At [TAR8517 Xiggs Fuselighter], [QT3451] (510 XP) [G70.9,94.6 Ironforge]
 [OC][A Shaman] |cffffcc00Gear (3451):|r the Standard Issue Flare Gun is the quest tool for Arcane Runes: keep it for chapter 55
-[OC]|cffffcc00Check:|r handed in here: Tiara of the Deep (2846), The Witch Doctor's Head (96770), Nekrum's Medallion (2991) and The Divination (2992) - each only if its item dropped in Zul'Farrak; Suntara Stones (3367, 3368), Caught! (4449), The Key to Freedom (4451), Divine Retribution (3441), the board and Hansel (7729, 7723, 7724, 7727), What the Flux? (7722), Portents of Uldum (2963), Passing the Burden (3448), An Easy Pickup (3450), Signal for Pickup (3451). The second Uldaman run, only if it was on: Lore for a Price (2199), Back to Uldaman (2200), Find the Gems (2201), Restoring the Necklace (2204, 2361), An Ambassador of Evil (762), The Lost Tablets of Will (1139), Power Stones (2418), Badlands Reagent Run (2500) and Uldaman Reagent Run (17), each handed in or abandoned. In the log for later: Seeing What Happens (2946, the Uldum Pedestal, chapter 53), Arcane Runes (3449, Azshara, chapter 55) and the Flare Gun in the bags. Hearth = Ironforge. Quest money this chapter: 9g
 At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Menethil Harbor]|r; chapter 53 starts with the boat to Theramore [G55.5,47.7 Ironforge]
 
 [NX 45-47 Tanaris]

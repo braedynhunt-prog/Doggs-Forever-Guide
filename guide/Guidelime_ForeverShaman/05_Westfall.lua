@@ -2,7 +2,6 @@ Guidelime.registerGuide([[
 [N 17-18 Westfall]
 [D Forever Shaman 1-30 (Braedyn)\\Tram to Stormwind, the Dwarven District pickups, then Westfall with Alba Fairmoon's new chain folded into the classic loops. 17 Oct 2026: added Report to Gryan Stoutmantle (109). 1 Nov: Cozy Sleeping Bag chain start at Alexston Farmstead.]
 [GA Alliance]
-[OC]|cffffffffStormwind - Dwarven District|r
 [OC]The tram drops you in the Dwarven District. Everything here is within two minutes of the tram exit [G73.1,49.2 Stormwind City]
 At [TAR656 Wilder Thistlenettle], [QA168 Collecting Memories] [QA167 Oh Brother. . .] (both Deadmines, they wait) [G70.3,40.8 Stormwind City]
 At [TAR5413 Furen Longbeard], [QT1338 Stormpike's Order] [G64.6,37.2 Stormwind City]
@@ -49,23 +48,18 @@ Kill 20 [TAR114 Harvest Watcher] in the fields; loot Okra (3), Flasks of Oil (5,
 [O]Kill [TAR199 Young Fleshripper] for 3 Stringy Vulture Meat and [TAR454 Young Goretusk] for 3 Goretusk Snouts and 8 Goretusk Livers [QC22] (livers are a ~32% drop: budget ~25-30 goretusks, which also covers the snouts; if you are still short, come back to it while doing the Killing Fields rather than camping here) [G51,30 Westfall]
 [OC]Run back to Saldean's farm
 At [TAR233 Farmer Saldean], [QT9] [V] [G56,31.2 Westfall]
-[OC][A Shaman] |cffffcc00Gear:|r Harvester's Pants (leather +2 Agi +3 Spi) only if you still wear Dwarven Leather Pants; otherwise the Pestslayer bow to vendor
-[OC][A Hunter] |cffffcc00Gear:|r Harvester's Pants (+2 Agi +3 Spi) only if you still wear the Dwarven Leather Pants. The Pestslayer is a 10 dps bow - your Calibrated Blunderbuss is far better, vendor it
 Inside at [TAR235 Salma Saldean], [QT36] [QA38 Westfall Stew] - after the stew, learn the Recipe: Westfall Stew (75): a skill-up filler, Longjaw stays your buff food [G56.4,30.5 Westfall]
 [O]Also at [TAR235 Salma Saldean], [QT22] - learn the Recipe: Goretusk Liver Pie (Cooking 50, +3 Str; spare livers + Mild Spices), skill-up filler [G56.4,30.5 Westfall]
 Finish [QC38] (3 Stringy Vulture Meat, 3 Goretusk Snouts, 3 Murloc Eyes, 3 Okra) - you should have them all [G56.4,30.5 Westfall]
 Inside at [TAR235 Salma Saldean], [QT38] [G56.4,30.5 Westfall]
-[OC]|cffffcc00Gear:|r nothing (cloth mitts / dagger) - take the Westfall Stew for the run-speed buff
 [O]At [TAR253395 Ozwin Ironsprocket], [QT92909] if it completed. If a Precessive Autocognition Assembly dropped from the harvest golems (no stated rate - take it if it falls, do not farm), right-click it [QA92910 Harvesting the Harvesters] and [QT92910] here (800 XP); then [QA92911 Harvesting the Harvesters] only if you have 8 more Golem Isosprings, 4 Copper Modulators and a Crude Scope (engineer/AH), and [QT92911] once you do (1,050 XP) [G51.4,32.2 Westfall]
 [OC]Run northeast to the Jansen Stead
 At [TAR237 Farmer Furlbrow], [QT64] [G60,19.4 Westfall]
 At [TAR238 Verna Furlbrow], [QT151] [G59.9,19.4 Westfall]
-[OC]|cffffcc00Gear:|r take Old Blanchy's Feed Pouch (8 slot bag)
 
 [OC]|cffffffffSentinel Hill|r
 At [TAR234 Gryan Stoutmantle], [QT12] [QA13 The People's Militia] [G56.3,47.5 Westfall]
 At [TAR821 Captain Danuvin], [QT102] [G56.4,47.6 Westfall]
-[OC]|cffffcc00Gear:|r Belt of the People's Militia is mail, the bracers are cloth with no stats - vendor (both classes)
 At [TAR253092 Alba Fairmoon], [QT92742] [QT92744] [QA92745 The State of the Mines] (4 Kobold Diggers at the Jangolode Mine and 6 Riverpaw Miners at the quarry - both on the south loop, 490 XP) [G52.4,53 Westfall]
 [OC]At [TAR8931 Innkeeper Heather], [V] - no repairer on the hill; the blacksmith at the base of the tower repairs [G52.9,53.7 Westfall]
 
@@ -100,8 +94,6 @@ Kill 4 [TAR1236 Kobold Digger] in the Jangolode Mine, just inland on the way bac
 [OC]Run southeast back to Sentinel Hill (past Saldean's farm - hand in Ozwin's quest on the way if it completed)
 At [TAR234 Gryan Stoutmantle], [QT13] [QA14 The People's Militia] (the Highwaymen south of Moonbrook - you kill them on the Deadmines trip) [G56.3,47.5 Westfall]
 At [TAR878 Scout Galiaan], [QT153] [G54,53 Westfall]
-[OC][A Shaman] |cffffcc00Gear:|r take Cloak of the People's Militia (+2 Agi) only if you did not get Spiritwraith Drape; otherwise the Leggings (cloth +2 Str +2 spell damage) to vendor
-[OC][A Hunter] |cffffcc00Gear:|r Cloak of the People's Militia (+2 Agi) only if you have no Spiritwraith Drape; Cape of the Brotherhood from VanCleef replaces either
 At [TAR253092 Alba Fairmoon], [QT92745] [QA92747 Moonbrook Espionage] [G52.4,53 Westfall]
 [OC]|cffffcc00Alba's next steps|r (the Moonbrook crates, then Explosive Consultation in Stormwind) are on the Deadmines trip. The Coast Isn't Clear and The Coastal Menace hand in at the lighthouse when you walk out of the Deadmines onto the coast.
 
@@ -109,6 +101,5 @@ At [TAR253092 Alba Fairmoon], [QT92745] [QA92747 Moonbrook Espionage] [G52.4,53 
 [OC]The Defias Brotherhood (65) goes to Wiley in Lakeshire; the rest of that chain and the Deadmines come after Redridge
 |cFFfff8a3Hearth to [H Sentinel Hill]|r if you are away, then at [TAR523 Thor] |cFFfff8a3Fly to [F Stormwind]|r [G56.5,52.6 Westfall]
 [OC]Leave by the main gate, follow the road east through Elwynn past Goldshire and the Eastvale Logging Camp into Redridge
-[OC]|cffffffffFinished: Westfall|r  -  continue with 18-19 Redridge
 [NX 18-19 Redridge]
 ]], "Forever Shaman 1-30")

@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Back east by Theramore and the Menethil boat: Friz Frazzlespark's last delivery at Powderfuse Port, then Aerie Peak: Rhapsody's Kocktail handed in, the Witherbark cages, the Altar of Zul and its troll necklaces, Skulk Rock's oozes, and Talonaxe's feather for Nethergarde (the chain to Zul'Farrak). Ends in Ironforge.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 45 for its mobs: no pickup needs more than 40, but the Altar of Zul trolls are 45-47 and Skulk Rock's oozes 46-48. You arrive at about 43.4. Under 45: Powderfuse Port first (no fighting), then the Witherbark cages (trolls 40-45), then at the Altar pull the Axe Throwers (45-46) at its north and west edge before going up; at Skulk Rock the Green Sludges (46-47) before the Jade Oozes (47-48). Nothing in this chapter waits for a level
-[OC]|cffffffffThe Hinterlands|r  -  you start at Nijel's Point after chapter 47b with the hearth at Nijel's Point. Nijel's Point - Theramore by flight, the boat to Menethil, Farholde Keep and the ride to Powderfuse Port, then Aerie Peak (bind) for the Hinterlands quests, and the flight to Ironforge at the end. 6 quests, 23,350 XP and 2g 9s 50c; every flight point it uses is known
-[OC]|cffffcc00Carried in:|r Rhapsody's Kalimdor Kocktail (1452: 3 Roc Gizzards from chapter 46, 3 Ironfur Livers and 3 Groddoc Livers from chapter 47) and All's Well That Ends Well (95327, from Ruzzgot in chapter 45) are handed in here. Consolation Prize (95472, chapter 46) only if you were offered it
 
 [OC]|cffffffffTheramore and the boat|r  -  no stop in Theramore; the boat lands at Menethil Harbor
 At [TAR6706 Baritanas Skyriver], |cFFfff8a3Fly to [F Theramore]|r [G64.7,10.5 Desolace]
@@ -15,7 +13,6 @@ At [TAR1571 Shellei Brondir], |cFFfff8a3Fly to [F Farholde Keep]|r (the game rou
 Ride north-east from Farholde Keep, past its north side and up the coast road to Powderfuse Port (road unverified, as in chapter 41) [G77.1,52.9 Riverglades]
 At [TAR255897 Friz Frazzlespark], [QT95327] (3,150 XP) [G77.1,52.9 Riverglades]
 [O]Only if you carry it: at [TAR255897 Friz Frazzlespark], [QT95472] (2,350 XP) [G77.1,52.9 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95472):|r Sweat-Stained Shirt is a shirt with no stats: vendor it (55s)
 Ride back to Farholde Keep [G60.9,80.9 Riverglades]
 At [TAR257087 Gretchen Mayberry], |cFFfff8a3Fly to [F Aerie Peak]|r (the game routes it through Thelsamar and Ironforge) [G60.9,80.9 Riverglades]
 
@@ -43,8 +40,6 @@ Kill 10 [TAR2655 Green Sludge] and 10 [TAR2656 Jade Ooze], sludges first [QC2877
 At [TAR7884 Fraggar Thundermantle], [QT2877] (4,400 XP + 78s 50c) [QT2880] (3,900 XP + 65s) [G14.8,44.6 The Hinterlands]
 At [TAR5636 Gryphon Master Talonaxe], [QT2989] (4,400 XP + 66s) [QA2990 Thadius Grimshade] (2,100 XP: Sharpbeak's Feather to Thadius Grimshade at Nethergarde Keep - chapter 49). If the Altar could not be touched (Keepers on the trigger), The Altar of Zul stays in your log and this step waits; say so in your notes [G9.8,44.5 The Hinterlands]
 At [TAR8018 Guthrum Thunderfist], |cFFfff8a3Fly to [F Ironforge]|r [G11.1,46.2 The Hinterlands]
-
-[OC]|cffffcc00Check:|r handed in here: All's Well That Ends Well (95327), Rhapsody's Kalimdor Kocktail (1452), Witherbark Cages (2988), Troll Necklace Bounty (2880), Skulk Rock Clean-up (2877), The Altar of Zul (2989); if carried, Consolation Prize (95472). In the log for later: Rhapsody's Tale (1469, Brohann in Stormwind, chapter 49), Thadius Grimshade (2990, Nethergarde Keep, chapter 49). Still carried from earlier chapters: whatever chapters 45-47 hold for later. Quest money this chapter: 2g 9s 50c. Hearth = Aerie Peak. You end in Ironforge; chapter 49 starts here
 
 [NX 43-45 Stranglethorn Vale]
 ]], "Forever Shaman 30-60")

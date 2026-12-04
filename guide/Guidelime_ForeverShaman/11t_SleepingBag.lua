@@ -2,9 +2,6 @@ Guidelime.registerGuide([[
 [N 24-24 The Cozy Sleeping Bag]
 [D Forever Shaman 1-30 (Braedyn)\\Optional side trip between Darkshore and Ashenvale: the rest of the Cozy Sleeping Bag chain in one go - the burnt tower in the Barrens, the camp above Sun Rock Retreat in Stonetalon, the Stonewrought Dam and Thoradin's Wall - for the +3% XP bag at level 24.]
 [GA Alliance]
-[OC]|cffffffffThe Cozy Sleeping Bag|r  -  an optional chapter between Darkshore and 24-25 Ashenvale. You need ... and that note you found (79008) from Alexston Farmstead in your log (chapter 05). Six hand-ins, all at objects: about 10,900 quest XP, the Old Toolbox (a 12-slot bag) and the bag itself, which gives +3% XP from kills and quests. Every quest needs level 14 only and the mobs at the stops are 20-26. Hearth = Sentinel Hill, and this chapter USES it, to get off the dam
-[OC]|cffffcc00Sources:|r object positions, guards and mob levels are from the Forever DB. The DB has no roads: the ways between the stops are Classic-era landmarks, and the climbing notes come from Forever web guides read on 12 Nov 2026 - all of that is unverified by play. Well over an hour, most of it running
-[OC]|cffffcc00Shape of the trip:|r Astranaar > the Talondeep tunnel > south through Stonetalon into the Barrens > the tower south of Camp Taurajo > back into Stonetalon for the camp above Sun Rock Retreat > tunnel, Astranaar, bird and boat to Menethil > Thelsamar and the dam > Hearthstone > bird to Southshore > Thoradin's Wall > boat back to Auberdine
 [OC][A Shaman] Ghost Wolf on every outdoor leg
 
 [OC]|cffffffffAshenvale: Astranaar and the tunnel|r  -  you start at Maestra's Post, where Darkshore ended
@@ -27,7 +24,6 @@ Run back up through Stonetalon to Kaela's junction [G59.9,66.8 Stonetalon Mounta
 [OC]|cFFFF0000Sun Rock Retreat|r is the Horde town west of the junction, guarded by level-38 Stonetalon Grunts; the nearest two stand at the foot of its ramp (49.7,61). The road north to Mirkfallon Lake passes that ramp: keep to the far side of the road and do not stop
 Follow the road north-west and north from the junction, past the Sun Rock ramp, to the point where a trail leaves it to the west [G50.9,52.3 Stonetalon Mountains]
 Follow the trail west across the mountain to the abandoned camp and click the Pocket Litter on the crate, [QT79192] (1,950 XP) [QA79980 Scramble] [G40.8,52.6 Stonetalon Mountains]
-[OC]|cffffcc00Gear (79192):|r the Old Toolbox is a 12-slot bag: equip it. Mining Pick or Farmer's Shovel: either one, vendor it. Keep the Simple Wood and the Flint and Tinder for campfires
 [OC]Seen from the valley the camp sits on top of a cliff, so come by the trail, not from Sun Rock or the Charred Vale. Around it: Blackened Basilisks, Rogue Flame Spirits and Bloodfury Harpies (23-24)
 From the camp go straight north up the hill to its edge. The Mound of Dirt is on a small ledge just below: jump down onto the ledge and click it, [QT79980] (195 XP) [QA79974 Wet Job] [G39.6,49.8 Stonetalon Mountains]
 [OC]Aim the jump: a miss drops you into the ravine and you walk up again from the camp. Scramble's rewards are ranged weapons and ammunition: take any, vendor it
@@ -62,6 +58,5 @@ Click the Hastily Rolled-Up Satchel on the floor below it, [QT79976] (1,950 XP) 
 Take the boat from the Southshore dock to Auberdine [G50.6,61.0 Hillsbrad Foothills]
 At flight master [TAR3841 Caylais Moonfeather], |cFFfff8a3Fly to [F Astranaar]|r [G36.3,45.6 Darkshore]
 [OC]From Astranaar run west along the road to Maestra's Post, where 24-25 Ashenvale starts
-[OC]|cffffcc00Check:|r nothing from this chapter stays in the log. Chapter 26's step at the burnt tower (79008 and Stepping Stones) is already done and shows as complete, and the "Stepping Stones still carried" notes in chapters 26 to 35 no longer apply to you
 [NX 24-25 Ashenvale]
 ]], "Forever Shaman 1-30")

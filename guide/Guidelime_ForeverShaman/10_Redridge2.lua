@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 22-23 Redridge]
 [D Forever Shaman 1-30 (Braedyn)\\Second Redridge pass: the Goldshire and Tower of Azora errands on the walk in, Lakeshire's leftovers, the north loop with the Keeshan escort, the long south and east loop (Old Lion Statue chain, Stonewatch Keep elites, the Red Waterskin) and the hearth to Westfall.]
 [GA Alliance]
-[OC]|cffffffffRedridge 22-23|r  -  you start at Sentinel Hill at level ~22 with the hearth still set there (do not rebind it in Lakeshire). About 21,600 quest XP from 15 turn-ins, nearly all of it in two loops out of Lakeshire. |cFFFF0000GROUP 2+|r parts: Shadow Magic and Tharil'zun at Stonewatch Keep and the Keeshan escort, 7,400 XP between them.
-[OC]|cffffcc00Open when you leave:|r Messenger to Westfall (144, chapter 16), Morganth (249, the elite is killed in chapter 16), What Comes Around... (386, the Stockade is chapter 15) and, shaman, the filled Red Waterskin (94499, hand in to Hervdana in the Wetlands).
 
 [OC]|cffffffffStormwind and the road east|r
 At [TAR523 Thor], |cFFfff8a3Fly to [F Stormwind]|r [G56.5,52.6 Westfall]
@@ -34,10 +32,7 @@ Run north to the gnoll camp and kill [TAR518 Yowler] (level 25, not elite) for Y
 |cFFFF0000GROUP 2+|r At [TAR349 Corporal Keeshan] in the Blackrock camp, [QA219 Missing In Action] [G23.3,12.6 Redridge Mountains]
 |cFFFF0000GROUP 2+|r Escort Keeshan south to Lakeshire and stay beside him all the way [QC219] [G28.4,49.0 Redridge Mountains]
 At [TAR382 Marshal Marris], [QT219] [G28.4,49.0 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear:|r Bone-studded Leather (leather chest, 86 armor, +6 Str +1 Agi +5 Sta) unless your chest is already better. Robe of Solomon is cloth and Deputy Chain Coat is mail - pass
-[OC][A Hunter] |cffffcc00Gear:|r Bone-studded Leather only if your chest is below 86 armor - its +6 Str does nothing for a hunter. Robe of Solomon is cloth and Deputy Chain Coat is mail - pass
 At the stables at [TAR415 Verner Osgood], [QT126] [G25.9,47.3 Redridge Mountains]
-[OC]|cffffcc00Gear:|r Ring of Iron Will (+4 Sta +2 Spi) for both of you; Gold Militia Boots are mail - pass
 
 [OC]|cffffffffLoop 2: south hills, east shore, Stonewatch and the Tower of Ilgalar|r  -  one long arc, the Mill on the way out and the gnolls last
 Cross the bridge and kill Black Dragon Whelps on the south hills for 6 Underbelly Whelp Scales - |cff66ff66normal|r (level 17-18, 34 spawns across the south of the zone) [QC122] [G31.9,63.0 Redridge Mountains]
@@ -60,17 +55,13 @@ Kill [TAR433 Shadowhide Gnoll] for 10 Shadowhide Pendants [QC91] [G69.2,49.2 Red
 
 [OC]|cffffffffLakeshire hand-ins|r
 At [TAR382 Marshal Marris], [QT115] [QT19] [G28.4,49.0 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear:|r Orc Crusher (2H mace 18.2 dps +8 Str +4 Sta) unless you already carry the Deadmines 2H or the Ruins staff (Segmented Spider Leg, +9 Agi +5 Spi at 17.5 dps). Fire Hardened Buckler is a shield - pass
-[OC][A Hunter] |cffffcc00Gear:|r nothing here is usable (no maces, no shields) - take the Orc Crusher and vendor it
 In the town hall at [TAR900 Bailiff Conacher], [QT91] [G24.6,44.3 Redridge Mountains]
 At [TAR381 Dockmaster Baren], [QT150] [G22.6,47.4 Redridge Mountains]
 At [TAR341 Foreman Oslow], [QT98386] [G27.1,48.6 Redridge Mountains]
 At the stables at [TAR415 Verner Osgood], [QT122] [G25.9,47.3 Redridge Mountains]
-[OC]|cffffcc00Gear:|r Black Whelp Gloves (leather +2 Str +3 Agi) for both of you unless your gloves are better; Black Whelp Boots are +4 Sta only - take them only for an empty boot slot
 At [TAR859 Guard Berton] near the bridge, [QA386 What Comes Around...] (requires level 22; Targorr the Dread is a Stockade boss - chapter 15 kills him, chapter 16 hands it in here) [G21.2,46.6 Redridge Mountains]
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
 At [TAR234 Gryan Stoutmantle], [QT143] [QA144 Messenger to Westfall] (the answer goes back to Solomon in chapter 16) [G56.3,47.5 Westfall]
 At [TAR523 Thor], |cFFfff8a3Fly to [F Stormwind]|r [G56.5,52.6 Westfall]
-[OC]|cffffcc00Check:|r new in the log: Messenger to Westfall (144), Morganth (249), What Comes Around... (386) and, shaman, Call of Water (94499, filled). Next: the harbour for the Auberdine boat
 [NX 23-24 Darkshore]
 ]], "Forever Shaman 1-30")

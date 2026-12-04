@@ -2,9 +2,6 @@ Guidelime.registerGuide([[
 [N 24-24 Darkshore: the short pass]
 [D Forever Shaman 1-30 (Braedyn)\\Alternative to 23-24 Darkshore for a character who is already level 24 when Redridge ends: only the Darkshore steps that later chapters build on (the Auberdine flight path, the Blackfathom quests from Darnassus, Thundris' letter, the Prospector's fossil, the Tower of Althalaxx), then the road into Ashenvale.]
 [GA Alliance]
-[OC]|cffffffffDarkshore, the short pass|r  -  use this chapter INSTEAD of 23-24 Darkshore when you leave Redridge already level 24: you are a level ahead, so Darkshore's kill and collect chains can go. What stays is what chapters 12 to 22 build on. Hearth = Sentinel Hill (leave it there)
-[OC]|cffffcc00What you give up:|r every other Darkshore chain (Tharnariun's bears, the Blackwood ritual, Onu and the Master's Glaive, Gyromast, Murkdeep, the Stormscale coast, the beached creatures). None of it gates a later quest, trainer, recipe or flight path
-[OC]|cffffcc00The order:|r boat to Auberdine > three pickups > Darnassus and back by bird > south for the Prospector's escort > Auberdine > the tower in the north-east > south for good, to Maestra's Post in Ashenvale
 
 [OC]|cffffffffStormwind|r
 [OC]Stock food and water, repair, empty the bags. The Auberdine boat leaves from the northern pier of the harbor (the sign names the destination)
@@ -43,11 +40,9 @@ At [TAR3661 Balthule Shadowstrike], [QT966] [QA967 The Tower of Althalaxx] (the 
 [O]Loot the Horn of Awakening from Kerlonian's Chest at his feet [CI13536,1 Horn of Awakening] [G44.4,76.3 Darkshore]
 [OC]Kerlonian follows you along the road to Maestra's Post and lies down to nap now and then: use the Horn to wake him (it expires after 25 minutes - restart with a fresh one from the chest if it runs out). Scripted ambushes come in the Twilight Vale (a Blackwood shaman and two ursa) and again in Ashenvale (three Dark Strand cultists) - Classic-era notes, unverified on Forever
 [O]At [TAR11219 Liladris Moonriver] at Maestra's Post, where the escort ends, [QT5321] [G27.3,35.6 Ashenvale]
-[OC]|cffffcc00Gear (5321):|r shaman - Deerhide Pants (leather legs +5 Str +3 Sta), a little below Duty Bound Leggings (keep those if you wear them); hunter - Owlsight Rifle (gun 7.9 dps +2 Agi) only if your ranged weapon is worse, otherwise pass
 At [TAR3663 Delgren the Purifier] at Maestra's Post, [QT967] [QA970 The Tower of Althalaxx] [G26.2,38.7 Ashenvale]
 Kill [TAR3725 Dark Strand Cultist] (any Dark Strand mob drops it) for a Glowing Soul Gem (|cff66ff66normal|r) [QC970] [G31.1,30.6 Ashenvale]
 At [TAR3663 Delgren the Purifier], [QT970] [QA973 The Tower of Althalaxx] (Ilkrud Magthrull's Tome - the Ashenvale chapter finishes it on its south loop) [G26.2,38.7 Ashenvale]
-[OC]|cffffcc00Check:|r the log should hold Researching the Corruption (1275), In Search of Thaelrid (1198), Twilight Falls (1199), The Absent Minded Prospector (741), Expanding Horizons (97914), The Tower of Althalaxx (973) and, shaman, Knowledge in the Deeps (971). Your level 24 spells wait for Ironforge (shaman: at the end of 26-26 Call of Water; otherwise chapter 15), trained with 26
 [OC]|cffffcc00Optional next:|r the chapter 24-24 The Cozy Sleeping Bag (pick it from the guide list) starts here and ends here: the rest of the sleeping bag chain, before Ashenvale
 [NX 24-25 Ashenvale]
 ]], "Forever Shaman 1-30")

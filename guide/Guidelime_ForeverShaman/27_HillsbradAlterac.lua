@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Southshore again: bind there, the mountain lions, the Syndicate letter into Alterac and through Ironforge, the Kirin Tor at the City of Dalaran and the lead-ins for later chapters.]
 [GA Alliance]
 [OC]|cffffffffLevel 31|r  -  this chapter wants level 31: every quest here needs level 30 (Foreboding Plans 26), and the mobs are level 32-34 (Mountain Lions 32-33, Hulking Mountain Lions 33-34, Syndicate Footpads 32-33 and Thieves 33-34 at the documents). Under 31: go on anyway; the lions are the only kills and you can pull them one at a time
-[OC]|cffffffffForever Shaman 30-60|r  -  the second guide picks up where Razorfen Kraul (chapter 26) left you: at Refuge Pointe in Arathi after Veyric, hearth = Sentinel Hill. About 8,760 quest XP is handed in here and ~16,600 more is picked up for later chapters
-[OC]|cffffcc00Carried in:|r A Green Sample (92456) and Power Overwhelming (92489) are done in the City of Dalaran (chapter 28) and handed in at Stormwind in chapter 30; An Alarming Request (92432) is handed in here, at Modera. Stepping Stones (79192) rides to chapter 29, The Missing Diplomat (1248) to chapter 32, and Mortality Wanes (1142) only if the Pendant dropped
-[OC]|cffffcc00Training and skills:|r no trainer in Southshore; the Ironforge loop below has Eldrun and Balthus Stoneflayer (Expert Skinning at 125)
 
 [OC]|cffffffffSouthshore|r  -  fly in, bind, take the lions and the lead-ins. Every giver stands within 8 units of the flight master
 At [TAR2835 Cedrik Prose], |cFFfff8a3Fly to [F Southshore]|r (direct) [G45.7,46.1 Arathi Highlands]
@@ -31,7 +28,6 @@ At [TAR264265 Magus Olvek], [QA96800 Past Due] (2,850 XP + 45s, requires level 3
 At [TAR2277 Loremaster Dibbs], [QT511] [QA514 Letter to Stormpike] (1,350 XP, requires level 30: the letter goes to Prospector Stormpike in Ironforge) [G50.6,57.1 Hillsbrad Foothills]
 At [TAR2276 Magistrate Henry Maleb], [QT510] (1,350 XP) [G48.1,59.1 Hillsbrad Foothills]
 At [TAR2382 Darren Malvew], [QT564] (2,700 XP) [G52.4,56.0 Hillsbrad Foothills]
-[OC][A Shaman] |cffffcc00Gear (564):|r |cff66ff66Shepherd's Gloves|r (leather +7 Str +6 Agi; 19.8 on the weights) only if your gloves score lower (Naga Battle Gloves 18.0, Wolfclaw 15.8, Gold-flecked 14.0); Zodiac Gloves (22.1) and Operator's Gloves (22.0) beat it, so then vendor. Shepherd's Girdle (+7 Sta, +7 spell damage) 14.0 is below every belt you are likely to wear
 
 [OC]|cffffffffIronforge loop|r  -  Stormpike's letter, three lead-ins for later chapters and the trainers
 At [TAR2432 Darla Harris], |cFFfff8a3Fly to [F Ironforge]|r (direct) [G49.3,52.3 Hillsbrad Foothills]
@@ -45,6 +41,5 @@ At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Southshore]|r (direct) [G55.5,47
 [OC]|cffffffffSouthshore close-out|r
 At [TAR2276 Magistrate Henry Maleb], [QT525] (1,350 XP) [G48.1,59.1 Hillsbrad Foothills]
 [OC]Maleb now offers Dark Council: leave it, the level-40 Alterac leg (chapter 39c) takes it with the rest of the Syndicate block
-[OC]|cffffcc00Check:|r handed in here: Costly Menace (564), Encrypted Letter (511), Foreboding Plans (510), Letter to Stormpike (514), Further Mysteries (525) and An Alarming Request (92432). In the log for later chapters: 92456, 92489, 92457, 92458 (chapter 28; 92456 and 92489 then go to Stormwind in chapter 30), Ironband Wants You! 707 (35), Reclaimers' Business in Desolace 1453 (33), Mythology of the Titans 1050 (34), Past Due 96800 (34, hand-in at Olvek on a later crater visit), Talk of the Town 98463 (31), Stepping Stones 79192 (29), The Missing Diplomat 1248 (32). Hearth = Southshore. Next: the City of Dalaran
 [NX 31-33 City of Dalaran]
 ]], "Forever Shaman 30-60")

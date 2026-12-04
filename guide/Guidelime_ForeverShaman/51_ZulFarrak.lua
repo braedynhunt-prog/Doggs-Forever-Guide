@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Zul'Farrak at 44-45: Feathermoon - Thalanaar - Gadgetzan by flight, bind at Gadgetzan, Screecher Spirits to Yeh'kinya at Steamwheedle Port for The Prophecy of Mosh'aru, one run through Zul'Farrak (the Mosh'aru tablets, the Divino-matic Rod, Scarab Shells, and the Tiara, Nekrum's Medallion and Zum'rah's head for the eastern trip), then the Gadgetzan and Steamwheedle hand-ins.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 46: no quest here needs more than level 40, but the dungeon's trash is 43-47 and its bosses 45-48, all elite (Sergeant Bly 45; Theka the Martyr, Witch Doctor Zum'rah, Hydromancer Velratha, Nekrum Gutchewer 46; Shadowpriest Sezz'ziz 47; Antu'sul and Chief Ukorz Sandscalp 48). You arrive at about 44.2, the low end: look for a group of 44-48, ideally with a tank of 46 or more. At 44-45 do the quest bosses; Antu'sul and Chief Ukorz hold no quest item and can be left if the group struggles. There is no quest to do first: every pickup here is open at 40. Short of the level: one more run of Krol'dok Stronghold or Uldaman with a group before this one is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
-[OC]|cffffffffFeathermoon to Gadgetzan|r  -  you start at the Feathermoon flight master where chapter 50 ended, hearth = Feathermoon; you bind Gadgetzan on arrival. Required chapter: one run of Zul'Farrak, |cFFFF0000GROUP 5|r, never a re-run. Four quests, 19,200 XP and 65s, plus the run's kills; three more quests are done in the run and handed in on the eastern trip of chapter 52
-[OC]|cffffcc00Carried in:|r Screecher Spirits (3520, complete, chapter 47) to Yeh'kinya; Scarab Shells (2865, chapter 46); Nekrum's Medallion (2991, chapter 49), Tiara of the Deep (2846, chapter 50) and The Witch Doctor's Head (96770, chapter 43) for the run; The Brassbolts Brothers (2769) only if you took it in Ironforge
-[OC]|cffffcc00Sources:|r quest ids, mob and boss levels and drops come from the Forever DB and Wowhead Forever. The DB has no positions inside Zul'Farrak, so the dungeon lines carry no pin; the portal, the room order and the stairs event are Classic knowledge, not verified on Forever
 At [TAR8019 Fyldren Moonfeather], |cFFfff8a3Fly to [F Gadgetzan]|r (the game routes it through Thalanaar) [G30.2,43.2 Feralas]
 
 [OC]|cffffffffGadgetzan|r  -  bind, then the pickups around the inn
@@ -54,13 +51,11 @@ Kill [TAR7796 Nekrum Gutchewer] for Nekrum's Medallion [QC2991] (one kill only; 
 
 [OC]|cffffffffBack to Gadgetzan|r  -  the hand-ins, then Steamwheedle Port for the tablets
 |cFFfff8a3Hearth to [H Gadgetzan]|r (on cooldown? Astral Recall does the same; neither ready: ride east, about 15 units) [G38.5,20.7 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (2768, choice):|r take the |cff66ff66Engineer's Guild Headpiece|r (leather head +22 Spi, +10 spell damage; 75.0 on the weights) and wear it: it replaces Saltseer's Helm (42.8) or Zorbin's Water Resistant Hat (36.7). The Magister Cowl (36.0) and the Masons Fraternity Ring (15.8) are below it
 At [TAR7407 Chief Engineer Bilgewhizzle], [QT2768] (6,300 XP) [G52.5,28.5 Tanaris]
 At [TAR7876 Tran'rek], [QT2865] (3,900 XP + 65s) [G51.6,26.8 Tanaris]
 [O]Only with 20 Vials of Troll Temper: at [TAR7804 Trenton Lighthammer], [QT3042] (3,900 XP + 1g 95s) [G51.4,28.8 Tanaris]
 Ride north-east to Steamwheedle Port: at [TAR8579 Yeh'kinya], [QT3527] (5,250 XP) [G67.0,22.4 Tanaris]
 [O]Only with the scale: ride north to the Mirage Raceway; at [TAR4453 Wizzle Brassbolts], [QT2770] (7,100 XP + 75s; the reward is the Carrot on a Stick, a mount-speed trinket) [G78.1,77.1 Thousand Needles]
-[OC]|cffffcc00Check:|r handed in here: Screecher Spirits (3520), The Prophecy of Mosh'aru (3527), Divino-matic Rod (2768) and Scarab Shells (2865) - each handed in or abandoned after the run; Troll Temper (3042) handed in or abandoned; The Brassbolts Brothers (2769) and Gahz'rilla (2770) handed in, abandoned or never taken. Carried out to chapter 52, complete or abandoned: Tiara of the Deep (2846, Tabetha in Dustwallow), Nekrum's Medallion (2991, Thadius Grimshade in Nethergarde Keep; opens The Divination) and The Witch Doctor's Head (96770, Archmage Lan'dalock at the Dalaran crater). Hearth = Gadgetzan. Next: chapter 52 starts at the Gadgetzan flight master
 Ride back to the Gadgetzan flight master (Bera Stonehammer), where chapter 52 starts [G51.0,29.3 Tanaris]
 [NX 44-46 Searing Gorge]
 ]], "Forever Shaman 30-60")

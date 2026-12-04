@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\One loop through the eastern Wetlands: Howin, the Dragonmaw camp and Retreat, the raptor nests, Dun Modr and the Thandol Span with a hop into Arathi, then the Menethil hand-ins and the boat to Auberdine.]
 [GA Alliance]
 [OC]|cffffffffLevel 28-29|r  -  chapter 18 leaves you at Howin Kindfeather's camp on the Dun Algaz junction, about level 29, hearth = Sentinel Hill (it stays there: chapter 22 needs it). One counter-clockwise loop through the east Wetlands: Howin, the Greenwarden's Fen Creepers and the Dragonmaw camp, Dragonmaw Retreat and the raptor nests, back to the Greenwarden and Howin, then Dun Modr, the Thandol Span and Arathi, and Menethil. About 24,600 quest XP on the solo/duo road (the level 30 ding falls near its end; the Crimson Crate's 1,200 is handed in in chapter 22) and 36,000 more in the |cFFFF0000GROUP|r blocks; every GROUP step is optional and skipping one costs nothing else.
-[OC]|cffffcc00Log:|r you arrive with War Banners (464), From the Ashes (98221), Crocs of the Sky (98072, with the north bay done), Fall of Dun Modr (472), In Search of The Excavation Team (306), Sida's bag (470) if you took it, and the carried ones (98209, 98815, Gleaning Our Future 98310 if you took it).
-[OC]|cffffcc00Human hunters:|r the digest also flags Razormaw Needling (98245) and Trying Times (98246) as not offered to Humans on Wowhead; if Howin does not offer one, skip the line.
 
 [OC]|cffffffffHowin, the Greenwarden and the Angerfang camp|r  -  all within 12 units of the junction you stand on (Howin's camp). Both quest givers hold their next quests back until the first ones are handed in, so the order below matters
 [OC][A Shaman] Ghost Wolf for the road legs (junction - Dun Modr, Menethil - camp), off before every pull
@@ -37,8 +35,6 @@ Gather 12 Perfect Razormaw Eggs from the nests as you pass them [QC98246] [G67.5
 [O]|cFFFF0000GROUP 3+|r Kill [TAR271336 Carnage] at 69.5,29.2 and loot Carnage's Head [QC98283] [G69.5,29.2 Wetlands]
 [OC]Carnage is a level 30 ELITE in the DB (a new Forever boss, 20 spawn points round the nests, where it also puts the Razormaw Matriarch): bring the tank. The quest also wants Malignant Rotclaw Flesh from the level-25 Maddened Rotclaws that cover the highland between the Greenwarden and the nests (|cff66ff66normal|r: kill the ones in your way)
 [O]At [TAR1244 Rethiel the Greenwarden], [QT98283] [G56.4,40.4 Wetlands]
-[OC][A Hunter] |cffffcc00Gear (98283):|r take |cff66ff66Razormaw Shorts|r (leather legs +8 Agi +6 Sta)
-[OC][A Shaman] |cffffcc00Gear (98283):|r take |cff66ff66Carnage Trousers|r (leather legs +6 Sta +8 Int, Int feeds Mental Dexterity) only over legs with no stats: Smith's Trousers, Duty Bound Leggings and Deerhide Pants are all a little better, and so are Totemic Leather Pants
 At [TAR270637 Howin Kindfeather], [QT98245] [QT98246] [G49.4,42.1 Wetlands]
 [OC]|cFFFF0000GROUP 2+|r |cffffffffHowin's Dragonmaw chain|r  -  optional, 8,450 XP (5,750 here, 2,700 from King Magni in chapter 24) and the Fallen Dragon's Scepter. Three quests, each offered only when the one before is handed in, so it is two more trips east from Howin: the Retreat (17 units) and the Dragonmaw Gates (27 units). Stop after any part
 [O]|cFFFF0000GROUP 2+|r At [TAR270637 Howin Kindfeather], [QA98291 Death to the Dragonmaw] (8 Reclaimers, 5 Soulbinders and 3 Infiltrators in Dragonmaw Retreat) [G49.4,42.1 Wetlands]
@@ -49,8 +45,6 @@ At [TAR270637 Howin Kindfeather], [QT98245] [QT98246] [G49.4,42.1 Wetlands]
 [OC]The Subdued Dragonspawn is a level 34 ELITE in the DB. The |cffffcc00Red Dragonspawn|r beside the gate (57 ELITE, ~79,48) is far out of your league: pull only what stands on your side and never walk through
 [OC]Ados is the first of four hearts for Gleaning Our Future (98310, from Whelgar): Neru and Modr follow in the Dark Iron country, Golm stands by Hervdana's cave in the far south (chapter 22 hands the quest in at Whelgar). The DB gives these four no HP; all four are level 32 ELITES
 [O]|cFFFF0000GROUP 3+|r At [TAR270637 Howin Kindfeather], [QT98297] [QA98300 Word to Ironforge] (2,700 XP: a missive for King Magni - chapter 24 hands it in) [G49.4,42.1 Wetlands]
-[OC][A Shaman] |cffffcc00Gear (98297):|r take |cff66ff66Fallen Dragon's Scepter|r (2H staff 19.9 dps, +11 Int +13 Spi, +36 spell damage) unless you carry a 2H above ~20 dps; the Trusty Sword is a sword and the Fang a dagger
-[OC][A Hunter] |cffffcc00Gear (98297):|r take |cff66ff66Subdued Dragon's Fang|r (dagger 20.6 dps, +7 Agi) as the melee stat stick, or Trusty Sword (2H sword 26.7 dps, +12 Sta +12 Spi) if you trained 2H Swords; the Scepter is a caster staff
 
 [OC]|cffffffffDun Modr|r  -  Dark Iron dwarves (27-31, ELITE) hold the ruins and the camps around them. Creep up the road from the junction (~25 units north) and stay out of the camps until you want them; the quest NPCs stand together at the south gate. The GROUP block here is The Dark Iron War 2,450 + A Grim Task 3,350 + the five-quest Lost chain 13,050
 At [TAR1071 Longbraid the Grim] at the south gate, [QT472] [G49.8,18.3 Wetlands]
@@ -78,7 +72,6 @@ At [TAR1075 Rhag Garmason], [QT632] [QA633 The Thandol Span] [G49.9,18.2 Wetland
 [OC]The DB has no spawns for the explosives or for Essene's three objects, so those two arrows only point at the middle of the west ruins: search the Dark Iron camps (west ruins and eastern camp) while you clear them for the Dark Iron War
 [O]|cFFFF0000GROUP 3+|r At [TAR1074 Motley Garmason], [QT303] [QA378 The Fury Runs Deep] (Kam Deepfury's head from a SECOND Stockade run, and the hand-in is here at Dun Modr: normally skip it and abandon it with the check line below) [G49.7,18.2 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1071 Longbraid the Grim], [QT304] [G49.8,18.3 Wetlands]
-[OC]|cffffcc00Gear (304):|r both of you take |cff66ff66Fury Ring|r (+6 Str +2 Spi). Shaman: Tranquil Ring (+1 Int +7 Spi) is a near tie on the weights (18.7 vs 17.0) - either; the Gold Lion Shield is for a shield set only
 [O]|cFFFF0000GROUP 3+|r At [TAR1072 Roggo Harlbarrow], [QT87491] [G49.9,18.1 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1073 Ashlan Stonesmirk], [QT88756] [G50.0,18.2 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR271322 Essene Villard], [QT88757] [QA88758 Sentiments of the Lost] [G51.5,9 Wetlands]
@@ -88,7 +81,6 @@ At [TAR1075 Rhag Garmason], [QT632] [QA633 The Thandol Span] [G49.9,18.2 Wetland
 Cross the span into Arathi. Dark Iron Shadowcasters (31-32), Bombardiers (30-31) and a Supplier (all non-elite) stand around the cache: pull them one at a time, casters first. Click the Cache of Explosives - the cache is on the ledge under the south end of the span: drop down from the Arathi end [QC633] [G48.8,88 Arathi Highlands]
 [O]The Waterlogged Letter lies 6-7 units from the cache. TUGs reaches it by jumping off the bridge and collecting it next to the dwarf; click it [QA637 Sully Balloo's Letter] (to Sara Balloo in Ironforge, chapter 24: 2,450 XP and a 7,400-XP chain) [G44.3,92.9 Arathi Highlands]
 Walk back over the span. At [TAR1075 Rhag Garmason], [QT633] [QA634 Plea To The Alliance] [G49.9,18.2 Wetlands]
-[OC]|cffffcc00Gear (633):|r both of you take |cff66ff66Dwarven Guard Cloak|r (+1 Agi +6 Sta) if your cloak has no stats; Swampland Trousers are cloth: vendor
 Cross the span again and run north up Arathi (about 40 units). At [TAR2700 Captain Nials] in Refuge Pointe, [QT634] [G45.8,47.6 Arathi Highlands]
 At flight master [TAR2835 Cedrik Prose], get the [P Refuge Pointe] flight point (chapter 25 flies here) [G45.7,46.1 Arathi Highlands]
 [O]If you are passing Stromgarde anyway: [TAR2805 Deneb Walker] in Stromgarde Keep, about 22 units south-west of Refuge Pointe, sells Expert First Aid - Under Wraps (reads at First Aid 125) and the Manual: Heavy Silk Bandage (reads at 180). The route buys the book in chapter 25; the keep's other quarters are Syndicate and ogre territory (Classic, unverified) [V] [G27.0,58.8 Arathi Highlands]
@@ -108,8 +100,6 @@ At [TAR2096 Tarrel Rockweaver] on the road in, [QT306] [G11.5,52.2 Wetlands]
 [O]|cFFFF0000GROUP 2+|r Kill [TAR2091 Chieftain Nek'rosh] and loot his head [QC474] [G53.5,54.7 Wetlands]
 [O]Click the Tattered Spellbook lying at his feet [QA98223 Old Habits] [G53.5,54.5 Wetlands]
 [O]At [TAR2104 Captain Stoutfist], [QT474] [QT98223] [QA98230 This Land Was Their Land] (235 XP: a word for Howin Kindfeather, offered only with both handed in - chapter 22 walks past him) [G9.9,57.5 Wetlands]
-[OC][A Hunter] |cffffcc00Gear (474 / 98223):|r Ancient War Sword (2H sword 21.7 dps, +9 Str +6 Sta) only if you trained 2H Swords; Barreling Reaper (one-hand axe), Dragonmaw Buckler (shield) and Flamescarred Spellbook (+2 Sta +5 Spi) are not worth a slot - vendor
-[OC][A Shaman] |cffffcc00Gear (474 / 98223):|r Ancient War Sword is a sword (not for shamans); Barreling Reaper (1H axe 16.6 dps) and Dragonmaw Buckler (shield +3 Str +5 Sta) are for a shield set only - otherwise vendor
 
 [OC]|cffffcc00Check:|r the log now carries Sully Balloo's Letter (637, if you took it), Horrors in the Highland (95646), Crimson Crate Delivery (98240, for Howin in chapter 22), Bloom of the Heavens (98209, for Thundris in Auberdine), Highland Hides (98815) and, if you took them, Word to Ironforge (98300), This Land Was Their Land (98230) and Gleaning Our Future (98310: Golm's heart by Hervdana's cave is still missing, chapter 22). If you will not run the Stockade a second time, abandon The Fury Runs Deep [QS378]. Level 30 spells: Darnassus trainers, next chapter
 Take the boat to Auberdine from the Menethil dock (the sign on the pier names the destination) [G8.3,59.1 Wetlands]

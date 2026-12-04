@@ -3,7 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Darkshire hand-ins and Stalvan, then the Sven and Hermit chains walked together in four trips west, plus the Night Watch and Worgen finales. About 39,000 quest XP.]
 [GA Alliance]
 [OC]|cffffffffLevel 27|r  -  you fly into Darkshire with Messenger to Darkshire (145), Crime and Punishment (377) and The Legend of Stalvan (78) in the log, ready to hand in. Hearth = Sentinel Hill and it stays there - nothing in this chapter needs it. About 39,000 quest XP, a little over a level: expect to ding 28 on the third trip west.
-[OC]|cffffcc00The shape of the chapter:|r the Sven chain and the Hermit chain each bounce between Darkshire and the west side (Abercrombie 28,31 - Sven 8,34 - Raven Hill 18,56). One after the other they cost seven round trips; interleaved, four: (1) Abercrombie, Sven, the dirt mound; (2) Abercrombie and Sven again; (3) Raven Hill, Sven, the cemetery ghouls, the ogre crate; (4) Eliza. A run is ~3 minutes each way and Sven's camp has no flight path, so a step that waits for your next pass through town is on purpose.
 
 [OC]|cffffffffDarkshire: hand-ins and Stalvan|r
 At [TAR273 Tavernkeep Smitts] in the inn, [QT78] [QA79 The Legend of Stalvan] [G73.8,44.5 Duskwood]
@@ -14,13 +13,10 @@ At [TAR264 Commander Althea Ebonlocke], [QT97] [QA98 The Legend of Stalvan] [QA5
 At [TAR263 Lord Ello Ebonlocke] in the town hall, [QT145] [G71.9,46.4 Duskwood]
 [O]At [TAR263 Lord Ello Ebonlocke], [QA146 Messenger to Darkshire] (340 XP; the reply goes back to Magistrate Solomon in Lakeshire - hand it in whenever you next pass there, otherwise skip it) [G71.9,46.4 Duskwood]
 At [TAR270 Councilman Millstipe], [QT377] [G71.9,47.8 Duskwood]
-[OC][A Hunter] |cffffcc00Gear (377):|r take |cff66ff66Ambassador's Boots|r (leather +3 Agi +5 Sta +4 Spi) unless your boots already carry Agility. Darkshire Mail Leggings are mail and Town Clerk's Mittens are cloth caster gloves - pass
-[OC][A Shaman] |cffffcc00Gear (377):|r take |cff66ff66Town Clerk's Mittens|r (cloth, +7 Int +3 spell damage - Int feeds Mental Dexterity) only over Gold-flecked Gloves or weaker: they are level with those and below Naga Battle Gloves and Zodiac Gloves; otherwise |cff66ff66Ambassador's Boots|r (leather +3 Agi +5 Sta +4 Spi) if your boots are worse than that. Darkshire Mail Leggings are mail until 40 - pass
 At [TAR633 Elaine Carevin], [QA164 Deliveries to Sven] [QA165 The Hermit] (the two long chains - both are walked together below) [G75.3,48.8 Duskwood]
 [OC]|cFFFF0000GROUP 2+|r |cffffcc00Stalvan Mistmantle|r lives in Manor Mistmantle, 10 units north of town: level 32, ~1,590 HP in the Classic DB (the Forever DB lists no HP and no elite flag, so he is a hard normal mob, not an elite). Classic sources: Curse of Stalvan (-5% to all stats for a minute) and Fetid Breath (nature cone) - unverified on Forever. Two of you at full health are plenty; alone at 27 it is a coin flip
 Kill [TAR315 Stalvan Mistmantle] and loot the Mistmantle Family Ring [QC98] [G77.3,36.2 Duskwood]
 At [TAR265 Madame Eva], [QT98] [G75.8,45.3 Duskwood]
-[OC]|cffffcc00Gear (98):|r shaman: |cff66ff66Ring of Forlorn Spirits|r (+2 Sta +8 spell damage; 16.0 vs Ring of Ruin 12.9 on the weights since the 3 Nov shock buff) - Ring of Ruin (+4 Str +6 Agi; item level 35 - if the tooltip asks for more than your level, carry it until you can wear it) if you rarely shock, and it is the hunter's pick. Crescent of Forlorn Spirits is a one-hander - pass
 
 [OC]|cffffffffTrip 1 west: Abercrombie, Sven, the dirt mound|r  -  ~7 minutes of running, nothing to fight on purpose. The road west passes Raven Hill; Abercrombie's shack and the cemetery lie north of it, Sven's camp is at the far west edge of the zone. Skeletal Horrors and Fiends (level 23-25) wander between Raven Hill and the cemetery - run past them
 At [TAR289 Abercrombie] in his shack, [QT165] [QA148 Supplies from Darkshire] [G28.1,31.5 Duskwood]
@@ -51,7 +47,6 @@ Kill [TAR202 Skeletal Horror] at Brightwood Thicket until you hold 8 Rot Blossom
 Kill [TAR206 Nightbane Vile Fang] and [TAR920 Nightbane Tainted One] in the south-east camp [QC222] [G73,74.5 Duskwood]
 At [TAR663 Calor], [QT222] [QA223 Worgen in the Woods] [G75.8,47.6 Duskwood]
 At [TAR661 Jonathan Carevin], [QT223] [G75.3,49 Duskwood]
-[OC]|cffffcc00Gear (223):|r both of you take |cff66ff66Cloak of the Faith|r (+4 Sta +4 Spi) if your cloak has no stats. Shield of the Faith is a shield (hunters cannot use one and the shaman is two-handed) and the Consecrated Wand is a wand (neither class can use one) - vendor both
 At [TAR273 Tavernkeep Smitts], [QT156] [QA159 Juice Delivery] [G73.8,44.5 Duskwood]
 At [TAR272 Chef Grual] in the inn, [QT90] (2,000 XP; learn the Recipe: Seasoned Wolf Kabob, Cooking 100, and cook the spare flanks) - short of flanks? The next trip west passes the same wolves: hand in on the way back [G73.8,43.5 Duskwood]
 
@@ -77,8 +72,6 @@ At [TAR289 Abercrombie], [QT134] [QA160 Note to the Mayor] [G28.1,31.5 Duskwood]
 
 [OC]|cffffffffDarkshire: the Night Watch and the translation|r
 At [TAR264 Commander Althea Ebonlocke], [QT58] [G73.5,46.8 Duskwood]
-[OC][A Hunter] |cffffcc00Gear (58):|r take the |cff66ff66Quiver of the Night Watch|r (bow) or the |cff66ff66Bandolier of the Night Watch|r (gun), whichever matches your ammo - 12 slots and +11% ranged attack speed; the Gunnysack is just a bag
-[OC][A Shaman] |cffffcc00Gear (58):|r take the |cff66ff66Gunnysack of the Night Watch|r (10-slot bag) if your biggest bag is smaller; the quiver and bandolier are ammo pouches you cannot use
 At [TAR263 Lord Ello Ebonlocke], [QT160] [QA251 Translate Abercrombie's Note] [G71.9,46.4 Duskwood]
 At [TAR268 Sirra Von'Indi], [QT251] [QA401 Wait for Sirra to Finish] [G72.6,47.6 Duskwood]
 [OC]|cffffcc00Timer:|r Sirra needs a moment to finish the translation and the DB gives no length. Use it: repair, restock, do the optional spider kills below if you hold the Dagger, hand in the optional Bow and Dagger, then speak to her again
@@ -93,10 +86,7 @@ At [TAR263 Lord Ello Ebonlocke], [QT252] [QA253 Bride of the Embalmer] [G71.9,46
 Click Eliza's Grave Dirt behind the shack, kill [TAR314 Eliza] and loot The Embalmer's Heart [QC253] [G28.9,30.8 Duskwood]
 [OC]Run back to Darkshire
 At [TAR263 Lord Ello Ebonlocke], [QT253] [G71.9,46.4 Duskwood]
-[OC][A Hunter] |cffffcc00Gear (253):|r take |cff66ff66Darkshire Shoulderguards|r (leather +7 Sta +7 Spi, item level 35); Mantle of Honor is cloth Int. The fixed Crest of Darkshire is a shield - vendor
-[OC][A Shaman] |cffffcc00Gear (253):|r take |cff66ff66Mantle of Honor|r (cloth +7 Int +7 Spi, item level 35 - Int feeds Mental Dexterity) or the leather Darkshire Shoulderguards (+7 Sta +7 Spi) if you want the armor. The fixed Crest of Darkshire is a shield and you are two-handed - vendor
 
-[OC]|cffffcc00Check:|r the log should hold Seeking Wisdom (269, for Bishop Farthing in Stormwind), the optional Messenger to Darkshire (146) if you took it, and what you carried in; every other Duskwood quest is turned in. Level 28 spells wait for Ironforge in the next chapter - Darkshire has no trainers. Next: fly to Stormwind for Bishop Farthing, then the tram to Ironforge
 [OC]Messenger to Darkshire (146) goes back to Magistrate Solomon in Lakeshire, which is off the route from here on: hand it in if you ever detour there, otherwise abandon it [QS146]
 [NX 28-29 Wetlands: Menethil and Whelgar]
 ]], "Forever Shaman 1-30")

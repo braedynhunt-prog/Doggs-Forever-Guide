@@ -2,9 +2,6 @@ Guidelime.registerGuide([[
 [N 11-15 Loch Modan]
 [D Forever Shaman 1-30 (Braedyn)\\Loch Modan first pass: Valley of Kings, Thelsamar, the free Honor Students trip to Ironforge, the north loop, the Call of Fire finale and the south caves.]
 [GA Alliance]
-[OC]|cffffffffLoch Modan 11-15|r
-[OC]|cffffcc00Carry-over log:|r Stout to Kadrell (414), The Reports (291), Old Ironforge Incursion (96393), Call of Fire (94465), plus any unfinished Camping 101.
-[OC]|cffffcc00Launch rule (11-15):|r no shared tags in Forever - on a camped named mob or object INVITE the people standing there (kill credit shares in a party; most drop items don't). If no group forms in ~2 min, tick the step and keep moving; the catch-up line at the end of the chapter says where chapter 16-17 brings you back.
 
 [OC]|cffffffffValley of Kings|r  -  the bunker right outside South Gate Pass
 Outside the bunker at [TAR1089 Mountaineer Cobbleflint], [QA224 In Defense of the King's Lands] [G22.1,73.1 Loch Modan]
@@ -36,7 +33,6 @@ Outside at [TAR1091 Mountaineer Gravelgaw], [QT237] [G23.5,76.4 Loch Modan]
 At [TAR6734 Innkeeper Hearthstove], bind your Hearthstone to [S Thelsamar] [G35.5,48.4 Loch Modan]
 At the bar at [TAR1963 Vidra Hearthstove], [QA418 Thelsamar Blood Sausages] [G34.8,49.3 Loch Modan]
 At [TAR1681 Brock Stoneseeker], [QA6387 Honor Students] [G37,47.8 Loch Modan]
-[OC]|cffffcc00Gold check for the Loch Modan and Ironforge shopping:|r you have about 40s of quest money by now plus what you vendored (Dun Morogh and the loch so far). The list below costs about 95s all in, so expect to buy only the top of it now. Order if short: Strong Fishing Pole and the Longjaw recipe (11s, your food), Journeyman Cooking 5s, Journeyman First Aid 5s + Heavy Linen 1s 5c, firewood 5s, Two-Handed Maces + Axes 20s, the four level-12 spells 32s (Healing Wave 3 and Ancestral Spirit first), bear recipe + spices 3s 50c, Journeyman Fishing 5s, a bag 5s. Anything you cannot afford waits for the chapter 03 Ironforge pass at 15. Sell every grey and unworn white before the tram. Vendor prices here are four times the Wowhead Forever sell price - check at the counter. Auction House in Ironforge: sell the Copper Bars and Ore you still carry in 20-stacks there, never to a vendor (keep 20 bars for a Waylaid Crate: Apprentice Ingots). Light Leather is your Leatherworking skill-up material now - keep every piece.
 [OC]At [TAR1682 Yanni Stoutheart], [V] - buy a bag (Small Brown Pouch 5s) if you still have an empty bag slot, plus 1 Flint and Tinder (1s 32c) and 10 Simple Wood (36c each) for your campfires (Kharanos sells neither); Kat Sampson at the lodge and Aldren Cordon at the dig are the zone's repairers [G35.6,48.4 Loch Modan]
 Next door at [TAR1465 Drac Roughcut] (trade supplies), [V] buy Recipe: Smoked Bear Meat (2s 50c) (Cooking 40, +1 Str - your skill-up food to ~100 from the bears you kill on the north loop) and 10 Mild Spices (10c each); he also stocks Hot Spices, Shiny Baubles and Nightcrawlers for later [G35.6,49.1 Loch Modan]
 [O][A Hunter] Across the road at [TAR1469 Vrok Blunderblast] (gunsmith): switch to Heavy Shot (level 10 ammo, noticeably harder hitting) and carry 600-800; he also sells the Small Shot Pouch if you skipped it. Pet food: Yanni sells bread and cheese [G35.8,43.5 Loch Modan]
@@ -86,7 +82,6 @@ Run east to the Silver Stream Mine; kill kobolds for 12 Tunnel Rat Ears [QC416] 
 Loot 4 Miners' League Crates inside the mine [QC307] [G35.5,24.3 Loch Modan]
 [A Shaman] Kill [TAR1174 Tunnel Rat Geomancer] deeper in the mine for the Fire Tar [QC94466,1] [G35.8,23.8 Loch Modan]
 Back at the dam at [TAR1343 Mountaineer Stormpike], [QT307] [G24.8,18.4 Loch Modan]
-[OC]|cffffcc00Gear:|r take Robe of the Keeper (cloth chest +4 Sta) - Ironheart Chain is mail. Ironplate Buckler only if you want a shield set.
 
 [OC]|cffffffffLevel 13 - the loch islands and the east side|r
 [OC]Follow the north shore east from the dam, then down the east shore to the gnome camp
@@ -98,7 +93,6 @@ Loot Bingles' Screwdriver [QC2038,2] [G48.5,20.5 Loch Modan]
 Loot Bingles' Wrench [QC2038,1] [G49,30 Loch Modan]
 [OC]Swim back southeast to the gnome camp
 At [TAR6577 Bingles Blastenheimer], [QT2038] [G63.6,47.9 Loch Modan]
-[OC]|cffffcc00Gear:|r Bingles' Flying Gloves (leather +2 Agi +2 Int) replace Driving Gloves
 
 [OC]Run south to Ironband's Excavation (the diggers/geomancers are 17-19: stay on the rim)
 At [TAR1344 Prospector Ironband], [QA298 Excavation Progress Report] [G65.9,65.6 Loch Modan]
@@ -111,9 +105,6 @@ Right of the entrance at [TAR1154 Marek Ironheart], [QA385 Crocolisk Hunting] [Q
 Left of the entrance at [TAR1187 Daryl the Youngling], [QA257 A Hunter's Boast] (15 minute timer starts now) [G83.5,65.5 Loch Modan]
 Kill 6 [TAR1194 Mountain Buzzard] on the slopes west of the lodge [QC257] [G75.5,67 Loch Modan]
 At [TAR1187 Daryl the Youngling], [QT257] [QA258 A Hunter's Challenge] (5 Elder Mountain Boars, level 16-17, 12 minute timer - do it in the 16-17 chapter) [G83.5,65.5 Loch Modan]
-[OC][A Shaman] |cffffcc00Gear:|r Daryl's Hunting Bow/Rifle are useless to you - take the rifle to vendor
-[OC][A Dwarf,Hunter] |cffffcc00Gear:|r take |cff66ff66Daryl's Hunting Rifle|r (10.6 dps) and equip it - it doubles your damage until the Calibrated Blunderbuss at 16
-[OC][A Human,Hunter] |cffffcc00Gear:|r Daryl's Hunting Rifle (10.6 dps) is barely ahead of your Militia Bow and would mean carrying shot too - take it to vendor and stay on the bow until the gun at 16
 [OC]At [TAR954 Kat Sampson], [R][V] (keep Crocolisk Meat) [G82.7,64.1 Loch Modan]
 
 [OC]Grind west along the south shore of the loch
@@ -126,9 +117,7 @@ Kill [TAR270693 Daggerfang] - the named crocolisk hunting the east shore near th
 At [TAR1105 Jern Hornhelm], [QT298] [QA301 Report to Ironforge] (hand in at Ironforge in the next chapter) [QA436 Ironband's Excavation] [G37.2,47.4 Loch Modan]
 At the bar at [TAR1963 Vidra Hearthstove], [QT418] - learn the Recipe: Blood Sausage it gives (Cooking 60, +3 Str; the bears, boars and Forest Lurkers of the north loop keep dropping its mats) - it is your skill-up food from 60 to ~110 [G34.8,49.3 Loch Modan]
 At [TAR1340 Mountaineer Kadrell], [QT416] [G34.2,47.8 Loch Modan]
-[OC]|cffffcc00Gear:|r take Burnt Hide Bracers (leather wrist) - Cavalier's Boots are worse than Frosthowl's
 [O]At [TAR1684 Khara Deepwater], [QT86614 Silver of the Waves] (12s) if you found the clip [G40.3,39.3 Loch Modan]
-[OC]|cffffcc00Gear:|r wear the Repurposed Hair Band (cloth wrist +2 Int +2 Spi, Int feeds Mental Dexterity) - it beats the statless Burnt Hide Bracers
 At [TAR49808 Grenhild Darktalon], [QA86667 Snowbound] - do not fill the jar yet, it has a 10 minute timer once filled [G36.4,48.2 Loch Modan]
 [OC]At [TAR1682 Yanni Stoutheart], [V] - Rhapsody Malt for Beer Basted Boar Ribs (Cooking 25: 1 Crag Boar Rib + 1 Malt; learn the recipe from your bag) if Cooking is still under 40 [G35.6,48.4 Loch Modan]
 
@@ -155,14 +144,10 @@ Run straight through the pass and north along the west road to [TAR258043 Norric
 [OC]Grind northwest back to the bunker
 [O]Inside at [TAR1090 Mountaineer Wallbang], [QT263] [G23.5,74.5 Loch Modan]
 [O]At the top at [TAR1092 Captain Rugelfuss], [QT86585] [QA217 In Defense of the King's Lands] (Grawmug + 2 guards, level 17 - group quest, it waits for the 16-17 chapter; 217 is only offered after 263) [G23.2,73.7 Loch Modan]
-[OC][A Shaman] |cffffcc00Gear:|r take Mountaineer's Greataxe (2H axe 11.2 dps +3 Str +4 Sta) and equip it (needs Two-Handed Axes from Buliwyf) - it beats the Coldridge Hammer and your quarterstaff until the Hall of Thanes
-[OC][A Hunter] |cffffcc00Gear:|r Mountaineer's Greataxe (+4 Sta) is a stat stick if you trained Two-Handed Axes in Ironforge, otherwise vendor it; Invader's Mace is unusable
 
 [XP15 Grind the Stonesplinter Valley troggs until level 15 (16 is more comfortable for the dungeon)]
 [OC]|cffffffffLevel 15|r
 [O][A Hunter] Talents 15-16: 2/2 Pathfinding (run speed - you walk everywhere until 40)
 |cFFfff8a3Hearth to [H Thelsamar]|r, then at [TAR1572 Thorgrum Borrelson] |cFFfff8a3Fly to [F Ironforge]|r [G33.9,51 Loch Modan]
-[OC]|cffffffffFinished: Loch Modan first pass|r  -  continue with 15-16 Hall of Thanes
-[OC]|cffffcc00Catch-up:|r anything you deferred for crowds - Bingles' Missing Supplies (the island tools), Twisting the Knife (Daggerfang) - finish it while you grind to 15, before the hearth above, or carry it: chapter 16-17 is Loch Modan again and walks the east shore from the excavation to Farstrider Lodge (Bingles' camp at 63.6,47.9 is on the way, the islands a swim west) with a second Daggerfang step built in
 [NX 15-16 Hall of Thanes]
 ]], "Forever Shaman 1-30")

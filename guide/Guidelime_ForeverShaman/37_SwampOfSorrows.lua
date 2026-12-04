@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\The Swamp of Sorrows from the Harborage and Watcher Biggs: Father Tuttle's escort, Karana's Lost Ones, Noboru, Biggs's caravan-and-driftwood chain to Nethergarde Keep, Galen's escape, the Draenethyst crystals and the Twisted Earth Totems; then a Booty Bay hop for the Bloodsail Buccaneers and Tokal's story. Ends with the gold break.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 37: the Bloodsail quests in Booty Bay need 37 and their Swashbucklers are 41-43; the Swamp quests need 30 and its mobs are 34-41. Under 37 on arrival: do the Swamp first as written (the Booty Bay leg comes last, by when you are 38); if still under 37 at the end, skip the Bloodsail leg (it is self-contained, nothing is carried) and do only Tokal
-[OC]|cffffffffSwamp of Sorrows|r  -  you start in Ironforge where chapter 35 left you, hearth = Thelsamar and it stays there: the Swamp has no Alliance inn (the only one is Horde, in Stonard) and Nethergarde Keep has none. About 37,320 quest XP in all, every quest plain; the only collection with a budget is the shaman's 5 Earth totems. The chapter ends in Booty Bay
-[OC]|cffffcc00Carried in:|r Shaman: Storm, Earth, and Fire (79358, Veyric, chapter 29) holds the Water, Air and Fire totems; the Earth totems drop here. On the Lam (79235, Bibbly F'utzbuckle, chapter 33) is handed in to Tokal in Booty Bay at the end
-[OC][A Shaman] |cffffcc00Training:|r Eldrun first, for the level 36 row if chapter 35 did not buy it; the level 38 row waits for chapter 39d
 
 [OC]|cffffffffIronforge|r  -  Eldrun in the Forlorn Cavern, then the flight master
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train every rank your level allows that the sheet marks must or buy (level 36 row, only what you have not bought: must Earth Shock 5, buys Mana Spring Totem 2, Lesser Healing Wave 3 - 1g each; later: Magma Totem 2, 1g). Nothing new if chapter 35 trained it: skip the stop [G47.1,13.8 Ironforge]
@@ -34,7 +31,6 @@ Open the Caravan Chest for the Wizards' Reagents [QC1421] [G64.5,18.3 Swamp of S
 [OC]Galen walks out of the Fallow Sanctuary; stay close to him. His path is |cffffcc00unverified|r. After the escort, his strongbox in his camp in the central marsh is the hand-in
 Escort Galen out of the Fallow Sanctuary [QC1393] [G65.5,18.2 Swamp of Sorrows]
 Open Galen's Strongbox at his camp [QT1393] (2,850 XP + 85s) [G47.8,39.8 Swamp of Sorrows]
-[OC][A Shaman] |cffffcc00Gear (1393):|r the Visionary Buckler is a shield - not for a two-hander: vendor it (62s 68c)
 
 [OC]|cffffffffThe Harborage and Biggs|r  -  hand-ins, west across the marsh
 At [TAR1776 Magtoor], [QT1389] [QT1392] (2,750 + 2,250 XP) [G26.0,31.4 Swamp of Sorrows]
@@ -62,8 +58,6 @@ At [TAR2487 Fleet Master Seahorn], [QT599] (820 XP) [QA604 The Bloodsail Buccane
 [OC]|cffff0000Warning:|r Bloodsail Swashbucklers are 41-43, three to five levels above you at 38: pull one at a time. They stand along the Wild Shore south of town and north of it; the Charts and Orders sit in the Bloodsail camp south of town
 Kill [TAR1563 Bloodsail Swashbuckler] (10) and take the Bloodsail Charts and the Bloodsail Orders from the camp [QC604] [G27.9,82.3 Stranglethorn Vale]
 At [TAR2487 Fleet Master Seahorn], [QT604] (3,600 XP) [G27.2,77.0 Stranglethorn Vale]
-[OC]|cffffcc00Gold check:|r quest money so far is about 34g 30s if you did every optional quest from chapter 02 on, 24g 90s on the plain quests alone (this chapter: 1g 43s, from Karana, Galen and Crazz). This chapter's shopping was one Cherry Grog (3s 40c)
 [OC]|cffffcc00Gold break:|r the next two chapters take you to 40, and the mount is Apprentice Riding at 100g (Friendly; 94g 74s at Honored) plus a ram at 20g or 40g from Veron Amberstill (which row he sells you is |cffffcc00unverified|r). Farm now if you want to ride at 40; the route works on foot until 43
-[OC]|cffffcc00Check:|r handed in here: This Light of Mine (93585), Draenethyst Crystals (1389), Noboru the Cudgel (1392), Blood of My Blood (93429), Encroaching Wildlife (1396), The Lost Caravan (1421), Galen's Escape (1393), Driftwood (1398), Deliver the First Shipment (1425), On the Lam (79235), Cherry for Your Thoughts? (79236) and The Bloodsail Buccaneers (595, 597, 599, 604). Still carried on purpose: Deliver the Second Shipment (94929, Demar Brant, chapter 38), No Honor Among Thieves (79242, Illari's cache, chapter 39) and, shaman, Storm, Earth, and Fire (79358) with all 20 totems (5 each of Fire, Earth, Water, Air: Veyric, chapter 39). Hearth = Thelsamar. Next: the Riverglades, from Gyll at the Booty Bay flight master (27.5,77.8)
 [NX 37-39 Riverglades]
 ]], "Forever Shaman 30-60")

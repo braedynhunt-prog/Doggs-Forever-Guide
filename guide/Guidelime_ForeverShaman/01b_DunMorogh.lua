@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 6-11 Dun Morogh]
 [D Forever Shaman 1-30 (Braedyn)\\Built 24 Sep 2026 from the Wowhead Forever atlas + Questie Classic data.\\Every step carries explicit coordinates because the Forever quest DB is empty. 17 Oct 2026: quest order fixed against Questie's Forever data (The Great Outdoors before Camping 101, Finding Warmth before Rime's Wrath / Treacherous Cold).]
 [GA Dwarf]
-[OC]|cffffffffDun Morogh 6-11|r  -  Kharanos, Brewnall, Gol'Bolar and the gates. The gear rule, profession and camping notes are at the top of 1-6 Coldridge Valley.
-[OC]|cffffcc00Launch rule (6-11):|r no shared tags in Forever - on a camped named mob, object or cave INVITE the people standing there (kill credit shares in a party; most drop items don't; the invite may also pull you onto the leader's layer, unconfirmed for Forever). If no group forms in ~2 min, tick the step and keep moving; the catch-up line at South Gate brings you back. Crowded spots respawned fast in the beta. Blizzard raised respawn rates for launch (fastest in the starting zones) and will lower them later, so the respawn times quoted in this guide are Classic numbers and will be shorter at first.
 
 [OC]Run north through the tunnel, then northeast along the road toward Kharanos
 [O]Kill [TAR1125 Crag Boar] on the way for 6 [CI2886,6 Crag Boar Rib] and 4 [CI769,4 Chunk of Boar Meat] (for two Kharanos quests) - keep every extra Chunk of Boar Meat and Crag Boar Rib for Cooking (Forever food = stat buff + 5% kill XP for 15 min) [G43,60 Dun Morogh]
@@ -52,7 +50,6 @@ At [TAR1243 Hegnar Rumbleshot], [QT5541] [V] [G40.7,65.1 Dun Morogh]
 Up the mountain at [TAR1266 Tundra MacGrann], [QA312 Tundra MacGrann's Stolen Stash] [G34.6,51.6 Dun Morogh]
 Run back down; wait for [TAR1271 Old Icebeard] (level 11 elite) to patrol away, then loot MacGrann's Meat Locker in the cave [QC312] |cffffcc00launch:|r group or defer [G38.5,53.9 Dun Morogh]
 At [TAR1266 Tundra MacGrann], [QT312] [G34.6,51.6 Dun Morogh]
-[OC]|cffffcc00Gear:|r take Wooly Mittens (cloth hands) - Ironwrought Bracers are mail
 
 [OC]|cffffffffBrewnall Village|r
 At [TAR1375 Marleth Barleybrew], [QA310 Bitter Rivals] [G30.2,45.5 Dun Morogh]
@@ -93,9 +90,7 @@ At [TAR2326 Thamner Pol], [QT96047 Camping 101: First Aid] once First Aid is 20 
 [OC]Grind west back to Brewnall
 At [TAR1375 Marleth Barleybrew], [QT311] [G30.2,45.5 Dun Morogh]
 At [TAR1374 Rejold Barleybrew], [QT319] [QA320 Return to Bellowfiz] [QT315] [QA413 Shimmer Stout] [G30.2,45.7 Dun Morogh]
-[OC]|cffffcc00Gear:|r take Goat Fur Cloak (9 armor) over Bear Shawl
 At [TAR8508 Gretta Ganter], [QT98326] [G31.4,44.6 Dun Morogh]
-[OC]|cffffcc00Gear:|r Frosthowl's Footwarmers (leather boots) - your first boots, equip them
 
 [OC]|cffffffffLevel 9|r
 [OC]Grind northwest to the ground outside Gnomeregan
@@ -105,15 +100,10 @@ Kill 5 [TAR1123 Frostmane Headhunter] and walk to the back of the cave [QC287] |
 
 |cFFfff8a3Hearth to [H Kharanos]|r
 At [TAR1252 Senir Whitebeard], [QT287] [QA291 The Reports] [G46.7,53.8 Dun Morogh]
-[OC][A Shaman] |cffffcc00Gear:|r take Stone Buckler (shield, keep for elites) - Warm Winter Robe has no stats
-[OC][A Hunter] |cffffcc00Gear:|r nothing (shield / statless robe) - vendor
 Run north to [TAR1269 Razzle Sprysprocket], [QT412] [G45.9,49.4 Dun Morogh]
-[OC]|cffffcc00Gear:|r take Driving Gloves (leather) over Wooly Mittens
 
 [OC]Run northeast to Steelgrill's Depot
 At [TAR1378 Pilot Bellowfiz], [QT320] [G49.4,48.4 Dun Morogh]
-[OC][A Shaman] |cffffcc00Gear:|r take Gnarled Short Staff (2H staff 4.3 dps) - big step up from the starting mace; staves need no training, 2H maces and axes do (Ironforge, chapter 02)
-[OC][A Hunter] |cffffcc00Gear:|r take Sharp Axe (1H axe - hunters start with axe skill; the staff needs training) as your stat stick
 At [TAR1377 Pilot Stonegear], [QT313] [G49.6,48.6 Dun Morogh]
 At [TAR1376 Beldin Steelgrill], [QA96408 A Visitor to Dun Morogh] (requires level 9) [G50.4,49.1 Dun Morogh]
 [O]At [TAR5392 Yarr Hammerstone], [QT96046 Camping 101: Mining] once Mining is 20 [G50,50.4 Dun Morogh]
@@ -150,8 +140,6 @@ At [TAR1265 Rudra Amberstill], [QA314 Protecting the Herd] [QA95212 Never Saddle
 [OC]|cFFFF0000GROUP 2+|r Vagash is a level 11 elite in the cave up the hill north of the ranch. Kite him down onto the ranch guards if solo (you need 50% of the damage for credit)
 Kill [TAR1388 Vagash] for the Fang of Vagash [QC314] |cffffcc00launch:|r group or defer [G62.6,46 Dun Morogh]
 At [TAR1265 Rudra Amberstill], [QT314] [G63,49.8 Dun Morogh]
-[OC][A Shaman] |cffffcc00Gear:|r take Coldridge Hammer (2H mace 8.3 dps +1 Str) - it cannot be equipped until you train Two-Handed Maces in Ironforge (chapter 02); stay on your staff until then, and a Sturdy Quarterstaff green (8.9 dps) beats it outright
-[OC][A Hunter] |cffffcc00Gear:|r nothing worth wearing (2H mace / statless leather) - Rancher's Trousers only if you still wear the Dwarven Leather Pants
 
 [OC]Run southeast up the hill overlooking the quarry
 At [TAR264936 Earthseer Farsen], [QT96408] [QA96392 Farsen's Watch] [G64.8,58.4 Dun Morogh]
@@ -188,7 +176,6 @@ At [TAR1960 Pilot Hammerfoot], [QA419 The Lost Pilot] [G83.9,39.2 Dun Morogh]
 Grind northwest and loot A Dwarven Corpse, [QT419] [QA417 A Pilot's Revenge] [G79.7,36.2 Dun Morogh]
 Kill [TAR1961 Mangeclaw] just southwest of the corpse for the Mangy Claw [QC417] |cffffcc00launch:|r group or defer [G78.3,37.8 Dun Morogh]
 At [TAR1960 Pilot Hammerfoot], [QT417] [G83.9,39.2 Dun Morogh]
-[OC]|cffffcc00Gear:|r nothing for either class (1H mace / dagger) - take Compact Hammer to vendor
 
 [OC]|cffffffffSouth Gate|r
 [OC]Run southwest back to the fork, then east through the tunnel to South Gate Outpost
@@ -197,7 +184,5 @@ At [TAR1959 Mountaineer Barleybrew], [QT413] [QA414 Stout to Kadrell] [G86.3,48.
 [A Shaman] In the cave at [TAR257597 Bruegs Kindleborn], [QT94449] [QA94465 Call of Fire] [G87.9,44.8 Dun Morogh]
 [OC]|cffffffffLevel 11|r
 [OC]Run south through the second tunnel of South Gate Pass into Loch Modan
-[OC]|cffffffffFinished: Dun Morogh|r  -  continue with 11-15 Loch Modan
-[OC]|cffffcc00Catch-up:|r anything you deferred for crowds - Tundra MacGrann's Stolen Stash (Old Icebeard), Frosthowl, Operation Recombobulation (Leper Gnomes), Frostmane Hold, Rime's Wrath (Avala), Protecting the Herd (Vagash), Those Blasted Troggs! and The Public Servant (Gol'Bolar), A Pilot's Revenge (Mangeclaw) - finish it now before moving on: the quarry, Amberstill and North Gate are back up this road, the rest is west of Kharanos (hearth = Kharanos). Or carry it: 11-15 Loch Modan's free Ironforge trip at 12 is a 5-minute run from Kharanos down the gate road, and The Reports (291) from Frostmane Hold is handed in on that trip
 [NX 11-15 Loch Modan]
 ]], "Forever Shaman 1-30")

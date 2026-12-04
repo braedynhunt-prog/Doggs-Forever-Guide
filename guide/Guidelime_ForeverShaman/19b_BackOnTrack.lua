@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 28-29 Back on Track]
 [D Forever Shaman 1-30 (Braedyn)\\Shaman only, picked by hand: for a shaman who left the route after Blackfathom, reached 28 in the dungeons and never played chapters 13w-19. Call of Water, the Ironforge trainer and the Stormwind errands that still matter, then back to Astranaar for chapter 20.]
 [GA Alliance]
-[OC][A Shaman] |cffffffffBack on track at 28|r  -  you stand in Darnassus (or anywhere with the hearthstone ready) at level 28 with Call of Water (94499) in the log and the Unfilled Red Waterskin still empty. This chapter takes from chapters 13w-19 only what gives gear or opens a dungeon or class quest: Call of Water and the Water Totem, the trainer, the Stormwind chain that ends in the Seal of Wrynn, and three dungeon pickups. Everything else in those chapters is left behind. Hearth = Sentinel Hill and it stays there
-[OC][A Shaman] |cffffcc00What you need:|r the flight paths of Lakeshire, Thelsamar, Menethil Harbor, Auberdine and Astranaar, silver for the trainer (Mana Spring Totem alone is 40s) and 3 Silk Cloth for the Stormwind chain (Auction House if your bags are short). About two and a half hours, most of it birds, boats and running
 [A Shaman] |cffffcc00Abandon first|r, in the quest log, whichever of these you still hold - they are XP-only leftovers of the chapters you skipped and gate nothing ahead: [QS19 Tharil'zun] [QS115 Shadow Magic] [QS91 Solomon's Law] [QS124 A Baying of Gnolls] [QS161 A Dark Threat Looms] [QS471 Apprentice's Duties] [QS1017 Mage Summoner] [QS343 Speaking of Fortitude]. Keep Call of Water, Tinkmaster Overspark and The Tower of Althalaxx. Then tick this step by hand
 
 [OC][A Shaman] |cffffffffRedridge: Stonewatch Falls|r  -  the falls are in the east, 10 units south of the Tower of Ilgalar. Stonewatch Keep (x 60-66, y 52-60) is all elites: stay on the road north of it. The Shadowhide gnolls on the east road are 22-26 and Morganth's tower (75.0,49.5) is thick with them: the statue lies east of it, walk south from there
@@ -15,7 +13,6 @@ Guidelime.registerGuide([[
 [OC][A Shaman] The DB has no object for the falls; the quest text puts it near the Nightcrawlers, whose only spawns are here. Rohh the Silent (a level 26 rare) also has spawn points in this corner - leave him
 [O][A Shaman] |cFFFF0000GROUP 2+|r Carry on south down the east edge to the corner of the zone and kill [TAR214519 Incinerator Gar'im] for the Broken Staff - a level 23 elite, five or six levels under you, who wanders the camp: the DB has 122 positions for him between 67-73,79-87, so look around the middle of that patch (the Grunts and Outrunners around him are 19-21) [QC95999] [G71.5,84.3 Redridge Mountains]
 [O][A Shaman] Back in Lakeshire at [TAR344 Magistrate Solomon], [QT95999] (2,550 XP) [G24.9,44.5 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear (Gar'im):|r Disjointed Shoes - leather, +12 Attack Power and +5 spell damage: take them. Alacritous Treads are mail (+5 Str +5 Agi) and Incinerator's Boots cloth (+3 Sta +6 Int): pass
 [A Shaman] At [TAR931 Ariena Stormfeather] in Lakeshire, |cFFfff8a3Fly to [F Thelsamar]|r (the game routes it through Stormwind and Ironforge) [G25.5,59.4 Redridge Mountains]
 
 [OC][A Shaman] |cffffffffWetlands: Hervdana, first visit|r  -  Dun Algaz (Dragonmaw orcs, level 19-21), then east to the cave under the southern falls. |cffffcc00Golm|r, a level 32 ELITE elemental: the DB (QuestieDB 1.1.1) lists 79 positions for him, 46 of them inside x64-69, y66-75.5 - the nearest is one unit north of the cave mouth. The quest that kills him wakes him with a Goaz Stone, so he may stand dormant until then (unverified). Look before you cross the last stretch, come in from the south-west along the south edge, and if he is up and close to the door, wait until he has moved north
@@ -76,6 +73,5 @@ Guidelime.registerGuide([[
 [A Shaman] At [TAR352 Dungar Longdrink] on the gate ramp, |cFFfff8a3Fly to [F Menethil Harbor]|r (the game routes it through Ironforge) [G71.0,72.5 Stormwind City]
 [A Shaman] Take the boat to Auberdine from the dock (the sign on the pier names the destination) [G8.3,59.1 Wetlands]
 [A Shaman] At flight master [TAR3841 Caylais Moonfeather], |cFFfff8a3Fly to [F Astranaar]|r [G36.3,45.6 Darkshore]
-[OC][A Shaman] |cffffcc00Check:|r the Water Totem is in your bags and Mana Spring Totem is trained; the Seal of Wrynn is on your finger; the log holds Gyrodrillmatic Excavationators (2928), Power Overwhelming (92489) and A Green Sample (92456). Next is chapter 20, which opens at the Auberdine dock and in Darnassus: skip its steps by hand down to the Astranaar block and start there
 [NX 29-30 Darnassus and Astranaar]
 ]], "Forever Shaman 1-30")

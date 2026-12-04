@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\The neutral goblin port on the Riverglades east coast: Gelinda Coppergleam's Cinderscale quests in the west, then Wharfmaster Whizzbuzz's murloc and Eastsea pirate war (Admiral Lamora and the three boats), the WANTED poster for Trapclaw, Sleebo's marsh-gas tests and Friz Frazzlespark's smuggling quests, which open his Booty Bay and Feathermoon errands. Hearth stays Farholde Keep. Last chapter of round 1.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 41. The highest required level of its quests is 38, but the mobs are the limit: Cinderscale Warriors 41-42, the Eastsea pirates' Bombardiers 43-44 and Raiders 44-45, and Admiral Lamora 45. Under 41: do Gelinda's whelps, Sleebo, the murlocs and Trapclaw first and leave Unchecked Expansion (95122) and Admiral Lamora (95124) for last; if Lamora is still too much, abandon 95124 rather than wait
-[OC]|cffffffffPowderfuse Port|r  -  the neutral goblin port on the east coast of the Riverglades. You start in Farholde Keep after chapter 40, hearth = Farholde Keep and it stays there: the port has no flight path, and every leg here is within ~35 units of it. About 43,900 quest XP on the plain quests and 2g 25s of quest money. Givers and hand-ins come from the DB; the points marked "Wowhead's map" have no position in it
-[OC]|cffffcc00Carried in:|r A Few Furs for Friz (94928) from chapter 38's A Fur Trade: Friz takes it below, but his smuggling quests do not need it (QuestieDB 1.1.1 gives Smuggler's Paradise no prerequisite)
 
 [OC]|cffffffffGelinda Coppergleam|r  -  west first, to the Cinderscale dragonkin. The road from Farholde Keep is not in the data (Watcher Fredericks at Southern Watch, 36.4,75.8, is on the way)
 Ride west from Farholde Keep to Gelinda Coppergleam (road unverified) [G30.2,69.0 Riverglades]
@@ -32,7 +30,6 @@ At [TAR255897 Friz Frazzlespark], [QA95288 Smuggler's Paradise] (3,600 XP: 8 Smu
 Kill [TAR260235 Trapclaw] for Trapclaw's Pincer [QC95254] (~91% - one kill; no pincer: wait for one respawn) [G82.8,51.7 Riverglades]
 [O]Still no pincer after the respawn: abandon WANTED: Trapclaw [QS95254] [G82.8,51.7 Riverglades]
 At [TAR259962 Fimbo Greasemitz], [QT95254] (3,450 XP + 30s) [G79.0,54.2 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95254):|r Undermine Clam Chowder is food (1,338 health over 30 sec, level 35; Well Fed +15 Stamina and +5% kill XP for 15 min since the 23 Nov hotfix): eat it
 
 [OC]|cffffffffThe Eastsea pirates|r  -  north along the shore. Buccaneers and Musketeers camp at 81-89,29-45 (densest at 82-86,40-45); the Raiders (44-45) and the Bombardiers (43-44) hold the western camp round 76-82,30-35 with the Powder Kegs; Admiral Lamora (level 45, not elite) stands at the north end, 90.5,29.4. Buccaneers are 41-42 and Musketeers 42-43. Whizzbuzz releases his quests in steps, so this is three trips from the port: the Buccaneers and Musketeers first
 Kill [TAR257901 Eastsea Buccaneer] and [TAR257910 Eastsea Musketeer] (10 of each) on the pirate shore [QC95119] [G83.5,40.5 Riverglades]
@@ -60,7 +57,6 @@ Loot 8 Marsh Gas Vials from the Marsh Gas Vents south-west of Sleebo (18 vents o
 At [TAR263367 Sleebo Fizzlespout], [QT96063] (2,850 XP) [QA96067 Rock 'em and Sock 'em] (2,350 XP: fight G45-B4G in a stress test of Sleebo's engine; he offers it only when Gaseous Gold is handed in) [G69.5,50.3 Riverglades]
 Fight [TAR263369 G45-B4G] (level 38) beside Sleebo (how the test starts is not in the data) [QC96067] [G69.0,50.1 Riverglades]
 At [TAR263367 Sleebo Fizzlespout], [QT96067] (2,350 XP) [G69.5,50.3 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (96063):|r Riverglades Marsh Gas is a throwable (50% slow and +15 Fire damage taken in 5 yards, 15 sec cooldown): keep it for runners
 
 [OC]|cffffffffThe murloc shore|r  -  south-east to the Eastwind Shore (~20 units). |cFFFF0000Danger:|r Old Rot-Chum (level 42 elite) patrols the shore around 77,73 - keep clear of him. Murloc Warriors are 40-41, Oracles 38-39 and Sand Crawlers 36-37; the murlocs line the shore at x65-79 y57-79, and the steps use their camp at 65-68,73-79
 Kill [TAR256801 Murloc Warrior] and [TAR255898 Murloc Oracle] (8 of each) on the Eastwind Shore [QC95118] [G66.5,76.0 Riverglades]
@@ -71,8 +67,6 @@ At [TAR255897 Friz Frazzlespark], [QT95294] (345 XP) [QA95295 I Know a Guy] (315
 [O]At [TAR255897 Friz Frazzlespark], [QA95296 Shipping and Handling] (315 XP: Wharfmaster Steamfizzle in Tanaris, chapter 46; Wowhead lists a 10s requirement, likely paid at the hand-in, unverified) [G77.2,52.9 Riverglades]
 [O]At [TAR259766 Mika Darby], repair and sell your grey items [V] [G77.8,52.0 Riverglades]
 |cFFfff8a3Hearth to [H Farholde Keep]|r
-[OC]|cffffcc00Check:|r log should hold nothing from Powderfuse Port but Friz's errands. Handed in here: Clear 'em Out (95792), Proof of Profit (95934, unless abandoned at Scaldaron), Terrors From the Deep (95260), Saltwater Savages (95118), Unfriendly Competition (95119), Unchecked Expansion (95122), A Blast Ye Scurvy Dogs! (95123), See Ya, Scallywags! (95165), Admiral Lamora (95124), WANTED: Trapclaw (95254), Gaseous Gold (96063), Rock 'em and Sock 'em (96067), A Few Furs for Friz (94928), Smuggler's Paradise, Smuggler's Special and Smuggler's Bargain (95288, 95293, 95294). Carried out: I Know a Guy (95295, Booty Bay, chapter 45), From Port to Port (95219, Feathermoon, chapter 47) and, if taken, Shipping and Handling (95296, Tanaris, chapter 46). Quest money this chapter: 2g 25s
-[OC]|cffffffffEnd of round 1|r  -  the 30-40 block of the guide ends here at about level 42. Round 2 (levels 42-50) goes on in the next chapter from Farholde Keep: the Krol'dok Stronghold quests are picked up there, then Stormwind, Booty Bay, Tanaris, Feralas, the Hinterlands, Zul'Farrak, the Searing Gorge, Maraudon, Azshara and Un'Goro
 
 [NX 42-43 Riverglades]
 ]], "Forever Shaman 30-60")

@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Back in the Riverglades at 40: Bolder'ok and Dunston's escape, the Twilight's Shroud with Sergeant Riftan and the chapel's water trouble. Ends at Farholde Keep, ready for Powderfuse Port.]
 [GA Alliance]
 [OC]|cffffffffLevel 40|r  -  this chapter wants level 40: Riftan's and Dunston's quests need 38 but are level 42-44, the Shroud's Corrupters are 42 and its Champions 44, the Bolder'ok ogres 41 with Chub'chob (45 elite) and Clugfist (50 elite) beside Gronok. Under 40, finish the level-40 block first
-[OC]|cffffffffFarholde Keep|r  -  you arrive by hearth from Uldaman (chapter 39e); hearth = Farholde Keep and it stays there. A short clean-up: 16 plain quests, about 37,570 quest XP and 30s, every kill target a normal mob (the elites are named below: keep clear). Mounted if you bought the ram in chapter 39d; every leg works on foot. Mail counts from here: the Verger Greaves from chapter 38 go on now
-[OC]|cffffcc00Sources:|r as in chapter 38, givers and hand-ins come from the DB, and the points it lacks come from Wowhead's maps. Chain orders follow the prerequisites QuestieDB 1.1.1 takes from player traces (Brother Lowley and Sister Rowland hand out their chain one quest at a time)
-[OC]|cffffcc00Carried in:|r A Small Favor (94907, from Ashe Amberhall in chapter 38), The Riverglades Report (95315, from Captain Nials in chapter 39) and Saving Marshal Ryan (94887) only if the Field Marshal's Log dropped in chapter 38. A Few Furs for Friz (94928), if you hold it, rides on to chapter 41. Bring 20 Mageweave Cloth for Brother Lowley (chapter 38's note; topped up at the Ironforge Auction House in chapter 39d)
 
 [OC]|cffffffffFarholde Keep pickups|r
 At [TAR257558 Demar Brant], [QT95315] (285 XP, if you took it in chapter 39) [QA94886 The Western Front] (375 XP: find Sergeant Riftan by the Twilight's Shroud in the west) [QA95329 Out in the Field] (285 XP: to Watcher Cornelius at Terral's Watch, on the way north; he offers it since Saving Sunnyglade is in) [G66.7,81.0 Riverglades]
@@ -25,7 +22,6 @@ At [TAR259057 Dunston Willis] at the north end of Bolder'ok, [QT96125] (360 XP) 
 Kill [TAR263749 Gronok the Butcher] (level 44, not elite) for Gronok's Key (~91% - one kill; if it does not drop, wait for one respawn) [QC96126] [G67.6,19.2 Riverglades]
 At [TAR259057 Dunston Willis], [QT96126] (3,750 XP) [QA94927 Dunston Checks Out] (4,650 XP: help him break out of Bolder'ok, then report to Watcher Cornelius) [G68.6,12.8 Riverglades]
 Help Dunston break out of Bolder'ok (an escort: his path and any ambushes are not in the data, unverified) [QC94927] [G68.6,12.8 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (94927, choice):|r take the Prisoner Handwraps (cloth hands, +12 Spi, +15 spell power) over your gloves. One exception: if your gloves are Traveled Gloves and your legs are still Southern Watch Leggings or Triprunner Dungarees, take the Bolder'ok Loincloth (cloth legs, +13 Spi, +9 spell damage) instead. Dunston's Ogre Duster is a one-handed mace: pass
 At [TAR259352 Watcher Cornelius], [QT94927] (4,650 XP) [G59.4,63.8 Riverglades]
 Ride back south to Farholde Keep. At [TAR262031 Sister Rowland], [QT96084] (3,150 XP) [QA96085 Upstream Contamination] (4,300 XP: find and kill whatever fouls the drinking water, back on the plains) [G61.7,83.3 Riverglades]
 
@@ -44,7 +40,6 @@ Summon a [TAR258652 Twilight Thrall] (level 44, not elite) from the conduit in t
 [OC]|cffffcc00Field Marshal's Log:|r the next line is yours only if the Log dropped in chapter 38 and you carry Saving Marshal Ryan (94887); otherwise skip it. Ryan stands 3-4 units north of Kilgar: approach from the east
 [O]Only if you carry 94887: at [TAR257250 Marshal Ryan], [QT94887] (2,100 XP) [QA94892 Dying Wish] (4,200 XP: his crest to Demar Brant) [G26.2,40.4 Riverglades]
 Kill 5 [TAR260995 Ogre Miner] and 5 [TAR260996 Twilight Subjugator] in the cave near the Shroud (the DB puts them at 27.7,36.7, north of the cultists: Ogre Miners 42-43, Twilight Subjugators 41-42; the entrance is not in the data, and Crag'rog (level 42, not elite) stands at 27.7,36.5) [QC96015] [G27.7,36.7 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (96015):|r the Twilight Mine Light (cloth head, +12 Sta, +13 spell power, +4 Mining) is below your Saltseer's Helm or Wild Headdress: vendor it (50s 18c)
 At [TAR258023 Sergeant Riftan], [QT94888] (3,750 XP) [QT94889] (3,750 XP + 30s) [QT96015] (3,600 XP) [G30.4,49.0 Riverglades]
 [O]At [TAR258023 Sergeant Riftan], [QA94890 Bring Me His Head] (5,050 XP at the hand-in, requires level 38: Overlord Kilgar's head - not now: he is killed with the Krol'dok group in chapter 43, and the quest opens Twilight Mementos for the Stronghold) [G30.4,49.0 Riverglades]
 
@@ -52,13 +47,8 @@ At [TAR258023 Sergeant Riftan], [QT94888] (3,750 XP) [QT94889] (3,750 XP + 30s) 
 |cFFfff8a3Hearth to [H Farholde Keep]|r (on cooldown? ride back east past Sunnyglade and Wheeler's Grange) [G30.4,49.0 Riverglades]
 [O]Only if you carry 94892: at [TAR257558 Demar Brant], [QT94892] (4,200 XP). He then offers Delivering Closure, a delivery to Stormwind: leave it for the 40-50 guide's first Stormwind visit [G66.7,81.0 Riverglades]
 At [TAR257591 Ashe Amberhall], [QT94907] (3,750 XP) [QA94984 Tome of Twilight] (4,650 XP at the hand-in, requires level 39: Nar'gurk's Tome of Twilight from Krol'dok Stronghold - chapter 43) [G66.7,81.1 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (96009):|r Lumber Luggers (leather hands, +11 Str) are below your gloves: vendor them (23s 1c)
 At [TAR260070 Bertrand Ironbrow], [QT96009] (2,150 XP) [G63.4,80.5 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (96085):|r the Superior Healing Potion is fixed: keep it
 At [TAR262031 Sister Rowland], [QT96085] (4,300 XP) [G61.7,83.3 Riverglades]
-[OC]|cffffcc00Gold check:|r this chapter's quests pay 30s in all (Carving a Path)
-[OC]|cffffcc00Check:|r handed in here: The Riverglades Report (95315), The Western Front (94886), Out in the Field (95329), Wound Dressings (96081), Doctor's Orderly (96082), Clerical Quarantine (96083), Something's in the Water (96084), Upstream Contamination (96085), High Stakes (96009), In Need of Relief (96125), An Ogre's Captive (96126), Dunston Checks Out (94927), No Soldier Left Behind (94888), Carving a Path (94889), A Miner Problem (96015), A Small Favor (94907), and if taken Saving Marshal Ryan (94887) and Dying Wish (94892). Carried to Krol'dok Stronghold, chapter 43: Tome of Twilight (94984) and, if taken, Bring Me His Head (94890). In the log from chapters 38-40, only if taken: A Few Furs for Friz (94928) for Powderfuse Port in chapter 41. Delivering Closure (94893) is left untaken for the 40-50 guide. Hearth = Farholde Keep
-[OC]|cffffffffNext|r  -  Powderfuse Port on the east coast (chapter 41), from Farholde Keep
 
 [NX 41-42 Powderfuse Port]
 ]], "Forever Shaman 30-60")

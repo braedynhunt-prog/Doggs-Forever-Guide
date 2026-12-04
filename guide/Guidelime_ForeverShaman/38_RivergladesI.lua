@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\The Riverglades, new to Forever: Southern Watch and the Bristle Hills gnolls, Turner's Logging Camp, Farholde Keep (flight point, inn, the chapel and the training grounds), Wheeler's Grange, Terral's Watch and Sunnyglade with the caves beneath it. Then the level-40 block begins with chapter 39 (Arathi via Stormwind).]
 [GA Alliance]
 [OC]|cffffffffLevel 37|r  -  this chapter wants level 37: every quest needs only 36, but the Bristle Hills gnolls are 36-38, the Mudfin Warriors 37-38, the Rog'mar poachers and the lions 38-39 and the Sunnyglade cultists and the cave beneath it 37-41 (Raiders 40, Ritualists 39-41). Under 37: Southern Watch, Farholde Keep, Wheeler's Grange and Terral's Watch come first anyway and Sunnyglade is the last leg, so you meet it at your highest level
-[OC]|cffffffffThe Riverglades|r  -  new to Forever, east of Redridge; the Alliance hub is Farholde Keep in the south-east. About 66,550 quest XP from 33 hand-ins and every kill target is a normal mob (the elites are named below: keep clear). You arrive from Booty Bay with hearth = Thelsamar and bind at Farholde Keep. Rog'mar in the middle of the zone (57-60,43-47) is a Horde town with level-55 guards: every leg goes round it
-[OC]|cffffcc00Sources:|r givers, hand-ins and NPC positions come from the DB; most quest objects have no position in it, and those points come from Wowhead's maps. The order of the chains below follows the prerequisites QuestieDB 1.1.1 takes from player traces: Benjy Wheeler, Sister Rowland, Bertrand Ironbrow and Watcher Cornelius each hand out their next quest only when the one before is handed in
-[OC]|cffffcc00Carried in:|r Deliver the Second Shipment (94929, from Watcher Biggs in chapter 37) is handed in at Demar Brant in Farholde Keep. Shaman: Storm, Earth, and Fire (79358, all four totems) rides on to Veyric in chapter 39
 
 [OC]|cffffffffInto the Riverglades|r  -  Lakeshire is the nearest flight path you know; Farholde Keep's is not known yet, so the first trip is by road. The road east out of Redridge is not in the data: the points below are Lakeshire's flight master and Southern Watch, the first Alliance post; the way between them is unverified
 At [TAR2859 Gyll], |cFFfff8a3Fly to [F Lakeshire]|r (the game routes it through Darkshire) [G27.5,77.8 Stranglethorn Vale]
@@ -20,7 +17,6 @@ At [TAR258935 Curly], [QA94857 If a Tree Falls, and No One Hears...] (300 XP: ge
 At [TAR256438 Halligan Turner] in the camp, [QA94931 Stolen Saws] (2,850 XP: 8 Saw Blades from the Stolen Tools in the Bristle Hills gnoll camps) [G41.0,62.8 Riverglades]
 At [TAR258963 Hurley] beside him, [QT94857] (300 XP) [QA94861 Helping Hands] (3,000 XP: go with Hurley to save Curly; offered when If a Tree Falls is handed in) [G40.7,63.1 Riverglades]
 Go with Hurley to Curly and keep him alive until the quest completes (Wowhead's map draws his walk from the camp to Curly; the event itself is unverified) [QC94861] [G46.0,71.0 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (94861):|r Hurley's Felling Axe (2H axe, 27.73 dps, +7 Str) is below your two-hander (Ravager, Rock Pulverizer or the Defender of Dalaran): take it to vendor (1g 28s 96c); Curly's Chopper is one-handed
 At [TAR256438 Halligan Turner], [QT94861] (3,000 XP) [G41.0,62.8 Riverglades]
 
 [OC]|cffffffffThe Bristle Hills|r  -  west to the gnoll camps (x16-31 y55-68): Mystics 36, Trappers 36-37, Brutes 37-38, most of them at the south-west end round 17-21,67-68
@@ -49,7 +45,6 @@ At [TAR262031 Sister Rowland], [QT95603] (2,150 XP) [QA95613 Keeping the Light O
 At [TAR272437 Marla Bell], the reagent vendor, buy 5 Holy Candle (7s each, 35s total) for Keeping the Light On (the quest pays 30s back) [V] [QC95613] [G62.2,86.0 Riverglades]
 At [TAR262031 Sister Rowland], [QT95613] (2,150 XP + 30s) [QA95615 In Memoriam] (2,150 XP: 3 Memorial Candles on graves in the chapel graveyard) [G61.7,83.3 Riverglades]
 Place the 3 Memorial Candles from the Bundle of Candles on graves in the chapel graveyard (the named memorials at 59.5-60.1,84.6-85.6 are the likely graves, unverified) [QC95615] [G60.0,85.0 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95615):|r take Verger Greaves (mail feet, +7 Str, +8 spell power): a small upgrade over your boots once you train Mail at 40, so carry them until then; the Sacristan Band (ring, +7 Sta) is weaker. The Warding Candle is fixed: keep it (5 charges, removes a Curse and a Disease)
 At [TAR262031 Sister Rowland], [QT95615] (2,150 XP) [G61.7,83.3 Riverglades]
 
 [OC]|cffffffffWheeler's Grange|r  -  Benjy's horse chain, the hay, Sootfur and the river murlocs, then back past the logging camp. The Tracks are not in the DB: their point is from Wowhead's map (the Hay Bales and the Hollow Clam Shell are in it since QuestieDB 1.1.7, at the points below)
@@ -81,7 +76,6 @@ Walk back south to [TAR259352 Watcher Cornelius], [QT94924] (3,000 XP + 25s) [QT
 [OC]|cFFFF0000Danger:|r go round the east side of Rog'mar to the training camps north of it. Blademaster Kaijo, a level-42 elite, stands among the crates on the west side (57-58,37-40) and Mosh'gra (41) at 62,36: keep clear of both
 Kill 12 [TAR256749 Rog'mar Trainee] in the training camps north of Rog'mar (level 38-39, 130 spawns in the DB) [QC95064] [G64.1,34.4 Riverglades]
 Loot 8 Rog'mar Supply Crates in the camps (20 crates x57-63 y32-41 on Wowhead's map) [QC95426] [G59.9,36.3 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95064):|r neither Farholde Horns (mail head, +13 Sta +12 AP) nor the Brute Slayer Band (+6 Int) beats what you wear: take the Horns to vendor (44s 92c)
 At [TAR259352 Watcher Cornelius], [QT95064] (3,000 XP) [QT95426] (3,000 XP) [QT94925] (3,000 XP) [G59.4,63.8 Riverglades]
 At [TAR259352 Watcher Cornelius], [QA95066 The Rog'mar Situation] (1,500 XP: his Rog'mar Report to Demar Brant) [G59.4,63.8 Riverglades]
 At [TAR259352 Watcher Cornelius], [QA94928 A Few Furs for Friz] (300 XP: the Bundle of Lion Pelts to Friz Frazzlespark at Powderfuse Port - carried to chapter 41) [G59.4,63.8 Riverglades]
@@ -101,7 +95,6 @@ At [TAR256831 Apprentice Claire], [QT95643] (3,150 XP) [QT95642] (3,150 XP) [G47
 
 [OC]|cffffffffBack to Farholde Keep|r
 |cFFfff8a3Hearth to [H Farholde Keep]|r (on cooldown? walk south-east past Wheeler's Grange) [G47.6,47.2 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (94877):|r the Neophyte's Wand and the Twilight Carver (1H sword) are both useless to you: take the Carver to vendor (1g 4s 84c). The Rog'mar Situation gives an Orc Bone Bow: vendor it (80s 18c)
 At [TAR257558 Demar Brant], [QT94877] (3,150 XP) [QT95066] (1,500 XP) [G66.7,81.0 Riverglades]
 [O]Only if the Log dropped: at [TAR257558 Demar Brant], [QT94885] (3,150 XP + 25s) [QA94887 Saving Marshal Ryan] (2,100 XP: find Marshal Ryan in the Twilight's Shroud - chapter 40) [G66.7,81.0 Riverglades]
 At [TAR257591 Ashe Amberhall], [QT94879] (3,150 XP) [QT94881] (2,850 XP) [QA94907 A Small Favor] (3,750 XP: summon a Twilight Thrall at a conduit in the Twilight's Shroud and capture it with her Soulstone - chapter 40) [G66.7,81.1 Riverglades]
@@ -109,12 +102,8 @@ At [TAR260080 Ember Bladewhisper], [QT95156] (2,100 XP) [G66.1,79.6 Riverglades]
 At [TAR260070 Bertrand Ironbrow], [QT95943] (2,150 XP; he offers High Stakes now, but it waits for the start of chapter 40) [G63.4,80.5 Riverglades]
 At [TAR263089 Tessa Dawnbright], [QA95561 Apple of My Eye] (1,450 XP: 6 Fresh Apples round the Keep; QuestieDB 1.1.1 has her hold it until Saving Sunnyglade is handed in - graded only medium, so it waits for this pass either way) [G63.8,82.2 Riverglades]
 Pick up 6 Fresh Apples round the Keep (9 spots, x61-66 y81-86 on Wowhead's map) [QC95561] [G63.4,83.4 Riverglades]
-[OC][A Shaman] |cffffcc00Gear (95561):|r the Goldenbark Apple is food (841 health over 27 sec): eat it
 At [TAR263089 Tessa Dawnbright], [QT95561] (1,450 XP) [G63.8,82.2 Riverglades]
 [OC]|cffffcc00Mageweave:|r keep 20 Mageweave Cloth: Brother Lowley's Wound Dressings (96081) opens his and Sister Rowland's chain at the start of chapter 40 (Doctor's Orderly, Clerical Quarantine, Something's in the Water, Upstream Contamination: 10,865 XP with it). Short of 20 by then: chapter 39d reminds you to buy the rest at the Ironforge Auction House
-[OC]|cffffcc00Gold check:|r this chapter's quests pay 1g 15s in all, plus the Field Marshal's Log reward if it dropped
-[OC]|cffffcc00Check:|r handed in here: Deliver the Second Shipment (94929), Eyes for the Watchman (94999), If a Tree Falls (94857), Helping Hands (94861), Stolen Saws (94931), Gnoll Infestation (94678), The Lost Scout (95147), Southern Watch Gnoll Report (95148), My Kingdom for a Horse (94613), Love Thy Neighbor (95330), Bats in the Belfry (95603), Keeping the Light On (95613), In Memoriam (95615), Stuff 'Em and Stick 'Em (95156), Apple of My Eye (95561), Foal Play (94615), Coyote Huntin' (94617), Freshwater Fiends (94614), Wheeler's Fleeing Steeds (94618), Rescue Roundup (94992), Foreman's Plight (95943), Hats Off (94923), Hunting the Hunters (94924), A Fur Trade (94925), Preventative Measures (95064), Rog'mar Supplies (95426), A Feast for Buzzards (95983), The Rog'mar Situation (95066), Saving Sunnyglade (94877), Scraps of Knowledge (94879), Curious Trinkets (94881), Abominable Magics (95642), Indiscriminate Purge (95643). In the log from here: A Small Favor 94907 (the Twilight's Shroud, chapter 40). Only if taken: A Few Furs for Friz 94928 (Powderfuse Port, chapter 41) and Saving Marshal Ryan 94887 (chapter 40). Carried through: shaman Storm, Earth, and Fire 79358 (Veyric, chapter 39), plus No Honor Among Thieves 79242 and Sunken Treasure 670 if you hold them (chapter 39). Hearth = Farholde Keep
-[OC]|cffffffffNext|r  -  Riverglades I is done (a little under level 38 on quest XP). The level-40 block starts now, whatever your level: chapter 39 flies Farholde Keep - Lakeshire - Stormwind, then on to Refuge Pointe
 
 [NX 38-40 Storm, Heed, Tempest]
 ]], "Forever Shaman 30-60")

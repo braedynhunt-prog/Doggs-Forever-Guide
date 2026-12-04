@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 26-27 Redridge and Eastvale]
 [D Forever Shaman 1-30 (Braedyn)\\Lakeshire's wanted posters and Blackrock Bounty, Bellygrub and the optional Rethban mine in the west and north, one long east loop (Stonewatch Keep, the Blackrock camp in the south-east corner, the Tower of Ilgalar, Fangore), then the walk home through Eastvale and the Tower of Azora and a hearth to Sentinel Hill.]
 [GA Alliance]
-[OC]|cffffffffRedridge and Eastvale 26-27|r  -  you start in Stormwind at level ~26 with the Stockade hand-ins done; hearth = Sentinel Hill and it stays there. About 19,100 quest XP from 10 turn-ins on the core route (+2,900 for the optional ore and pendant quests), almost all of it in two loops out of Lakeshire. |cFFFF0000GROUP 2+|r parts: Gar'im and Morganth, and |cFFFF0000GROUP 3+|r for Gath'Ilzogg - 7,950 XP between the three. No HP numbers: the DB has none for any of the elites here.
-[OC]|cffffcc00Carry in:|r What Comes Around... (386, needs the Head of Targorr from the Stockade), Messenger to Westfall (144), Morganth (249) and The Legend of Stalvan (74, the Sealed Crate from chapter 15). |cffffcc00Carry out:|r Messenger to Darkshire (145) and The Legend of Stalvan (78) go to Darkshire in chapter 17, Return to Kristoff (346, optional) to Stormwind in chapter 18, Songblade Search (95772) to the Excavation Site in chapter 22 - a long carry.
 [OC]Your level-26 spells were trained in 26-26 Call of Water or chapter 15 and the next trainer stop is chapter 18. Stock food, water and bandages for the two long loops, repair, and empty your bags
 
 |cFFfff8a3Fly to [F Lakeshire]|r at [TAR352 Dungar Longdrink] on the gate ramp [G71.0,72.5 Stormwind City]
@@ -16,8 +14,6 @@ On the notice board beside the town hall, [QA95999 WANTED: Incinerator Gar'im] (
 [O]On the same board, [QA169 Wanted: Gath'Ilzogg] (|cFFFF0000GROUP 3+|r, a level 26 elite in the middle of Stonewatch Keep with three more elites beside him - read the keep note in loop 2 before you decide; 2,650 XP) [G24.5,46.2 Redridge Mountains]
 At [TAR344 Magistrate Solomon], [QT144] [QA145 Messenger to Darkshire] (1,000 XP: Lord Ello Ebonlocke in Darkshire, chapter 17) [G24.9,44.5 Redridge Mountains]
 At [TAR859 Guard Berton] at the bridge, [QT386] (2,000 XP) [G21.2,46.6 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear:|r Ursine Hammer (2H mace 18.4 dps, +5 Agi +5 Int +5 Spi) - a straight upgrade over the Ruins staff and about level with the Orc Crusher (18.2 dps, +8 Str +4 Sta) on the guide's weights: take it unless you already carry one of those two. Hardened Root Staff (13.6 dps, +9 Spi, +20 spell damage) and Lucine Longsword (1H, 14 dps) are worse
-[OC][A Hunter] |cffffcc00Gear:|r nothing worth wearing: no maces, and the staff's Spirit is wasted. Lucine Longsword (1H sword 14 dps, +3 Sta +3 Spi) only if you use a sword and your melee stick is worse; otherwise take the Ursine Hammer and vendor it
 On the poster by the bridge, [QA180 Wanted: Lieutenant Fangore] (a level 26 gnoll lieutenant in the north-east, not elite, 2,650 XP) [G21.7,46.4 Redridge Mountains]
 At [TAR342 Martie Jainrose] at the west end of town, [QA34 An Unwelcome Guest] (Bellygrub, a level 24 boar - |cff66ff66normal|r: the DB and Wowhead Forever both list him as a normal mob, 1,950 XP) [G16.8,46.3 Redridge Mountains]
 [O][A Hunter] Across the bridge at [TAR3088 Henry Chapal], top up ammo before the loops [G18.8,41.3 Redridge Mountains]
@@ -55,8 +51,6 @@ Kill [TAR703 Lieutenant Fangore] for his paw - |cff66ff66normal|r (level 26, not
 [O]In the town hall at [TAR900 Bailiff Conacher], [QT91] (Solomon's Law, only if it is still in your log from chapter 10) [G24.6,44.3 Redridge Mountains]
 At [TAR344 Magistrate Solomon], [QT95999] [QT180] [G24.9,44.5 Redridge Mountains]
 [O]At [TAR344 Magistrate Solomon], [QT169] (the DB lists no item reward for Gath'Ilzogg, Fangore or Blackrock Bounty) [G24.9,44.5 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear (Gar'im):|r Disjointed Shoes - leather, +12 Attack Power and +5 spell damage: take them. Alacritous Treads are mail (+5 Str +5 Agi) and Incinerator's Boots cloth (+3 Sta +6 Int): pass
-[OC][A Hunter] |cffffcc00Gear (Gar'im):|r Disjointed Shoes - leather, +12 Attack Power and +5 spell damage: take them. Alacritous Treads are mail (+5 Str +5 Agi), which you wear at 40, not now; Incinerator's Boots are cloth: pass
 At [TAR903 Guard Howe] on the road to Three Corners, [QT128] [G26.4,57.9 Redridge Mountains]
 
 [OC]|cffffffffWest into Elwynn|r  -  the road from Three Corners reaches the Eastvale Logging Camp first and the Tower of Azora second; Northshire is the optional last leg
@@ -66,12 +60,9 @@ At [TAR294 Marshal Haggard] in the Eastvale Logging Camp, [QT74] [QA75 The Legen
 Upstairs in his house, open Marshal Haggard's Chest for the Faded Journal Page [QC75] [G85.7,69.5 Elwynn Forest]
 Back with [TAR294 Marshal Haggard], [QT75] [QA78 The Legend of Stalvan] (570 XP: Tavernkeep Smitts in Darkshire, chapter 17) [G84.6,69.4 Elwynn Forest]
 At the Tower of Azora, [TAR313 Theocritus] takes the Pendant of Shadow [QT249] (2,750 XP) [G65.2,69.7 Elwynn Forest]
-[OC][A Shaman] |cffffcc00Gear (Morganth):|r Rose Mantle (cloth shoulders, +5 Int +5 spell damage) scores well above Demonhide Bracers (leather, +3 Str +4 Agi) on the guide's weights: take the Mantle if your shoulders carry less than that, otherwise the Bracers. Shadow Gauntlets are mail: pass
-[OC][A Hunter] |cffffcc00Gear (Morganth):|r Demonhide Bracers (leather, +3 Str +4 Agi) unless Bravo's Armbands or your current bracers are better. Rose Mantle is cloth for casters and Shadow Gauntlets are mail: pass
 [O]At [TAR313 Theocritus], if a Glowing Shadowhide Pendant dropped, right-click it [QA178 Theocritus' Retrieval] and hand it in [QT178] (1,400 XP, and Restoring Balm: a 180 HP heal over 12 seconds, 2 minute cooldown) [G65.2,69.7 Elwynn Forest]
 [O]Northshire Abbey is a 4-minute walk north-west: at [TAR951 Brother Paxton] in the library, [QT347] [QA346 Return to Kristoff] (970 XP now; Kristoff in Cathedral Square, chapter 18, pays 1,950 XP and Wandering Boots, cloth +4 Sta +4 Int). If you skip the detour, abandon Rethban Ore (347) [G49.6,40.4 Elwynn Forest]
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
 At [TAR523 Thor], |cFFfff8a3Fly to [F Darkshire]|r [G56.5,52.6 Westfall]
-[OC]|cffffcc00Check:|r new in the log: Messenger to Darkshire (145), The Legend of Stalvan (78), Songblade Search (95772) and, if you took the detour, Return to Kristoff (346). Next: Darkshire
 [NX 27-28 Duskwood: Sven and the Hermit]
 ]], "Forever Shaman 1-30")

@@ -2,8 +2,6 @@ Guidelime.registerGuide([[
 [N 18-19 Redridge]
 [D Forever Shaman 1-30 (Braedyn)\\Lakeshire hub, the lake, the gnolls south and west, the Blackrock orcs east. The 20-25 Redridge content is in the 20+ chapter.]
 [GA Alliance]
-[OC]|cffffffffRedridge Mountains 18-19|r
-[OC]|cffffcc00Carry-over log:|r The Defias Brotherhood (65) for Wiley, Deadmines quests (167/168/2040), Explosive Consultation (92748), Elmore's Task (1097) if taken.
 
 [OC]|cffffffffThree Corners (west entrance)|r
 [OC]|cffffcc00Merchant camp (new in Forever):|r just inside the zone line at 10,72, the Azeroth Commerce Authority caravan - Supply Officer [TAR256390 Marcy Baker] (9.7,70.9) takes filled Waylaid Crates (A Sealed Crate) for 5-30 Merchant's Favor each by crate tier and no money (the paid A Full Shipment hand-ins belong to the capital Supply Officers); reading your first crate's label starts Shipping Label, 660 XP and 50 Favor at Marcy once - a pattern on its own (Wowhead Forever, 6 Nov). A dropped Waylaid Crate becomes a category crate when you read its label, and those are tradeable: the Ironforge AH had them at 4-22s on 6 Nov (Apprentice Herbs 11s plus about 2s of Silverleaf to fill it, Ore 12s plus about 4s of Copper Ore, Textiles 17s plus 20 Light Leather), so a 30-Favor pattern is about 3-6 bought-and-filled crates, 40-80s, when drops run short. Fill Ingots with the 20 Copper Bars you carry, Textiles with Light Leather only after your skill-ups; buy the Belt (skill 60) and Gloves (75) patterns here first; [TAR256734 Daniel Stitchsong] (10,72.4) sells six |cff66ff66Totemic Leather|r patterns for 30 Merchant's Favor each (Wowhead Forever vendor list, 6 Nov; the patterns bind on pickup) - Belt (skill 60, req 12, +4 Str +3 Sta +4 spell), Gloves (75, req 15, +4 Str +3 Sta +5 spell), Boots (85, req 17, +5 Str +4 Sta +6 spell), Hood (100, req 20), Tunic (110, req 22), Leggings (125, req 25); each piece also needs Pristine Leather (2/2/3/4/6/8) and Sulfuric Acid (1/2/3/4/6/8; Alchemy 40: 2 Pyrite + 1 Empty Vial each) - both about 4s apiece on the Ironforge AH on 6 Nov, so buy them. He does NOT sell the three Pristine-free pieces: |cff66ff66Armor|r (skill 75, req 15, +7 Str +3 Sta +3 Int +6 spell: 16 Light Leather, 2 Cured Light Hide, 1 acid), |cff66ff66Pants|r (100, req 20, +9 Str +4 Sta +4 Int +7 spell: 8 Medium Leather, 4 Cured Light Hide, 2 acid) and Helm (125, req 25, +13 Sta +12 spell: 12 Medium Leather, 2 Cured Medium Hide, 3 acid; the finished helm also drops in Blackfathom and the Stockade) - the Armor pattern is a bind-on-pickup drop from Oggleflint in Ragefire Chasm, a Horde dungeon (QuestieDB 1.0.11, 6 Nov), checked at Fimble in chapter 02; no Pants or Helm pattern exists. Brawler's Leather is the Str/Agi version: same skills and Pristine Leather, Shadowgem in place of the acid - plus [TAR256730 Stondry Darkhammer] (10.2,74.2) for Blacksmithing plans and Alchemy/Enchanting/Engineering/Tailoring/Cooking vendors, and [TAR258878 Auctioneer Quickcoin] (9.4,71.8): an auction house without the trip to Stormwind [G10.2,72.0 Redridge Mountains]
@@ -58,8 +56,6 @@ Loot 10 Stolen Supplies and 8 Stolen Weapons from the Blackrock camps south of S
 
 [OC]Run back to Lakeshire
 At [TAR341 Foreman Oslow], [QT89] [G27.0,48.6 Redridge Mountains]
-[OC][A Shaman] |cffffcc00Gear:|r take |cff66ff66Smith's Trousers|r (leather legs +4 Str +4 Agi) - they beat Frontier Britches and Deepgrave Trousers, 11.4 vs 8.6 / 5.5; Riding Gloves (cloth +3 Agi +3 Int) to vendor
-[OC][A Hunter] |cffffcc00Gear:|r Smith's Trousers (+4 Str +4 Agi) only if you have neither Direhammer Leggings nor Deepgrave Trousers; Riding Gloves (cloth +3 Agi +3 Int) only if you still wear the Driving Gloves
 At [TAR382 Marshal Marris], [QT20] [QT98387] [QA115 Shadow Magic] [QA19 Tharil'zun] (both level 23-25 - 20+ chapter) [G28.4,49.0 Redridge Mountains]
 [O]At [TAR381 Dockmaster Baren], [QT127] [G22.6,47.4 Redridge Mountains]
 [O]West of the inn at [TAR343 Chef Breanna], [QT92] [G17.6,43.8 Redridge Mountains]
@@ -68,6 +64,5 @@ At [TAR382 Marshal Marris], [QT20] [QT98387] [QA115 Shadow Magic] [QA19 Tharil'z
 [OC]|cffffffffLevel 19 - off to the Deadmines|r
 [OC]Log check before you leave: The Defias Brotherhood (132) for Gryan, Messenger to Stormwind (120), The Price of Shoes (118), Explosive Consultation (92748), Collecting Memories (168), Oh Brother (167), Underground Assault (2040), Elmore's Task (1097) if taken.
 At [TAR931 Ariena Stormfeather], |cFFfff8a3Fly to [F Stormwind]|r [G25.5,59.4 Redridge Mountains]
-[OC]|cffffffffFinished: Redridge|r  -  continue with 19-20 Stormwind & Deadmines
 [NX 19-20 Deadmines]
 ]], "Forever Shaman 1-30")

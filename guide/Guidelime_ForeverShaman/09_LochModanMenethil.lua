@@ -104,6 +104,5 @@ Run back west to Menethil. At [TAR1480 Caitlin Grassman], [QT98282] [G11.9,58.8 
 [O]At [TAR2094 James Halloran], [QT471] - |cffffcc00Gear:|r Resilient Poncho (cloak +5 Sta) if your cloak has no stats; Malleable Chain Leggings are mail: pass. The reward Recipe: Crocolisk Gumbo (Cooking 120) is a skill-up filler for your Tender Crocolisk Meat + Hot Spices [G8.6,55.7 Wetlands]
 
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
-[OC]|cffffcc00Check:|r log should hold A Friend of the Family (98190), Cleansing the Eye (293) if you did the Third Fleet, Apprentice's Duties (471) if you skipped the bay (its skins are only in the north bay), shaman Call of Water (94499), plus Researching the Corruption (1275), Remember That I Love You (95161), Messenger to Stormwind (121), The Price of Shoes (118), Shadow Magic (115), Tharil'zun (19) and shaman Knowledge in the Deeps (971). Next: at Thor on Sentinel Hill fly to Stormwind
 [NX 22-23 Redridge]
 ]], "Forever Shaman 1-30")

@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Southshore in the Hillsbrad Foothills: the Down the Coast chain, the Hoard and Brewer deliveries and the turtle bisque, optional yeti, Syndicate and Crushridge extras, then the flight to Ironforge.]
 [GA Alliance]
 [OC]|cffffffffLevel 30|r  -  you step off the Menethil boat at Southshore with the Excavation Site behind you; hearth = Sentinel Hill and it stays there (nothing here needs it). Southshore is the best quest hub of the 30s and every core mob is a plain non-elite: ~14,000 quest XP on the core loops and up to ~23,000 with the optional extras. The Murloc Heads and the Turtle Meat have no drop rate in the DB, so each carries a budget below. You ding 31 around Gnomeregan (chapter 24).
-[OC]|cffffcc00Carried on:|r the three City of Dalaran lead-ins (92456 and 92489 from chapter 15, 92432 here) ride on to the 30-40 guide. Reassignment (563) and, if you take it, Return to Milton (542) are handed in at Stormwind in chapter 25.
-[OC]|cffffcc00Skipped on purpose:|r Talk of the Town (98463, Barkeep Kelly: 265 XP, an errand to Booty Bay), A Lack of Virtue (98459, Tom Half-fish: 165 XP, to Menethil, which the route does not revisit) and Foreboding Plans / Noble Deaths (510, 512: the Syndicate mobs for the rings are level 35-39).
-[OC]|cffffcc00Training:|r nothing in Southshore trains you; the level-30 spells wait for Ironforge (chapter 24).
 
 [OC]|cffffffffSouthshore|r  -  the flight path is already known (chapter 08), so there is nothing to do on the dock. Every giver stands within 8 units of the flight master (49.3,52.3); Captain McManus is 4 units north-west of it
 At [TAR2228 Lieutenant Farren Orinelle], [QT98219] [QA536 Down the Coast] (1,850 XP, requires level 25: 10 Torn Fin Tidehunters and 10 Torn Fin Oracles on the Western Strand, |cff66ff66normal|r. If you never got The Shamed Lieutenant in Stormwind, just accept Down the Coast) [G51.5,58.4 Hillsbrad Foothills]
@@ -61,6 +58,5 @@ Walk to the mouth of the yeti cave (entrance position Classic, unverified) [G45,
 
 [OC]|cffffffffLeaving Southshore|r  -  on to Ironforge for chapter 24 (Gnomeregan)
 At [TAR2432 Darla Harris], |cFFfff8a3Fly to [F Ironforge]|r (the game routes it) [G49.3,52.3 Hillsbrad Foothills]
-[OC]|cffffcc00Check:|r handed in here: Down the Coast to Stormwind Ho! (536, 559, 560, 561, 562), Brewer's Trade (98071), Hillsbrad's Hoard (98059), The Shamed Lieutenant (98219) and the bisque (555) if the meat dropped. Still open for Stormwind in chapter 25: Reassignment (563) and, if you took the group block, Return to Milton (542); shaman: Hints of a New Plague? (659) if you took it, for Quae in Arathi. Next: Ironforge, level-30 spells and the Gnomeregan quests
 [NX 30-31 Gnomeregan]
 ]], "Forever Shaman 1-30")

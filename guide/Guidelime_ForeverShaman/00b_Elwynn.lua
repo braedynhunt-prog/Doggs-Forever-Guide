@@ -2,13 +2,10 @@ Guidelime.registerGuide([[
 [N 6-11 Elwynn]
 [D Forever Shaman 1-30 (Braedyn)\\Human 6-11: Goldshire, Fargodeep and the southern farms, Crystal Lake, the east side (Azora, Eastvale, Jasperlode), Westbrook, the hunter's pet at 10, then Stormwind, the tram, and the Dark Iron chain through Dun Morogh into Loch Modan. 17 Oct 2026: quest order fixed against Questie's Forever data (A Net Disaster before Slimy Menace, Delicate Instruments 1 before 2); Bounty on Murlocs dropped (needs Deliver Thomas' Report first).]
 [GA Human]
-[OC]|cffffffffElwynn 6-11|r  -  four loops out of Goldshire, then the tram. Set your hearth here and come back to it.
-[OC]|cffffcc00Launch rule (6-11):|r no shared tags in Forever - on a camped named mob or object INVITE the people standing there (kill credit shares in a party; most drop items don't; the invite may also pull you onto the leader's layer, unconfirmed for Forever). If no group forms in ~2 min, tick the step and keep moving; the catch-up line before you leave Goldshire brings you back. Crowded spots respawned fast in the beta. Blizzard raised respawn rates for launch (fastest in the starting zones) and will lower them later, so the respawn times quoted in this guide are Classic numbers and will be shorter at first.
 
 [OC]|cffffffffGoldshire|r
 At [TAR240 Marshal Dughan] in front of the town hall, [QT54] [QT91772 Shhh! We're Hunting Kobolds] [QA91775 Book Return] [QA62 The Fargodeep Mine] [G42.1,65.9 Elwynn Forest]
 In the inn at [TAR295 Innkeeper Farley], [QT2158], bind your Hearthstone to [S Goldshire] [G43.8,65.8 Elwynn Forest]
-[OC]|cffffcc00Gear:|r Rest and Relaxation: take the Refreshing Spring Water
 At [TAR1430 Tomas] (cook, inside the inn), learn Cooking - this also gives you the Basic Campfire - then [QT96626 Camping 101: Cooking] [G44.4,66 Elwynn Forest]
 At [TAR2329 Michelle Belle] upstairs in the inn, learn First Aid [G43.4,65.5 Elwynn Forest]
 [A Hunter] At [TAR251507 Josephine Carson] (hunter trainer, west end of the village), [T] train (level 6: Arcane Shot, Hunter's Mark) [G41.2,66.2 Elwynn Forest]
@@ -48,7 +45,6 @@ Kill [TAR327 Goldtooth] (level 8 named kobold, deep in the mine) [QC87] |cffffcc
 Kill Nimsy for "Fun with Elementals": from the big room go east and up the stairs to the north - he is the other named kobold, not Goldtooth [QC91775,1] |cffffcc00launch:|r group or defer - but get him before the Goldshire hand-in at 8: Rare Books (the Militia Bow) hangs on it [G41,79 Elwynn Forest]
 [O]If a quest called A Taste of Darkness is offered in or near the mine, take it - 840 XP for scouting Fargodeep, which you are doing anyway
 At [TAR246 "Auntie" Bernice Stonefield], [QT87] [G34.5,84.2 Elwynn Forest]
-[OC]|cffffcc00Gear:|r Goldtooth: nothing (cloth) - vendor
 [OC]|cffffffffLevel 8|r
 [OC]Run back north to Goldshire
 At [TAR253 William Pestle], [QT60] [QA61 Shipment to Stormwind] [QT107] [QA112 Collecting Kelp] [G43.3,65.7 Elwynn Forest]
@@ -62,7 +58,6 @@ At [TAR240 Marshal Dughan], [QT91775 Book Return] [QA91777 Rare Books] [QT62] [Q
 [OC]|cffffffffStormwind trip (level 8)|r  -  790 XP, the quiver and the flight point; 5 minutes each way
 [OC]Take the road north out of Goldshire to the city gate, then straight ahead into the Trade District
 At [TAR279 Morgan Pestle] in Pestle's Apothecary (left side of the Trade District as you come in), [QT61] [G63.2,74.4 Stormwind City]
-[OC]|cffffcc00Gear:|r take the Elixir of Minor Strength x2 to sell, or the Oil of Olaf - none of it matters
 [O][A Hunter] At [TAR1297 Lina Stover] (bow and gun merchant, Trade District canal side): buy a |cff66ff66Small Quiver|r (8 slots, +10% ranged attack speed - it goes in a bag slot), 400 Rough Arrows, and the Hornwood Recurve Bow (4.3 dps, level 3) if you are still on your starting bow. Sharp Arrows (level 10 ammo) are sold here too - remember it for later [G58.8,68.7 Stormwind City]
 At flightmaster [TAR352 Dungar Longdrink] on the gate ramp, get the [P Stormwind] flightpoint [G71.0,72.5 Stormwind City]
 [OC]Run back to Goldshire (or hearth if it is up)
@@ -97,7 +92,6 @@ At [TAR248248 Blixie Fitzwink], [QT91725 Stolen Enchanting Supplies] [G63.2,72.4
 [OC]|cffffffffLevel 10|r
 Kill 8 [TAR118 Prowler] and 5 [TAR822 Young Forest Bear] in the woods west of the bridge [QC52] [G73,66 Elwynn Forest]
 At [TAR261 Guard Thomas], [QT71] [QA39 Deliver Thomas' Report] [QT52] [G74,72.2 Elwynn Forest]
-[OC]|cffffcc00Gear:|r Protect the Frontier: take what fits, it is all statless. (Bounty on Murlocs is skipped: in Forever it only opens after Deliver Thomas' Report is handed in at Goldshire, and you do not come back east.)
 [OC]Follow the river south from the bridge for Ormin's tools
 Loot the Waterlogged Saw by the second big rock (74.3,76.3), the Waterlogged Axe (77,82) and the Waterlogged Toolbox at the boat (77,86) [QC91733] [G74.3,76.3 Elwynn Forest]
 [OC]West to Brackwell Pumpkin Patch
@@ -141,12 +135,10 @@ At [TAR963 Deputy Rainer], [QT11] [G24.2,74.5 Elwynn Forest]
 [OC](Hearthstone still on cooldown from loop 3? Goldshire is a 3-minute run east)
 [O]At [TAR240 Marshal Dughan], [QT176] - take the Footman Tunic (leather +1 Agi +2 Sta) if your chest is still a starting piece, otherwise the Balanced Fighting Stick (staff +2 Agi +2 Sta) as a stat stick if you can use staves [G42.1,65.9 Elwynn Forest]
 [A Hunter] At [TAR251507 Josephine Carson], [T] train anything you missed [G41.2,66.2 Elwynn Forest]
-[OC]|cffffcc00Catch-up (Elwynn):|r anything you deferred for crowds - Goldtooth, Fun with Elementals (Nimsy), Stolen Enchanting Supplies, Princess Must Die!, Applejack Still, Wanted: "Hogger" - finish it now, this is your last pass of Goldshire: Fargodeep and the Stonefield farm are 5 minutes south, Brackwell, Stone Cairn Lake and Blixie at Azora east, Hogger's camps west past the garrison
 
 [OC]|cffffffffStormwind, the tram, and the Dark Iron chain|r  -  this is how you join the Dwarves' route in Loch Modan
 [OC]Take the road north; the Northshire Valley entrance is on the right about halfway to the city
 In the abbey library at [TAR951 Brother Paxton], [QT91777 Rare Books] [G49.4,40.4 Elwynn Forest]
-[OC][A Hunter] |cffffcc00Gear:|r take the |cff66ff66Militia Bow|r (9.5 dps +1 Agi) and equip it - your bow until the Hall of Thanes gun at 16
 [OC]Back to the road and north to Stormwind; from the gate, the Dwarven District is the north-east quarter (follow the canal right)
 [O][A Hunter] In the Dwarven District, [TAR5515 Einris Brightspear] and the two trainers beside him teach hunters; [TAR5510 Thulman Flintcrag] (62,36.6) sells shot and a Small Shot Pouch - you do not need those until 16 [G67.3,36.3 Stormwind City]
 [OC]Take the Deeprun Tram (the big building at the back of the Dwarven District) to Ironforge [G73.1,49.2 Stormwind City]
@@ -163,7 +155,5 @@ Use the Dark Iron Map to start [QA96391 Underground Map] [G77,60.5 Dun Morogh]
 At [TAR264936 Earthseer Farsen], [QT96390] [QT96391] [QA96393 Old Ironforge Incursion] [G64.8,58.4 Dun Morogh]
 [OC]|cffffcc00Old Ironforge Incursion|r is the Hall of Thanes dungeon quest (level 16) and rewards the |cff66ff66Calibrated Blunderbuss|r (gun 16 dps) - the reason you came this way. It sits in your log until the 15-16 chapter.
 [OC]Run east along the road past the quarry to the fork, then east through the tunnel to South Gate Outpost, and south through the second tunnel of South Gate Pass into Loch Modan [G86.3,48.8 Dun Morogh]
-[OC]|cffffffffFinished: Elwynn|r  -  continue with 11-15 Loch Modan (you arrive at the bunker just outside the pass, exactly where the Dwarves do)
-[OC]|cffffcc00Catch-up:|r nothing on the Dun Morogh leg is crowd-tagged. Elwynn steps still open (Goldtooth, Nimsy, Stolen Enchanting Supplies, Princess, Applejack Still, Hogger) were due at Goldshire before the tram - carry them: chapter 17-18 Westfall walks Stormwind -> Goldshire -> Westfall (Dughan is on the road, the Stonefield farm 5 minutes south), or abandon them
 [NX 11-15 Loch Modan]
 ]], "Forever Shaman 1-30")

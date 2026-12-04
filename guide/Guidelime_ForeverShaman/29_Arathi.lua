@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Refuge Pointe and Go'Shek Farm: Northfold Manor, Dutiful Steps in Stromgarde, the Hints of a New Plague? chain to its Southshore end, Storm, Earth, and Fire from Veyric, an optional group run on the Stromgarde elites, and the Aerie Peak detour for the shaman trainer and Expert Leatherworking.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 32 (Dutiful Steps and Ground to Keep need 32; the rest need 30). You arrive at about 31.9: if you are still 31, Northfold Manor comes first anyway (its Syndicate are level 30-32) and you will be 32 before Stromgarde. The one hard fight is the |cFFFF0000Forsaken Courier|r: she and her four Forsaken Bodyguards are all level 35 and walk together, so you pull five mobs three or four levels above you - they hit harder, you miss more and you cannot pull her alone. That is why the route leaves her for last, at 32-33: pull from range on open ground, Earthbind Totem down, Frost Shock the runners, and invite anyone else on the road. If it goes badly, let her walk on and catch her next pass (her loop runs from Go'Shek Farm west to Thoradin's Wall and back)
-[OC]|cffffcc00Start:|r Southshore after the City of Dalaran (chapter 28); hearth = Southshore and it stays there (Refuge Pointe has no innkeeper in the DB). About 14,550 quest XP on the plain quests and 10,650 more with the optional group block; the only quest money is Ground to Keep's 45s
-[OC][A Shaman] |cffffcc00Training:|r Farseer Maret Firetend in Aerie Peak, at the end of this chapter, trains shamans at Eldrun's prices: your level 32 and 34 ranks are bought there
 
 [O]Did not take and hand in Hints of a New Plague? (659) in chapters 23 and 25? It opens the Go'Shek chain: at [TAR2711 Phin Odelic], [QA659 Hints of a New Plague?] (1,300 XP, requires level 30: find Quae at Go'Shek Farm) [G50.4,59.0 Hillsbrad Foothills]
 [OC]|cffffffffRefuge Pointe|r  -  one direct flight; Captain Nials and the Wanted Board stand beside the flight master
@@ -39,15 +37,12 @@ At [TAR2782 Caretaker Alaric], [QT92872] (2,850 XP) [G29.0,59.7 Arathi Highlands
 [O]|cFFFF0000GROUP 3+|r Kill [TAR2590 Syndicate Conjuror] (3) and [TAR2588 Syndicate Prowler] (6) in the same courtyard [QC92867] [G27.7,63.8 Arathi Highlands]
 [O]|cFFFF0000GROUP 3+|r West in the ogre half, kill [TAR2569 Boulderfist Mauler] (5) and [TAR2558 Witherbark Berserker] (3; only three spawn, at 23-24, 65-66) [QC92867] [G21.7,66.5 Arathi Highlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR219 Groundskeeper Lomar], [QT92867] (3,000 XP, 45s) [G27,57 Arathi Highlands]
-[OC][A Shaman] |cffffcc00Gear (92867):|r |cff66ff66Old Leather Jacket|r (leather chest +15 Str +2 Agi +2 Sta) - a small upgrade over Snapbrook Armor or Totemic Leather Armor; keep Raptorbane Armor if you mostly kill beasts. Stromgarde Hood (cloth head +8 Sta, +110 armor, +0.5% hit) is never an upgrade
 
 [OC]|cffffffffBack east: the courier|r  -  leave Stromgarde north-east for Refuge Pointe. The Forsaken Courier and her four bodyguards walk the road between Go'Shek Farm and Thoradin's Wall, passing south of Refuge Pointe; her spawn point is on that road south-west of the farm. All five are level 35: read the level check at the top before you pull
 Kill [TAR2714 Forsaken Courier] (and her four [TAR2721 Forsaken Bodyguard]s, level 35) for the Sealed Folder (~78%; no folder: catch her next pass) [QC658] [G52.5,61.5 Arathi Highlands]
 At [TAR2700 Captain Nials], [QT681] (2,500 XP) [G45.8,47.6 Arathi Highlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR2700 Captain Nials], [QT685] (3,900 XP) [G45.8,47.6 Arathi Highlands]
-[OC][A Shaman] |cffffcc00Gear (685):|r |cff66ff66Arathi Armbands|r (leather wrist +7 Str +5 Agi) - they replace the Bands of Serra'kis. War Rider Bracers are mail and the Rod of Sorrow is a wand: pass
 [O]|cFFFF0000GROUP 3+|r At [TAR2700 Captain Nials], [QT684] (3,750 XP) [G45.8,47.6 Arathi Highlands]
-[OC][A Shaman] |cffffcc00Gear (684):|r |cff66ff66Wild Headdress|r (leather head +11 Int, +12 spell damage) - take it unless you wear the Geomancer Headdress from Razorfen Kraul. Arcane Runed Bracers (cloth wrist +1 Sta, +9 spell damage) lose to the Arathi Armbands; Stromgarde Bracers are mail
 
 [OC]|cffffffffGo'Shek Farm again|r  -  14 units east of Refuge Pointe; west edge again
 At [TAR2712 Quae], [QT658] (2,800 XP) [QA657 Hints of a New Plague?] (speak to Kinelory beside her) [G60.2,53.9 Arathi Highlands]
@@ -59,7 +54,6 @@ At [TAR2712 Quae], [QT660] (2,850 XP) [QA661 Hints of a New Plague?] (3,550 XP: 
 [OC]|cffffffffSouthshore|r  -  hearth back (bound in chapter 27). Hearth on cooldown? Walk 14 units west to Refuge Pointe and fly to Southshore from Cedrik Prose (45.7,46.1) instead
 |cFFfff8a3Hearth to [H Southshore]|r
 At [TAR2711 Phin Odelic], [QT661] (3,550 XP) [G50.4,59.0 Hillsbrad Foothills]
-[OC][A Shaman] |cffffcc00Gear (661):|r neither is an upgrade (Dustfall Robes are cloth chest +8 Sta, +13 spell damage; Lightstep Leggings leather legs +13 Agi +5 Sta): take the Leggings and sell them, they sell for more
 
 [OC]|cffffffffAerie Peak|r  -  the Wildhammer town in the Hinterlands has a shaman trainer and the Expert Leatherworking trainer, and its flight point is new to you, so the first trip is on foot. The road is the Classic one, |cffffcc00unverified|r on Forever. Do not take the road north out of Arathi: it runs past Hammerfall's level 50 guards
 Walk north-east out of Southshore across the Hillsbrad Fields and through the eastern hills past Durnholde Keep (Syndicate 20-22, Elder Gray Bears and Giant Moss Creepers 24-26: grey or green to you) to the Wildhammer post of Granistad and Kurdros (friendly), at the foot of the pass into the Hinterlands [G84.2,32.8 Hillsbrad Foothills]
@@ -68,6 +62,5 @@ At flight master [TAR8018 Guthrum Thunderfist], get the [P Aerie Peak] flight po
 [A Shaman] At [TAR270263 Farseer Maret Firetend], [T] train the ranks your level allows that you did not buy in Ironforge in chapter 27 (level 32 - must: Lightning Shield 4, 80s; buys: Windfury Totem 1, Healing Wave 6, 80s each; Fire Nova 3, 73s 68c; later: Purge 2, Lightning Bolt 6, 80s each; level 34 - later: Frost Shock 2, 90s). She has no Ghost Wolf; the Wowhead list says she trains like Eldrun, |cffffcc00unverified|r in game [G14.4,42.6 The Hinterlands]
 [O]At [TAR11097 Drakk Stonehand], [T] train Expert Leatherworking (50s) - only if your Leatherworking is 125; his character-level gate is |cffffcc00unverified|r [G13.4,43.5 The Hinterlands]
 
-[OC]|cffffcc00Check:|r handed in here: Northfold Manor (681), Dutiful Steps (92872, or abandoned if the throw did not count), Hints of a New Plague? (658, 657, 660, 661); with a group Otto and Falconcrest (685), Marez Cowl (684, or abandoned) and Ground to Keep (92867). Shaman: Storm, Earth, and Fire (79358) rides in the log for the totems of chapters 32-37 and goes back to Veyric in chapter 39. Still carried: The Missing Diplomat (1248, chapter 32), Stepping Stones (79192: its next steps are in Stonetalon and at the Loch Modan dam before Thoradin's Wall, not on this round's route) and the quests chapters 27-28 carry on. Nothing from Arathi is left open except 79358. Next: Stranglethorn Vale (chapter 30), flying out from here
 [NX 32-34 Stranglethorn Vale]
 ]], "Forever Shaman 30-60")

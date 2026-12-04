@@ -3,7 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Prep in Stormwind, the boat to Auberdine, a side trip to Darnassus for the Blackfathom quests, then one long Darkshore loop (the tower, Gyromast, Onu's Grove, the Master's Glaive, Murkdeep, the Stormscale coast) and the Kerlonian escort into Ashenvale.]
 [GA Alliance]
 [OC]|cffffffffLevel 23|r  -  you are in Stormwind fresh from Redridge; hearth = Sentinel Hill (leave it there). Darkshore is one dead-end coast: Auberdine in the middle, the Cliffspring/tower/Gyromast corner in the north, Onu's Grove and the road into Ashenvale in the south. The core lines are about 28,800 quest XP (about 24,000 after level decay) and the optional lines add up to 15,700 more; nearly every quest is level 17-22, so it pays 80-100% at your level.
-[OC]|cffffcc00The loop:|r Auberdine pickups > south-east camp (1 objective) > north-east (mushrooms, waterfall, tower, Gyromast) > south (Onu, Murkdeep, the Glaive, Remtravel) > Auberdine hand-ins > north again (ritual camp, elites, Stormscale coast) > Auberdine > south and out with Kerlonian. Auberdine is on the way every time, so hand in there as you pass.
 
 [OC]|cffffffffStormwind|r
 [O][A Hunter] At [TAR5510 Thulman Flintcrag] buy ammo for the whole chapter (600 Heavy Shot for a gun; arrows if you carry a bow) [G61.9,36.6 Stormwind City]
@@ -86,11 +85,9 @@ At [TAR270269 Arbal], [QA98013 Swelling Forces] (12 Myrmidons, 8 Sorceresses, 6 
 [OC]|cffffffffAuberdine hand-ins (1)|r
 At [TAR2913 Archaeologist Hollee], [QT731] [QA741 The Absent Minded Prospector] (the Mysterious Fossil goes to Greywhisker in Darnassus - chapter 20) [G37.4,41.8 Darkshore]
 At [TAR2930 Sentinel Glynda Nal'Shea], [QT4740] [G37.7,43.4 Darkshore]
-[OC]|cffffcc00Gear:|r Ridgeback Bracers (leather +2 Sta +2 Spi) only if your wrists carry no stats; Breakwater Girdle is mail, Timberland Armguards cloth - pass
 [O]At [TAR10219 Gwennyth Bly'Leggonde], [QT4731] [QT4732] [QT4733] [G36.6,45.6 Darkshore]
 [O]At [TAR3649 Thundris Windweaver], [QT98042] [G37.4,40.1 Darkshore]
 [O]At [TAR3693 Terenthis], [QT994] [G39.4,43.5 Darkshore]
-[OC][A Shaman] |cffffcc00Gear (994):|r Steadfast Cinch (belt +4 Str +3 Sta) is a good belt unless yours has more Str
 [O]At [TAR10216 Gubber Blump], [QT1138] (Shucking Gloves leather +2 Sta +2 Int, Crustacean Boots mail: vendor/pass) [G36.1,44.9 Darkshore]
 
 [OC]|cffffffffTrip 4: north again - the ritual, the elites, the Stormscale coast|r
@@ -109,24 +106,19 @@ Kill 12 [TAR2181 Stormscale Myrmidon], 8 [TAR2182 Stormscale Sorceress] and 6 [T
 
 [OC]|cffffffffAuberdine hand-ins (2)|r
 At [TAR3649 Thundris Windweaver], [QT4763] [G37.4,40.1 Darkshore]
-[OC]|cffffcc00Gear (4763):|r Wildkeeper Leggings (leather legs +4 Agi +1 Sta +2 Spi) - hunter, take them unless you wear Duty Bound Leggings; shaman, only if your legs are worse than that. Moonstone Wand is a wand and Guststorm Legguards mail: pass
 At [TAR3701 Tharnariun Treetender], [QT2139] [G38.8,43.4 Darkshore]
-[OC][A Shaman] |cffffcc00Gear (2139):|r Timberland Cape (cloak +3 Spi) only if your cloak has no stats; Evergreen Gloves are cloth. Hunter: pass
 [O]At [TAR6301 Gorbold Steelhand], [QT982] (Welldrip, Noosegrip, Murloc-hide Gloves: all low - vendor) [G38.1,41.2 Darkshore]
 
 [OC]|cffffffffSouth and out into Ashenvale|r
 At [TAR3616 Onu], [QT951] [G43.5,76.3 Darkshore]
-[OC]|cffffcc00Gear (951):|r Hardwood Cudgel (1H mace 10 dps) and Woodsman Sword (2H sword 13 dps, +2 Agi +5 Sta) are both weak (shamans cannot use swords): vendor unless you carry nothing better
 At [TAR270269 Arbal], [QT98013] [G43.7,76.5 Darkshore]
 [O]At [TAR3616 Onu], [QT98028] (both rewards are off-hand items, no use with a two-hander: vendor) [G43.5,76.3 Darkshore]
 |cFFFF0000ESCORT|r At [TAR11218 Kerlonian Evershade] - everyone in the group must be on the quest before you talk to him [QA5321 The Sleeper Has Awakened] (about 1,550 XP) [G44.4,76.4 Darkshore]
 Loot the Horn of Awakening from Kerlonian's Chest at his feet [CI13536,1 Horn of Awakening] [G44.4,76.3 Darkshore]
 [OC]Kerlonian follows you along the road to Maestra's Post and lies down to nap now and then: use the Horn to wake him (it expires after 25 minutes - restart with a fresh one from the chest if it runs out). Scripted ambushes come in the Twilight Vale (a Blackwood shaman and two ursa) and again in Ashenvale (three Dark Strand cultists) - Classic-era notes, unverified on Forever
 At [TAR11219 Liladris Moonriver] at Maestra's Post, where the escort ends, [QT5321] [G27.3,35.6 Ashenvale]
-[OC]|cffffcc00Gear (5321):|r shaman - Deerhide Pants (leather legs +5 Str +3 Sta), better than Wildkeeper Leggings but a little below Duty Bound Leggings (keep those if you wear them); hunter - Owlsight Rifle (gun 7.9 dps +2 Agi) only if your ranged weapon is worse, otherwise pass
 At [TAR3663 Delgren the Purifier] at Maestra's Post, [QT967] [QA970 The Tower of Althalaxx] [G26.2,38.7 Ashenvale]
 Kill [TAR3725 Dark Strand Cultist] (any Dark Strand mob drops it) for a Glowing Soul Gem (|cff66ff66normal|r) [QC970] [G31.1,30.6 Ashenvale]
 At [TAR3663 Delgren the Purifier], [QT970] [QA973 The Tower of Althalaxx] (Ilkrud Magthrull's Tome - the Ashenvale chapter finishes it on its south loop) [G26.2,38.7 Ashenvale]
-[OC]|cffffcc00Check:|r the log should still hold Researching the Corruption (1275), In Search of Thaelrid (1198), Twilight Falls (1199), The Absent Minded Prospector (741), The Tower of Althalaxx (973), The Powers Below (968) if it dropped and, shaman, Knowledge in the Deeps (971). Level 24 is close: train 24 at your next Stormwind/Ironforge pass
 [NX 24-25 Ashenvale]
 ]], "Forever Shaman 1-30")

@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Back to Kalimdor: Ratchet - Theramore, Guard Jameson's sword and Tabetha's farm in Dustwallow Marsh, then Feralas again by flight: Kindal's sprite darters and the Grimtotem camp, the Writhing Deep for the lost courier, a Hippogryph Egg for the Egg-O-Matic, the Feathermoon hand-ins, and Rockbiter and Wandering Shay in the north-west. Ends at Feathermoon's flight master for Zul'Farrak.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 46. Its quests need 36-44 (Rockbiter's two need 44), but its mobs climb from the Dustwallow oozes (38-40) and the Grimtotem camp (41-44) to the Woodpaw gnolls (42-44), the Zukk'ash hive (44-46) and the Frayfeather nests (44-47); the north-west round Rockbiter and Shay is 47-52 with elite giants beside Rockbiter, which is why it is last. You arrive at about 43.9. Under 45 when Feathermoon is done: skip the giants leg (its first line says so) and go straight to Fyldren Moonfeather. Short of the level: one more run of Krol'dok Stronghold or Uldaman with a group is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
-[OC]|cffffffffFeralas II|r  -  you start on the Ratchet dock off the Booty Bay boat, hearth = Booty Bay; it moves to Feathermoon in this chapter. About 31,000 quest XP from 9 hand-ins and 55s of quest money; every quest is plain. Camp Mojache (75,44) is still a Horde town with level-55 guards: every Feralas leg goes round it to the south
-[OC]|cffffcc00Sources:|r givers, hand-ins, objects and mob positions come from the DB; the Dustwallow and Feralas roads, the Feathermoon ferry and its docks are not in it (unverified)
-[OC]|cffffcc00Carried in:|r Tabetha's Task (2861, Bink, chapter 49) is handed in at Tabetha. The Super Egg-O-Matic (2741, chapter 46) gets its Hippogryph Egg here; the hand-in is the Egg-O-Matic in Gadgetzan, chapter 53. Riding through untouched: Nekrum's Medallion (2991), The Witch Doctor's Head (96770), Screecher Spirits (3520, complete) and Scarab Shells (2865) for Zul'Farrak in chapter 51; Into The Temple of Atal'Hakkar (1475) and Cortello's Riddle (624) for the next round
 
 [OC]|cffffffffRatchet and Theramore|r  -  flight to Theramore, then the town quests
 At [TAR16227 Bragok], |cFFfff8a3Fly to [F Theramore]|r [G63.1,37.2 The Barrens]
@@ -18,7 +15,6 @@ At [TAR6546 Tabetha], [QA2846 Tiara of the Deep] (6,050 XP + 65s at the hand-in:
 [OC]|cFFFF0000Danger:|r Elder Daggermaws (level 48-49, four or five over you) lie east of the farm, the nearest about one unit away at 46.8,57.7: keep to the west side. Their reaction is not in the data (unverified)
 Kill [TAR4392 Corrosive Swamp Ooze] (38-40) for Jameson's Training Sword [QC98233] (~27% - budget ~4 kills). Three stand just west of the farm; the other seven are east among the elite Bubbling Swamp Oozes (39-40): finish on the west three if you can [G45.2,58.4 Dustwallow Marsh]
 At [TAR271167 Guard Jameson] back in Theramore, [QT98233] (3,450 XP + 55s) [G65.5,45.4 Dustwallow Marsh]
-[OC][A Shaman] |cffffcc00Gear (98233):|r Jameson's Backup Sword is a two-hand sword: a shaman cannot use it, vendor it (1g 65s 58c)
 At [TAR4321 Baldruc], |cFFfff8a3Fly to [F Thalanaar]|r [G67.5,51.3 Dustwallow Marsh]
 
 [OC]|cffffffffKindal Moonweaver and the Grimtotem camp|r  -  west from Thalanaar round the south side of Camp Mojache, about 24 units. Grimtotem Naturalists 41-42, Raiders 42-43, Shamans 43-44; Sprite Darters (43-45) wander the camp
@@ -44,7 +40,6 @@ Ride north-west to the Forgotten Coast dock and take the boat to Feathermoon Str
 At [TAR7736 Innkeeper Shyria], bind your Hearthstone to [S Feathermoon] (the Booty Bay bind from chapter 49 ends here) [G31.0,43.5 Feralas]
 At [TAR7880 Ginro Hearthkindle], [QT4265] (4,050 XP) [QA4266 A Hero's Welcome] (6,050 XP: speak with Shandris Feathermoon) [G31.9,45.1 Feralas]
 At [TAR3936 Shandris Feathermoon], [QT4266] (6,050 XP) [QA4267 Rise of the Silithid] (405 XP at the hand-in: Raschal's Report to Gracina Spiritmight in Darnassus, chapter 55) [G30.3,46.2 Feralas]
-[OC][A Shaman] |cffffcc00Gear (4266):|r take the Sanctimonial Rod (2H staff, 26.45 dps, +4 Sta +17 Spi, +38 spell damage, 488.8) over the Ceremonial Elven Blade (one-hand dagger, 380.2); neither beats Rage of the Storm or Bonebiter: vendor it (2g 13s 77c)
 At [TAR7764 Troyas Moonbreeze], [QA2939 In Search of Knowledge] (420 XP at the hand-in: talk to Daryn Lightwind in Rut'theran Village, chapter 55) [G31.8,45.5 Feralas]
 
 [OC]|cffffffffRockbiter and Wandering Shay|r  -  this leg's mobs are 47-52 and elite giants stand beside Rockbiter. If you are under 45, skip the leg: there is no later Feralas visit in this round, so the two quests are then lost to it (do not accept them in that case) and you go straight to the last lines at Fyldren Moonfeather
@@ -55,11 +50,9 @@ At [TAR7774 Shay Leafrunner], about 12 units north-west, [QT2844] (3,400 XP) [QA
 Open Shay's Chest beside her for Shay's Bell [CI9189,1] [G38.2,10.3 Feralas]
 |cFFFF0000ESCORT|r Take Shay Leafrunner back south-east to Rockbiter's camp, about 12 units through the harpies and giants; if she wanders off, ring the bell to call her back (Classic knowledge, unverified) [QC2845] [G42.4,22.0 Feralas]
 At [TAR7765 Rockbiter], [QT2845] (4,550 XP) [G42.4,22.0 Feralas]
-[OC][A Shaman] |cffffcc00Gear (2845):|r take the Vinehedge Cinch (leather waist, +14 Str +3 Sta, 28.0); Granite Grips are plate. Wear it over the Violet Sash or Grappler's Belt; keep the Deathmage Sash (31.8) if you wear it. Otherwise vendor it (53s 33c)
 |cFFfff8a3Hearth to [H Feathermoon]|r (on cooldown: ride south to the dock and take the boat) [G42.4,22.0 Feralas]
 
 [OC]|cffffffffFeathermoon: the end|r  -  chapter 51 flies from Fyldren Moonfeather
-[OC]|cffffcc00Check:|r handed in here: Sword in the Slime (98233), Tabetha's Task (2861), Freedom for All Creatures (2969), Doling Justice (2970), The Writhing Deep (4135), Freed from the Hive (4265), A Hero's Welcome (4266), The Giant Guardian (2844) and Wandering Shay (2845) unless you skipped the giants leg. In the log for later: Tiara of the Deep (2846, the tiara in Zul'Farrak, chapter 51; Tabetha in chapter 52); Doling Justice (2972), Rise of the Silithid (4267) and In Search of Knowledge (2939) for Darnassus and Rut'theran, chapter 55; The Super Egg-O-Matic (2741, with the egg, Gadgetzan in chapter 53); Nekrum's Medallion (2991), The Witch Doctor's Head (96770), Screecher Spirits (3520, complete) and Scarab Shells (2865) for Zul'Farrak, chapter 51; Into The Temple of Atal'Hakkar (1475) and Cortello's Riddle (624) for the next round. Hearth = Feathermoon. Quest money this chapter: 55s
 Walk to the hippogryph master [TAR8019 Fyldren Moonfeather]; chapter 51 starts here with the flight to Gadgetzan [G30.2,43.2 Feralas]
 
 [NX 44-45 Zul'Farrak]

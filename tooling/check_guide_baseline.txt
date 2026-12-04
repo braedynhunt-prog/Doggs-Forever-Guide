@@ -1,24 +1,24 @@
-01a_ColdridgeValley.lua:29: goto-only action step (completes on arrival): At [TAR267336 Brighid Stormflayer] (Junior Skinning Trainer), learn Sk
-01b_DunMorogh.lua:27: goto-only action step (completes on arrival): At [TAR2326 Thamner Pol], learn First Aid [G47.2,52.6 Dun Morogh]
-01b_DunMorogh.lua:37: goto-only action step (completes on arrival): [O]At [TAR5392 Yarr Hammerstone], learn Mining here if you skipped the
-01b_DunMorogh.lua:62: goto-only action step (completes on arrival): At [TAR1700 Paxton Ganter] on the frozen lake, learn Fishing [G35.4,40
-01b_DunMorogh.lua:71: goto-only action step (completes on arrival): Bandage to 20: make Linen Bandages (1 Linen Cloth each) from the Frost
-01b_DunMorogh.lua:147: goto-only action step (completes on arrival): [O]While you are in Kharanos: at [TAR1699 Gremlock Pilsnor], learn Jou
-03_HallOfThanes.lua:33: optional quest step without [G]: [O]|cff66ff66Ongoing:|r kill 15 [TAR263389 Enraged Apparition] and 10 
-03_HallOfThanes.lua:34: optional quest step without [G]: [O]|cff66ff66Ongoing:|r click 8 Dwarven Heirlooms (relics on the floor
-05_Westfall.lua:39: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Sacks of Oats (small sacks on the ground 
-05_Westfall.lua:76: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Red Leather Bandanas from every Defias fo
-07_Deadmines.lua:86: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Red Silk Bandanas from the Defias trash [
-08_RuinsOfLordaeron.lua:41: optional quest step without [G]: [O]Loot a Bloodied Insignia from the first undead you kill and right-c
-08_RuinsOfLordaeron.lua:42: optional quest step without [G]: [O]Click the Crest of Lordaeron when you see it lying along the route 
-43_KroldokStronghold.lua:36: optional quest step without [G]: [O]Luck: if Krol'dok No More! is offered at the door or inside, [QA949
-43_KroldokStronghold.lua:37: optional quest step without [G]: [O]Only with Twilight Mementos: kill [TAR258042 Twilight Grunt], [TAR2
-43_KroldokStronghold.lua:39: optional quest step without [G]: [O]Only with Tome of Twilight: kill [TAR258964 Nar'gurk] for the Tome 
-43_KroldokStronghold.lua:40: optional quest step without [G]: [O]Luck: if [TAR259256 Tunk] drops the Krol'dok Moulding (Wowhead 48%,
-43_KroldokStronghold.lua:42: optional quest step without [G]: [O]Only with Krol'dok No More!: hand it in where the escort ends (the 
-51_ZulFarrak.lua:40: optional quest step without [G]: [O]Only with the mallet: strike the Gong of Zul'Farrak and kill [TAR72
-54_Maraudon.lua:45: optional quest step without [G]: [O]Kill [TAR12218 Vile Larva], [TAR12220 Constrictor Vine], [TAR12219 
-54_Maraudon.lua:68: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
-81_ShapersTerrace.lua:29: optional quest step without [G]: [O]Kill [TAR253214 Ravasaur Hunter], [TAR262696 Ravasaur Juvenile] and
-66_BlastedLands.lua:64: [QA3512] In Eranikus' Own Words is never turned in or skipped (optional)
-12_Ashenvale.lua:35: [QT945] Therylune's Escape before any [QA] (and it is not item-started)
+01a_ColdridgeValley.lua:19: goto-only action step (completes on arrival): At [TAR267336 Brighid Stormflayer] (Junior Skinning Trainer), learn Sk
+01b_DunMorogh.lua:25: goto-only action step (completes on arrival): At [TAR2326 Thamner Pol], learn First Aid [G47.2,52.6 Dun Morogh]
+01b_DunMorogh.lua:35: goto-only action step (completes on arrival): [O]At [TAR5392 Yarr Hammerstone], learn Mining here if you skipped the
+01b_DunMorogh.lua:59: goto-only action step (completes on arrival): At [TAR1700 Paxton Ganter] on the frozen lake, learn Fishing [G35.4,40
+01b_DunMorogh.lua:68: goto-only action step (completes on arrival): Bandage to 20: make Linen Bandages (1 Linen Cloth each) from the Frost
+01b_DunMorogh.lua:137: goto-only action step (completes on arrival): [O]While you are in Kharanos: at [TAR1699 Gremlock Pilsnor], learn Jou
+03_HallOfThanes.lua:32: optional quest step without [G]: [O]|cff66ff66Ongoing:|r kill 15 [TAR263389 Enraged Apparition] and 10 
+03_HallOfThanes.lua:33: optional quest step without [G]: [O]|cff66ff66Ongoing:|r click 8 Dwarven Heirlooms (relics on the floor
+05_Westfall.lua:38: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Sacks of Oats (small sacks on the ground 
+05_Westfall.lua:70: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Red Leather Bandanas from every Defias fo
+07_Deadmines.lua:83: optional quest step without [G]: [O]|cff66ff66Ongoing:|r loot Red Silk Bandanas from the Defias trash [
+08_RuinsOfLordaeron.lua:39: optional quest step without [G]: [O]Loot a Bloodied Insignia from the first undead you kill and right-c
+08_RuinsOfLordaeron.lua:40: optional quest step without [G]: [O]Click the Crest of Lordaeron when you see it lying along the route 
+43_KroldokStronghold.lua:32: optional quest step without [G]: [O]Luck: if Krol'dok No More! is offered at the door or inside, [QA949
+43_KroldokStronghold.lua:33: optional quest step without [G]: [O]Only with Twilight Mementos: kill [TAR258042 Twilight Grunt], [TAR2
+43_KroldokStronghold.lua:35: optional quest step without [G]: [O]Only with Tome of Twilight: kill [TAR258964 Nar'gurk] for the Tome 
+43_KroldokStronghold.lua:36: optional quest step without [G]: [O]Luck: if [TAR259256 Tunk] drops the Krol'dok Moulding (Wowhead 48%,
+43_KroldokStronghold.lua:38: optional quest step without [G]: [O]Only with Krol'dok No More!: hand it in where the escort ends (the 
+51_ZulFarrak.lua:37: optional quest step without [G]: [O]Only with the mallet: strike the Gong of Zul'Farrak and kill [TAR72
+54_Maraudon.lua:42: optional quest step without [G]: [O]Kill [TAR12218 Vile Larva], [TAR12220 Constrictor Vine], [TAR12219 
+54_Maraudon.lua:65: optional quest step without [G]: [O]Only if the Princess died: at [TAR12238 Zaetar's Spirit], [QA7066 S
+81_ShapersTerrace.lua:26: optional quest step without [G]: [O]Kill [TAR253214 Ravasaur Hunter], [TAR262696 Ravasaur Juvenile] and
+66_BlastedLands.lua:60: [QA3512] In Eranikus' Own Words is never turned in or skipped (optional)
+12_Ashenvale.lua:32: [QT945] Therylune's Escape before any [QA] (and it is not item-started)

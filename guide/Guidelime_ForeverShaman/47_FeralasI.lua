@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Feralas from the east: the road from Gadgetzan through Thousand Needles to Thalanaar, the boat to Feathermoon Stronghold (flight point, bind), the Ruins of Solarsal, the Gordunni ogres of the High Wilderness, the Missing Courier chain to the Woodpaw gnoll camps, Yeh'kinya's screecher spirits and Rhapsody's bear and ape livers. Ends at Thalanaar for the flight to Nijel's Point.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 43. Every quest needs only 39-40, but the Gordunni ogres run 42-45 (Brutes 42-43, Warlocks 43-44, Shaman 44-45) and the Rogue Vale Screechers 44-46. Under 43: in the ogre camp kill the Brutes and Warlocks first and leave the Shaman for last, after the apes and the screechers, and take the spirits from the low Vale Screechers (41-43)
-[OC]|cffffffffFeralas|r  -  the Alliance hub is Feathermoon Stronghold on Sardor Isle off the west coast; Thalanaar is the night elf outpost on the east border. You arrive from Gadgetzan with hearth = Gadgetzan. About 18,700 quest XP from 12 hand-ins and 1g 75s of quest money. Camp Mojache (75,44) is a Horde town with level-55 guards between Thalanaar and the rest of the zone: every leg goes round it to the south
-[OC]|cffffcc00Sources:|r givers, hand-ins, objects and mob positions come from the DB; the road from Gadgetzan, the Feathermoon ferry and its docks are not in it (unverified)
-[OC]|cffffcc00Carried in:|r From Port to Port (95219, Friz Frazzlespark, chapter 42) is handed in at Feathermoon. Rhapsody's Kalimdor Kocktail (1452, with the 3 Roc Gizzards from chapter 46) gets its 3 Ironfur Livers and 3 Groddoc Livers here; the hand-in is Rhapsody in chapter 48. Screecher Spirits (3520, Yeh'kinya, chapter 46) is done here and handed in in chapter 51
 
 [OC]|cffffffffInto Feralas|r  -  Thalanaar's flight point is not known yet, so the first trip is by road: north from Gadgetzan to the Shimmering Flats, then west through Thousand Needles to the Feralas border (the road is not in the data, unverified)
 Ride from Gadgetzan through Thousand Needles to Thalanaar on the east border of Feralas (road unverified) [G89.5,45.9 Feralas]
@@ -53,9 +50,6 @@ At the Large Leather Backpacks in the Woodpaw camp, [QT4131] (2,800 XP); loot th
 [O]Only if the Old Crate gives you its key (Wowhead does not say whether the quest is open to Alliance): loot the Old Key from the Old Crate and start [QA95599 The Old Key] (3,450 XP + 55s at the Old Chest) [G76.6,48.0 Feralas]
 [O]Only if you have the key: open the Old Chest east of the crate, [QT95599] (3,450 XP + 55s) [G79.2,49.4 Feralas]
 At [TAR4048 Falfindel Waywarder] in Thalanaar, [QT4281] (2,800 XP + 65s) [G89.6,46.6 Feralas]
-[OC]|cffffcc00Gold check:|r this chapter's quests pay 1g 75s in all, plus 55s for The Old Key if you took it
-[OC]|cffffcc00Check:|r handed in here: From Port to Port (95219), The High Wilderness (2982), The Ruins of Solarsal (2866), Return to Feathermoon Stronghold (2867), Against the Hatecrest (3130), The Missing Courier (4124, 4125), Boat Wreckage (4127), The Knife Revealed (4129), Psychometric Reading (4130), The Woodpaw Gnolls (4131), Thalanaar Delivery (4281); if taken, The Old Key (95599). Carried out: Rhapsody's Kalimdor Kocktail (1452: 3 Roc Gizzards, 3 Ironfur Livers, 3 Groddoc Livers) to Rhapsody Shindigger at Aerie Peak, chapter 48; Screecher Spirits (3520, 3 spirits) to Yeh'kinya at Steamwheedle Port, chapter 51. Hearth = Feathermoon. New flight paths: Thalanaar, Feathermoon
-[OC]|cffffffffNext|r  -  Feralas I is done (about level 43.1 on quest XP). Chapter 47b starts here at Thyssiana with the flight Thalanaar - Nijel's Point
 
 [NX 43-44 Shen'dralas]
 ]], "Forever Shaman 30-60")

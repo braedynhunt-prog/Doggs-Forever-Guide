@@ -3,7 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Hand-ins for chains started in chapters 18-23, the Missing Diplomat across Stormwind and Duskwood, Morbent Fel and Mor'Ladim at Raven Hill, an optional Lakeshire stop and the shaman's Call of Air in Arathi.]
 [GA Alliance]
 [OC]|cffffffffLevel 30|r  -  you are in Ironforge with Gnomeregan done; hearth = Sentinel Hill and it stays there. This chapter closes loops: about 25,000 quest XP with everything (28,000 with Lakeshire) from hand-ins, the Missing Diplomat chain and two Duskwood elites that need the tank friend (about 8,500 of it). Level-30 spells were trained in Ironforge last chapter and level 32 is not due yet, so there are no trainer stops.
-[OC]|cffffcc00Carry in:|r Gyrodrillmatic Excavationators (2928, finished in Gnomeregan), Blessed Arm (322), Return to Milton (542, only if you took the Durnholde group quest), Reassignment (563) and, for the Lakeshire option, Fallen in the Fen (95795). The Stormwind ones hand in within ten minutes of the tram.
 [A Shaman] At [TAR258098 Eldrun Stormbreaker] in the Forlorn Cavern, [QA94789 Call of Air] (2,450 XP and the Air Totem; Veyric Thunderhame waits in Arathi, the last stop of this chapter) [G47.1,13.8 Ironforge]
 Take the Deeprun Tram to Stormwind [G76.5,51.5 Ironforge]
 
@@ -11,8 +10,6 @@ Take the Deeprun Tram to Stormwind [G76.5,51.5 Ironforge]
 At [TAR4982 Thomas] in Cathedral Square, [QA1274 The Missing Diplomat] (230 XP; it only sends you to the Keep) [G49.6,44.5 Stormwind City]
 At [TAR1416 Grimand Elmore] in the Dwarven District, [QT322] [QA325 Armed and Ready] (Blessed Arm is 1,200 XP; Armed and Ready is 590 XP and hands in at Sven Yorgen's camp in Duskwood) [G59.7,33.8 Stormwind City]
 At [TAR6579 Shoni the Shilent] next door, [QT2928] (2,450 XP) [G62.6,34.1 Stormwind City]
-[OC][A Shaman] |cffffcc00Gear (2928):|r take |cff66ff66Operator's Gloves|r (leather +6 Str +4 Sta +4 Spi). Shilly Mitts (cloth +6 Spi, +5 spell damage) are a near tie (25.0 vs 22.0 central, 14.0 vs 18.0 conservative) and neither pair beats the Zodiac Gloves; Shoni's Disarming Tool is an off-hand axe: pass
-[OC][A Hunter] |cffffcc00Gear (2928):|r Operator's Gloves (leather +6 Str +4 Sta +4 Spi) only if your gloves have no stats; Shilly Mitts are cloth and the Disarming Tool is an off-hand axe: vendor the rest
 [O]At [TAR1440 Milton Sheaf] in the Royal Library, [QT542] (3,550 XP; only if you took Preserving Knowledge in Hillsbrad) [G77.1,30.2 Stormwind City]
 At [TAR2439 Major Samuelson] in the Keep, [QT563] (3,200 XP) [G75.8,36.7 Stormwind City]
 At [TAR4960 Bishop DeLavey] in the Keep, [QT1274] [QA1241 The Missing Diplomat] [G80.2,44.1 Stormwind City]
@@ -32,8 +29,6 @@ At [TAR311 Sven Yorgen] in his camp, [QT325] (590 XP) [G7.8,34.1 Duskwood]
 Walk to the crypt door at the top of Raven Hill Cemetery (Morbent Fel is inside; door position Classic, unverified) [G17,35 Duskwood]
 [O]|cFFFF0000GROUP 3+|r Use Morbent's Bane on [TAR1200 Morbent Fel], then kill him [QC55] [G16.9,33.4 Duskwood]
 [O]At [TAR311 Sven Yorgen], [QT55] [G7.8,34.1 Duskwood]
-[OC][A Shaman] |cffffcc00Gear (55):|r the fixed Torch of Holy Flame is an off-hand (vendor it, you carry a two-hander). Choose the |cff66ff66Watch Master's Cloak|r (+7 Sta) if your cloak is plainer; Night Watch Pantaloons (cloth legs +9 Sta +8 Int) only if your legs have no stats; Sparkmetal Coif is MAIL: pass until 40
-[OC][A Hunter] |cffffcc00Gear (55):|r choose the |cff66ff66Watch Master's Cloak|r (+7 Sta) if your cloak is plainer; Pantaloons are cloth Int and the Sparkmetal Coif is mail: pass. The Torch (+5 Spi, off-hand) is vendor trash for you
 [O]|cFFFF0000GROUP 3+|r Click A Weathered Grave in the cemetery [QA225 The Weathered Grave] (the Mor'Ladim chain, 5,340 XP in all; this part only sends you to Sirra in Darkshire) [G17.7,29.1 Duskwood]
 [OC]Run back to Darkshire: the next stop hands in the Docket
 At [TAR840 Watcher Backus], [QT1244] [QA1245 The Missing Diplomat] (the Docket goes to Elling Trias in Stormwind, back in the city after this leg) [G74.8,44.2 Duskwood]
@@ -44,14 +39,12 @@ At [TAR840 Watcher Backus], [QT1244] [QA1245 The Missing Diplomat] (the Docket g
 [O]At [TAR264 Commander Althea Ebonlocke], [QT228] [QA229 The Daughter Who Lived] (2,750 XP for the skull) [G73.5,46.8 Duskwood]
 [O]At [TAR576 Watcher Ladimore], [QT229] [QA231 A Daughter's Love] [G74.0,47.8 Duskwood]
 [O]Back at the cemetery, give Sarah's Ring to A Weathered Grave [QT231] (1,350 XP) [G17.7,29.1 Duskwood]
-[OC]|cffffcc00Gear (231):|r both fixed rewards are yours. |cff66ff66Ladimore Heirloom Ring|r (+6 Int, +5 spell damage): wear it if your ring slot is empty or weaker (Int feeds the shaman's Mental Dexterity). Archeus is a 2H SWORD (23.9 dps, an Arcane proc, no stats): a hunter carries it as a melee stat stick only if he trained Two-Handed Swords; shamans do not use swords in Classic, so vendor it unless Forever's trainer offers them
 [OC]Run back to Darkshire. Jonathan Carevin's Scythe of Elune chain (1042-1044) needs The Caravan Road (1041, from Caravaneer Ruzzgot in Stranglethorn), which this guide never took: skip it
 At [TAR2409 Felicia Maline], |cFFfff8a3Fly to [F Stormwind]|r [G77.5,44.3 Duskwood]
 
 [OC]|cffffffffLakeshire detour (optional)|r  -  Dorin Songblade's Fallen in the Fen is 3,150 XP for two flights (Stormwind > Lakeshire > Stormwind, about four minutes) and the rest of the guide does not pass Lakeshire again. Skip it if you are short of time
 [O]At [TAR352 Dungar Longdrink] on the gate ramp, |cFFfff8a3Fly to [F Lakeshire]|r [G71.0,72.5 Stormwind City]
 [O]At [TAR956 Dorin Songblade], [QT95795] (3,150 XP) [G25.8,46.4 Redridge Mountains]
-[OC]|cffffcc00Gear (95795):|r Daewyn's Girdle (cloth waist, +6 Spi, +7 spell damage) is the only one either of you can wear and only if your belt is plainer; Songblade Stabilizer is MAIL: pass
 [O]At [TAR931 Ariena Stormfeather], |cFFfff8a3Fly to [F Stormwind]|r [G25.5,59.4 Redridge Mountains]
 
 [OC]|cffffffffStormwind again|r  -  the rest of the Missing Diplomat: three stops between the Trade District and Old Town

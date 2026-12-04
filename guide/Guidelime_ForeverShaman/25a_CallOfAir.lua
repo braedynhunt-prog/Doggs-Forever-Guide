@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 1-30 (Braedyn)\\Shaman only, picked by hand: Call of Air in one trip for a shaman without the Refuge Pointe flight path - Eldrun in Ironforge, the bird to Southshore, on foot through Thoradin's Wall, the Expert First Aid book in Stromgarde, the Refuge Pointe flight path and Veyric Thunderhame for the Air Totem.]
 [GA Alliance]
 [OC][A Shaman] |cffffffffLevel check|r  -  this chapter wants level 30: Eldrun does not offer Call of Air (94789) below it. Still 29? Play on in the route and come back the moment you are 30
-[OC][A Shaman] |cffffffffCall of Air in one trip|r  -  it opens in Ironforge and ends at Refuge Pointe with the flight path taken. One hand-in, 2,450 XP and the Air Totem; about 25 minutes from Ironforge and nothing to kill. No hearth is used
-[OC][A Shaman] |cffffcc00What you need:|r the Southshore flight path (chapter 08), 1g for the First Aid book and silver for the level-30 spells (3g 50s for the five on the sheet)
 
 [OC][A Shaman] |cffffffffIronforge: Eldrun|r
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [QA94789 Call of Air] (2,450 XP and the Air Totem; it is handed in at Veyric Thunderhame in Arathi) [G47.1,13.8 Ironforge]
@@ -23,5 +21,4 @@ Guidelime.registerGuide([[
 [OC][A Shaman] |cffffffffVeyric Thunderhame|r  -  walk about 24 map units north-east of Refuge Pointe and approach him from the WEST: Highland Striders and Plains Creepers (30-33) on the way; the Cresting Exiles (38-39) stand 5 units east of him at x65-68, y28-31, with Fozruk (42 elite) and Myzrael (44 elite) beyond, and Hammerfall's guards further east are level 50. Stay in Ghost Wolf and do not go past him. He is not there? Horde players kill him (Wowhead comment, 12 Nov): wait west of his spot, he is back within a few minutes
 [A Shaman] At [TAR259023 Veyric Thunderhame], [QT94789] (2,450 XP) - the reward is the |cff66ff66Air Totem|r. Keep it in your bags: every air totem needs it (Grounding Totem now, Windfury Totem at 32) [QA96264 Elemental Aid] (3,300 XP: Charlga Razorflank, the last boss of Razorfen Kraul, drops the Tattered Note. It rides in your log until you run the Kraul and is handed in here - chapter 26) [G59.8,27.6 Arathi Highlands]
 [A Shaman] Walk back the way you came to Refuge Pointe [G45.7,46.1 Arathi Highlands]
-[OC][A Shaman] |cffffcc00Check:|r the Air Totem is in your bags, Elemental Aid (96264) is in the log, the Refuge Pointe flight path is taken and First Aid reads out of 225. In chapter 25 the Call of Air quest steps now pass by themselves; skip its flight to Refuge Pointe and its Stromgarde step by hand. From Cedrik Prose fly to wherever your route chapter stands
 ]], "Forever Shaman 1-30")

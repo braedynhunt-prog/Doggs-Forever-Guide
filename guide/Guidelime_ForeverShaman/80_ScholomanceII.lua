@@ -4,9 +4,6 @@ Guidelime.registerGuide([[
 [GA Alliance]
 [OC]|cffffffffOnly if the chain opened|r  -  play this chapter only with The Human, Ras Frostwhisper (5461) in your log: chapter 79 took it from Magistrate Marduke after Kirtonos the Herald was handed in. Without it, skip this chapter: chapter 81 starts at Curator Thorius in the Hall of Explorers (71.5,15.7 Ironforge)
 [OC]|cffffffffLevel check|r  -  this chapter wants level 60: Ras Frostwhisper is a 62 elite, Scholomance's trash 57-61 elite, and Stratholme's undead side (cadavers 55-57, ghouls 57-60, Crypt Crawlers and Bile Spewers 58-60, Thuzadin Necromancers and Venom Belchers 59-61, all elite) lies on the way to Menethil's Gift. Every quest here needs 57: all open. You arrive at about 59.5-60 after chapter 79. Both inside steps want a group with a tank and a healer at 60; at 59 you are its low end. Short of 60 and no such group: the Stratholme visit of this chapter is the extra run - your choice how far the group clears
-[OC]|cffffffffIronforge to Scholomance, the long way|r  -  you start at Eldrun Stormbreaker in Ironforge, where chapter 79 ended, with the hearth at Ironforge (chapter 79); it stays there and you hearth to it at the end. Conditional chapter: a Stratholme visit for Menethil's Gift and a second Scholomance visit for Ras Frostwhisper, both |cFFFF0000GROUP 5|r, never a re-run for a drop. Six plain quests, 41,350 XP and 9g 42s of quest money. Four flights (Refuge Pointe, Chillwind Camp twice through Southshore or direct, Light's Hope). The chapter ends at Curator Thorius in the Hall of Explorers
-[OC]|cffffcc00Carried in:|r The Human, Ras Frostwhisper (5461, chapter 79). Whatever else is in the log rides through untouched
-[OC]|cffffcc00Sources:|r quest ids, givers, enders, objects and spawns, mob and boss levels and ranks come from the Forever DB (QuestieDB 1.1.7); XP and money from the Wowhead Forever rows of 30 Nov; the head's drop chance and the reward stats from the Wowhead Forever item tooltips (30 Nov); flight links and costs from the client's TaxiPath table (build 71139). The DB puts Menethil's Gift and every NPC inside Stratholme and Scholomance at the instance marker, so those lines carry no pin. Not in the data, |cffffcc00unverified|r: where in Stratholme Menethil's Gift stands and which way the group must go, the road to the Stratholme gate, where Ras Frostwhisper stands in Scholomance, and whether one Keepsake spawns at a time in Stromgarde
 
 [OC]|cffffffffIronforge to Stromgarde|r  -  the direct flight to Refuge Pointe, then about 17 units west to the ruins
 At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Refuge Pointe]|r (5s 30c, a direct path) [G55.5,47.7 Ironforge]
@@ -33,14 +30,11 @@ Ride east to Caer Darrow; at [TAR11286 Magistrate Marduke], [QT5465] (4,950 XP +
 Use the [UI13752 Soulbound Keepsake] on [TAR10508 Ras Frostwhisper] (62 elite), then kill him for the Human Head of Ras Frostwhisper [QC5466] (one kill only)
 [OC][A Shaman] |cffffcc00Boss loot (Ras):|r Alanna's Embrace (cloth chest +20 Sta +20 Int +23 spell damage, requires 57; 69.8 on the weights, Wowhead 2.32%) only if no caster needs it and your chest scores lower; the Lich's Index Finger is a crafting reagent
 [O]No head from Ras: abandon The Lich, Ras Frostwhisper [QS5466] and skip the Marduke line below. No re-run [G70.2,73.7 Western Plaguelands]
-[OC][A Shaman] |cffffcc00Gear (5466, choice):|r the |cff66ff66Crown of Caer Darrow|r (cloth head +8 Sta +15 Int +20 Spi +5 spell damage, +15 Frost Resistance; 77.8 on the weights) only if your head scores lower - it loses to the Skyfury Helm of chapter 79 (80.3) and to the Coif of Elements (95.4); then take the Warblade of Caer Darrow (a two-handed sword, unusable) for the vendor (7g 19s 78c, the best sell). Darrowspike is a one-hand dagger (578.6, shield set only). The fixed Darrowshire Strongguard is a shield: vendor it (3g 68s 52c)
 At [TAR11286 Magistrate Marduke], [QT5466] (9,950 XP) [G70.6,74.1 Western Plaguelands]
 
 [OC]|cffffffffBack to Ironforge|r
 |cFFfff8a3Hearth to [H Ironforge]|r (or cast Astral Recall, same bind; neither ready: ride to Chillwind Camp and fly to Ironforge, 10s 20c, a direct path) [G70.6,74.1 Western Plaguelands]
 Walk to [TAR8256 Curator Thorius] in the Hall of Explorers: chapter 81 starts here [G71.5,15.7 Ironforge]
-[OC]|cffffcc00Check:|r handed in here: The Human, Ras Frostwhisper (5461), The Dying, Ras Frostwhisper (5462), Menethil's Gift (5463, 5464), Soulbound Keepsake (5465) and The Lich, Ras Frostwhisper (5466) - 5463 abandoned (and the rest of the chain never taken) if the group could not reach Menethil's Gift, 5466 if the head did not drop. Nothing is carried out; Scholomance is finished. Quest money this chapter: 9g 42s. Hearth = Ironforge
-[OC]|cffffffffNext|r  -  chapter 81 starts here at Curator Thorius in the Hall of Explorers; the hearth is at Ironforge
 
 [NX 59-60 The Shaper's Terrace]
 ]], "Forever Shaman 30-60")

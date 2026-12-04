@@ -3,9 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Booty Bay (inn, Expert Fishing, Baron Revilgaz's optional Stone of the Tides chain on the haunted isle) and the Drowned City, the sunken troll city off the Stranglethorn coast: Krazek's Saltseer pirates and Timear's idol in one run, then the hand-ins in Booty Bay, the Dalaran crater (only for the idol) and Ironforge.]
 [GA Alliance]
 [OC]|cffffffffLevel 34|r  -  this chapter wants level 34: Krazek's two Saltseer quests and Timear's idol need it, and the Drowned City quests are level 40 (mob levels inside are not in the data; the Brinescale naga on the coast outside are 36-38). You arrive at about 33. At 33, do the optional Stone of the Tides block first (two quests of 2,850 XP plus ~17 elemental kills) and take Krazek's quests when you come back; every quest of the run needs 34, so do not go in under it: still under 34 after the block (or skipping it), kill the Lesser Water Elementals on the haunted isle (36-37) until you ding.
-[OC]|cffffcc00Carried in:|r Talk of the Town (98463, Barkeep Kelly, chapter 27) hands in here. A Fine Mess (2904) only if you kept it from Gnomeregan. Hearth = Southshore until the inn below; the Booty Bay flight point is known (chapter 30).
-[OC]|cffffcc00Faldir's Cove:|r the cove quests (663-669, level 35) are done in chapter 39 on the Arathi visit, with 670 and 667.
-[OC][A Shaman] |cffffcc00Training:|r no shaman trainer here; the chapter ends in Ironforge at Eldrun (the level 34 row, and the 36 row if you are 36).
 
 [OC]|cffffffffBooty Bay|r  -  the inn, Talk of the Town, the Expert Fishing book and Krazek all stand within a few units of the inn (27.0,77.3)
 At [TAR6807 Innkeeper Skindle], bind your Hearthstone to [S Booty Bay] (the Southshore bind from chapter 27 ends here; chapter 32 binds Theramore) [G27.0,77.3 Stranglethorn Vale]
@@ -13,7 +10,6 @@ At [TAR2832 Nixxrax Fillamug] in the Salty Sailor Tavern, [QT98463] (265 XP) [G2
 At [TAR2626 Old Man Heming], [V] buy Expert Fishing - The Bass and You (1g) (needs Fishing 125 and level 20) and read it at once: Fishing cap 225 [G27.4,77.2 Stranglethorn Vale]
 [O]At [TAR2664 Kelsey Yance], [V] Recipe: Rockscale Cod (22s) (Cooking 175, +12 Fishing food: skill filler for the coast fish) and, if gold allows, Recipe: Cooked Glossy Mightfish (1g 60s) (Cooking 225, +30 attack power, eaten from level 35: the next step up after Mithril Head Trout - learn it at 225) [G28.2,74.3 Stranglethorn Vale]
 [O]At [TAR7853 Scooty], [QT2904] (2,450 XP - only if you kept A Fine Mess from chapter 24) [G27.6,77.5 Stranglethorn Vale]
-[OC][A Shaman] |cffffcc00Gear (2904):|r vendor all three: Fairywing Mantle (cloth +1 Sta +6 Int) loses to the Palm Frond Mantle from chapter 30, Technician's Bracers (leather +4 Str +4 Sta +4 Int) to the Arathi Armbands, and Fire-welded Bracers are mail
 [O]|cffffcc00Fish to 150:|r with the Expert book read, fish the Booty Bay harbour toward 150 (cap 225) whenever you wait on something here [SK Fishing 150] [G27.4,77.2 Stranglethorn Vale]
 
 [OC]|cffffffffStone of the Tides (optional)|r  -  Baron Revilgaz's chain: two round trips to the haunted isle up the west coast (20.8,23.2, about 54 map units north of town), a bracer collection there, a trip to Dalaran, then Duncan's blade; the last step (Gazban) is on the way to the dungeon. 14,185 XP in all and the Robe of Crystal Waters. Skip the whole block if you are 34 and want the dungeon now
@@ -55,18 +51,13 @@ Kill 3 [TAR260353 Saltseer Coroner] and [TAR260042 Captain Dreadrise] (|cff66ff6
 [OC]|cffffffffHand-ins|r  -  Booty Bay, the Dalaran crater (only for Timear's idol) and Ironforge
 |cFFfff8a3Hearth to [H Booty Bay]|r (on cooldown after the Dalaran trip? Astral Recall does the same; otherwise swim back south) [G21.4,27.9 Stranglethorn Vale]
 At [TAR773 Krazek], [QT95791] (3,900 XP) [G26.9,77.2 Stranglethorn Vale]
-[OC][A Shaman] |cffffcc00Gear (95791):|r nothing to wear: Mutinous Cuffs (cloth +7 Sta, +7 spell damage) lose to the Arathi Armbands; South Seas Shroud (cloak +7 Sta +3 Spi, Defense) only if your cloak is weaker, else sell it
 [O]At [TAR773 Krazek], [QT95789] (3,900 XP + 1g) [G26.9,77.2 Stranglethorn Vale]
-[OC][A Shaman] |cffffcc00Gear (95789):|r |cff66ff66Saltseer's Helm|r (leather head +12 Int +5 Spi, +8 spell damage) - take it, it beats the Wild Headdress from chapter 29 (42.2 vs 36.5 on the weights); Rusted Troll War Belt is mail
 [O]At [TAR2496 Baron Revilgaz], [QT611] (3,150 XP) [G27.2,76.9 Stranglethorn Vale]
-[OC][A Shaman] |cffffcc00Gear (611):|r |cff66ff66Robe of Crystal Waters|r (cloth chest +8 Sta +10 Int +9 Spi) - take it over the Dustfall Robes (33.9 vs 26.0 on the weights). Tidal Bracers (leather +5 Str +5 Agi +3 Sta) lose to the Arathi Armbands; Undertow Legguards are mail
 [O]Only with Ancient Gurubashi Secrets (97130) in the log: at [TAR2859 Gyll], |cFFfff8a3Fly to [F Southshore]|r (the game routes it) [G27.5,77.8 Stranglethorn Vale]
 [O]Only with Ancient Gurubashi Secrets: ride from Southshore to the Dalaran crater. At [TAR31439 Archmage Timear], [QT97130] (3,900 XP + 50s), then ride back to Southshore [G16.2,71.7 Alterac Mountains]
 |cFFfff8a3Fly to [F Ironforge]|r from [TAR2859 Gyll] in Booty Bay (the game routes it), or from Darla Harris in Southshore if you went to Timear [G27.5,77.8 Stranglethorn Vale]
 
 [OC]|cffffffffIronforge|r  -  Eldrun in the Forlorn Cavern
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train every rank your level allows that the sheet marks must or buy (level 32 row if not bought yet: musts Lightning Shield 4, buys Windfury Totem 1, Healing Wave 6 - 80s each; Fire Nova 3 - 73s 68c; level 34 row, nothing must, when gold is easy: Frost Shock 2 - 90s; level 36 row, only at 36: musts Earth Shock 5, buys Mana Spring Totem 2, Lesser Healing Wave 3 - 1g each) [G47.1,13.8 Ironforge]
-[OC]|cffffcc00Gold check:|r quest money so far is about 27g 69s if you did every optional quest from chapter 02 on (this chapter: up to 2g 30s, all of it from optional quests). This chapter's shopping was the Expert Fishing book (1g) and, optional, the two recipes (1g 82s). Riding at 40 is the next big cost: keep vendoring greys and spare cloth.
-[OC]|cffffcc00Check:|r handed in here: Talk of the Town (98463) and The Saltseer Captain (95791); Shady Saltseers (95789), Ancient Gurubashi Secrets (97130), A Fine Mess (2904) and the Stone of the Tides chain (616 to 611) are handed in or abandoned (one run, one Duncan kill, the 17-kill budget). Still carried on purpose: Storm, Earth, and Fire (79358, totems from chapter 32), The Missing Diplomat (1248, chapter 32), Reclaimers' Business in Desolace (1453, chapter 33), Mythology of the Titans (1050) and Past Due (96800, both chapter 34), Ironband Wants You! (707, chapter 35) and Stepping Stones (79192). Next: Dustwallow Marsh, from Gryth Thurden at the Ironforge flight master (55.5,47.7)
 [NX 34-36 Dustwallow Marsh]
 ]], "Forever Shaman 30-60")

@@ -3,7 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Shaman only, picked by hand: for a shaman who ran Gnomeregan, the City of Dalaran and Razorfen Kraul ahead of the route, played chapter 30 and never played chapters 27 and 29. The Scarlet Monastery and Drowned City pickups at the Dalaran crater and the Ironforge lead-ins, then chapter 32.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 34, the level at which chapter 32 (Dustwallow Marsh) is safe to start. Nothing in it needs more than level 34 and nothing in it is a fight
-[OC][A Shaman] |cffffffffBack on track at 34|r  -  you stand at Veyric Thunderhame in Arathi with Storm, Earth, and Fire (79358) in the log; hearth = Booty Bay and it is not used here (chapter 32 binds Theramore). Chapter 30 is played. The Drowned City (chapter 31) waits for level 37-38 and its own dungeon chapter: skip chapter 31. This chapter takes from chapters 27, 29 and 31 only what a later chapter needs: the two Scarlet Monastery Library quests, Timear's Drowned City quest and the lead-ins for Desolace and the Badlands. 12,310 quest XP is picked up for later chapters and none is handed in
 [OC]Back to Refuge Pointe the way you came, about 24 map units south-west
 At [TAR2835 Cedrik Prose], |cFFfff8a3Fly to [F Southshore]|r (direct) [G45.7,46.1 Arathi Highlands]
 
@@ -22,6 +21,5 @@ At [TAR3979 Librarian Mae Paledust] beside him, [QA1050 Mythology of the Titans]
 At [TAR5637 Roetten Stonehammer], [QA1453 Reclaimers' Business in Desolace] (1,300 XP, requires level 30: Kreldig Ungor in Desolace - carried to chapter 33) [G70.0,21.3 Ironforge]
 [A Shaman] |cffffcc00Abandon|r The Absent Minded Prospector in the quest log [QS942 The Absent Minded Prospector] - the Wetlands dig chain you skipped; it gates nothing ahead. Then tick this step by hand
 [A Shaman] |cffffcc00Abandon|r Razormaw Needling in the quest log [QS98245 Razormaw Needling] - a Wetlands raptor collection you never started; it gates nothing ahead. Then tick this step by hand
-[OC][A Shaman] |cffffcc00Check:|r the log holds Storm, Earth, and Fire (79358), Past Due (96800), Ancient Gurubashi Secrets (97130), Mythology of the Titans (1050), Reclaimers' Business in Desolace (1453) and Ironband Wants You! (707), plus Starving Arcane (92457) and The Only Cure is More Green Glow (2962), which you kept for another run. Next is chapter 32, picked by hand: it starts at Gryth Thurden, the Ironforge flight master (55.5,47.7). Its line 17 (The Missing Diplomat, open since chapter 25) will not complete: tick it by hand
 [NX 34-36 Dustwallow Marsh]
 ]], "Forever Shaman 30-60")

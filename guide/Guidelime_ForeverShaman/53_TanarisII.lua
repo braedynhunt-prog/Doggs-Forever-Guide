@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Menethil to Theramore by boat, Theramore to Gadgetzan by air (bind). The Explorers' League at the Uldum pedestal, the Dunemaul compound and Marvon's Gahz'ridian ornaments, the Noxious Lair and the silithid chain, Thistleshrub Valley and Tooga's walk home to Torta, the Egg-O-Matic hand-in. Handle With Care and Rise of the Silithid go on to Darnassus.]
 [GA Alliance]
 [OC]|cffffffffLevel 47|r  -  this chapter wants level 47 for its mobs: Dunemaul ogres 46-48 and Gor'marok 49, the Centipaar of the Noxious Lair and the Hazzali of the Gaping Chasm 47-50, Thistleshrub Valley 48-50. Every quest here can be taken at 45 (The Stone Watcher, Seeing What Happens and Thistleshrub Valley need 45, the rest 39-44). The legs run lowest first: the Dunemaul compound and the ornaments, then the Uldum pedestal (talk only, but level 48-49 elite Dune Smashers stand beside it), then the Noxious Lair, Thistleshrub Valley with Tooga, and the Gaping Chasm last. Under 46: kill Gor'marok last in the compound and pull the Thistleshrub Rootshapers (49-50) one at a time. Short of the level: one more dungeon run with a group (Zul'Farrak from 44; Krol'dok Stronghold or Uldaman before that) is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
-[OC]|cffffffffTanaris|r  -  you start at Menethil Harbor after chapter 52 with hearth = Ironforge and bind Gadgetzan on arrival. About 41,600 quest XP on the eleven plain quests (37,400 without the Hippogryph Egg) and 4g 55s of quest money; every giver, hand-in and mob position comes from the DB, the roads do not
-[OC]|cffffcc00Carried in:|r Seeing What Happens (2946, with the Miniature Platinum Discs, from Historian Karnik in chapter 52) goes to the Uldum pedestal. The Super Egg-O-Matic (2741, taken in chapter 46) is handed in with the Hippogryph Egg from Feralas (chapter 50). Arcane Runes (3449) rides on to Azshara (chapter 55)
 
 [OC]|cffffffffMenethil to Gadgetzan|r  -  the boat to Theramore, then the flight you know
 Take the boat to Theramore from the far south-west pier (boat or portal is |cffffcc00unverified|r, as in chapter 32) [G5.6,63.2 Wetlands]
@@ -39,7 +37,6 @@ Kill 8 [TAR5490 Gnarled Thistleshrub] and 8 [TAR5485 Thistleshrub Rootshaper] [Q
 [O]Only if Tooga offers both: at [TAR5955 Tooga], [QA97540 Oasis] as well (3,550 XP; same text as Tooga's Quest, no objective in the data: it may be a second version of the same walk) [G30.3,67.4 Tanaris]
 Lead Tooga north-east to Torta near Steamwheedle Port (about 53 units; the line passes east of Marvon at about 51,42). Stay close; his speed, any ambushes or timer and whether he follows a mounted player are |cffffcc00unverified|r [QC1560] [G66.6,25.7 Tanaris]
 At [TAR6015 Torta], [QT1560] (5,900 XP) [G66.6,25.7 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (1560):|r nothing to wear: the Chelonian Cuffs (mail wrist +4 Sta +10 Int, 11.9) lose to the Arathi Armbands (19.6) and the Band of the Great Tortoise has armour only; take the Cuffs to vendor (68s 75c)
 [O]Only if you took Oasis: at [TAR5955 Tooga] beside Torta, [QT97540] (3,550 XP; where Oasis is handed in is |cffffcc00unverified|r) [G66.6,25.7 Tanaris]
 [O]Oasis will not complete: abandon it [QS97540] [G66.6,25.7 Tanaris]
 
@@ -47,12 +44,10 @@ At [TAR6015 Torta], [QT1560] (5,900 XP) [G66.6,25.7 Tanaris]
 At [TAR5594 Alchemist Pestlezugg], [QT82] (3,150 XP + 50s) [G50.9,27.0 Tanaris]
 At [TAR7724 Senior Surveyor Fizzledowser], [QA10 The Scrimshank Redemption] (4,400 XP: Scrimshank's Surveying Gear in the Gaping Chasm) [G50.2,27.5 Tanaris]
 At [TAR11758 Andi Lynn], [QT5863] (4,550 XP) [G52.8,27.4 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (5863, choice):|r |cff66ff66Rugwood Mantle|r (leather shoulder +11 Int +4 Spi +7 spell damage, 37.1) over the Inquisitor's Shawl (29.5), the Failed Flying Experiment (31.3) or the Palm Frond Mantle (23.3); the Mantle of Doan (41.1) is better: keep Doan and vendor the Rugwood (73s). The Witherseed Gloves (48.5) lose to the Prisoner Handwraps (60.0)
 At [TAR7876 Tran'rek], [QT3362] (4,700 XP + 1g 4s 13c) [G51.6,26.8 Tanaris]
 
 [OC]|cffffffffSouth-east: Marvon and the Gaping Chasm|r  -  Marvon first (18 units south), then 25 units south-east into the Hazzali hive (x53-57 y68-74): Tunnelers, Workers, Wasps, Swarmers, Sandreavers and Stingers 47-50, normal; the rare Haarka the Ravenous (50) at 53.3,73.8. No kills needed here
 At [TAR7771 Marvon Rivetseeker], [QT3161] (4,400 XP); take the Detector off and the helm back on [G52.7,45.9 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (3161, choice):|r |cff66ff66Surveyor's Tunic|r (leather chest +11 Str +15 Spi, 59.5) over the Doomsayer's Robe (57.0) and the Blackwater Tunic (51.5). The Staff of Lore (27.58 dps, 517.1) loses to every two-hander you hold (Bigger Rock on Bigger Stick 604.5, Bonebiter 583.5, Rage of the Storm 529.8)
 Loot Scrimshank's Surveying Gear in the Gaping Chasm [QC10] [G56.0,71.2 Tanaris]
 |cFFfff8a3Hearth to [H Gadgetzan]|r (if it is on cooldown, ride north, about 45 units) [G56.0,71.2 Tanaris]
 
@@ -60,8 +55,6 @@ Loot Scrimshank's Surveying Gear in the Gaping Chasm [QC10] [G56.0,71.2 Tanaris]
 At [TAR7724 Senior Surveyor Fizzledowser], [QT10] (4,400 XP) [QA110 Insect Part Analysis] (440 XP) [G50.2,27.5 Tanaris]
 At [TAR5594 Alchemist Pestlezugg], [QT110] (440 XP) [QA113 Insect Part Analysis] (his report to Fizzledowser) [G50.9,27.0 Tanaris]
 At [TAR7724 Senior Surveyor Fizzledowser], [QT113] (440 XP + 70s) [QA162 Rise of the Silithid] (5,700 XP at the hand-in: the Insect Analysis Report to Gracina Spiritmight in Darnassus - chapter 55) [G50.2,27.5 Tanaris]
-[OC]|cffffcc00Check:|r handed in here: Seeing What Happens (2946), The Stone Watcher (2954), The Dunemaul Compound (5863), Noxious Lair Investigation (82), Tooga's Quest (1560), Thistleshrub Valley (3362), Gahz'ridian (3161), The Scrimshank Redemption (10), Insect Part Analysis (110, 113), The Super Egg-O-Matic (2741, with the egg); if offered, Oasis (97540, or abandoned). In the log for later: Rise of the Silithid (162, Darnassus) and Handle With Care (3022, Rut'theran), both chapter 55; Return to Ironforge (2977, Historian Karnik, chapter 57); Arcane Runes (3449, Azshara, chapter 55); for the next round, The Super Egg-O-Matic (2741) if the egg is missing. Quest money this chapter: 4g 55s. Hearth = Gadgetzan
-[OC]|cffffffffNext|r  -  Maraudon: chapter 54 flies Gadgetzan - Theramore - Nijel's Point
 
 [NX 46-47 Maraudon]
 ]], "Forever Shaman 30-60")

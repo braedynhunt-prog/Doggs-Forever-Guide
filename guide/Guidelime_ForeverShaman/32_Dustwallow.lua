@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Ironforge to Theramore by way of Stormwind and Menethil (the Hyal and Missing Diplomat pickups and the Theramore boat), then Theramore: the Missing Diplomat finale with Jaina, the Shady Rest Inn and Deserters chain, Jarl's eyes, Stinky's escort, the Orc Report and the shaman's Twisted Water Totems. Bind Theramore.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 36: the highest required level of its quests is 33 (Morgan Stern, 1260), but its mobs are 35-39. Stormwind, Menethil and the Theramore town quests are safe at 34 (Tapoke Jahn is 34). The north coast and the Darkmist caves want 35+ (at 35 kill the Spiders and Recluses first), the road to the Shady Rest Inn 36+ (stay on the road), and Balos Jacken's camp 37, which is why it comes last. Under 35 at Theramore: do the town quests, then the west murlocs and Stinky (35-36) and let their kill XP carry you; nothing has to be carried forward
-[OC]|cffffffffDustwallow Marsh|r  -  you start in Ironforge where chapter 31 left you, hearth = Booty Bay; it moves to Theramore on arrival. About 35,650 quest XP in all, every quest plain, no grind steps; the only collections are 40 Darkmist Eyes (~83% drop) and the shaman's 5 Water totems
-[OC]|cffffcc00Carried in:|r The Missing Diplomat (1248) from chapter 25 of the 1-30 guide: Mikhail in Menethil takes it and the chain runs on to Jaina in Theramore. Shaman: Storm, Earth, and Fire (79358) from Veyric (chapter 29): the Water totems drop here. Nothing to train in this chapter
 
 [OC]|cffffffffStormwind|r  -  two pickups in the Mage Quarter, then on to Menethil
 At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Stormwind]|r (50c) [G55.5,47.7 Ironforge]
@@ -56,7 +54,6 @@ Click the Black Shield, [QA1253 The Black Shield] (690 XP) [G29.6,48.6 Dustwallo
 
 [OC]|cffffffffTheramore hand-ins|r  -  ride east along the road back to town
 At [TAR4967 Archmage Tervosh], [QT1324] (2,150 XP) [G66.4,49.3 Dustwallow Marsh]
-[OC][A Shaman] |cffffcc00Gear (1267):|r Jaina's Signet Ring (+3 Str +7 Sta) is weaker than both rings you wear (Seal of Wrynn, Tiger Band): vendor it (46s 30c)
 At [TAR4968 Lady Jaina Proudmoore], [QA1267 The Missing Diplomat] [QT1267] (4,300 XP + 1g 30s) [G66.3,49.0 Dustwallow Marsh]
 At a [TAR4947 Theramore Lieutenant] in Foothold Citadel, [QT1219] [QA1220 Captain Vimes] (690 XP for the report; 1220 is 2,750 XP) [G68.0,48.0 Dustwallow Marsh]
 At [TAR4944 Captain Garran Vimes], [QT1220] [QT1284] [QT1252] [QT1253] (2,750 + 1,350 + 780 + 690 XP) [QA1259 Lieutenant Paval Reethe] [QA1319 The Black Shield] [G68.2,48.6 Dustwallow Marsh]
@@ -69,6 +66,5 @@ At [TAR4794 Morgan Stern], [QT1222] (2,850 XP + 40s; the Elixir of Fortitude, +1
 At [TAR5089 Balos Jacken], [QT1286] [QA1287 The Deserters] (2,850 XP) [G36.1,54.3 Dustwallow Marsh]
 At [TAR4792 "Swamp Eye" Jarl], [QT1206] (2,750 XP) [G55.4,26.3 Dustwallow Marsh]
 At [TAR4944 Captain Garran Vimes], [QT1287] (2,850 XP) [G68.2,48.6 Dustwallow Marsh]
-[OC]|cffffcc00Check:|r handed in here: James Hyal (1301, 1302), Morgan Stern (1260), Fiora Longears (1132), The Missing Diplomat (1248, 1249, 1250, 1264, 1265, 1266, 1324, 1267), They Call Him Smiling Jim (1282), Soothing Spices (1218), Jarl Needs Eyes (1206), The Orc Report (1219), Captain Vimes (1220), Stinky's Escape (1222), Suspicious Hoofprints (1284), Lieutenant Paval Reethe (1252, 1259), Daelin's Men (1285), The Deserters (1286, 1287) and The Black Shield (1253, 1319, 1320). Nothing from this chapter stays in the log. Shaman: Storm, Earth, and Fire (79358) holds 5 Twisted Water Totems; Air (Desolace, chapter 33), Fire (Badlands, chapter 35) and Earth (Swamp of Sorrows, chapter 37) are still to come. Hearth = Theramore. Next: Desolace
 [NX 35-36 Desolace]
 ]], "Forever Shaman 30-60")

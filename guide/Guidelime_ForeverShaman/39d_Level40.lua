@@ -3,13 +3,10 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\Level 40 in Ironforge: Bring the Light to Benedictus by tram, Mail, the Uldaman pickups at Stormpike and Krom, then riding and a ram at Amberstill Ranch on the road to Thelsamar.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 40: Mail (client SkillRaceClassInfo row 145: MinLevel 40), Apprentice Riding and the ram all need it. Still 39? Take the two Uldaman quests and go on to Uldaman (chapter 39e): its mobs ding you there. The Platinum Discs (2278) need level 40 when you speak to the Discs behind Archaedas - if you are still 39 at that point, skip them (2278, 2279 and 2439 go). Back in Ironforge at the end of 39e, come back to Eldrun for Mail, and walk out to Amberstill Ranch for riding before you hearth
-[OC]|cffffffffIronforge|r  -  you start in the Hall of Explorers where chapter 39c left you (554 handed in at Prospector Stormpike), hearth = Farholde Keep and it stays there. One hand-in at most (4,300 XP), then Mail, the Uldaman pickups and the ride out to Thelsamar
-[OC]|cffffcc00Carried in:|r Bring the Light (3636, complete) only if you took it at level 39 in chapter 39 and killed Amnennar in 39b. Still carried: The Riverglades Report (95315, chapter 40) and, if the Field Marshal's Log dropped, 94887 (chapter 40)
 
 [OC]|cffffffffStormwind by tram|r  -  only with Bring the Light in your log; without it there is no Stormwind trip
 [O] Take the Deeprun Tram at the far east end of Tinker Town to Stormwind (only if you took Bring the Light in chapter 39) [G76,51 Ironforge]
 [O] In the Cathedral of Light at [TAR1284 Archbishop Benedictus], [QT3636] (4,300 XP, no money) [G50.3,45.5 Stormwind City]
-[OC][A Shaman] |cffffcc00Gear (3636):|r |cff66ff66Amberglow Talisman|r (neck +1 Agi +7 Sta +10 Spi, 26.1 on the weights) or the Purified Ring (+12 Int, +5 spell damage; 24.3). The ring would replace the Tiger Band (22.5) beside the Coldwater Ring (26.1, chapter 39c), a gain of 1.8. Take the Amberglow if your neck scores under 24.3, otherwise the Purified Ring in place of the Tiger Band. Vanquisher's Sword (fixed reward) is a one-hand sword you cannot use: vendor it (1g 80s 3c)
 [O] Take the Deeprun Tram back to Ironforge (the big building at the back of the Dwarven District) [G73.1,49.2 Stormwind City]
 
 [OC]|cffffffffIronforge|r  -  Eldrun in the Forlorn Cavern, then the Hall of Explorers
@@ -31,6 +28,5 @@ At [TAR6294 Krom Stoutarm] beside him, [QA1360 Reclaimed Treasures] (3,600 XP, r
 [O]Inspect the [TAR267474 White Ram], the [TAR267473 Brown Ram] and the [TAR267475 Gray Ram] in the pen beside him [QC97017] [G64.0,50.4 Dun Morogh]
 [O]At [TAR1261 Veron Amberstill], [QT97017] (1,550 XP) and choose your Brown, Gray or White Ram (requires level 40) [G63.5,50.6 Dun Morogh]
 Ride (or walk) east through the South Gate into Loch Modan and on to Thelsamar (the road from the ranch is |cffffcc00unverified|r) [G33.9,51.0 Loch Modan]
-[OC]|cffffcc00Check:|r handed in here: Bring the Light (3636) if you had it. In the log for Uldaman (chapter 39e): The Lost Dwarves (2398) and Reclaimed Treasures (1360); for chapter 40: The Riverglades Report (95315) and 94887 if the Log dropped. Hearth = Farholde Keep. Next: Uldaman from Thelsamar
 [NX 40-40 Uldaman]
 ]], "Forever Shaman 30-60")

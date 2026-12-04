@@ -3,8 +3,6 @@ Guidelime.registerGuide([[
 [D Forever Shaman 30-60 (Braedyn)\\From Ratchet by the Barrens road, the Great Lift and the Shimmering Flats to Gadgetzan (flight point, inn): the water survey at Sandsorrow Watch, Gnomish Garbage, the Wastewander bandits, Steamwheedle Port and the Southsea pirates of Lost Rigger Cove, the two WANTED posters, Rhapsody's roc gizzards and the pickups for Feralas and Zul'Farrak.]
 [GA Alliance]
 [OC]|cffffffffLevel 43|r  -  this chapter wants level 43. Every quest here needs 38-42, but the Southsea pirates and Andre Firebeard at Lost Rigger Cove are 44-45, the Wastewander Assassins 44-45 and Caliph Scorpidsting 46. Under 43: do the Rocs, Sandsorrow and the bandit camp first (mobs 40-43), then Waterspring Field, then the Cove; Caliph comes last, at 44 if you can. Short of the level: one more run of Krol'dok Stronghold or Uldaman with a group is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
-[OC]|cffffffffTanaris|r  -  you step off the Booty Bay boat in Ratchet with hearth = Booty Bay and bind Gadgetzan on arrival. About 33,600 quest XP on the plain quests and 5g 35s of quest money; every giver, hand-in and mob position comes from the DB, the road in does not
-[OC]|cffffcc00Carried in:|r Stoley's Debt (2872) and Tran'rek (2864) from chapter 45 hand in here. Rhapsody's Kalimdor Kocktail (1452) takes its three Roc Gizzards here. From Port to Port (95219) rides on to Feathermoon, and Shipping and Handling (95296) opens Friz's Steamwheedle block below if you have it
 
 [OC]|cffffffffThe road to Gadgetzan|r  -  Gadgetzan's flight path is not known yet, so the first trip is by road: Ratchet - the Barrens road - the Great Lift - Thousand Needles - the Shimmering Flats - Tanaris. The DB has no road data: every marker below is unverified. Crossroads, Camp Taurajo and Freewind Post are Horde towns: stay on the road and never stop in their yards. Ghost Wolf for the ride
 Ride west from Ratchet to the main road and follow it south past the Crossroads to Camp Taurajo (stay on the road) [G44.5,59.2 The Barrens]
@@ -55,19 +53,15 @@ Kill [TAR7883 Andre Firebeard] (45, not elite) for Firebeard's Head [QC2875] (~5
 
 [OC]|cffffffffBack to Steamwheedle Port|r
 At [TAR7881 Stoley], [QT2873] (3,900 XP + 50s) [QA2874 Deliver to MacKinley] (3,900 XP at the hand-in: Stoley's Bottle to "Sea Wolf" MacKinley in Booty Bay - chapter 49) [G67.1,24.0 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (8366, choice):|r take |cff66ff66Southsea Mojo Boots|r (cloth feet +11 Int +8 spell damage, 29.1 on the weights) and wear them in place of the Verger Greaves (30.0, a tie); the Southsea Head Bucket is plate: pass. Sell the Greaves (44s 28c)
 At [TAR7882 Security Chief Bilgewhizzle], [QT8366] (3,900 XP + 65s) [QT2875] (3,900 XP + 1g 30s) [G67.1,23.9 Tanaris]
 
 [OC]|cffffffffCaliph and back to Gadgetzan|r  -  south-west to Waterspring Field (about 16 units), then west to town (14)
 Kill [TAR7847 Caliph Scorpidsting] (46, not elite) for Caliph Scorpidsting's Head [QC2781] (~83%; if it does not drop, wait for his respawn) [G61.8,38.2 Tanaris]
 At [TAR7407 Chief Engineer Bilgewhizzle], [QT1691] (3,750 XP + 65s) [QT2781] (5,050 XP + 1g 30s) [G52.5,28.5 Tanaris]
 At [TAR7408 Spigot Operator Luglunket], [QT1707] (2,800 XP) [G52.5,28.4 Tanaris]
-[OC][A Shaman] |cffffcc00Gear (1707):|r the Gadgetzan Water Co. Care Package is fixed: open it (contents not in the data)
 [O]Only if you carry Coming to Collect (95312): at [TAR220984 Fizbuz Mithril], [QT95312] (315 XP) [QA95321 Tazzik's Dues] (3,150 XP: confront Tazzik in Steamwheedle Port) [G51.7,27.8 Tanaris]
 [O]Only with 95321: ride back to Steamwheedle Port (about 16 units) and confront [TAR260857 Tazzik] (level 40; whether he fights or talks is unverified) [QC95321] [G67.3,24.0 Tanaris]
 [O]Only with 95321: at [TAR260857 Tazzik], [QT95321] (3,150 XP) [QA95472 Consolation Prize] (2,350 XP at the hand-in: Tazzik's Sweaty Shirt to Friz Frazzlespark at Powderfuse Port - chapter 48), then ride back to Gadgetzan [G67.3,24.0 Tanaris]
-[OC]|cffffcc00Check:|r handed in here: Tran'rek (2864), Stoley's Debt (2872), Gadgetzan Water Survey (992), Gnomish Garbage (97536), Wastewander Justice (1690), More Wastewander Justice (1691), Water Pouch Bounty (1707), Stoley's Shipment (2873), Southsea Shakedown (8366), WANTED: Andre Firebeard (2875, or abandoned), WANTED: Caliph Scorpidsting (2781); Friz's 95296, 95383, 95312 and 95321 only if you carried 95296. In the log for later: Deliver to MacKinley (2874, Booty Bay, chapter 49), Scarab Shells (2865, Zul'Farrak, chapter 51), The Super Egg-O-Matic (2741, egg in chapter 50, hand-in chapter 53), Rhapsody's Kalimdor Kocktail (1452, 3 Roc Gizzards in the bags; livers in chapter 47, Rhapsody in chapter 48), Screecher Spirits (3520, Feralas chapter 47, Yeh'kinya chapter 51); if taken, Consolation Prize (95472, chapter 48). Still carried from chapter 45: From Port to Port (95219) and All's Well That Ends Well (95327). Flight point Gadgetzan taken; hearth = Gadgetzan. Quest money this chapter: 5g 35s
-[OC]|cffffffffNext|r  -  Feralas by road: chapter 47 starts in Gadgetzan and rides through Thousand Needles to Thalanaar
 
 [NX 43-44 Feralas]
 ]], "Forever Shaman 30-60")
