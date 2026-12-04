@@ -28,8 +28,8 @@ Escort [TAR2768 Professor Phizzlethorpe] to the cave and back [QC665] [G33.9,80.
 At [TAR2774 Doctor Draxlegauge], [QT665] [QA666 Sunken Treasure] (3,900 XP: 10 Elven Gems from the Calcified Elven Gems on the naga shore; he gives you the Goggles of Gem Hunting, which he wants back) [G33.9,80.5 Arathi Highlands]
 Kill [TAR2595 Daggerspine Raider] and [TAR2596 Daggerspine Sorceress] (10 and 3) on the shore west of the camp [QC664] [G22.1,87.1 Arathi Highlands]
 Wear the Goggles of Gem Hunting and loot 10 Elven Gems from the Calcified Elven Gems among the naga (23 in the DB, x18-25 y84-92) [QC666] [G22.8,88.2 Arathi Highlands]
-At [TAR2769 Captain Steelgut], [QT664] (3,150 XP) - |cffffcc00Gear:|r Seawolf Gloves (leather +11 Str +3 Agi) lose to the Traveled Gloves: vendor them [G34.0,80.8 Arathi Highlands]
-At [TAR2774 Doctor Draxlegauge], [QT666] (3,900 XP) [QA668 Sunken Treasure] (1,550 XP: the Elven Gems go to Captain O'Breen) - |cffffcc00Gear (choice):|r take the Servomechanic Sledgehammer to sell (vendor price 1g 48s 87c): it needs Engineering 100; the Gnomish Zapper is a wand [G33.9,80.5 Arathi Highlands]
+At [TAR2769 Captain Steelgut], [QT664] (3,150 XP) [G34.0,80.8 Arathi Highlands]
+At [TAR2774 Doctor Draxlegauge], [QT666] (3,900 XP) [QA668 Sunken Treasure] (1,550 XP: the Elven Gems go to Captain O'Breen) [G33.9,80.5 Arathi Highlands]
 At [TAR2610 Shakes O'Breen], [QT668] (1,550 XP) [QA669 Sunken Treasure] (3,150 XP at the hand-in: the Sample Elven Gem goes to Fleet Master Seahorn in Booty Bay, after Razorfen Downs by the Ratchet boat) [G32.3,81.4 Arathi Highlands]
 
 [OC]|cffffffffTo Kalimdor|r  -  Refuge Pointe to Menethil, the boat to Theramore (flight point from chapter 32), then the flight to Ratchet (flight point from chapter 26)

@@ -47,7 +47,7 @@ Kill 9 [TAR7668 Servant of Razelikh] (57) beside his Stones of Binding [QC2681,1
 [OC]|cffffffffNorth: Grol's stones and the Bloodmages|r  -  about 40 units north. Grol's two northern stones (41.5,13.1 and 43.6,11.9) stand in the Dreadmaul ogre camp (Ogres, Brutes and Ogre Mages 45-47, normal). |cFFFF0000Danger:|r Grol the Destroyer (58 elite) stands at 42.6,13.0, one to two units from both stones: pull his servants away from him and fight them at the edge of the camp; whether he walks the camp is |cffffcc00unverified|r
 Kill 3 [TAR7669 Servant of Grol] (53-54) beside his Stones of Binding (the one at the middle stone counts) [QC2681,2] [G43.4,10.6 Blasted Lands]
 At [TAR7505 Bloodmage Drazial], [QT2581] (4,700 XP) [QT2583] (4,700 XP) [G50.6,14.2 Blasted Lands]
-[OC][A Shaman] |cffffcc00Rewards (2581, 2583):|r R.O.I.D.S. (+25 Str for an hour) and Lung Juice Cocktail (+25 Sta for an hour), one-hour buffs with a one-hour cooldown; nothing to wear
+[OC][A Shaman] |cffffcc00Rewards (2581, 2583):|r R.O.I.D.S. (+25 Str for an hour) and Lung Juice Cocktail (+25 Sta for an hour), one-hour buffs with a one-hour cooldown
 
 [OC]|cffffffffThe Fallen Hero and Corporal Thund|r  -  through the pass again; Thund and the Spectral Lockbox stand a unit west of the Fallen Hero
 At [TAR7572 Fallen Hero of the Horde], [QT2681] (7,550 XP + 1g 98s 19c) [QA2702 Heroes of Old] (3,000 XP: speak to Corporal Thund Splithoof) [G34.3,66.1 Swamp of Sorrows]

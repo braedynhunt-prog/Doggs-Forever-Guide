@@ -66,7 +66,7 @@ Guidelime.registerGuide([[
 [A Shaman] At [TAR482 Elling Trias], [QT434] [QA394 The Head of the Beast] (1,900 XP) [G66.0,74.1 Stormwind City]
 [A Shaman] At [TAR332 Master Mathias Shaw], [QT394] [QA395 Brotherhood's End] [G78.3,70.7 Stormwind City]
 [A Shaman] At [TAR1646 Baros Alexston], [QT395] [QA396 An Audience with the King] [G57.7,47.9 Stormwind City]
-[A Shaman] In the Keep at [TAR1749 Lady Katrana Prestor], [QT396] (3,750 XP) - |cffffcc00Gear:|r Seal of Wrynn (ring +3 Str +3 Agi +4 Sta +4 Int +3 Spi, unique; 20.9 on the weights) replaces your weaker ring [G80.1,38.2 Stormwind City]
+[A Shaman] In the Keep at [TAR1749 Lady Katrana Prestor], [QT396] (3,750 XP) [G80.1,38.2 Stormwind City]
 
 [OC][A Shaman] |cffffffffBack to Kalimdor|r
 [A Shaman] At [TAR352 Dungar Longdrink] on the gate ramp, |cFFfff8a3Fly to [F Menethil Harbor]|r (the game routes it through Ironforge) [G71.0,72.5 Stormwind City]

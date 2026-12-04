@@ -44,7 +44,7 @@ At [TAR20735 Archmage Lan'dalock], [QT96773] (4,100 XP + 55s; the Eye from Razor
 [OC]Swim from the Dalaran shore north across Lordamere Lake until the zone text says Tirisfal Glades, then cross Tirisfal north-east to the Monastery. This is Horde country: keep off the roads. Classic-era: the Scarlet courtyard holds level 30-31 Scarlet Sentries, Augurs and Disciples; the spirit healer for a wipe stands at 78.9,41.0 Tirisfal, south of the Meeting Stone
 Swim north across Lordamere Lake and run north-east across Tirisfal, off the roads, to the Meeting Stone below the Monastery [G82.1,39.2 Tirisfal Glades]
 |cFFFF0000GROUP 5|r Enter the Cathedral wing (the Scarlet Key from chapter 34 may be needed for its door, unverified) [G83.9,31.3 Tirisfal Glades]
-[OC]|cffffcc00Fairbanks|r (40) is not a quest target but stands in the way. |cffffcc00Loot:|r Inquisitor's Shawl (cloth shoulders +13 Int +7 spell damage, req 37, ~29%) - the second choice after Mantle of Doan; Branded Leather Bracers (leather wrist +6 Sta +20 attack power, req 37, ~34%) - just above Arathi Armbands, take them if nobody needs them; Gauntlets of Divinity are mail - pass
+[OC]|cffffcc00Fairbanks|r (40) is not a quest target but stands in the way.
 Kill [TAR3976 Scarlet Commander Mograine] [QC1053,2] [G83.9,31.3 Tirisfal Glades]
 Kill [TAR3977 High Inquisitor Whitemane] [QC1053,1] [G83.9,31.3 Tirisfal Glades]
 [OC]|cffffcc00Leaving:|r walk out of the Cathedral. Do NOT hearth: it would drop you in Farholde Keep, and the hand-ins are south

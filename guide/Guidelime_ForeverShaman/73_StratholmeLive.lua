@@ -78,7 +78,7 @@ Kill [TAR10812 Grand Crusader Dathrohan] (62 elite; Classic: he turns into Balna
 [OC]|cffffffffBack to Light's Hope|r  -  out by the main gate, south-west to Egan (about 21 units, as you came), Tirion's hut (11 units), then east across the zone to Light's Hope Chapel (about 68 units)
 At [TAR11140 Egan], [QT5282] (8,300 XP + 1g 80s) [G11.4,26.6 Eastern Plaguelands]
 At [TAR1855 Tirion Fordring], [QT5848] (6,600 XP + 1g 98s) [G5.2,35.6 Eastern Plaguelands]
-[OC]|cffffcc00?|r Find Myranda (5861) opens the In Dreams chain: Myranda the Hag at Uther's Tomb, Highlord Taelan Fordring (63 elite) in Hearthglen, then Grand Inquisitor Isillien (63 elite) on the way out - |cFFFF0000GROUP 5|r, optional, done at the end of chapter 74 only for its Shimmering Platinum Warhammer (2H mace 53.87 dps, 754.2 on the weights). Take it now only if you mean to do the chain
+[OC]|cffffcc00?|r Find Myranda (5861) opens the In Dreams chain: Myranda the Hag at Uther's Tomb, Highlord Taelan Fordring (63 elite) in Hearthglen, then Grand Inquisitor Isillien (63 elite) on the way out - |cFFFF0000GROUP 5|r, optional, done at the end of chapter 74. Take it now only if you mean to do the chain
 [O]|cFFFF0000GROUP 5|r At [TAR1855 Tirion Fordring], [QA5861 Find Myranda] (4,950 XP + 1g 48s 50c at the hand-in: Myranda the Hag in the Western Plaguelands, chapter 74; requires level 52) [G5.2,35.6 Eastern Plaguelands]
 
 [OC]|cffffffffLight's Hope Chapel|r  -  the hand-ins, all within 5 units of the flight master; the Duke comes last

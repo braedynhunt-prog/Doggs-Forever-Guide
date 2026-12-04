@@ -10,7 +10,7 @@ In Old Town at [TAR1721 Nikova Raskol], [QA388 The Color of Blood] (10 Red Wool 
 At the Auction House buy 3 [CI4306,3 Silk Cloth] for Tyrion's Items of Some Consequence later in this chapter (the DB lists no mob drops for silk, so buying is quicker than hunting it) [G61.1,70.7 Stormwind City]
 [O]At [TAR1444 Brother Kristoff] in Cathedral Square, [QA343 Speaking of Fortitude] (195 XP: the first step of a 4-quest errand worth ~2,000 XP - Keep library, Northshire, Lakeshire, back to Northshire, ending here in chapter 18; skip the whole thing if you like) [G55.0,54.2 Stormwind City]
 At [TAR7917 Brother Sarno], [QA2923 Tinkmaster Overspark] (210 XP, the door to the Gnomeregan quests: Overspark stands in Ironforge) [G51.0,48.4 Stormwind City]
-[O]At [TAR1284 Archbishop Benedictus], [QT293] (only if you did the Third Fleet in chapter 09, 2,450 XP; the Eye of Paleth is a healer's off-hand, +13 healing: vendor it unless you will heal) [G50.3,45.5 Stormwind City]
+[O]At [TAR1284 Archbishop Benedictus], [QT293] (only if you did the Third Fleet in chapter 09, 2,450 XP) [G50.3,45.5 Stormwind City]
 At [TAR1748 Highlord Bolvar Fordragon] in the Keep, [QT98190] [QA98191 A Friend of the Family] (Human hunters: Wowhead lists this chain as not offered to Humans, so if the line is missing skip it) [G80.2,38.4 Stormwind City]
 [O]At [TAR1440 Milton Sheaf] in the Royal Library, [QT337] (only if An Old History Book dropped in Duskwood: 1,500 XP now; the Southshore follow-up 538 is taken on the chapter-18 Stormwind pass) [G77.1,30.2 Stormwind City]
 [O]At [TAR1440 Milton Sheaf], [QT343] [QA344 Brother Paxton] [G77.1,30.2 Stormwind City]
@@ -26,7 +26,7 @@ At [TAR1748 Highlord Bolvar Fordragon] in the Keep, [QT98190] [QA98191 A Friend 
 [O]At [TAR2786 Gerrig Bonegrip], [QT968] (only if the Book: The Powers Below dropped in Darkshore, 1,700 XP; a hunter would walk to the Cavern for this alone, so skip it without the book) [G50.8,5.6 Ironforge]
 [O][A Shaman] Tram back to Stormwind (only if you took the hop) [G76.5,51.5 Ironforge]
 [O][A Hunter] Tram back to Stormwind [G76.5,51.5 Ironforge]
-At [TAR928 Lord Grayson Shadowbreaker] in the Cathedral, [QT98191] (his follow-up, The Shamed Lieutenant 98219, is taken on the chapter-18 Stormwind pass; Human hunters: skip if not offered) - |cffffcc00Gear (98191):|r Knight's Lance (polearm +7 Agi +5 Sta) or Royal Dagger (+18 spell damage): the shaman cannot use the polearm and the dagger is a caster's, so vendor; a hunter takes the Lance only as an Agility stick if Polearms are trained [G48.4,50.2 Stormwind City]
+At [TAR928 Lord Grayson Shadowbreaker] in the Cathedral, [QT98191] (his follow-up, The Shamed Lieutenant 98219, is taken on the chapter-18 Stormwind pass; Human hunters: skip if not offered) [G48.4,50.2 Stormwind City]
 [O][A Hunter] At [TAR1297 Lina Stover] on the canal, buy 400+ ammo for the run (Razor Arrow and Solid Shot are the level-25 ammo) [G58.7,68.7 Stormwind City]
 At [TAR1719 Warden Thelwater] at the Stockade gate, [QA391 The Stockade Riots] [QA387 Quell The Uprising] (the instance door is right beside him) [G51.5,69.4 Stormwind City]
 
@@ -81,7 +81,7 @@ Wait in the garden until their talk ends, then kill [TAR1754 Lord Gregor Lescova
 At [TAR482 Elling Trias], [QT434] [QA394 The Head of the Beast] (1,900 XP) [G66.0,74.1 Stormwind City]
 At [TAR332 Master Mathias Shaw], [QT394] [QA395 Brotherhood's End] [G78.3,70.7 Stormwind City]
 At [TAR1646 Baros Alexston], [QT395] [QA396 An Audience with the King] [G57.7,47.9 Stormwind City]
-In the Keep at [TAR1749 Lady Katrana Prestor], [QT396] (3,750 XP) - |cffffcc00Gear:|r Seal of Wrynn (ring +3 Str +3 Agi +4 Sta +4 Int +3 Spi, unique) is a ring upgrade for both of you [G80.1,38.2 Stormwind City]
+In the Keep at [TAR1749 Lady Katrana Prestor], [QT396] (3,750 XP) [G80.1,38.2 Stormwind City]
 [OC]|cffffcc00Carried on:|r 386 and 377 are complete (Lakeshire, chapter 16; Darkshire, chapter 17); 74 goes to Eastvale (chapter 16); 98219 to Southshore (chapter 23); optional 345 to Lakeshire (chapter 16) and 538 to Southshore (chapter 23); the Gnomeregan four - 2922, 2927, 2929 and 2928 - wait for chapters 24 and 25; the Dalaran lead-ins 92456 and 92489 ride on into the 30-40 guide
 [NX 26-27 Redridge and Eastvale]
 ]], "Forever Shaman 1-30")

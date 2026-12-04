@@ -20,7 +20,7 @@ Bandage to 125: Heavy Wool Bandages from the Dragonmaw and Dark Iron wool until 
 [OC]War Banners is |cff66ff66normal|r (TUGs takes them in one pass through the camp; the drop rate is not in the DB). The Dragonmaw Battlemaster (30 rare elite, ~1,000 HP in the Classic DB) walks the middle at 45.3,44.4 and drops banners too: pull him with both of you or leave him
 Click the four Attack Plans lying about the camp (Menethil Harbor, Thelsamar, Southshore, Ironforge) to burn them [QC98221] [G47.4,45.8 Wetlands]
 [OC]The DB has no spawn for the plans, so no coordinates: they lie inside the camp around the catapults (47.4,47.0). Leave the catapults alone for now - Nek'rosh's Gambit needs War Banners and From the Ashes handed in at Menethil first (the last block of the chapter)
-Walk back east to the clearing. At [TAR1244 Rethiel the Greenwarden], [QT275] [QA95646 Horrors in the Highland] (accept only: the root core drops from a Highland Horror inside the Excavation Site, chapter 22 closes it) - |cffffcc00Gear (275):|r Fen Keeper Robe is cloth, Forest Chain is mail and Phytoblade needs Herbalism 100: vendor all three [G56.4,40.4 Wetlands]
+Walk back east to the clearing. At [TAR1244 Rethiel the Greenwarden], [QT275] [QA95646 Horrors in the Highland] (accept only: the root core drops from a Highland Horror inside the Excavation Site, chapter 22 closes it) [G56.4,40.4 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1244 Rethiel the Greenwarden], [QA98283 Carnage] (the head comes from the raptor nests, below) [G56.4,40.4 Wetlands]
 
 [OC]|cffffffffDragonmaw Retreat and the raptor nests|r  -  east of the Greenwarden: dense level 23-31 country (the DB lists ~330 Reclaimer spawns alone), whelps and Dragonmaw on the near side, raptors in the north, the Dragonmaw Gates at the far east edge. This pass is the whelps and the nests; the Retreat's orcs and the Gates belong to Howin's group chain after the hand-in
@@ -75,7 +75,7 @@ At [TAR1075 Rhag Garmason], [QT632] [QA633 The Thandol Span] [G49.9,18.2 Wetland
 [O]|cFFFF0000GROUP 3+|r At [TAR1072 Roggo Harlbarrow], [QT87491] [G49.9,18.1 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1073 Ashlan Stonesmirk], [QT88756] [G50.0,18.2 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR271322 Essene Villard], [QT88757] [QA88758 Sentiments of the Lost] [G51.5,9 Wetlands]
-[O]|cFFFF0000GROUP 3+|r At [TAR5683 Comar Villard], [QT88758] - the Essene's Hope neck (+7 Spi) is yours, shaman wear it [G49.9,12.6 Wetlands]
+[O]|cFFFF0000GROUP 3+|r At [TAR5683 Comar Villard], [QT88758] [G49.9,12.6 Wetlands]
 
 [OC]|cffffffffArathi hop|r  -  the Thandol Span is 631-633 for 7,500 XP plus 634 for 1,250, and it leads north into Arathi. Everything below is within 45 units of the bridge until the run to Refuge Pointe
 Cross the span into Arathi. Dark Iron Shadowcasters (31-32), Bombardiers (30-31) and a Supplier (all non-elite) stand around the cache: pull them one at a time, casters first. Click the Cache of Explosives - the cache is on the ledge under the south end of the span: drop down from the Arathi end [QC633] [G48.8,88 Arathi Highlands]

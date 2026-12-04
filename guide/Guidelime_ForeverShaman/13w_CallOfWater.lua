@@ -44,7 +44,7 @@ Guidelime.registerGuide([[
 [A Shaman] Back at [TAR1572 Thorgrum Borrelson], |cFFfff8a3Fly to [F Ironforge]|r [G33.9,51 Loch Modan]
 [OC][A Shaman] |cffffcc00Water totems from the lower rows|r, when gold is easy: Poison Cleansing Totem (level 22, 30s) and Frost Resistance Totem (level 24, 35s). Healing Stream Totem rank 1 is not on Eldrun's list in the data - look for it now that you hold the totem
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train |cff66ff66Mana Spring Totem|r (level 26, 40s) first, then the rest of your level 24 and 26 rows, which chapter 15 would otherwise buy (sheet: Rockbiter 4, Earth Shock 4, Lightning Shield 3 are musts, Strength of Earth 2 and Healing Wave 5 buys - 35s each; Magma Totem 40s; Lightning Bolt 5 (40s) when gold is easy; 2g 55s for the lot, against about 8g of quest money by now). Still 25? Buy the 24 row; chapter 15 comes back for the rest [G47.1,13.8 Ironforge]
-[A Shaman] Two steps away at [TAR2786 Gerrig Bonegrip], [QT971] (2,750 XP) - |cffffcc00Gear:|r Sustaining Ring (+4 Sta, 4 health per 5 sec) only for an empty ring slot [G50.8,5.6 Ironforge]
+[A Shaman] Two steps away at [TAR2786 Gerrig Bonegrip], [QT971] (2,750 XP) [G50.8,5.6 Ironforge]
 [A Shaman] At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Sentinel Hill]|r [G55.5,47.7 Ironforge]
 [NX 25-26 Duskwood: Darkshire]
 ]], "Forever Shaman 1-30")

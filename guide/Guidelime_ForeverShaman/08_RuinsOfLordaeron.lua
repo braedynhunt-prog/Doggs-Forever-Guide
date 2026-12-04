@@ -6,7 +6,7 @@ Guidelime.registerGuide([[
 [O][A Hunter] Train your level-20 spells now if you did not after the Deadmines: [TAR5515 Einris Brightspear] in the Dwarven District (Aspect of the Cheetah, Aimed Shot, Freezing Trap) [G67.3,36.2 Stormwind City]
 [O][A Hunter] [TAR5510 Thulman Flintcrag] by the Dwarven District smithy sells Heavy Shot - buy 600 [G62.0,36.6 Stormwind City]
 [O]Journeyman Skinning/Leatherworking if you did not get it at 13 (needs skill 50): [TAR1292 Maris Granger] teaches Skinning in Old Town (72.1,62.2) and [TAR5564 Simon Tanner] Leatherworking next to her (71.7,63.0; Randal Worth at 72.1,62.9 for the Apprentice recipes if Simon will not talk to you); shaman, you can do both in Ironforge on your tram stop instead - Balthus Stoneflayer (39.9,32.5) and Fimble Finespindle (40.2,33.7) [T] [G72.1,62.2 Stormwind City]
-[O][A Hunter] Weapon skills while you are here: [TAR11867 Woo Ping] in the Trade District teaches Staves and Polearms (10 silver each) - the Ruins drop a +9 Agility staff [G61.9,70.7 Stormwind City]
+[O][A Hunter] Weapon skills while you are here: [TAR11867 Woo Ping] in the Trade District teaches Staves and Polearms (10 silver each) [G61.9,70.7 Stormwind City]
 At [TAR1719 Warden Thelwater] outside the Stockade, [QT389] - he offers The Stockade Riots now; leave it, the Stockade is chapter 15 [G51.5,69.4 Stormwind City]
 In the Park at [TAR4984 Argos Nightwhisper], [QA3765 The Corruption Abroad] (1,450 XP for talking to his brother in Auberdine, which the boat passes - it also opens the Blackfathom quest) [G36.2,67.6 Stormwind City]
 [OC][A Shaman] |cffffffffCall of Water (Water Totem)|r is a 9-part chain that bounces between Ironforge, Loch Modan, the Wetlands, Redridge, Ashenvale and Westfall: ~9,600 XP. Parts 1-4 are picked up on the way (chapters 08-10); the rest is one trip at 26, chapter 26-26 Call of Water; part 1 starts at your trainer, so take the tram now
@@ -45,11 +45,11 @@ At [TAR265701 Captain Truman] just inside, [QA95250 Abominable Creatures]
 [OC]|cffffcc00The Abandoned|r (Market Street statue event): 3 waves, then the boss - Frost Nova, Life Drain on the tank, a chill on anyone who melees him. Skeletal Soldier packs and Shrieking Banshees (silence) guard the street - stuns are your friend.
 [OC]|cffffcc00Bjork|r: a short Anti-Magic Shield, otherwise tank and spank. |cffffcc00Rath'mael|r (last): Flamestrike lands where the tank stood when the cast began - everyone steps out of the fire; interrupt it (Earth Shock) when you can.
 Click the Blood-Stained Parchment lying beside Rath'mael's platform [QA92415 Remember That I Love You]
-Hand in to [TAR265701 Captain Truman] at the entrance on the way out [QT95250] - take |cff66ff66Grave Shroud|r (cloak +3 Str +3 Sta) if your cloak has no stats; otherwise the Slain Baron's Signet (ring +3 Sta +1 Def) fills an empty ring slot. Monstrous Cleaver (2H sword 15.2 dps) is worse than what you carry
+Hand in to [TAR265701 Captain Truman] at the entrance on the way out [QT95250]
 |cFFfff8a3Hearth to [H Sentinel Hill]|r then at [TAR523 Thor], |cFFfff8a3Fly to [F Stormwind]|r [G56.5,52.6 Westfall]
 [OC]|cffffffffHand-ins in Stormwind|r
-At the Stockade gate at [TAR466 General Marcus Jonathan], [QT95195] - |cff66ff66Duty Bound Leggings|r (leather legs +6 Agi +4 Int) are an upgrade for both of you unless your legs already carry 6+ Agility; Remembrance Armor is mail - pass [G69.2,82.7 Stormwind City]
-In Cathedral Square at [TAR14450 Orphan Matron Nightingale], [QT92415] [QA95161 Remember That I Love You] (deliver the letter to Avette Fellwood in Darkshire - chapter 14; the Tarnished Locket is a 175-XP neck with -3 Str, vendor it) [G56.3,54 Stormwind City]
+At the Stockade gate at [TAR466 General Marcus Jonathan], [QT95195] [G69.2,82.7 Stormwind City]
+In Cathedral Square at [TAR14450 Orphan Matron Nightingale], [QT92415] [QA95161 Remember That I Love You] (deliver the letter to Avette Fellwood in Darkshire - chapter 14) [G56.3,54 Stormwind City]
 [O][TAR15991 Lady Dena Kennedy] walks the new quarter in the far north of the city, above the Cathedral - hand in the crest if you found one [QT95189] (2,600 XP + a Small Sack of Gems) [G62.6,5.8 Stormwind City]
 [NX 21-22 Loch Modan and Menethil]
 ]], "Forever Shaman 1-30")

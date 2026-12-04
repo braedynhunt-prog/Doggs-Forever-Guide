@@ -45,8 +45,8 @@ At [TAR4256 Golnir Bouldertoe], [QT6391] [QA6388 Gryth Thurden] [G51.5,26.3 Iron
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train (level 12, your sheet: Purge, Ancestral Spirit, Healing Wave 3 - 8s each, 24s; Fire Nova - 7s 36c; nothing at 14) - Ironforge and Kharanos are the only shaman trainers on the 1-30 route (none in Stormwind, Darnassus or Menethil; the next one is in the Hinterlands), so train every time you pass [G47.1,13.8 Ironforge]
 [A Dwarf,Hunter] In the Military Ward at [TAR10090 Belia Thundergranite] (pet trainer), [QT6086 Training the Beast] - you now have Tame Beast, Call/Dismiss/Feed/Revive Pet and Beast Training. Feed the pet, then open Beast Training and teach it Growl and its family skill; keep Growl on autocast [G70.9,85.8 Ironforge]
 [A Hunter] Next to her at [TAR5116 Olmin Burningbeard] (hunter trainer), [T] train (level 12: Wing Clip, Mend Pet, Distracting Shot) - there are hunter trainers in Ironforge, Stormwind and at Farstrider Lodge, so you can train every time you pass one [G70.9,83.6 Ironforge]
-[O][A Hunter] Optional, 10 silver each: the weapon masters [TAR11865 Buliwyf Stonehand] (Two-Handed Axes) and [TAR13084 Bixi Wobblebonk] (Daggers) stand at the back of the Military Ward. Training both turns Mountaineer's Greataxe (14), Daggerfang's Daggerfang (16) and Piercing Axe (19) into stat sticks you can actually equip [G61.2,89.5 Ironforge]
-[A Shaman] At the back of the Military Ward, [TAR11865 Buliwyf Stonehand] (weapon master): train Two-Handed Maces and Two-Handed Axes (10 silver each, unverified) - shamans start with neither; equip the Coldridge Hammer now if it beats your staff. Mountaineer's Greataxe, Rockslicer, Reef Axe, Corpsemaker and Thermaplugg's Left Arm are axes; the Ironforge Greathammer and Smite's Mighty Hammer are maces [T] [G61.2,89.5 Ironforge]
+[O][A Hunter] Optional, 10 silver each: the weapon masters [TAR11865 Buliwyf Stonehand] (Two-Handed Axes) and [TAR13084 Bixi Wobblebonk] (Daggers) stand at the back of the Military Ward [G61.2,89.5 Ironforge]
+[A Shaman] At the back of the Military Ward, [TAR11865 Buliwyf Stonehand] (weapon master): train Two-Handed Maces and Two-Handed Axes (10 silver each, unverified) - shamans start with neither [T] [G61.2,89.5 Ironforge]
 [O][A Hunter] At [TAR5123 Bretta Goldfury] (gun merchant, Military Ward) top up Heavy Shot before you fly back [G72.2,65.2 Ironforge]
 [A Dwarf] At [TAR1274 Senator Barin Redstone] inside the High Seat (Magni's throne room), [QT291] [G39.5,57.5 Ironforge]
 [OC]|cffffffffHall of Thanes pickups (dungeon at 15-16)|r
@@ -138,7 +138,7 @@ Run straight through the pass and north along the west road to [TAR258043 Norric
 [OC]The Shaman and Bonesnappers only live at the far south end of the valley, around the trogg caves
 [O]Kill 10 [TAR1197 Stonesplinter Shaman] (they heal - interrupt with Earth Shock) and 10 [TAR1164 Stonesplinter Bonesnapper] (|cffff6060grind|r, 1,050 XP) [QC263] [G36,92 Loch Modan]
 [OC]The banner cave is right next to them
-[O]At the fallen dwarf [TAR269153 Mountaineer Ylva], [QA86585 Banner of the Fallen] (1,250 XP and |cff66ff66Mountaineer's Greataxe|r (2H axe 11.2 dps +3 Str +4 Sta), your weapon until the Hall of Thanes - one event and one kill, not a grind), then plant the Banner of Ironforge right where you found it [G31.8,86.2 Loch Modan]
+[O]At the fallen dwarf [TAR269153 Mountaineer Ylva], [QA86585 Banner of the Fallen] (1,250 XP - one event and one kill, not a grind), then plant the Banner of Ironforge right where you found it [G31.8,86.2 Loch Modan]
 [OC]Waves of level 12-14 troggs come from both sides, 1-2 at a time, for about 30 seconds each; stay by the banner. Headsplitter (level 16) charges you at the end.
 [O]Kill [TAR269185 Headsplitter] [QC86585] [G31.8,86.2 Loch Modan]
 [OC]Grind northwest back to the bunker

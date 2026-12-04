@@ -17,7 +17,7 @@ At [TAR2432 Darla Harris], |cFFfff8a3Fly to [F Ironforge]|r (direct) [G49.3,52.3
 
 [OC]|cffffffffIronforge|r  -  three lead-ins for later chapters, in and beside the Hall of Explorers
 In the Hall of Explorers at [TAR1356 Prospector Stormpike], [QA707 Ironband Wants You!] (710 XP, requires level 30: Prospector Ironband in Loch Modan - carried to chapter 35) [G74.6,11.7 Ironforge]
-At [TAR3979 Librarian Mae Paledust] beside him, [QA1050 Mythology of the Titans] (3,550 XP, requires level 28: a book in the Scarlet Monastery Library - carried to chapter 34; the reward is the Explorers' League Commendation neck) [G75.0,12.5 Ironforge]
+At [TAR3979 Librarian Mae Paledust] beside him, [QA1050 Mythology of the Titans] (3,550 XP, requires level 28: a book in the Scarlet Monastery Library - carried to chapter 34) [G75.0,12.5 Ironforge]
 At [TAR5637 Roetten Stonehammer], [QA1453 Reclaimers' Business in Desolace] (1,300 XP, requires level 30: Kreldig Ungor in Desolace - carried to chapter 33) [G70.0,21.3 Ironforge]
 [A Shaman] |cffffcc00Abandon|r The Absent Minded Prospector in the quest log [QS942 The Absent Minded Prospector] - the Wetlands dig chain you skipped; it gates nothing ahead. Then tick this step by hand
 [A Shaman] |cffffcc00Abandon|r Razormaw Needling in the quest log [QS98245 Razormaw Needling] - a Wetlands raptor collection you never started; it gates nothing ahead. Then tick this step by hand

@@ -52,13 +52,13 @@ At [TAR241 Remy "Two Times"], [QT47] [QT99130 An Enticing Offer] [QA99131 Baited
 At [TAR383 Jason Mathers] at the lake, [QT99131 Baited for Success] and loot 4 Crystal Kelp Fronds from the murlocs around the lake [QC112] [G47.5,62.2 Elwynn Forest]
 At [TAR253 William Pestle], [QT112] [QA114 The Escape] (Maybell - hand it in when you pass the Maclure farm again on loop 3) [G43.3,65.7 Elwynn Forest]
 At [TAR240 Marshal Dughan], [QT91775 Book Return] [QA91777 Rare Books] [QT62] [QA76 The Jasperlode Mine] [QT40] [QA35 Further Concerns] (Guard Thomas at the east bridge - loop 3) [G42.1,65.9 Elwynn Forest]
-[OC]|cffffcc00Rare Books:|r the two books are in the east - Geomancy from the Kobold Geomancers in Jasperlode, the Arcane Explainer from the Defias Rogue Wizards at Stone Cairn Lake (same mobs as Hamish Bergwort's quests in loop 3). |cff66ff66The reward is the Militia Bow|r (9.5 dps +1 Agi) - the best ranged weapon before the Hall of Thanes.
+[OC]|cffffcc00Rare Books:|r the two books are in the east - Geomancy from the Kobold Geomancers in Jasperlode, the Arcane Explainer from the Defias Rogue Wizards at Stone Cairn Lake (same mobs as Hamish Bergwort's quests in loop 3).
 [A Hunter] At [TAR251507 Josephine Carson], [T] train (level 8: Concussive Shot) [G41.2,66.2 Elwynn Forest]
 
 [OC]|cffffffffStormwind trip (level 8)|r  -  790 XP, the quiver and the flight point; 5 minutes each way
 [OC]Take the road north out of Goldshire to the city gate, then straight ahead into the Trade District
 At [TAR279 Morgan Pestle] in Pestle's Apothecary (left side of the Trade District as you come in), [QT61] [G63.2,74.4 Stormwind City]
-[O][A Hunter] At [TAR1297 Lina Stover] (bow and gun merchant, Trade District canal side): buy a |cff66ff66Small Quiver|r (8 slots, +10% ranged attack speed - it goes in a bag slot), 400 Rough Arrows, and the Hornwood Recurve Bow (4.3 dps, level 3) if you are still on your starting bow. Sharp Arrows (level 10 ammo) are sold here too - remember it for later [G58.8,68.7 Stormwind City]
+[O][A Hunter] At [TAR1297 Lina Stover] (bow and gun merchant, Trade District canal side): buy a |cff66ff66Small Quiver|r (8 slots, +10% ranged attack speed - it goes in a bag slot) and 400 Rough Arrows. Sharp Arrows (level 10 ammo) are sold here too - remember it for later [G58.8,68.7 Stormwind City]
 At flightmaster [TAR352 Dungar Longdrink] on the gate ramp, get the [P Stormwind] flightpoint [G71.0,72.5 Stormwind City]
 [OC]Run back to Goldshire (or hearth if it is up)
 
@@ -133,7 +133,7 @@ At [TAR963 Deputy Rainer], [QT11] [G24.2,74.5 Elwynn Forest]
 [OC]|cffffffffLevel 11|r
 |cFFfff8a3Hearth to [H Goldshire]|r
 [OC](Hearthstone still on cooldown from loop 3? Goldshire is a 3-minute run east)
-[O]At [TAR240 Marshal Dughan], [QT176] - take the Footman Tunic (leather +1 Agi +2 Sta) if your chest is still a starting piece, otherwise the Balanced Fighting Stick (staff +2 Agi +2 Sta) as a stat stick if you can use staves [G42.1,65.9 Elwynn Forest]
+[O]At [TAR240 Marshal Dughan], [QT176] [G42.1,65.9 Elwynn Forest]
 [A Hunter] At [TAR251507 Josephine Carson], [T] train anything you missed [G41.2,66.2 Elwynn Forest]
 
 [OC]|cffffffffStormwind, the tram, and the Dark Iron chain|r  -  this is how you join the Dwarves' route in Loch Modan
@@ -153,7 +153,7 @@ At [TAR264936 Earthseer Farsen], [QT96392] [QA96390 Nip 'Em in the Bud] [G64.8,5
 Kill 10 [TAR6123 Dark Iron Spy] (level 9-10) and keep killing until a Dark Iron Map drops [QC96390] [G77,60.5 Dun Morogh]
 Use the Dark Iron Map to start [QA96391 Underground Map] [G77,60.5 Dun Morogh]
 At [TAR264936 Earthseer Farsen], [QT96390] [QT96391] [QA96393 Old Ironforge Incursion] [G64.8,58.4 Dun Morogh]
-[OC]|cffffcc00Old Ironforge Incursion|r is the Hall of Thanes dungeon quest (level 16) and rewards the |cff66ff66Calibrated Blunderbuss|r (gun 16 dps) - the reason you came this way. It sits in your log until the 15-16 chapter.
+[OC]|cffffcc00Old Ironforge Incursion|r is the Hall of Thanes dungeon quest (level 16). It sits in your log until the 15-16 chapter.
 [OC]Run east along the road past the quarry to the fork, then east through the tunnel to South Gate Outpost, and south through the second tunnel of South Gate Pass into Loch Modan [G86.3,48.8 Dun Morogh]
 [NX 11-15 Loch Modan]
 ]], "Forever Shaman 1-30")

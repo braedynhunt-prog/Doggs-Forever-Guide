@@ -42,7 +42,7 @@ Open Bookie Herod's Strongbox at the east end with the Small Brass Key, [QT328] 
 At [TAR469 Lieutenant Doren], [QT574] [QT329] [QA330 Patrol Schedules] (285 XP: to Corporal Sethman beside him) [G38.0,3.0 Stranglethorn Vale]
 At [TAR1422 Corporal Sethman], [QT330] [QA331 Report to Doren] (2,850 XP) [G37.7,3.4 Stranglethorn Vale]
 At [TAR469 Lieutenant Doren], [QT331] [G38.0,3.0 Stranglethorn Vale]
-[OC]|cFFFF0000GROUP 2+|r |cffffcc00Colonel Kurzen (202):|r 3,150 XP, optional. Kurzen is a level 39-40 ELITE alone in the cave at the east end, past the 6 Kurzen Elites and 4 Subchiefs the quest also wants. Take it only with a group and only for the Dark Hearted Hammer: worth it when your two-hander is Heavehammer or weaker; with Defender of Dalaran or the Manual Crowd Pummeler, skip it
+[OC]|cFFFF0000GROUP 2+|r |cffffcc00Colonel Kurzen (202):|r 3,150 XP, optional. Kurzen is a level 39-40 ELITE alone in the cave at the east end, past the 6 Kurzen Elites and 4 Subchiefs the quest also wants. Take it only with a group
 [O]|cFFFF0000GROUP 2+|r At [TAR469 Lieutenant Doren], [QA202 Colonel Kurzen] (3,150 XP: 6 Kurzen Elites, 4 Kurzen Subchiefs and Kurzen's Head) [G38.0,3.0 Stranglethorn Vale]
 [O]|cFFFF0000GROUP 2+|r Kill 6 [TAR939 Kurzen Elite] and 4 [TAR978 Kurzen Subchief] at the east end of the compound [QC202] [G48.8,6.0 Stranglethorn Vale]
 [O]|cFFFF0000GROUP 2+|r Kill [TAR813 Colonel Kurzen] in the cave for Kurzen's Head [QC202] (~93% - one kill only, then abandon) [G49.9,4.0 Stranglethorn Vale]

@@ -43,7 +43,7 @@ Kill [TAR12241 Spirit of Magra] (43 elite) for the [CI17763,1 Gem of the Third K
 Purple wing: use the [UI17696 Filled Cerulean Vial] on 8 Vylestem Vines and kill the [TAR13696 Noxxious Scion] (45-46) that comes out of each [QC7041]
 Kill [TAR12243 Spirit of Veng] (47 elite) for the [CI17765,1 Gem of the Fifth Kahn]
 Kill [TAR12236 Lord Vyletongue] (47 elite) for the [CI17703,1 Celebrian Diamond] (one kill only; Wowhead 47.5% over all kills)
-[OC]Meshlok the Harvester (48 rare elite) may stand in the wing: not a quest target; his Bloomsprout Headpiece (mail head +15 Sta +36 AP, 36.0) is below the head you wear
+[OC]Meshlok the Harvester (48 rare elite) may stand in the wing: not a quest target
 Orange wing: kill [TAR12242 Spirit of Maraudos] (46 elite) for the [CI17764,1 Gem of the Fourth Kahn]
 Kill [TAR13282 Noxxion] (48 elite) for the [CI17702,1 Celebrian Rod] (one kill only; Wowhead 51.4% over all kills)
 With all five gems and the Amulet of Spirits in the bags, use a Khan's gem to make the [CI17758,1 Amulet of Union]

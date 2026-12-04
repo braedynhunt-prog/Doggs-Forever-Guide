@@ -21,7 +21,7 @@ At [TAR342 Martie Jainrose] at the west end of town, [QA34 An Unwelcome Guest] (
 
 [OC]|cffffffffLoop 1: Bellygrub, the Rethban mine and the Blackrock Champions|r  -  nothing here is elite
 Kill [TAR345 Bellygrub] for his tusk - |cff66ff66normal|r (the DB has a single spawn at 10.6,49.3 in the west hills) [QC34] [G10.6,49.3 Redridge Mountains]
-At [TAR342 Martie Jainrose], [QT34] (the reward is a Bouquet of Scarlet Begonias, an off-hand with no stats - vendor it) [G16.8,46.3 Redridge Mountains]
+At [TAR342 Martie Jainrose], [QT34] [G16.8,46.3 Redridge Mountains]
 [OC]|cffffcc00Label - unknown drop rate, optional:|r Rethban Ore (347). The DB names the Redridge Drudgers (level 20-21, 14 spawns) and the tin and copper veins at the mine as sources and gives no rate. One pass of the Drudgers is fair; if five ores have not dropped, leave it - a miner can take the veins instead
 Walk to the mouth of the Rethban Caverns (the Drudgers and veins are inside; entrance position Classic, unverified) [G13.9,25 Redridge Mountains]
 [O]Gather 5 Rethban Ore from the [TAR580 Redridge Drudger] and the veins at the Rethban mine in the north-west corner [QC347] [G14.1,19.3 Redridge Mountains]
@@ -61,7 +61,7 @@ Upstairs in his house, open Marshal Haggard's Chest for the Faded Journal Page [
 Back with [TAR294 Marshal Haggard], [QT75] [QA78 The Legend of Stalvan] (570 XP: Tavernkeep Smitts in Darkshire, chapter 17) [G84.6,69.4 Elwynn Forest]
 At the Tower of Azora, [TAR313 Theocritus] takes the Pendant of Shadow [QT249] (2,750 XP) [G65.2,69.7 Elwynn Forest]
 [O]At [TAR313 Theocritus], if a Glowing Shadowhide Pendant dropped, right-click it [QA178 Theocritus' Retrieval] and hand it in [QT178] (1,400 XP, and Restoring Balm: a 180 HP heal over 12 seconds, 2 minute cooldown) [G65.2,69.7 Elwynn Forest]
-[O]Northshire Abbey is a 4-minute walk north-west: at [TAR951 Brother Paxton] in the library, [QT347] [QA346 Return to Kristoff] (970 XP now; Kristoff in Cathedral Square, chapter 18, pays 1,950 XP and Wandering Boots, cloth +4 Sta +4 Int). If you skip the detour, abandon Rethban Ore (347) [G49.6,40.4 Elwynn Forest]
+[O]Northshire Abbey is a 4-minute walk north-west: at [TAR951 Brother Paxton] in the library, [QT347] [QA346 Return to Kristoff] (970 XP now; Kristoff in Cathedral Square, chapter 18, pays 1,950 XP). If you skip the detour, abandon Rethban Ore (347) [G49.6,40.4 Elwynn Forest]
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
 At [TAR523 Thor], |cFFfff8a3Fly to [F Darkshire]|r [G56.5,52.6 Westfall]
 [NX 27-28 Duskwood: Sven and the Hermit]

@@ -53,7 +53,7 @@ At [TAR7407 Chief Engineer Bilgewhizzle], [QT2768] (6,300 XP) [G52.5,28.5 Tanari
 At [TAR7876 Tran'rek], [QT2865] (3,900 XP + 65s) [G51.6,26.8 Tanaris]
 [O]Only with 20 Vials of Troll Temper: at [TAR7804 Trenton Lighthammer], [QT3042] (3,900 XP + 1g 95s) [G51.4,28.8 Tanaris]
 Ride north-east to Steamwheedle Port: at [TAR8579 Yeh'kinya], [QT3527] (5,250 XP) [G67.0,22.4 Tanaris]
-[O]Only with the scale: ride north to the Mirage Raceway; at [TAR4453 Wizzle Brassbolts], [QT2770] (7,100 XP + 75s; the reward is the Carrot on a Stick, a mount-speed trinket) [G78.1,77.1 Thousand Needles]
+[O]Only with the scale: ride north to the Mirage Raceway; at [TAR4453 Wizzle Brassbolts], [QT2770] (7,100 XP + 75s) [G78.1,77.1 Thousand Needles]
 Ride back to the Gadgetzan flight master (Bera Stonehammer), where chapter 52 starts [G51.0,29.3 Tanaris]
 [NX 44-46 Searing Gorge]
 ]], "Forever Shaman 30-60")

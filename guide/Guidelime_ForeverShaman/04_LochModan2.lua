@@ -15,7 +15,7 @@ At [TAR1379 Miran] next to him (respawns every 2 min if he is missing), [QT454] 
 [OC]Escort Miran east to the excavation. Two ambushes of 2-3 Dark Iron dwarves each; Miran dies fast, drop Stoneskin and take the hits yourself
 At [TAR1344 Prospector Ironband], [QT309] [G65.9,65.6 Loch Modan]
 At [TAR1345 Magmar Fellhew], [QT436] [G64.9,66.7 Loch Modan]
-[O]Also at [TAR1345 Magmar Fellhew], [QA297 Gathering Idols] (|cffff6060grind|r: 8 idols from the level 17-19 diggers and geomancers in the dig, 1,350 XP; the rewards are nothing for you) [G64.9,66.7 Loch Modan]
+[O]Also at [TAR1345 Magmar Fellhew], [QA297 Gathering Idols] (|cffff6060grind|r: 8 idols from the level 17-19 diggers and geomancers in the dig, 1,350 XP) [G64.9,66.7 Loch Modan]
 [O]Kill [TAR1165 Stonesplinter Geomancer] and [TAR1167 Stonesplinter Digger] in the dig (level 17-19, geomancers cast Fire Blast - shock them) for 8 Carved Stone Idols [QC297] [G70,64 Loch Modan]
 [O]At [TAR1345 Magmar Fellhew], [QT297] [G64.9,66.7 Loch Modan]
 [OC]At [TAR1214 Aldren Cordon], [R][V] [G66.5,65 Loch Modan]
@@ -45,7 +45,7 @@ Walk to the mouth of the western cave at the south end of Stonesplinter Valley (
 [OC]|cffffffffLevel 17|r
 |cFFfff8a3Hearth to [H Thelsamar]|r
 [O]|cffffcc00Fish to 60-75:|r before the flight, 15 minutes at [TAR1684 Khara Deepwater]'s dock for more Raw Longjaw Mud Snapper (Nightcrawlers once you are 50; Journeyman Fishing is 50 + level 10, Grimnur in Ironforge) - you want a stack of 20 cooked Longjaw in the bank before Westfall and Redridge, where you fish less [SK Fishing 60] [G40.3,39.3 Loch Modan]
-[OC]|cffffcc00Bank/AH stop:|r you go through Ironforge anyway - bank the recipes, check the AH for 10 Coarse Dynamite (Alba Fairmoon's Westfall chain needs them, ~2,900 XP) and a leather chest with Str/Agi if you still wear the Robe of the Keeper
+[OC]|cffffcc00Bank/AH stop:|r you go through Ironforge anyway - bank the recipes, check the AH for 10 Coarse Dynamite (Alba Fairmoon's Westfall chain needs them, ~2,900 XP)
 At [TAR1572 Thorgrum Borrelson], |cFFfff8a3Fly to [F Ironforge]|r [G33.9,51 Loch Modan]
 [A Shaman] In the Forlorn Cavern at [TAR258098 Eldrun Stormbreaker], [T] train your level 16 spells (sheet: Rockbiter 3 and Lightning Shield 2 are musts, Cure Poison a buy - 18s each, 54s; nothing is bought at 14) - the last shaman trainer on the route until the level-20 stop in chapter 08 (none in Stormwind, Westfall or Redridge, and nothing on the sheet at 18) [G47.1,13.8 Ironforge]
 [O]Two steps away at [TAR5161 Grimnur Stonebrand], Journeyman Fishing if you have not got it yet (Fishing 50) [T] [G48.1,6.9 Ironforge]

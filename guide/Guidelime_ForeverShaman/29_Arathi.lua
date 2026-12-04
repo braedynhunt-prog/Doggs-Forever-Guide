@@ -8,7 +8,7 @@ Guidelime.registerGuide([[
 [OC]|cffffffffRefuge Pointe|r  -  one direct flight; Captain Nials and the Wanted Board stand beside the flight master
 At [TAR2432 Darla Harris], |cFFfff8a3Fly to [F Refuge Pointe]|r [G49.3,52.3 Hillsbrad Foothills]
 At [TAR2700 Captain Nials], [QA681 Northfold Manor] (2,500 XP, requires level 30: 10 Syndicate Highwaymen and 6 Syndicate Mercenaries at Northfold Manor, |cff66ff66normal|r) [G45.8,47.6 Arathi Highlands]
-[OC]|cFFFF0000GROUP 3+|r |cffffcc00Wanted Board:|r Otto, Lord Falconcrest and Marez Cowl are level 38-40 ELITES inside Stromgarde Keep. Take the two posters only if you have a group for the Stromgarde block below; they stay for their rewards (Arathi Armbands, Wild Headdress)
+[OC]|cFFFF0000GROUP 3+|r |cffffcc00Wanted Board:|r Otto, Lord Falconcrest and Marez Cowl are level 38-40 ELITES inside Stromgarde Keep. Take the two posters only if you have a group for the Stromgarde block below
 [O]|cFFFF0000GROUP 3+|r At the Wanted Board beside Nials, [QA685 WANTED: Otto and Falconcrest] (3,900 XP, requires level 30: Otto's Head ~77% and Falconcrest's Head ~93%) [G46.0,47.8 Arathi Highlands]
 [O]|cFFFF0000GROUP 3+|r On the same board, [QA684 WANTED: Marez Cowl] (3,750 XP, requires level 30: Marez's Head ~46% - one kill only, then abandon) [G46.0,47.8 Arathi Highlands]
 

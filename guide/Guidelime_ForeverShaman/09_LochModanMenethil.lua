@@ -17,7 +17,7 @@ At [TAR1340 Mountaineer Kadrell], [QA468 Report to Mountaineer Rockgar] (165 XP,
 [OC]|cffffffffSouth loop|r  -  |cFFFF0000GROUP 2+|r optional, 3 quests, ~3,900 XP: Stonesplinter Valley, the bunker, Ol' Sooty's cave, then Farstrider Lodge in the east and north along the shore to the dam. Skip it and walk north from Thelsamar instead.
 Walk to the mouth of the western cave at the south end of Stonesplinter Valley (entrance position Classic, unverified) [G33,85 Loch Modan]
 [O]In the western of the two caves at the south end of Stonesplinter Valley (right-hand path, deep in), kill [TAR1205 Grawmug] and his guards [TAR1206 Gnasher] (heals) and [TAR1207 Brawler] [QC217] - non-elite, level 16-17: |cff66ff66normal|r at 21 [G34.8,90.5 Loch Modan]
-[O]At the bunker at [TAR1092 Captain Rugelfuss], [QT217] - |cffffcc00Gear:|r Frontier Britches (leather legs +3 Str +3 Agi) only if your legs carry no stats (the Duty Bound Leggings from the Ruins are better); Dwarven Defender is a shield, Lucky Trousers cloth: vendor [G23.2,73.7 Loch Modan]
+[O]At the bunker at [TAR1092 Captain Rugelfuss], [QT217] [G23.2,73.7 Loch Modan]
 [O]|cFFFF0000GROUP 2+|r Ol' Sooty's cave is west of Thelsamar above Stonesplinter Valley: kill [TAR1225 Ol' Sooty] (level 20 ELITE bear, 1,452 HP, 20 min respawn) [QC271] [G37.9,63.4 Loch Modan]
 [O]At [TAR1187 Daryl the Youngling] at the lodge, [QT271] [QA531 Vyrin's Revenge] [G83.5,65.5 Loch Modan]
 [O]At [TAR1156 Vyrin Swiftwind], [QT531] - the |cff66ff66Hunting Satchel|r (10-slot bag) is yours either way; Hunter: also take the Hunting Quiver (bow) or the Hunting Ammo Sack (gun), both +10% ranged speed; Shaman: vendor the choice [G81.7,64.1 Loch Modan]
@@ -34,7 +34,7 @@ At [TAR1093 Chief Engineer Hinderweir VII], [QT199] [G46.0,13.6 Loch Modan]
 [OC]|cffffffffThe ogre mound|r  -  |cFFFF0000GROUP|r optional, ~3,550 XP; the mound is a short walk east of the dam
 [O]|cFFFF0000GROUP 2+|r Mo'grosh ogre mound in the north-east: 4 [TAR1178 Mo'grosh Ogre], 4 [TAR1180 Mo'grosh Brute] and 4 [TAR1179 Mo'grosh Enforcer] (ELITE, level 18-20: pull one at a time, the shamans heal) [QC255] [G72.5,23.5 Loch Modan]
 [O]|cFFFF0000GROUP 3+|r [TAR1210 Chok'sul] stands in the far north-east corner of the mound (level 22 ELITE, 1,686 HP): kill him for his head [QC256] [G79.6,14.7 Loch Modan]
-[O]Back in Thelsamar at [TAR1139 Magistrate Bluntnose], [QT255] [QT256] (20s) - |cffffcc00Gear (256):|r shaman - take the |cff66ff66Kimbra Boots|r (cloth +4 Int +3 Spi, Int feeds Mental Dexterity) unless your boots are better, they beat the Loch Walkers (leather +4 Agi +3 Spi); hunter - take the Loch Walkers. The free Minor Channeling Ring (+2 Int, +5 spell damage) is a small shaman upgrade, a hunter takes it only for an empty ring slot. Durable Chain Shoulders are mail: pass [G34.6,44.5 Loch Modan]
+[O]Back in Thelsamar at [TAR1139 Magistrate Bluntnose], [QT255] [QT256] (20s) [G34.6,44.5 Loch Modan]
 [O]At [TAR167 Morhan Coppertongue] next door, [QT86776] (25s) if you have the 10 Bronze Bars [G34.0,46.5 Loch Modan]
 
 [OC]|cffffffffNorth exit|r
@@ -54,7 +54,7 @@ Run north up the road to the junction. At [TAR2093 Einar Stonegrip], [QA469 Dail
 [O]|cFFFF0000GROUP 2+|r Lurker Venom from the Wood Lurkers (level 17-18) on the slope below the mound, a Crocolisk Tear from the Loch Crocolisks (level 14-15) along the east shore, a Mo'grosh Crystal from one more elite ogre on the mound: |cff66ff66normal|r, a few kills each [QC278] [G75.5,36.3 Loch Modan]
 [O]At [TAR1093 Chief Engineer Hinderweir VII], [QT278] [QA280 A Dark Threat Looms] [G46.0,13.6 Loch Modan]
 [O]Swim to the base of the dam and stir the Disarming Mixture into the Explosive Charge [QT280] [QA283 A Dark Threat Looms] [G50.6,14.3 Loch Modan]
-[O]At [TAR1093 Chief Engineer Hinderweir VII], [QT283] - |cffffcc00Gear:|r Dwarven Tree Chopper (2H axe 13 dps) and Thornblade (dagger 10 dps +3 Agi) lose to what you carry: vendor [G46.0,13.6 Loch Modan]
+[O]At [TAR1093 Chief Engineer Hinderweir VII], [QT283] [G46.0,13.6 Loch Modan]
 [O]Walk back out the north-west exit and through Dun Algaz to the junction [G49.9,39.4 Wetlands]
 
 [OC]|cffffffffMenethil Harbor|r  -  west along the road. No class trainers here (level-22 spells: Stormwind/Ironforge, chapter 11 passes them); repair and ammo vendors are around the harbor. |cffffcc00Human hunters:|r Wowhead lists Spoils of War (98197), Alchemical Hazards (98282), Return the Statuette / A Friend of the Family (98189/98190) and Unrequited Love (98461) as not offered to Humans; if the NPC does not offer one, skip the line.
@@ -81,7 +81,7 @@ At [TAR1242 Karl Boran], [QT279] [QA281 Reclaiming Goods] [G8.3,58.6 Wetlands]
 Search the Damaged Crate [QT281] [QA284 The Search Continues] [G13.5,41.4 Wetlands]
 Search the Sealed Barrel [QT284] [QA285 Search More Hovels] [G13.6,38.2 Wetlands]
 Search the Half-buried Barrel [QT285] [QA286 Return the Statuette] [G13.9,34.8 Wetlands]
-At [TAR1242 Karl Boran], [QT286] [QA98189 Return the Statuette] - |cffffcc00Gear:|r Mariner Boots (leather +1 Agi +6 Sta) only if your boots are worse than Loch Walkers; Icicle Rod (staff 12.5 dps, +4 Int, +18 spell damage) is a caster stick: pass [G8.3,58.6 Wetlands]
+At [TAR1242 Karl Boran], [QT286] [QA98189 Return the Statuette] [G8.3,58.6 Wetlands]
 At [TAR2104 Captain Stoutfist] in the keep, [QT98189] [QA98190 A Friend of the Family] (to Highlord Bolvar in Stormwind, chapter 15) [G9.9,57.5 Wetlands]
 
 [OC]|cffffffffThe Greenwarden and Thelgen Rock|r  -  east along the road to the junction (about 3 minutes), then a loop south
@@ -94,14 +94,14 @@ Kill [TAR1010 Mosshide Fenrunner] in the Mosshide camp north-west of the junctio
 At [TAR1244 Rethiel the Greenwarden], [QT277] - the follow-up Blisters on the Land (275, Fen Creepers level 24-25) is chapter 19's [G56.4,40.4 Wetlands]
 Run back west to Menethil. At [TAR1480 Caitlin Grassman], [QT98282] [G11.9,58.8 Wetlands]
 
-[OC]|cFFFF0000GROUP 2+|r |cffffffffThe Third Fleet|r  -  optional, requires level 22; 4,370 XP here and 2,450 more in Stormwind (chapter 15). The DB puts the Cursed Sailors at level 26-27, Marines 27-28, First Mate Snellig 29 and Captain Halyndor 30 (none elite): red for a 22, so pull one at a time with your tank friend. Skip it and you only lose the Eye of Paleth.
+[OC]|cFFFF0000GROUP 2+|r |cffffffffThe Third Fleet|r  -  optional, requires level 22; 4,370 XP here and 2,450 more in Stormwind (chapter 15). The DB puts the Cursed Sailors at level 26-27, Marines 27-28, First Mate Snellig 29 and Captain Halyndor 30 (none elite): red for a 22, so pull one at a time with your tank friend.
 [O](requires level 22) At [TAR1239 First Mate Fitzsimmons], [QA288 The Third Fleet]; buy the Flagon of Mead he wants from [TAR1464 Innkeeper Helbrek] (10.7,61.0), hand it in [QT288] and [QA289 The Cursed Crew] [G10.9,59.6 Wetlands]
 [O]|cFFFF0000GROUP 2+|r On the beach in the north bay kill 13 [TAR1157 Cursed Sailor], 5 [TAR1158 Cursed Marine] and [TAR1159 First Mate Snellig] (loot his Snuffbox) [QC289] [G14.1,29.6 Wetlands]
 [O]Same bay: 6 Giant Crocolisk Skins from the level 25-26 [TAR2089 Giant Wetlands Crocolisk] (non-elite, ~750 HP) for Apprentice's Duties [QC471] [G19.8,24.4 Wetlands]
 [O]At [TAR1239 First Mate Fitzsimmons], [QT289] (19s) [QA290 Lifting the Curse] [G10.9,59.6 Wetlands]
 [O]|cFFFF0000GROUP 2+|r Back at the wreck, kill [TAR1160 Captain Halyndor] (level 30, 1,003 HP, Marines around him) for the Intrepid Strongbox Key and open the Intrepid's Locked Strongbox beside him [QT290] [QA292 The Eye of Paleth] [G15.4,23.6 Wetlands]
 [O]At [TAR1217 Glorin Steelbrow], [QT292] [QA293 Cleansing the Eye] (to Archbishop Benedictus in Stormwind, chapter 15) [G10.6,60.6 Wetlands]
-[O]At [TAR2094 James Halloran], [QT471] - |cffffcc00Gear:|r Resilient Poncho (cloak +5 Sta) if your cloak has no stats; Malleable Chain Leggings are mail: pass. The reward Recipe: Crocolisk Gumbo (Cooking 120) is a skill-up filler for your Tender Crocolisk Meat + Hot Spices [G8.6,55.7 Wetlands]
+[O]At [TAR2094 James Halloran], [QT471] - the reward Recipe: Crocolisk Gumbo (Cooking 120) is a skill-up filler for your Tender Crocolisk Meat + Hot Spices [G8.6,55.7 Wetlands]
 
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
 [NX 22-23 Redridge]

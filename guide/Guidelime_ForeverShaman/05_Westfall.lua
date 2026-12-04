@@ -90,7 +90,7 @@ Ride east from the quarry to Alexston Farmstead and click the Burned-Out Remains
 [O]Kill 7 [TAR126 Murloc Coastrunner] on the north beach [QC152,1] [G48,9.5 Westfall]
 Kill 4 [TAR1236 Kobold Digger] in the Jangolode Mine, just inland on the way back [QC92745,1] [G45.3,20 Westfall]
 [O]Treasure hunt: the Old Jug next to the windmill, just west of the mine [QT139] [QA140 Captain Sander's Hidden Treasure] [G40.6,17.0 Westfall]
-[O]Treasure hunt: the Locked Chest on the north-west coast, 15 units west and back - open it [QT140] (1,150 XP, 8 silver, Captain Sander's Booty Bag 8-slot, Captain Sander's Locker - open it - and a shirt and a cloth sash +2 Sta +2 Spi: wear the sash only if your belt has no stats) [G26,16.9 Westfall]
+[O]Treasure hunt: the Locked Chest on the north-west coast, 15 units west and back - open it [QT140] (1,150 XP, 8 silver, Captain Sander's Booty Bag 8-slot, Captain Sander's Locker - open it) [G26,16.9 Westfall]
 [OC]Run southeast back to Sentinel Hill (past Saldean's farm - hand in Ozwin's quest on the way if it completed)
 At [TAR234 Gryan Stoutmantle], [QT13] [QA14 The People's Militia] (the Highwaymen south of Moonbrook - you kill them on the Deadmines trip) [G56.3,47.5 Westfall]
 At [TAR878 Scout Galiaan], [QT153] [G54,53 Westfall]

@@ -72,7 +72,7 @@ Ride 11 units east to Astranaar and at [TAR4267 Daelyshia] |cFFfff8a3Fly to [F A
 [O]|cFFFF0000GROUP 2+|r From Auberdine walk north-east over the hills to the Tower of Althalaxx: At [TAR3661 Balthule Shadowstrike], [QT1167] [QA1143 The Tower of Althalaxx] (570 XP now. 1143 = Athrikus Narassin's head, 2,500 XP) [G55.0,24.9 Darkshore]
 [O]|cFFFF0000GROUP 2+|r Kill [TAR3660 Athrikus Narassin] at the top of the tower (31; the DB shows no elite flag, but the Classic-era wiki lists Fear, Shadow Bolt and Shadow Bolt Volley, unverified here - two players keep it safe) and take his head [QC1143] [G56.0,26.3 Darkshore]
 [O]At [TAR3661 Balthule Shadowstrike], [QT1143] [QA981 The Tower of Althalaxx] (2,500 XP now. 981 hands in at Delgren again) [G55.0,24.9 Darkshore]
-[OC]981 pays 2,500 XP but its rewards are a 2H sword and cloth legs, and the hand-in means two flights and a 10-unit run, ~6 minutes. Most players abandon it; the next line is for those who want the XP
+[OC]981 pays 2,500 XP but the hand-in means two flights and a 10-unit run, ~6 minutes. Most players abandon it; the next line is for those who want the XP
 [O]At [TAR3663 Delgren the Purifier], [QT981] (|cFFfff8a3Fly to [F Astranaar]|r, run west to Maestra's Post, then fly back to Auberdine after) [G26.2,38.7 Ashenvale]
 Walk to the western dock and take the boat to Menethil Harbor; get off at Menethil (it carries on to Southshore) [G33.5,40.0 Darkshore]
 [NX 29-30 Excavation Site: Wetlands]

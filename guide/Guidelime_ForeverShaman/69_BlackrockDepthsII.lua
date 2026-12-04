@@ -63,7 +63,7 @@ Ride south-east to Morgan's Vigil; at [TAR9561 Jalinda Sprig], [QT4263] (5,800 X
 [O]Only with 20 packs: at [TAR9177 Oralius], [QT4286] (5,800 XP + 85s; the reward is A Dingy Fanny Pack, a container: open it) [G84.6,68.7 Burning Steppes]
 [O]Only with Jail Break! done: at [TAR9560 Marshal Maxwell], [QT4322] (7,750 XP + 1g 75s) [G84.7,69.0 Burning Steppes]
 [O]Only with Look at the Size of It!: at [TAR2299 Borgus Stoutarm], |cFFfff8a3Fly to [F Thorium Point]|r instead of Ironforge [G84.3,68.3 Burning Steppes]
-[O]Only with Look at the Size of It!: at [TAR14628 Evonice Sootsmoker], [QT7704] (4,700 XP; the reward, Evonice's Landin' Pilla, is a trinket, +10 Spi, not scored) [G38.4,27.7 Searing Gorge]
+[O]Only with Look at the Size of It!: at [TAR14628 Evonice Sootsmoker], [QT7704] (4,700 XP) [G38.4,27.7 Searing Gorge]
 [O]Only with Look at the Size of It!: at [TAR2941 Lanie Reed], |cFFfff8a3Fly to [F Ironforge]|r [G37.9,30.9 Searing Gorge]
 At [TAR2299 Borgus Stoutarm], |cFFfff8a3Fly to [F Ironforge]|r (with the pillow quest you came by Thorium Point) [G84.3,68.3 Burning Steppes]
 

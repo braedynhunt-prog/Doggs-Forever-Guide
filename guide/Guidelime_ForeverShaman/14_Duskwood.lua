@@ -14,7 +14,7 @@ At [TAR893 Lars], [QT226] (Flash Bundle: a use item, 55-71 fire damage plus 12 e
 
 [OC]|cffffffffDarkshire|r  -  inn, town hall, every quest giver, the flight master and the shops sit at the east end of the zone (71-80, 43-49). The pickups below walk one loop with no backtracking
 At [TAR228 Avette Fellwood] (the bowyer), [QT95161] (175 XP; the letter from the Ruins of Lordaeron) [G73.0,44.4 Duskwood]
-[O][A Hunter] At [TAR227 Mabel Solaj] buy 600 or so Razor Arrows or Solid Shot (+7.5 damage per second, require level 25) for the sweep; Avette next door sells quivers and a Heavy Recurve Bow (9.2 dps, level 20) that only matters if your bow is slower [G74.2,44.8 Duskwood]
+[O][A Hunter] At [TAR227 Mabel Solaj] buy 600 or so Razor Arrows or Solid Shot (+7.5 damage per second, require level 25) for the sweep; Avette next door sells quivers [G74.2,44.8 Duskwood]
 At [TAR265 Madame Eva], [QA66 The Legend of Stalvan] [QA101 The Totem of Infliction] (10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom: |cff66ff66normal|r - fangs from the four ghoul types of the cemetery, fingers from every skeleton type, vials from every spider type; drop rates are not in the DB. You collect them on the loops and the sweep and hand in at the last stop) [G75.8,45.3 Duskwood]
 At the flight master [TAR2409 Felicia Maline], get the [P Darkshire] flight path [G77.5,44.3 Duskwood]
 [OC]|cffffcc00Duskwood Missions (optional world event):|r Field Captain Palandar (the DB puts him at about 46,49) hands out eighteen daily Duskwood Mission quests (81730-81747, level 27, requires level 23, 1,650-2,200 XP each) while the Nightmare Incursion is up; they are flagged Daily Elite, i.e. group content through the Emerald Dream Portal at Twilight Grove. Not scripted here and not confirmed live on Forever: if the event is running and the tank friend is online, a few of them out-pay most single quests on this page
@@ -56,7 +56,7 @@ Click the Memory of Valor and take the Raven Hill Tome [QC96139] [G21.1,55.6 Dus
 Kill 15 Skeletal Fiends and 15 Skeletal Horrors (|cffffcc00slowish|r, see the pickup) [QC57] [G19.9,44.2 Duskwood]
 Collect 10 Ghoul Fangs, 10 Skeleton Fingers and 5 Vials of Spider Venom: fangs from Flesh Eaters, Bone Chewers, Brain Eaters and Plague Spreaders, fingers from every skeleton (Fiends and Horrors included), vials from your spider kills [QC101] [G23.8,37.1 Duskwood]
 [O]An Old History Book drops from 33 mob types in the DB, most of them Duskwood undead, worgen and ogres (rate not in the DB). If you have it by now, right-click it and take [QA337 An Old History Book] (1,500 XP; hand in to Milton Sheaf in Stormwind, chapter 15) [G23.8,37.1 Duskwood]
-At [TAR888 Watcher Dodds], [QT245] (Night Watch Gauntlets are mail: vendor them; if you are short of spiders, finish them round Raven Hill first) [G45.1,67.0 Duskwood]
+At [TAR888 Watcher Dodds], [QT245] (if you are short of spiders, finish them round Raven Hill first) [G45.1,67.0 Duskwood]
 |cFFfff8a3Hearth to [H Sentinel Hill]|r
 [OC]If the Hearthstone is still cooling down from the Blackfathom ride, run out of Duskwood by the Westfall road to Sentinel Hill instead
 
@@ -65,8 +65,8 @@ At the Moonbrook schoolhouse click the Old Footlocker: [QT67] [QA68 The Legend o
 At [TAR523 Thor] on Sentinel Hill, |cFFfff8a3Fly to [F Darkshire]|r [G56.5,52.6 Westfall]
 
 [OC]|cffffffffHand-ins in Darkshire|r  -  everything at once, in the shortest walk from the flight master
-At [TAR276 Viktori Prism'Antras], [QT181] (reward: see the gear note below; the Belt of the Stars is mail - vendor it) [G79.8,48.0 Duskwood]
-At [TAR265 Madame Eva], [QT101] (Totem of Infliction: an off-hand charm with a 1% shadow proc, useless with a two-hander - vendor) [G75.8,45.3 Duskwood]
+At [TAR276 Viktori Prism'Antras], [QT181] [G79.8,48.0 Duskwood]
+At [TAR265 Madame Eva], [QT101] [G75.8,45.3 Duskwood]
 At [TAR272 Chef Grual], [QT5] [QA93 Dusky Crab Cakes] [QC93] [QT93] (6 Gooey Spider Legs; the Recipe: Gooey Spider Cake needs Cooking 110) [G73.8,43.5 Duskwood]
 [O]At [TAR272 Chef Grual], [QA240 Return to Jitters] (780 XP, 624 at level 26: Jitters stands in Raven Hill, which chapter 17 passes - hand in there) [G73.8,43.5 Duskwood]
 At [TAR272 Chef Grual], [QA90 Seasoned Wolf Kabobs] (2,000 XP, requires 18: 10 Lean Wolf Flanks from the dire wolves around Abercrombie's shack in chapter 17 plus Stormwind Seasoning Herbs from Felicia Gump in chapter 15 - nothing extra to walk for; the recipe reward, Cooking 100, is a skill-up filler) [G73.8,43.5 Duskwood]

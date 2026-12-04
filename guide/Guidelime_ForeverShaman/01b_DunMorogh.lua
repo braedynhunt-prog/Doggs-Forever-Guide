@@ -43,7 +43,7 @@ At [TAR271546 Mountaineer Gretchen], [QT98322] [QA98319 Secure the Mountain] [G4
 Loot the Ammo Crate right by the tent [QC5541] [G44.1,57 Dun Morogh]
 [OC]Grind south along the hills
 At [TAR1243 Hegnar Rumbleshot], [QT5541] [V] [G40.7,65.1 Dun Morogh]
-[O][A Hunter] At [TAR1243 Hegnar Rumbleshot] (gunsmith): buy a |cff66ff66Small Shot Pouch|r (8-slot ammo pouch, +10% ranged attack speed - it goes in a bag slot), 400-600 Light Shot, and the Ornate Blunderbuss (2.95 dps, level 4) if your starting gun is worse. Heavy Shot (level 10 ammo) is sold here and in Thelsamar [G40.7,65.1 Dun Morogh]
+[O][A Hunter] At [TAR1243 Hegnar Rumbleshot] (gunsmith): buy a |cff66ff66Small Shot Pouch|r (8-slot ammo pouch, +10% ranged attack speed - it goes in a bag slot) and 400-600 Light Shot. Heavy Shot (level 10 ammo) is sold here and in Thelsamar [G40.7,65.1 Dun Morogh]
 
 [OC]|cffffffffLevel 7|r
 [OC]Grind northwest to the three caves
@@ -167,7 +167,7 @@ Use the Dark Iron Map to start [QA96391 Underground Map] [G77,60.5 Dun Morogh]
 [OC]Run back west to the quarry
 At [TAR1256 Quarrymaster Thesten], [QT95214] [G69,54.8 Dun Morogh]
 At [TAR264936 Earthseer Farsen], [QT96390] [QT96391] [QA96393 Old Ironforge Incursion] [G64.8,58.4 Dun Morogh]
-[OC]|cffffcc00Old Ironforge Incursion|r is the Hall of Thanes dungeon quest (level 16): Ironforge Greathammer (2H mace 16 dps) for the shaman, Calibrated Blunderbuss (gun 16 dps) for the hunter. It sits in your log until the 15-16 chapter.
+[OC]|cffffcc00Old Ironforge Incursion|r is the Hall of Thanes dungeon quest (level 16). It sits in your log until the 15-16 chapter.
 At [TAR1265 Rudra Amberstill], [QT95212] [G63,49.8 Dun Morogh]
 
 [OC]|cffffffffNorth Gate|r

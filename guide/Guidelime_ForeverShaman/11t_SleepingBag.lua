@@ -26,7 +26,7 @@ Follow the road north-west and north from the junction, past the Sun Rock ramp, 
 Follow the trail west across the mountain to the abandoned camp and click the Pocket Litter on the crate, [QT79192] (1,950 XP) [QA79980 Scramble] [G40.8,52.6 Stonetalon Mountains]
 [OC]Seen from the valley the camp sits on top of a cliff, so come by the trail, not from Sun Rock or the Charred Vale. Around it: Blackened Basilisks, Rogue Flame Spirits and Bloodfury Harpies (23-24)
 From the camp go straight north up the hill to its edge. The Mound of Dirt is on a small ledge just below: jump down onto the ledge and click it, [QT79980] (195 XP) [QA79974 Wet Job] [G39.6,49.8 Stonetalon Mountains]
-[OC]Aim the jump: a miss drops you into the ravine and you walk up again from the camp. Scramble's rewards are ranged weapons and ammunition: take any, vendor it
+[OC]Aim the jump: a miss drops you into the ravine and you walk up again from the camp.
 
 [OC]|cffffffffOut: the tunnel, Astranaar, Auberdine, Menethil|r
 [OC]Back along the trail to the road, south past the Sun Rock ramp, then east at Kaela's junction into Windshear Crag

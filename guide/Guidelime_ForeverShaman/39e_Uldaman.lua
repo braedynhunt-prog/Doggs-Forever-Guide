@@ -58,8 +58,8 @@ In the Forlorn Cavern at [TAR2786 Gerrig Bonegrip], [QT727] (780 XP) [G50.8,5.6 
 [O]Only with the necklace: in the Mystic Ward at [TAR6826 Talvash del Kissel], [QT2198] (3,300 XP) [QA2199 Lore for a Price] (2,450 XP at the hand-in: 5 Silver Bars - the second Uldaman run in chapter 52) [G36.4,3.6 Ironforge]
 Level 40 only - in the Vault at [TAR7292 Dinita Stonemantle], [QT2439] (420 XP) [G33.9,59.1 Ironforge]
 [O][A Shaman] Still 39 at chapter 39d and 40 now: at [TAR258098 Eldrun Stormbreaker] in the Forlorn Cavern, [T] learn Mail [G47.1,13.8 Ironforge]
-[O]Riding skipped in chapter 39d and now 40 with the gold: walk out east down the Dun Morogh road; at [TAR4772 Ultham Ironhorn], [T] train Apprentice Riding (price in chapter 39d's gold check) [G63.8,50.1 Dun Morogh]
-[O]At [TAR1261 Veron Amberstill], [V] buy a ram (price in chapter 39d's gold check) [G63.5,50.6 Dun Morogh]
+[O]Riding skipped in chapter 39d and now 40 with the gold: walk out east down the Dun Morogh road; at [TAR4772 Ultham Ironhorn], [T] train Apprentice Riding (price in chapter 39d's Riding note) [G63.8,50.1 Dun Morogh]
+[O]At [TAR1261 Veron Amberstill], [V] buy a ram (price in chapter 39d's Riding note) [G63.5,50.6 Dun Morogh]
 |cFFfff8a3Hearth to [H Farholde Keep]|r
 [NX 40-41 Riverglades]
 ]], "Forever Shaman 30-60")

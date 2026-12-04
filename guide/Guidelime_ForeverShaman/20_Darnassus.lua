@@ -12,7 +12,7 @@ At [TAR3649 Thundris Windweaver], [QT98209] [QT97926 Making Do] (1,200 XP, the N
 
 [OC]|cffffffffDarnassus|r  -  the portal arrives west of the bank (Classic-era spot 30,41, unverified on Forever). Route: north-east to Selgorm and Manados, south to Mathiel, the far south-west for Greywhisker, then back to the portal. No fighting anywhere in the city
 At [TAR4783 Dawnwatcher Selgorm], [QT1200] (3,300 XP, the Head of Kelris) [G56.2,24.4 Darnassus]
-At [TAR4784 Argent Guard Manados], [QT1199] (2,550 XP, the 10 Twilight Pendants; both rewards are fixed) [G55.2,24.0 Darnassus]
+At [TAR4784 Argent Guard Manados], [QT1199] (2,550 XP, the 10 Twilight Pendants) [G55.2,24.0 Darnassus]
 [O][A Hunter] Level 30 already? At [TAR4146 Jocaste], [T] train your level 30 spells (Jocaste is in the far north, about 20 map units from Selgorm and Manados) [G40.4,8.6 Darnassus]
 [OC][A Shaman] Darnassus has no shaman trainer: level 30 waits for Ironforge (chapter 24)
 At [TAR6142 Mathiel], [QA2925 Klockmort's Essentials] (a 245-XP breadcrumb to Klockmort Spannerspan in Ironforge; it opens Essential Artificials, 3,050 XP, which is a Gnomeregan quest - chapter 24) [G59.5,45.4 Darnassus]

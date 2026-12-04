@@ -88,7 +88,7 @@ At [TAR2930 Sentinel Glynda Nal'Shea], [QT4740] [G37.7,43.4 Darkshore]
 [O]At [TAR10219 Gwennyth Bly'Leggonde], [QT4731] [QT4732] [QT4733] [G36.6,45.6 Darkshore]
 [O]At [TAR3649 Thundris Windweaver], [QT98042] [G37.4,40.1 Darkshore]
 [O]At [TAR3693 Terenthis], [QT994] [G39.4,43.5 Darkshore]
-[O]At [TAR10216 Gubber Blump], [QT1138] (Shucking Gloves leather +2 Sta +2 Int, Crustacean Boots mail: vendor/pass) [G36.1,44.9 Darkshore]
+[O]At [TAR10216 Gubber Blump], [QT1138] [G36.1,44.9 Darkshore]
 
 [OC]|cffffffffTrip 4: north again - the ritual, the elites, the Stormscale coast|r
 [OC]|cffffcc00The Blackwood ritual|r is |cff66ff66normal|r (objects and one level 19 fight): each sample you take spawns a furbolg warrior that attacks - kill it before the next. If Xabraxxis kills you the bowl is gone and the quest sticks (abandon and restart - Classic-era note), so go in at full health
@@ -107,12 +107,12 @@ Kill 12 [TAR2181 Stormscale Myrmidon], 8 [TAR2182 Stormscale Sorceress] and 6 [T
 [OC]|cffffffffAuberdine hand-ins (2)|r
 At [TAR3649 Thundris Windweaver], [QT4763] [G37.4,40.1 Darkshore]
 At [TAR3701 Tharnariun Treetender], [QT2139] [G38.8,43.4 Darkshore]
-[O]At [TAR6301 Gorbold Steelhand], [QT982] (Welldrip, Noosegrip, Murloc-hide Gloves: all low - vendor) [G38.1,41.2 Darkshore]
+[O]At [TAR6301 Gorbold Steelhand], [QT982] [G38.1,41.2 Darkshore]
 
 [OC]|cffffffffSouth and out into Ashenvale|r
 At [TAR3616 Onu], [QT951] [G43.5,76.3 Darkshore]
 At [TAR270269 Arbal], [QT98013] [G43.7,76.5 Darkshore]
-[O]At [TAR3616 Onu], [QT98028] (both rewards are off-hand items, no use with a two-hander: vendor) [G43.5,76.3 Darkshore]
+[O]At [TAR3616 Onu], [QT98028] [G43.5,76.3 Darkshore]
 |cFFFF0000ESCORT|r At [TAR11218 Kerlonian Evershade] - everyone in the group must be on the quest before you talk to him [QA5321 The Sleeper Has Awakened] (about 1,550 XP) [G44.4,76.4 Darkshore]
 Loot the Horn of Awakening from Kerlonian's Chest at his feet [CI13536,1 Horn of Awakening] [G44.4,76.3 Darkshore]
 [OC]Kerlonian follows you along the road to Maestra's Post and lies down to nap now and then: use the Horn to wake him (it expires after 25 minutes - restart with a fresh one from the chest if it runs out). Scripted ambushes come in the Twilight Vale (a Blackwood shaman and two ursa) and again in Ashenvale (three Dark Strand cultists) - Classic-era notes, unverified on Forever

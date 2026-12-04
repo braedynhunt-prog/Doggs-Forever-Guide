@@ -29,8 +29,8 @@ At [TAR2228 Lieutenant Farren Orinelle], [QT561] [QA562 Stormwind Ho!] (1,950 XP
 [OC]|cffffffffEast coast and Dun Garok|r  -  Daggerspine naga on the south-east shore (Shorehunters level 30-31 x52-61 y63-78, Sirens 31-32 x53-62 y61-82; 17 and 19 spawns), then the dwarf fort at Dun Garok, which the DB places around 70,78. One loop, both south-east of town
 Kill [TAR2369 Daggerspine Shorehunter] and [TAR2371 Daggerspine Siren] (10 of each) along the south-east shore [QC562] [G56.5,69.8 Hillsbrad Foothills]
 Walk on to Dun Garok and hand in the Case of Fallrook Varietal, then take the Sack of Homebrew Hops (the DB names no recipient and has no spawn for the hops, object 670348, so look inside the fort: |cffffcc00unverified|r) [QC98071] [G70.5,77.8 Hillsbrad Foothills]
-At [TAR2228 Lieutenant Farren Orinelle], [QT562] [QA563 Reassignment] (3,200 XP: Farren's Report goes to Major Samuelson in Stormwind Keep, chapter 25) - |cffffcc00Gear (562):|r Fish Gutter is a one-handed axe (16.7 dps, +5 Spi): vendor it, neither a two-hander nor a ranged hunter wants it [G51.5,58.4 Hillsbrad Foothills]
-At [TAR2705 Brewmeister Bilger], [QT98071] - |cffffcc00Gear:|r Brewer's Bracers are mail (+4 Str +2 Sta): vendor [G52.1,58.7 Hillsbrad Foothills]
+At [TAR2228 Lieutenant Farren Orinelle], [QT562] [QA563 Reassignment] (3,200 XP: Farren's Report goes to Major Samuelson in Stormwind Keep, chapter 25) [G51.5,58.4 Hillsbrad Foothills]
+At [TAR2705 Brewmeister Bilger], [QT98071] [G52.1,58.7 Hillsbrad Foothills]
 
 [OC]|cffffffffTurtle bisque|r  -  Snapjaws (level 30-31) live along the river east of town: three at x56 y51-57, four more up the bank to 64,40 and nine further north-east. The one grind risk of the chapter, so keep the budget
 Kill [TAR2408 Snapjaw] along the river bank east of town for 10 Turtle Meat (the Soothing Spices you bought are the other half) [QC555] [G55.9,54.0 Hillsbrad Foothills]
@@ -40,16 +40,16 @@ At [TAR2430 Chef Jessen], [QT555] (the reward is the Soothing Turtle Bisque reci
 
 [OC]|cffffffffExtras|r  -  the core quests are done (~14,000 XP). Everything from here to the shaman's walk is optional and each block takes its own pickup, so take one and skip the rest
 [O]At [TAR2277 Loremaster Dibbs], [QT538] (710 XP - only if you took Southshore from Milton Sheaf in chapter 18; he then offers Preserving Knowledge, the group block below) [G50.6,57.1 Hillsbrad Foothills]
-[OC]|cffffcc00Yeti Fur cloak:|r 2,700 XP and a good cloak, but |cffffcc00you must supply two crafted items|r. Skip it unless you can buy both
+[OC]|cffffcc00Yeti Fur cloak:|r 2,700 XP, but |cffffcc00you must supply two crafted items|r. Skip it unless you can buy both
 [O]At [TAR2438 Bartolo Ginsetti], [QA565 Bartolo's Yeti Fur Cloak] (2,700 XP, requires level 29: a Bolt of Woolen Cloth (Tailoring, or fished from the Schooner Wreckage pools off Southshore), a Hillman's Cloak (Leatherworking 150), Fine Thread and 10 Yeti Fur; buy the two crafted items on the Auction House - sources per warcraft.wiki.gg, Classic-era, unverified on Forever) [G49.4,55.5 Hillsbrad Foothills]
 [O]At [TAR2381 Micha Yance], buy Fine Thread [V] [G48.9,55.0 Hillsbrad Foothills]
 Walk to the mouth of the yeti cave (entrance position Classic, unverified) [G45,33 Hillsbrad Foothills]
 [O]Walk north to the yeti hill and kill [TAR2248 Cave Yeti] and the Ferocious Yetis among them (level 30-32, ~34 spawns, |cff66ff66normal|r) for 10 Yeti Fur [QC565] [G44.6,31.2 Hillsbrad Foothills]
-[O]At [TAR2438 Bartolo Ginsetti], [QT565] - |cffffcc00Gear:|r Yeti Fur Cloak (23 armor, +3 Str +6 Agi) is the fixed reward: wear it unless your cloak is better [G49.4,55.5 Hillsbrad Foothills]
+[O]At [TAR2438 Bartolo Ginsetti], [QT565] [G49.4,55.5 Hillsbrad Foothills]
 [OC]|cffffcc00Syndicate Assassins:|r 1,950 XP but far: only 11 Footpads and 12 Thieves stand in the DB for 20 kills, in the south of the Alterac Mountains, and Classic sources put the Syndicate camp north of Horde-held Tarren Mill (the DB gives no route). Take it only if you will run past the town
 [O]At [TAR2276 Magistrate Henry Maleb], [QA505 Syndicate Assassins] (1,950 XP, requires level 26: 12 Syndicate Footpads, level 32-33, and 8 Syndicate Thieves, level 33-34) [G48.1,59.1 Hillsbrad Foothills]
 [O]Run past Tarren Mill into the Alterac Mountains and kill [TAR2240 Syndicate Footpad] and [TAR2241 Syndicate Thief] [QC505] [G58.0,68.8 Alterac Mountains]
-[O]At [TAR2276 Magistrate Henry Maleb], [QT505] - |cffffcc00Gear (choice):|r shaman: Insulated Sage Gloves (cloth, +7 Sta +6 Int) only if your gloves have no Int; hunter: vendor either; Crusader Belt is mail [G48.1,59.1 Hillsbrad Foothills]
+[O]At [TAR2276 Magistrate Henry Maleb], [QT505] [G48.1,59.1 Hillsbrad Foothills]
 [OC]|cFFFF0000GROUP 3+|r |cffffcc00Preserving Knowledge:|r the biggest XP in town (3,550 now, 3,550 more at Milton Sheaf in chapter 25) and the hardest. |cffffcc00Needs Southshore (538) from chapter 18:|r Dibbs offers it only after you hand 538 in. 5 Recovered Tomes from the Crushridge ogres (Ogres 34-35, Brutes 35-36, plus ELITE Maulers 36-37 and Mages 37-38) and the Worn Leather Book from the Weathered Bookcase in Crushridge Hold, Alterac. No drop rate and no route in the DB, and everything is 4-8 levels above you: bring the tank friend or skip it
 [O]|cFFFF0000GROUP 3+|r At [TAR2277 Loremaster Dibbs], [QA540 Preserving Knowledge] (3,550 XP, only after 538 was handed in above) [G50.6,57.1 Hillsbrad Foothills]
 [O]|cFFFF0000GROUP 3+|r In Crushridge Hold loot the Worn Leather Book from the Weathered Bookcase and the Recovered Tomes from the ogres [QC540] [G38.4,46.4 Alterac Mountains]

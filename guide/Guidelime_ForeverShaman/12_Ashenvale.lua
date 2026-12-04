@@ -79,7 +79,7 @@ Loot the Ancient Statuette [QC1007] [G14.2,20.6 Ashenvale]
 At [TAR3846 Talen], [QT1007] [QA1009 Ruuzel] [G14.8,31.3 Ashenvale]
 [OC]|cFFFF0000GROUP 2+|r Ruuzel (22, no elite flag in the DB, but he stands in a nest of Wrathtail Priestesses and Myrmidons 20-21 with Lady Vespia - 22, rare elite in the DB - beside him): two players can do it if you pull him away from the rest and kill the adds first; Vespia stays where she is
 Kill [TAR3943 Ruuzel] and take the Ring of Zoram [QC1009] [G7.2,13.1 Ashenvale]
-At [TAR3846 Talen], [QT1009] (2,550 XP; the reward Robes of Antiquity is cloth - vendor it) [G14.8,31.3 Ashenvale]
+At [TAR3846 Talen], [QT1009] (2,550 XP) [G14.8,31.3 Ashenvale]
 
 [OC]|cffffffffBlackfathom Deeps|r  -  the cave mouth is at the north end of the strand. Chapter 13 starts here: meet your tank, eat, drink, repair
 Walk north to the cave mouth [G14.5,14.2 Ashenvale]
