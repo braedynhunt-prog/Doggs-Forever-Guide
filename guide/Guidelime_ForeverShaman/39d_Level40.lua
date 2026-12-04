@@ -19,11 +19,11 @@ Guidelime.registerGuide([[
 In the Hall of Explorers at [TAR1356 Prospector Stormpike], [QA2398 The Lost Dwarves] (315 XP, requires level 35: find Baelog inside Uldaman - carried to chapter 39e) [G74.6,11.7 Ironforge]
 At [TAR6294 Krom Stoutarm] beside him, [QA1360 Reclaimed Treasures] (3,600 XP, requires level 33: Krom Stoutarm's Treasure from his chest in Uldaman's North Common Hall, back to him here - carried to chapter 39e) [G74.2,9.4 Ironforge]
 
-[OC]|cffffcc00Gold check:|r the mount is Apprentice Riding at Ultham Ironhorn, 100g at Friendly (Wowhead raw 1,052,631 c, x0.95) or 94g 74s at Honored. The ram itself is the reward of Your First Riding Ram at Veron Amberstill (in the quest data since 12 Nov, |cffffcc00unverified|r in game); the rams he sells are listed at 20g and at 40g on Wowhead. Train when you have the gold and are 40; the route works on foot to 43
+[OC]|cffffcc00Riding:|r the mount is Apprentice Riding at Ultham Ironhorn, 100g at Friendly (Wowhead raw 1,052,631 c, x0.95) or 94g 74s at Honored. The ram itself is the reward of Your First Riding Ram at Veron Amberstill (in the quest data since 12 Nov, |cffffcc00unverified|r in game); the rams he sells are listed at 20g and at 40g on Wowhead. Train when you have the gold and are 40; the route works on foot to 43
 [OC]|cffffffffAmberstill Ranch|r  -  no mount money, or still 39: take the flight line below and skip the ranch steps
 [O]At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Thelsamar]|r - only if you are not buying riding now [G55.5,47.7 Ironforge]
 [O] Walk out of Ironforge and east down the Dun Morogh road to Amberstill Ranch [G63.5,50.6 Dun Morogh]
-[O]At [TAR4772 Ultham Ironhorn], [QA97018 Learning to Ride] and [T] train Apprentice Riding at Friendly or better (price in the gold check above; the ram tooltip says "Requires Ram Riding" and his Wowhead list "Apprentice Riding", |cffffcc00unverified|r) [G63.8,50.1 Dun Morogh]
+[O]At [TAR4772 Ultham Ironhorn], [QA97018 Learning to Ride] and [T] train Apprentice Riding at Friendly or better (price in the Riding note above; the ram tooltip says "Requires Ram Riding" and his Wowhead list "Apprentice Riding", |cffffcc00unverified|r) [G63.8,50.1 Dun Morogh]
 [O]At [TAR1261 Veron Amberstill], [QT97018] [QA97017 Your First Riding Ram] (inspect his three rams, then choose one as the reward; whether he offers it before Learning to Ride is handed in is |cffffcc00unverified|r) [G63.5,50.6 Dun Morogh]
 [O]Inspect the [TAR267474 White Ram], the [TAR267473 Brown Ram] and the [TAR267475 Gray Ram] in the pen beside him [QC97017] [G64.0,50.4 Dun Morogh]
 [O]At [TAR1261 Veron Amberstill], [QT97017] (1,550 XP) and choose your Brown, Gray or White Ram (requires level 40) [G63.5,50.6 Dun Morogh]

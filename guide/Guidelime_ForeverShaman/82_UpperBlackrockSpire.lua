@@ -39,7 +39,7 @@ Ride west to Blackrock Mountain and in by its Burning Steppes gate, as in chapte
 [OC]|cffffcc00?|r Only with Doomrigger's Clasp: Doomrigger's Coffer in the lower spire - |cff66ff66normal|r. 1,650 XP at Mayara, then Delivery to Ridgewell (4765, also offered if chapter 72 handed the Clasp in) to Stormwind on the way out
 |cFFFF0000GROUP|r Enter Blackrock Spire by the portal at the top of Blackrock Mountain, as in chapter 72 (not in the data, |cffffcc00unverified|r) [G29.0,28.9 Burning Steppes]
 [O]Only with the Forged Seal: at [TAR10299 Scarshield Infiltrator], [QT4743] (9,950 XP) [G29.0,28.9 Burning Steppes]
-[OC][A Shaman] |cffffcc00Gear (4743):|r the Seal of Ascension (ring, +10 Fire, Nature and Frost resistance; 0 on the weights) is the key of the upper door: keep it
+[OC][A Shaman] The Seal of Ascension is the key of the upper door: keep it
 Kill [TAR9237 War Master Voone] (58 elite), [TAR9196 Highlord Omokk] (59 elite) and [TAR9568 Overlord Wyrmthalak] (60 elite) in the lower spire [QC5081]
 [O]Only with Doomrigger's Clasp: open Doomrigger's Coffer for Doomrigger's Clasp [QC4764] [G29.0,28.9 Burning Steppes]
 [OC]|cffffcc00The upper door:|r it needs a Seal of Ascension (Classic: one in the group is enough, |cffffcc00unverified|r). No Seal in the group: the upper spire is shut - abandon General Drakkisath's Demise on the next line and skip every line up to "Back east"; Pip's and Awbee's quests are never offered

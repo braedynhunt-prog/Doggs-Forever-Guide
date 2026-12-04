@@ -93,7 +93,7 @@ On the porch, place the [UI13523 Blood of Innocents] in the brazier (quest text)
 [O]Fewer than 20 hatchlings or four deeds after the run (the group skipped a room): abandon Plagued Hatchlings [QS5529] or Barov Family Fortune [QS5343], and skip its hand-in. No re-run [G70.2,73.7 Western Plaguelands]
 
 [OC]|cffffffffCaer Darrow: Eva and Marduke|r  -  out of the door; both stand beside it
-[OC][A Shaman] |cffffcc00Gear (5384, choice):|r nothing to wear: Penelope's Rose is a held off-hand (not for the two-hander) and Mirah's Song a sword; take Mirah's Song for the vendor (5g 22s 29c, the better sell). The fixed Spectral Essence (trinket, "allows communication with the deceased of Caer Darrow") is not scored: keep it
+[OC][A Shaman] Keep the Spectral Essence (trinket, "allows communication with the deceased of Caer Darrow")
 At [TAR11216 Eva Sarkhoff], [QT5384] (8,300 XP) [G70.2,73.7 Western Plaguelands]
 [O]Only if you handed in Kirtonos the Herald: at [TAR11286 Magistrate Marduke] beside Eva, [QA5461 The Human, Ras Frostwhisper] (6,600 XP + 1g 98s at the hand-in, requires level 57: a Keepsake of Remembrance from the ruins of Stromgarde in the Arathi Highlands). It opens chapter 80; without it, skip chapter 80 [G70.6,74.1 Western Plaguelands]
 

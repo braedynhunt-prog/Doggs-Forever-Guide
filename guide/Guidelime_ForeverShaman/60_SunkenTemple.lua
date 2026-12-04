@@ -42,7 +42,7 @@ Kill [TAR5709 Shade of Eranikus] (55 elite) for the [CI10454,1 Essence of Eranik
 [OC]No Essence of Eranikus from the Shade: tick off the two lines below by hand; the quest starts from the item, so there is nothing to abandon
 Right-click the [UI10454 Essence of Eranikus] in your bags: [QA3373 The Essence of Eranikus] (2,800 XP, requires level 48)
 At the Essence Font beside the Shade, [QT3373] (2,800 XP)
-[OC][A Shaman] |cffffcc00Gear (3373):|r the Chained Essence of Eranikus is a trinket (a poison cloud, double damage to trolls); trinkets do not score in the model. Keep it in the bags: Itharius in the Swamp of Sorrows asks for it in the next quest of its chain
+[OC][A Shaman] Keep the Chained Essence of Eranikus in the bags: Itharius in the Swamp of Sorrows asks for it in the next quest of its chain
 [O]No Head of Jammal'an after the run: abandon Jammal'an the Prophet [QS1446] and skip the Atal'ai Exile lines below
 [O]Fewer than 10 Atal'ai Tablets after the run: abandon Into The Temple of Atal'Hakkar [QS1475] and skip the Brohann line below
 [O]The statue circle did not work and the Idol of Hakkar never came: abandon Secret of the Circle [QS3447]

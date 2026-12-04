@@ -101,7 +101,7 @@ At [TAR2096 Tarrel Rockweaver] on the road in, [QT306] [G11.5,52.2 Wetlands]
 [O]Click the Tattered Spellbook lying at his feet [QA98223 Old Habits] [G53.5,54.5 Wetlands]
 [O]At [TAR2104 Captain Stoutfist], [QT474] [QT98223] [QA98230 This Land Was Their Land] (235 XP: a word for Howin Kindfeather, offered only with both handed in - chapter 22 walks past him) [G9.9,57.5 Wetlands]
 
-[OC]|cffffcc00Check:|r the log now carries Sully Balloo's Letter (637, if you took it), Horrors in the Highland (95646), Crimson Crate Delivery (98240, for Howin in chapter 22), Bloom of the Heavens (98209, for Thundris in Auberdine), Highland Hides (98815) and, if you took them, Word to Ironforge (98300), This Land Was Their Land (98230) and Gleaning Our Future (98310: Golm's heart by Hervdana's cave is still missing, chapter 22). If you will not run the Stockade a second time, abandon The Fury Runs Deep [QS378]. Level 30 spells: Darnassus trainers, next chapter
+[OC]If you will not run the Stockade a second time, abandon The Fury Runs Deep [QS378]
 Take the boat to Auberdine from the Menethil dock (the sign on the pier names the destination) [G8.3,59.1 Wetlands]
 [NX 29-30 Darnassus and Astranaar]
 ]], "Forever Shaman 1-30")

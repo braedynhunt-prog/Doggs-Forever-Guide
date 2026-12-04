@@ -112,7 +112,7 @@ At [TAR8507 Tymor] in the Mystic Ward, [QT3448] (510 XP) [QA3449 Arcane Runes] (
 [O]Only with the necklace restored: at [TAR6826 Talvash del Kissel], [QT2361] (5,600 XP) [G36.4,3.6 Ironforge]
 At [TAR8517 Xiggs Fuselighter], [QT3450] (510 XP) [QA3451 Signal for Pickup] (510 XP: get a flare gun from him) [G70.9,94.6 Ironforge]
 At [TAR8517 Xiggs Fuselighter], [QT3451] (510 XP) [G70.9,94.6 Ironforge]
-[OC][A Shaman] |cffffcc00Gear (3451):|r the Standard Issue Flare Gun is the quest tool for Arcane Runes: keep it for chapter 55
+[OC][A Shaman] The Standard Issue Flare Gun is the quest tool for Arcane Runes: keep it for chapter 55
 At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Menethil Harbor]|r; chapter 53 starts with the boat to Theramore [G55.5,47.7 Ironforge]
 
 [NX 45-47 Tanaris]
