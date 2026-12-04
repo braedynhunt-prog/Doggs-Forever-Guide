@@ -62,7 +62,6 @@ At [TAR382 Marshal Marris], [QT20] [QT98387] [QA115 Shadow Magic] [QA19 Tharil'z
 [OC]At [TAR6727 Innkeeper Brianna], [V] [G21.9,44.8 Redridge Mountains]
 
 [OC]|cffffffffLevel 19 - off to the Deadmines|r
-[OC]Log check before you leave: The Defias Brotherhood (132) for Gryan, Messenger to Stormwind (120), The Price of Shoes (118), Explosive Consultation (92748), Collecting Memories (168), Oh Brother (167), Underground Assault (2040), Elmore's Task (1097) if taken.
 At [TAR931 Ariena Stormfeather], |cFFfff8a3Fly to [F Stormwind]|r [G25.5,59.4 Redridge Mountains]
 [NX 19-20 Deadmines]
 ]], "Forever Shaman 1-30")

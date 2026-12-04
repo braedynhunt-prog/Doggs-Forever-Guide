@@ -31,7 +31,6 @@ At [TAR928 Lord Grayson Shadowbreaker] in the Cathedral, [QT98191] (his follow-u
 At [TAR1719 Warden Thelwater] at the Stockade gate, [QA391 The Stockade Riots] [QA387 Quell The Uprising] (the instance door is right beside him) [G51.5,69.4 Stormwind City]
 
 [OC]|cffffffffThe Stockade|r  -  |cFFFF0000GROUP 5|r, dungeon range 24-32 (Icy Veins, Method), mobs 23-29 in the DB, ~25-30 min (Method says 15-25 for a geared group). Bosses, all elite: Targorr the Dread 24, Dextren Ward 26, Kam Deepfury 27, Hamhock 28, Bazil Thredd 29, plus the rare Bruegal Ironknuckle 26. Bring the tank friend and a healer, you two are the damage. Everything is picked up outside and nothing hands in inside; the door is in the city, so a food or repair run mid-dungeon is a one-minute walk
-[OC]|cffffcc00Sources:|r the Forever DB gives the levels, drops, quests and item stats; the layout and boss tactics are from the Forever guides (Icy Veins, Method, Warcraft Tavern) and Classic-era knowledge, not verified on this server. Warcraft Tavern calls it unchanged from Classic except the loot
 [OC]|cffffcc00Your quests:|r
 [OC]|cffffcc00?|r The Stockade Riots (391) - the Head of Bazil Thredd - |cff66ff66normal|r, last boss of the right wing. Not shareable: everyone who wants it needs 389 done and 391 in the log
 [OC]|cffffcc00?|r Quell the Uprising (387) - 10 Defias Prisoners, 8 Convicts and 8 Insurgents (elite 23-26) - |cff66ff66normal|r on a full clear, they are most of the trash; the DB has no spawn counts, so if you are short at the end, clear what you skipped. Shareable
@@ -82,6 +81,5 @@ At [TAR482 Elling Trias], [QT434] [QA394 The Head of the Beast] (1,900 XP) [G66.
 At [TAR332 Master Mathias Shaw], [QT394] [QA395 Brotherhood's End] [G78.3,70.7 Stormwind City]
 At [TAR1646 Baros Alexston], [QT395] [QA396 An Audience with the King] [G57.7,47.9 Stormwind City]
 In the Keep at [TAR1749 Lady Katrana Prestor], [QT396] (3,750 XP) [G80.1,38.2 Stormwind City]
-[OC]|cffffcc00Carried on:|r 386 and 377 are complete (Lakeshire, chapter 16; Darkshire, chapter 17); 74 goes to Eastvale (chapter 16); 98219 to Southshore (chapter 23); optional 345 to Lakeshire (chapter 16) and 538 to Southshore (chapter 23); the Gnomeregan four - 2922, 2927, 2929 and 2928 - wait for chapters 24 and 25; the Dalaran lead-ins 92456 and 92489 ride on into the 30-40 guide
 [NX 26-27 Redridge and Eastvale]
 ]], "Forever Shaman 1-30")
