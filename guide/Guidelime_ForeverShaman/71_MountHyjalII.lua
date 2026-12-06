@@ -110,9 +110,9 @@ At [TAR255683 Shalla'kal], about 4 units east, [QT93615] (4,500 XP) [G31.3,50.3 
 
 [OC]|cffffffffBack to Johun: the Blackthorne trail|r  -  about 20 units north-east. Dae'gun lies east of him: Felguard Sentinels (58-59) among the elite Doomguards and Mazzogore of the Danger line
 At [TAR249234 Johun "Punchy" Dillas], [QT96992] (3,000 XP) [QA92593 Avalanche of Corruption] (3,200 XP: a high vantage point in Dae'gun) [G43.9,37.8 Mount Hyjal]
-Ride into Dae'gun and find a high vantage point (not in the data, |cffffcc00unverified|r; the marker is the west edge of the Doomguards' ground, not the point itself) [QC92593] [G48.6,38.0 Mount Hyjal]
+Ride into Dae'gun and scout from the high vantage point, the Dae'gun Horde Tower, about 11 units east of Johun [QC92593]. |cFFFF0000Danger:|r the tower stands in the middle of the Doomguards (58-59 elite), beside Mazzogore's ground (60 elite): come in from the west and find them before every step [G53.7,33.5 Mount Hyjal]
 At [TAR249234 Johun "Punchy" Dillas], [QT92593] (3,200 XP) [QA96494 Gathering Storm] (640 XP: the Blackthorne reinforcement point at the entrance to Hyjal Summit) [G43.9,37.8 Mount Hyjal]
-Find the Blackthorne reinforcement point at the entrance to Hyjal Summit (not in the data, |cffffcc00unverified|r: the marker is Johun; the Blackthorne cult itself stands north-east of the Summit of Eternity, x68-85 y22-48) [QC96494] [G43.9,37.8 Mount Hyjal]
+Find the Blackthorne reinforcement point at the entrance to Hyjal Summit, about 40 units east of Johun on the east side of the Blackthorne cult ground (x68-85 y22-48) [QC96494]. |cFFFF0000Danger:|r Blackthorne Couriers (60 elite) have 20 spawn points within 5 units of it, and the straight line from Johun crosses Dae'gun and the cult ground: ride round both (the way round is |cffffcc00unverified|r) [G84.0,33.5 Mount Hyjal]
 At [TAR249234 Johun "Punchy" Dillas], [QT96494] (640 XP) [QA96529 A Shaw Deal] (6,400 XP at the hand-in: Master Mathias Shaw in Stormwind - the Blackrock Spire chapter) [G43.9,37.8 Mount Hyjal]
 
 [OC]|cffffffffThe Shrine of Aviana|r  -  Lisbael Highfeather stands about 14 units south of Johun; the Shrine is about 15 units south-east of her, in the Wormwing harpies' ground (x42-56 y52-64): Fledglings 55-56, Ambushers 57-58, Windwitches 57-59 and Zarrat Wormwing 59, all normal. All four quests here need level 55

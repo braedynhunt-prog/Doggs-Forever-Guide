@@ -30,7 +30,7 @@ Collect 5 Frayed Wire from the Tangles of Wire, 5 Warped Metal Scrap from the Ta
 [O]At [TAR267097 Maerion Thaelemaches], [QA97009 Maerion's Misery] (6,400 XP + 1g 84s: 12 Felhound Spikes from Defiling Hounds, ~35% - drop quest, ~34 kills) [G63.4,26.1 Mount Hyjal]
 [O]Kill [TAR249230 Defiling Hound] (58-59) for 12 Felhound Spikes [QC97009] (~35% - budget ~34 kills; the DB knows one spawn, 64.4,35.4, in the Legion Hulk's ground: where the others walk is not in the data) [G64.4,35.4 Mount Hyjal]
 [O]At [TAR267097 Maerion Thaelemaches], [QT97009] (6,400 XP + 1g 84s) [QA97010 Blind Vengeance] (3,200 XP: throw an Explosive Runeshard from the top of the Horde Mage Tower) [G63.4,26.1 Mount Hyjal]
-[O]Climb the Horde Mage Tower and throw an Explosive Runeshard from its top (the tower is not in the data, |cffffcc00unverified|r) [QC97010] [G63.4,26.1 Mount Hyjal]
+[O]Climb the Horde Mage Tower, about 12 units south-west of Maerion and 4 units east of Yashiro (the data puts it at the Dae'gun Horde Tower of Avalanche of Corruption), and throw an Explosive Runeshard from its top [QC97010]. |cFFFF0000Danger:|r it stands in the middle of the Doomguards (58-59 elite) [G53.2,32.7 Mount Hyjal]
 [O]At [TAR267097 Maerion Thaelemaches], [QT97010] (3,200 XP) [G63.4,26.1 Mount Hyjal]
 
 [OC]|cffffffffThe bonfires and back to Yashiro|r
@@ -40,7 +40,7 @@ At [TAR249052 Witherbeard], [QT95793] (6,400 XP + 2g 5s 56c) [G43.7,31.9 Mount H
 
 [OC]|cffffffffThe Cradle: Galvinquam|r  -  about 25 units south-west, back past Johun and Jereman, through the Cradle of Tranquility (Predatory Hyjal Stags and Children of Tortolla 57-58, normal)
 At [TAR267109 Galvinquam Leafsyre], [QA96979 Sacred Refreshment] (1,500 XP, requires level 56: fill his drinking gourd at "the waterfall ahead") [G32.9,54.4 Mount Hyjal]
-Fill Galvinquam's Drinking Gourd at the waterfall: it is not in the data, the quest text puts it ahead of him on his trail (|cffffcc00unverified|r) [QC96979] [G32.9,54.4 Mount Hyjal]
+Fill Galvinquam's Drinking Gourd at the waterfall beside Jereman, about 13 units north-east of Galvinquam [QC96979] [G41.5,45.0 Mount Hyjal]
 At [TAR267109 Galvinquam Leafsyre], [QT96979] (1,500 XP) [QA96991 Trail Assist] (4,800 XP at the hand-in: Galvinquam's Belongings to Marn Euhorn at the summit) [G32.9,54.4 Mount Hyjal]
 [O]With Cleansing Winds: kill [TAR249491 Mountain Squallclimber] (58-59) for 5 Grand Hippogryph Feathers [CI274287,5] (~43% - drop quest, budget ~12 kills; the DB knows one spawn, 36.5,66.8, 12 units south of Galvinquam: where the rest fly is not in the data) [G36.5,66.8 Mount Hyjal]
 
@@ -72,7 +72,7 @@ At [TAR40833 Tiala Whitemane], [QT93547] (1,650 XP + 23s) [G68.8,50.6 Mount Hyja
 Reactivate the Northern, Western and Southern Sentinel Stones round the cult ground [QC93127]. They are not in the data: the quest text puts them north, west and south of the cultists (|cffffcc00unverified|r), with the elites of the Danger line above between them [G74.6,39.8 Mount Hyjal]
 Use the [UI273857 Enchanted Branch] to release 5 wisps round Nordrassil [QC96303]. Where Nordrassil stands on this map is not in the data (|cffffcc00unverified|r); the summit camp is the nearest known point [G69.0,50.0 Mount Hyjal]
 [O]With Rootwork: examine the roots of Nordrassil in the Well of Eternity [QC92016] [G68.3,46.7 Mount Hyjal]
-[O]With Arch Absolution: burn Marn's incense at Archimonde's remains (not in the data, |cffffcc00unverified|r) [QC96302] [G68.3,46.7 Mount Hyjal]
+[O]With Arch Absolution: burn Marn's incense at Archimonde's remains, about 7 units north of Marn inside the cult ground [QC96302]. |cFFFF0000Danger:|r Blackthorne Priests and Couriers (60 elite) stand all round the point [G70.6,40.4 Mount Hyjal]
 At [TAR40833 Tiala Whitemane], [QT93127] (4,950 XP) [G68.8,50.6 Mount Hyjal]
 At [TAR254915 Thisalee Crow], [QT96303] (3,300 XP) [G69.0,50.0 Mount Hyjal]
 [O]Only with Rootwork and Arch Absolution done: at [TAR264795 Marn Euhorn], [QT92016] (3,300 XP) [QT96302] (3,300 XP) [G68.3,46.7 Mount Hyjal]

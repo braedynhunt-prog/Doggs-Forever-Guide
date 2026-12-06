@@ -26,7 +26,7 @@ Dig up 6 Scarlet Dart Tubers [CI267289,6] [G71.5,75.0 Mount Hyjal]
 Use the [UI269944 Bag of Enchanted Seeds] at the Ruined Ballista, the Ruined Catapult and the Ruined Flying Machine [QC93747] (where they stand is |cffffcc00unverified|r) [G70.0,76.0 Mount Hyjal]
 At [TAR256222 Ketharas], [QT93747] (1,450 XP) [QT93759] (4,350 XP) [QA95611 Rites of Respect] (1,450 XP: bury the stag's remains at his shrine) [G73.3,81.9 Mount Hyjal]
 [OC]|cffffcc00The Bounty of Nature|r gives Ketharas' Hyjal Stew: food, 4,240 health and 4,240 mana over 30 seconds seated - eat it between pulls in the Ashen Reign
-Use the [UI269998 Sacred Stag Bundle] at Ketharas' shrine beside his cave [QC95611] (the shrine has no position in the data, |cffffcc00unverified|r) [G73.3,81.9 Mount Hyjal]
+Use the [UI269998 Sacred Stag Bundle] at Ketharas' shrine, about 7 units west of him [QC95611]. |cFFFF0000Danger:|r Celastrus the Bitter (57 elite) has spawn points within 3 units of the shrine: look before you walk up [G66.8,83.5 Mount Hyjal]
 At [TAR256222 Ketharas], [QT95611] (1,450 XP) [QA90487 Ancient Allies] (580 XP at the hand-in: Fraxinus at the outpost to the west) [G73.3,81.9 Mount Hyjal]
 
 [OC]|cffffffffWest: the outpost of ancients|r  -  about 19 units west of Ketharas, at x53-55 y82-85: the flight mistress, Fraxinus (an ancient, friendly) and Hyacinth, with friendly Treants round them
