@@ -4,12 +4,15 @@
 # python tooling/route_xp.py --written <this file>
 # 6 Dec 2026: the Onyxia attunement is required (docs/audit-2026-12-06.md): its twelve quests in 63 and 69 moved from
 # opt to the required lines, and 6402 6403 (handed in in 72), 6501 (75) and 6502 (82) were added.
+# 6 Dec 2026 (2), QuestieDB 1.1.11: Eye of Mugg 94982 is optional (43); Lifted by Legacy 92101 (75) and its Praise 92102 (78)
+# are out (not offered to a dwarf); Return to Jereman 99670, Power Wash 96301 and Challenger of the Gods 93521 are out (78);
+# Ends Meet 93567 is optional (78). Blackmaw Reclamation 92065 stays in 70 but is conditional in the chapter.
 start 41.8
 share 0.8
 == 42 Riverglades: pickups and loose ends | wants 42 | zones 16591
 == 43 Krol'dok Stronghold (dungeon) | wants 42 | kill 15000 | zones 16591 16842 1537 36
-96771 94982
-opt: 94980 94981 94969 94984 94890 94983 94997 94998
+96771
+opt: 94982 94980 94981 94969 94984 94890 94983 94997 94998
 == 44 Stormwind, the Temple door and Aerie Peak | wants 42 | zones 1537 1519 10 4 8 47
 1363 1448 1449 1450 1451 1395 1477
 opt: 94893
@@ -101,7 +104,7 @@ opt: 8152
 5122 5125 5263 5264 5265
 opt: 5212 5213 5861 5862 5944
 == 75 57-58 Dire Maul East | wants 57 | kill 25000 | zones 139 618 493 1377 357 400 2557 10022 10023 10024 10025 10026
-5527 92101 6501
+5527 6501
 == 76 58-59 Dire Maul North | wants 59 | kill 25000 | zones 357 2557 10022 10023 10024 10025 10026
 
 opt: 5525
@@ -109,8 +112,8 @@ opt: 5525
 7461 7877 7441 7488 7482 5526
 opt: 7505 7703
 == 78 58-59 Mount Hyjal III | wants 59 | zones 618 616
-99670 96676 96959 95793 96979 92102 93551 93567 92591 96971 91688 96991 93407 93521 93584 93547 93127 96303 96301 92011 92328 92500 92335 93197
-opt: 97009 97010 92017 92016 96302
+96676 96959 95793 96979 93551 92591 96971 91688 96991 93407 93584 93547 93127 96303 92011 92328 92500 92335 93197
+opt: 93567 97009 97010 92017 92016 96302
 == 79 59-60 Scholomance | wants 59 | kill 30000 | zones 618 148 11 1537 139 28 15 440 490 2057
 5097 5533 5537 5538 4492 974 87492 4491 97168 5801 5803 5505 5382 5515 5384 5343 5529 97169
 opt: 5582
