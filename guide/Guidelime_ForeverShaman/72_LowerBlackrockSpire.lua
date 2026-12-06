@@ -13,6 +13,12 @@ At [TAR1571 Shellei Brondir], |cFFfff8a3Fly to [F Stormwind]|r (the game routes 
 [OC]|cffffffffStormwind: SI:7|r  -  from the flight master into Old Town; Master Mathias Shaw stands in the SI:7 building, as in chapter 62
 At [TAR332 Master Mathias Shaw], [QT96529] (6,400 XP + 1g 84s) [QA96676 Unsealing Blackthorne Pact] (8,050 XP at the hand-in: back to Johun "Punchy" Dillas on Mount Hyjal - chapter 78) [G78.3,70.7 Stormwind City]
 
+[OC]|cffffffffStormwind: the Great Masquerade|r  -  Onyxia attunement. Classic: Squire Rowe calls Reginald Windsor to the gate, Windsor walks to the Keep and unmasks Lady Prestor, her guards turn into elite dragonkin and Bolvar and the city guards fight them (|cffffcc00unverified|r on Forever; Blizzard says to gather allies). Stay beside Windsor and out of the fight
+Onyxia attunement: at the city gate talk to [TAR17804 Squire Rowe] and wait for Windsor to ride in; at [TAR12580 Reginald Windsor], [QT6402] (660 XP) [QA6403 The Great Masquerade] (9,950 XP at the hand-in: Highlord Bolvar Fordragon) [G74.2,90.3 Stormwind City]
+[O]Only if [TAR17804 Squire Rowe] offers The Great Masquerade himself (a second version in the data; which one you get is |cffffcc00unverified|r): [QA99435 The Great Masquerade] and tick the Windsor pickup above by hand [G74.2,90.3 Stormwind City]
+Onyxia attunement: follow Windsor to Stormwind Keep until Lady Prestor is unmasked (Reginald's March) [QC6403] [G79.6,39.3 Stormwind City]
+Onyxia attunement: at [TAR1748 Highlord Bolvar Fordragon], [QT6403] (9,950 XP + 2g 98s 50c; with Rowe's version [QT99435]) [QA6501 The Dragon's Eye] (6,600 XP at the hand-in: Haleh in Winterspring - chapter 75) [G80.2,38.4 Stormwind City]
+
 [OC]|cffffffffGoldshire|r  -  out of the city gate and south down the road to the Lion's Pride Inn (the road is not in the data, |cffffcc00unverified|r)
 Ride out of Stormwind to Goldshire; in the Lion's Pride Inn at [TAR2329 Michelle Belle], [QT96077] (6,200 XP) [G43.4,65.6 Elwynn Forest]
 

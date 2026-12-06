@@ -6,6 +6,10 @@ Guidelime.registerGuide([[
 
 [OC]|cffffffffLight's Hope to Moonglade|r
 |cFFfff8a3Hearth to [H Everlook]|r (or cast Astral Recall, same bind; neither ready: fly from Khaelyn Steelwing to Menethil Harbor, take the boat to Auberdine and fly from there to Moonglade, skipping the Maethrya line - the routes are |cffffcc00unverified|r) [G71.8,49.6 Eastern Plaguelands]
+[OC]|cffffffffWinterspring: Haleh|r  -  Onyxia attunement. Haleh stands on a ledge about 17 units south-west of Everlook (Classic: through the Mazthoril cave and the rune at its far end, which carries you up to her - |cffffcc00unverified|r)
+[OC]|cFFFF0000Danger:|r the Cobalt Wyrmkin, Scalebanes and Mageweavers in Mazthoril are 55-58 and elite: do not fight them, ride through to the rune, with a partner if you can
+Onyxia attunement: at [TAR10929 Haleh] (62 elite, friendly), [QT6501] (6,600 XP + 1g 98s) [QA6502 Drakefire Amulet] (8,300 XP at the hand-in: the Blood of the Black Dragon Champion from General Drakkisath in the upper spire - chapter 82) [G54.5,51.2 Winterspring]
+Ride back to Everlook [G62.3,36.6 Winterspring]
 At [TAR11138 Maethrya], |cFFfff8a3Fly to [F Moonglade]|r (you took the Moonglade flight point in chapter 68) [G62.3,36.6 Winterspring]
 [OC]|cffffcc00Your choice:|r the Silithus loop (Moonglade - Silithus - Moonglade) serves only A Reliquary of Purity and Shards of the Felvine; skipping it costs both quests, 14,900 XP and 1g 98s - then take neither, fly from Sindrayl straight to Feathermoon and skip every line of 5527 and 5526 here and in chapter 77
 At [TAR11801 Rabine Saturna] in Nighthaven, about 22 units north of the flight master, [QA5527 A Reliquary of Purity] (6,600 XP + 1g 98s at the hand-in, requires level 56: the Reliquary of Purity from Southwind Village in Silithus) [G51.7,45.1 Moonglade]

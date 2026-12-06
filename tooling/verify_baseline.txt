@@ -66,25 +66,25 @@ money  02_LochModan.lua:37  vendor: "10c" for Mild Spices: tooltip sell price 1c
 money  19_Wetlands2.lua:51  vendor: tooltip for Dragonslayer's Lance has no sell price, "75 silver" unchecked
 money  02_LochModan.lua:49  trainer: Buliwyf Stonehand (11865) is not in tooling/trainer_costs.json
 questnpc  62_AlcazPrison.lua:43  [QT95262] The Secret Prison: DB lists no finisher at all; line has [TAR260271 Sully McCleary]
-tar  63_BurningSteppesBRD.lua:77  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  63_BurningSteppesBRD.lua:89  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  63_BurningSteppesBRD.lua:94  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  63_BurningSteppesBRD.lua:74  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  63_BurningSteppesBRD.lua:86  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  63_BurningSteppesBRD.lua:91  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
 questnpc  67_PlaguelandsII.lua:95  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
 tar  69_BlackrockDepthsII.lua:33  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  69_BlackrockDepthsII.lua:44  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  69_BlackrockDepthsII.lua:45  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:55  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:54  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  71_MountHyjalII.lua:24  Deadwood Den Guardian [G23.3,66.5] is 14.7 from the nearest spawn 37.9,68.4
 tar  71_MountHyjalII.lua:76  Deadwood Totemic [G23.3,66.5] is 10.3 from the nearest spawn 33.1,69.8
 questnpc  73_StratholmeLive.lua:87  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
 questnpc  81_ShapersTerrace.lua:10  [QA95790] Digestible Research: DB lists no starter at all; line has [TAR8256 Curator Thorius]
-tar  72_LowerBlackrockSpire.lua:43  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  72_LowerBlackrockSpire.lua:51  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  72_LowerBlackrockSpire.lua:63  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:49  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:57  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:69  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  74_StratholmeUndead.lua:20  Ezra Grimm (11058) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:12  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:14  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:16  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
 tar  77_DireMaulWest.lua:28  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
 tar  77_DireMaulWest.lua:35  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
-tar  82_UpperBlackrockSpire.lua:41  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  82_UpperBlackrockSpire.lua:42  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)

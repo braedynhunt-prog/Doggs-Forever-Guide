@@ -1,6 +1,6 @@
 Guidelime.registerGuide([[
 [N 59-60 Upper Blackrock Spire]
-[D Forever Shaman 30-60 (Braedyn)\\The second and last Blackrock Spire visit from Ironforge, and the end of the guide: optional trips to Kalimdor first (Emberstrife in the Wyrmbog for the Seal of Ascension, the Fledgling Chillwinds of Winterspring for Tinkee's eggs), then Morgan's Vigil and Flame Crest, the lower spire's three generals again for Marshal Maxwell and the upper spire (Pyroguard Emberseer, the Rookery, Rend and Gyth, The Beast and General Drakkisath); back by Morgan's Vigil to Winterspring for Haleh and Malyfous Darkhammer in Everlook.]
+[D Forever Shaman 30-60 (Braedyn)\\The second and last Blackrock Spire visit from Ironforge, and the end of the guide: optional trips to Kalimdor first (Emberstrife in the Wyrmbog for the Seal of Ascension, the Fledgling Chillwinds of Winterspring for Tinkee's eggs), then Morgan's Vigil and Flame Crest, the lower spire's three generals again for Marshal Maxwell and the upper spire (Pyroguard Emberseer, the Rookery, Rend and Gyth, The Beast and General Drakkisath, whose blood ends the Onyxia attunement); back by Morgan's Vigil to Winterspring for Haleh, who hands out the Drakefire Amulet, and Malyfous Darkhammer in Everlook.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 60: the upper spire's trash is elite throughout (Blackhand Veterans, Summoners and Dragon Handlers 59-60, Blackhand Elites and Assassins 60-61, Rage Talon dragonkin 58-61, Chromatic Dragonspawn and Elite Guards 59-60, Rookery Guardians 58-59) and its bosses are Pyroguard Emberseer and Solakar Flamewreath 60, Goraluk Anvilcrack 61, Gyth 62, and Warchief Rend Blackhand, The Beast and General Drakkisath 62 with boss rank. You arrive at about 59.8; the run's kills (about 30,000 XP) and Maxwell's Mission take you to 60 inside the spire, and from there quest XP no longer counts. Every pickup is open to you (Maxwell's two need 55; Pip's, Awbee's, the Seal of Ascension and Tinkee's eggs 57). Go in only with a full group that carries a tank and a healer at 60. Short of 59.5: one more run of Stratholme or Scholomance with a group is worth about 30,000 XP in kills, about a seventh of a level - your choice, not a step
 
@@ -34,6 +34,7 @@ Ride west to Blackrock Mountain and in by its Burning Steppes gate, as in chapte
 [OC]|cffffcc00?|r General Drakkisath's Demise (5102) - kill General Drakkisath (62, boss) - |cff66ff66normal|r. 9,950 XP + 2g 70s at Maxwell
 [OC]|cffffcc00?|r Pip Quickwit, At Your Service! (5047) - Pip Quickwit (60 elite, friendly) hands you the Glowing Hunk of the Beast's Flesh after The Beast dies (Classic, |cffffcc00unverified|r) - |cff66ff66normal|r, a delivery. 6,600 XP + 1g 98s at Malyfous Darkhammer in Everlook
 [OC]|cffffcc00?|r The Matron Protectorate (5160) - Awbee (57 elite, friendly) in the upper spire gives it - |cff66ff66normal|r, a delivery. 6,600 XP + 1g 98s at Haleh in Winterspring
+[OC]|cffffcc00?|r Onyxia attunement: Drakefire Amulet (6502) - the Blood of the Black Dragon Champion from General Drakkisath - |cff66ff66normal|r (Wowhead reads 4.99% because it counts every kill, quest or not; that it is certain with the quest held is Classic knowledge, |cffffcc00unverified|r). 8,300 XP at Haleh, who hands you the Drakefire Amulet
 [OC]|cffffcc00?|r Only with the Forged Seal: Seal of Ascension (4743) - hand it to the Scarshield Infiltrator - |cff66ff66normal|r. 9,950 XP; the reward, the Seal of Ascension ring, is the key of the upper door
 [OC]|cffffcc00?|r Only with Egg Freezing: freeze a Rookery Egg with the Eggscilloscope Prototype - |cff66ff66normal|r. 8,300 XP + 1g 80s at Tinkee
 [OC]|cffffcc00?|r Only with Doomrigger's Clasp: Doomrigger's Coffer in the lower spire - |cff66ff66normal|r. 1,650 XP at Mayara, then Delivery to Ridgewell (4765, also offered if chapter 72 handed the Clasp in) to Stormwind on the way out
@@ -42,13 +43,14 @@ Ride west to Blackrock Mountain and in by its Burning Steppes gate, as in chapte
 [OC][A Shaman] The Seal of Ascension is the key of the upper door: keep it
 Kill [TAR9237 War Master Voone] (58 elite), [TAR9196 Highlord Omokk] (59 elite) and [TAR9568 Overlord Wyrmthalak] (60 elite) in the lower spire [QC5081]
 [O]Only with Doomrigger's Clasp: open Doomrigger's Coffer for Doomrigger's Clasp [QC4764] [G29.0,28.9 Burning Steppes]
-[OC]|cffffcc00The upper door:|r it needs a Seal of Ascension (Classic: one in the group is enough, |cffffcc00unverified|r). No Seal in the group: the upper spire is shut - abandon General Drakkisath's Demise on the next line and skip every line up to "Back east"; Pip's and Awbee's quests are never offered
+[OC]|cffffcc00The upper door:|r it needs a Seal of Ascension (Classic: one in the group is enough, |cffffcc00unverified|r). No Seal in the group: the upper spire is shut - abandon General Drakkisath's Demise on the next line and skip every line up to "Back east"; Pip's and Awbee's quests are never offered. Drakefire Amulet stays in your log: come back with a group that holds a Seal, it is the Onyxia attunement
 [O]No Seal of Ascension in the group: abandon General Drakkisath's Demise [QS5102] (and Egg Freezing [QS4734] if you hold it) [G29.0,28.9 Burning Steppes]
 [O]Only with Egg Freezing: in the Rookery, use the [UI12286 Eggscilloscope Prototype] on a Rookery Egg [QC4734] (Classic: the Rookery Guardians and whelps wake when an egg is touched, |cffffcc00unverified|r) [G29.0,28.9 Burning Steppes]
 After [TAR10430 The Beast] (62, boss) dies, at [TAR10776 Pip Quickwit] (60 elite, friendly), [QA5047 Pip Quickwit, At Your Service!] (6,600 XP + 1g 98s at the hand-in: the Glowing Hunk of the Beast's Flesh to Malyfous Darkhammer in Everlook)
 At [TAR10740 Awbee] (57 elite, friendly; where she stands is not in the data), [QA5160 The Matron Protectorate] (6,600 XP + 1g 98s at the hand-in: Awbee's scale to Haleh in Winterspring)
 Kill [TAR10363 General Drakkisath] (62, boss) [QC5102]
-[O]The group could not kill Drakkisath: abandon General Drakkisath's Demise [QS5102] and skip its Maxwell hand-in. No re-run [G29.0,28.9 Burning Steppes]
+Onyxia attunement: loot the Blood of the Black Dragon Champion from [TAR10363 General Drakkisath] [QC6502]
+[O]The group could not kill Drakkisath: abandon General Drakkisath's Demise [QS5102] and skip its Maxwell hand-in. No re-run for that quest; Drakefire Amulet stays in your log, come back for his blood with another group [G29.0,28.9 Burning Steppes]
 [O]The Rookery eggs could not be reached: abandon Egg Freezing [QS4734] and skip the Tinkee line below [G29.0,28.9 Burning Steppes]
 
 [OC]|cffffffffBack east|r  -  out of the spire and down through Blackrock Mountain to its Burning Steppes gate (Classic, |cffffcc00unverified|r), then east to Flame Crest (about 36 units) and on to Morgan's Vigil (about 48 units)
@@ -65,6 +67,8 @@ Take the boat to Auberdine from the Menethil dock (the sign on the pier names th
 At flight master [TAR3841 Caylais Moonfeather], |cFFfff8a3Fly to [F Everlook]|r (the game routes it; through which flight points is |cffffcc00unverified|r) [G36.3,45.6 Darkshore]
 
 [OC]|cffffffffWinterspring: Haleh and Everlook|r  -  Haleh stands on a ledge about 17 units south-west of Everlook (Classic: through the Mazthoril cave and the rune at its far end, which carries you up to her - |cffffcc00unverified|r), then back to Malyfous Darkhammer in Everlook, beside the flight master
+[OC]|cFFFF0000Danger:|r the Cobalt Wyrmkin, Scalebanes and Mageweavers in Mazthoril are 55-58 and elite: do not fight them, ride through to the rune, with a partner if you can
 At [TAR10929 Haleh] (62 elite, friendly), [QT5160] (6,600 XP + 1g 98s) [G54.5,51.2 Winterspring]
+Onyxia attunement: at [TAR10929 Haleh], [QT6502] (8,300 XP; she hands you the Drakefire Amulet, the key to Onyxia's Lair: keep it in your bags) [G54.5,51.2 Winterspring]
 Ride back to Everlook; at [TAR10637 Malyfous Darkhammer], [QT5047] (6,600 XP + 1g 98s): the chapter and the guide end here [G61.0,38.8 Winterspring]
 ]], "Forever Shaman 30-60")
