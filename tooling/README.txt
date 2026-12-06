@@ -240,3 +240,19 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        shaman guide's 1,061 quests 956 are in both and 954 agree (Seeking Caitlin 95737 and Lost Relic Carry 95810:
                        Wowhead 630, traces 1,250); For Further Study 98313 has 255 XP in the traces and none on Wowhead.
   client\1.60.1.71139\ the twelve tables for the 25 Nov build; diff in client\README.txt.
+
+6 Dec 2026 - QuestieDB 1.1.11
+  qdb\                 refreshed to QuestieDB Forever 1.1.11 (release v1.1.11 of github.com/Questie/QuestieDB, published 6 Dec
+                       14:19 UTC, QuestieDB-1.1.11-Forever.zip 8,332,724 bytes, pulled 6 Dec 15:12 local; the same version as the
+                       QuestieDB in his AddOns folder). Row layouts unchanged (36 / 15 / 7 / 16 columns). Quests +19 (6,106), 631
+                       rows changed (131 any-of prerequisite [12], 130 zone [16], 120 exclusive-to [15], 114 next quest [21], 111 race [5],
+                       96 class [6]); npc -1 (15,570), 1,157 changed; object +11 -1 (7,495), 303 changed; item 23,978, 135 changed.
+                       The chapters had been brought in line with 1.1.11 on a scratch mirror earlier that day (v2026.12.06.2), so
+                       check_guide.py stands at 27 problems and verify.py --all at 90 findings, as that audit expected. Both
+                       baselines follow: check_guide 24 -> 27 rows (chapter 43's rows one line lower, 43:38, 70:31, 78:49);
+                       verify 90 -> 88 rows (9 rows no longer produced, 7 new, the two open ones 08:53 and 31:27 left out by
+                       hand after --update-baseline, which also re-ordered the file). 1.1.7 is in git history.
+                       Record: docs\audit-2026-12-06.md, second and fourth part.
+  check_guide.py       new finding "bracket Guidelime cannot read (the chapter will not load)": Guidelime takes every [..] of a
+                       line as a tag and drops the whole chapter on one whose first 3, 2 or 1 characters are not one of its
+                       codes. "quest row [12]" in a note had kept chapters 54 and 62 out of the guide list since they were written.

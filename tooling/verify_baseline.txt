@@ -10,19 +10,17 @@ questnpc  11_Darkshore.lua:75  [QA98042] It's All Fun and Games Until...: starte
 questnpc  11_Darkshore.lua:104  [QA98028] Baron Marinous: starter in the DB is item 279275; line has [TAR270294 Baron Marinous] (fine if the TAR is just the nearby NPC)
 questnpc  14_Duskwood.lua:76  [QA98447] The Valor Family: quest not in the Forever DB (not checkable)
 questnpc  16_RedridgeEastvale.lua:63  [QA178] Theocritus' Retrieval: starter in the DB is item 1962; line has [TAR313 Theocritus] (fine if the TAR is just the nearby NPC)
-questnpc  17_Duskwood2.lua:69  [QA96137] Ira's Dagger: no [TAR] on the line; DB starter: 6176 Bath'rah the Windwatcher; or item 281143
 questnpc  17_Duskwood2.lua:80  [QT98447] The Valor Family: quest not in the Forever DB (not checkable)
-questnpc  22_ExcavationSite.lua:43  [QT95647] Lost in the Thicket Things: DB lists no finisher at all; line has [TAR262681 Ardin Grassman]
-questnpc  22_ExcavationSite.lua:43  [QA95809] Heartwoven: DB lists no starter at all; line has [TAR262681 Ardin Grassman]
+questnpc  22_ExcavationSite.lua:41  [QT95772] Songblade Search: no [TAR] on the line; DB finisher: 262465 Daewyn Songblade
+questnpc  22_ExcavationSite.lua:41  [QA95795] Fallen in the Fen: no [TAR] on the line; DB starter: 262465 Daewyn Songblade
 questnpc  22_ExcavationSite.lua:53  [QA95810] Lost Relic Carry: starter in the DB is item 270865; line has [TAR1077 Prospector Whelgar] (fine if the TAR is just the nearby NPC)
 questnpc  37_SwampOfSorrows.lua:21  [QA1392] Noboru the Cudgel: starter in the DB is item 6196; line has [TAR5477 Noboru the Cudgel] (fine if the TAR is just the nearby NPC)
 questnpc  39c_Alterac.lua:24  [QA522] Assassin's Contract: starter in the DB is item 3668; line has [TAR2434 Shadowy Assassin] (fine if the TAR is just the nearby NPC)
-questnpc  43_KroldokStronghold.lua:36  [QA94980] Krol'dok Moulding: starter in the DB is item 267138; line has [TAR259256 Tunk] (fine if the TAR is just the nearby NPC)
+questnpc  43_KroldokStronghold.lua:37  [QA94980] Krol'dok Moulding: starter in the DB is item 267138; line has [TAR259256 Tunk] (fine if the TAR is just the nearby NPC)
 questnpc  52_SearingGorge.lua:92  [QA4451] The Key to Freedom: starter in the DB is item 11818; line has [TAR5844 Dark Iron Slaver] (fine if the TAR is just the nearby NPC)
-questnpc  56_UnGoro.lua:53  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
-questnpc  56_UnGoro.lua:77  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
-questnpc  61_UnGoroII.lua:52  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
-questnpc  61_UnGoroII.lua:77  [QA87494] Microcrystal Contamination: no [TAR] on the line; DB starter: 9619 Torwa Pathfinder
+questnpc  67_PlaguelandsII.lua:95  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
+questnpc  73_StratholmeLive.lua:87  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
+questnpc  81_ShapersTerrace.lua:10  [QA95790] Digestible Research: DB lists no starter at all; line has [TAR8256 Curator Thorius]
 tar  05_Westfall.lua:45  Defias Trapper [G44.0,33.0] is 4.6 from the nearest spawn 46.4,36.9
 tar  05_Westfall.lua:72  Odd Child [G41.2,79.0] is 6.4 from the nearest spawn 42.8,72.8
 tar  05_Westfall.lua:81  Murloc Oracle [G28.0,65.0] is 3.8 from the nearest spawn 27.7,68.8
@@ -34,6 +32,9 @@ tar  17_Duskwood2.lua:23  Rabid Dire Wolf [G27.7,31.1] is 5.7 from the nearest s
 tar  24_Gnomeregan.lua:63  Kernobee (7850) has no spawn in Dun Morogh (no spawn data in the DB at all)
 tar  26_RazorfenKraul.lua:59  Willix the Importer (4508) has no spawn in The Barrens (no spawn data in the DB at all)
 tar  28_CityOfDalaran.lua:19  Seeking Remnant (247003) has no spawn in Alterac Mountains (no spawn data in the DB at all)
+tar  28_CityOfDalaran.lua:19  Saturated Remnant (247001) has no spawn in Alterac Mountains (no spawn data in the DB at all)
+tar  28_CityOfDalaran.lua:19  Mana Echo (246600) has no spawn in Alterac Mountains (no spawn data in the DB at all)
+tar  28_CityOfDalaran.lua:21  Arcanic Enigma (246016) has no spawn in Alterac Mountains (no spawn data in the DB at all)
 tar  28_CityOfDalaran.lua:22  Shade of the Archmage (246020) has no spawn in Alterac Mountains (no spawn data in the DB at all)
 tar  31_BootyBayDrownedCity.lua:45  Saltseer Coroner (260353) has no spawn in Stranglethorn Vale (no spawn data in the DB at all)
 tar  31_BootyBayDrownedCity.lua:45  Captain Dreadrise (260042) has no spawn in Stranglethorn Vale (no spawn data in the DB at all)
@@ -51,6 +52,26 @@ tar  40_RivergladesII.lua:38  Farholde Scout [G29.3,45.7] is 21.1 from the neare
 tar  52_SearingGorge.lua:56  Remains of a Paladin (6912) has no spawn in Badlands (no spawn data in the DB at all)
 tar  52_SearingGorge.lua:63  Archaedas (2748) has no spawn in Badlands (no spawn data in the DB at all)
 tar  53_TanarisII.lua:40  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
+tar  63_BurningSteppesBRD.lua:74  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  63_BurningSteppesBRD.lua:86  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  63_BurningSteppesBRD.lua:91  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:33  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:44  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:45  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:54  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  70_BlackmawHold.lua:46  Varrox Bleakhoof (247234) has no spawn in Azshara (no spawn data in the DB at all)
+tar  71_MountHyjalII.lua:24  Deadwood Den Guardian [G23.3,66.5] is 14.7 from the nearest spawn 37.9,68.4
+tar  71_MountHyjalII.lua:76  Deadwood Totemic [G23.3,66.5] is 10.3 from the nearest spawn 33.1,69.8
+tar  72_LowerBlackrockSpire.lua:49  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:57  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  72_LowerBlackrockSpire.lua:69  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  74_StratholmeUndead.lua:20  Ezra Grimm (11058) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:12  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:14  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
+tar  76_DireMaulNorth.lua:16  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
+tar  77_DireMaulWest.lua:28  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
+tar  77_DireMaulWest.lua:35  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
+tar  82_UpperBlackrockSpire.lua:42  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
 gates  01b_DunMorogh.lua:13  Camping 101: Cooking needs Cooking 1 but the route has not learned Cooking yet
 gates  01b_DunMorogh.lua:14  Camping 101: Fishing needs Fishing 1 but the route has not learned Fishing yet
 gates  01b_DunMorogh.lua:14  Camping 101: First Aid needs First Aid 1 but the route has not learned First Aid yet
@@ -65,26 +86,3 @@ money  24_Gnomeregan.lua:56  quest: "3 silver" quoted but 2951 The Sparklematic 
 money  02_LochModan.lua:37  vendor: "10c" for Mild Spices: tooltip sell price 1c gives 4c - 7c
 money  19_Wetlands2.lua:51  vendor: tooltip for Dragonslayer's Lance has no sell price, "75 silver" unchecked
 money  02_LochModan.lua:49  trainer: Buliwyf Stonehand (11865) is not in tooling/trainer_costs.json
-questnpc  62_AlcazPrison.lua:43  [QT95262] The Secret Prison: DB lists no finisher at all; line has [TAR260271 Sully McCleary]
-tar  63_BurningSteppesBRD.lua:74  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  63_BurningSteppesBRD.lua:86  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  63_BurningSteppesBRD.lua:91  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
-questnpc  67_PlaguelandsII.lua:95  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
-tar  69_BlackrockDepthsII.lua:33  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:44  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:45  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:54  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  71_MountHyjalII.lua:24  Deadwood Den Guardian [G23.3,66.5] is 14.7 from the nearest spawn 37.9,68.4
-tar  71_MountHyjalII.lua:76  Deadwood Totemic [G23.3,66.5] is 10.3 from the nearest spawn 33.1,69.8
-questnpc  73_StratholmeLive.lua:87  [QT8152] Rapid Escape: DB lists no finisher at all; line has [TAR16284 Argent Medic]
-questnpc  81_ShapersTerrace.lua:10  [QA95790] Digestible Research: DB lists no starter at all; line has [TAR8256 Curator Thorius]
-tar  72_LowerBlackrockSpire.lua:49  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  72_LowerBlackrockSpire.lua:57  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  72_LowerBlackrockSpire.lua:69  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  74_StratholmeUndead.lua:20  Ezra Grimm (11058) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
-tar  76_DireMaulNorth.lua:12  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
-tar  76_DireMaulNorth.lua:14  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
-tar  76_DireMaulNorth.lua:16  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
-tar  77_DireMaulWest.lua:28  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
-tar  77_DireMaulWest.lua:35  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
-tar  82_UpperBlackrockSpire.lua:42  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
