@@ -18,6 +18,9 @@ problems = 0
 def warn(f, ln, msg):
     global problems; problems += 1; print(f'{os.path.basename(f)}:{ln}: {msg}')
 
+# every code of Guidelime 6.026 (GuideParser.lua GP.codes), the deprecated QP and QW included
+GUIDELIME_CODES = set('N NX LI D DL GA A O OC C OR Q QA QC QT QS G L XP H F T S P V R GG GL CI REP UI GI GT TAR SP LE SK QP QW'.split())
+
 events = []  # (file, line, code, qid, optional)
 # 25 Oct 2026: carried quests. A [QA] on a line containing the literal text "carry to 30-40" is a pickup whose turn-in
 # lives in the next bracket's guide (e.g. the City of Dalaran lead-ins), so the flow check does not ask for a [QT]/[QS]
@@ -34,6 +37,12 @@ for f in files:
     for ln, line in gl.steps(txt):
         RACE[(f, ln)] = gl.race_of(line, GA[f])
         if line.count('[') != line.count(']'): warn(f, ln, f'unbalanced brackets: {line[:80]}')
+        # 6 Dec 2026: Guidelime reads every [..] of a line as a tag (GuideParser.lua parseLine: the first 3, then 2, then 1
+        # characters must be one of its codes) and drops the whole chapter on one it does not know. gl.TAG only sees
+        # brackets that start with a capital letter, so "quest row [12]" in a note kept chapters 54 and 62 out of the list
+        for raw in re.findall(r'\[(.*?)\]', re.sub(r'--.*', '', line)):
+            if not any(raw[:n] in GUIDELIME_CODES for n in (3, 2, 1)):
+                warn(f, ln, f'bracket Guidelime cannot read (the chapter will not load): [{raw[:30]}]')
         optional = gl.is_optional(line)
         has_goto = False
         for code, payload in gl.tags(line):

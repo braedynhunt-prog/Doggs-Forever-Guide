@@ -32,7 +32,7 @@ At [TAR34365 Orphan Matron Aria], about 6 units east of Lan'dalock, [QA96797 The
 Inside, at the prisoner in iron chains, [TAR264770 Mason Connery], [QA96335 The Man in the Iron Chains] (1,300 XP, requires level 48); talk to him for The Secret Prison as well
 Kill 15 [TAR255995 Strashaz Soldier] and 8 [TAR255373 Strashaz Enchantress] as the run meets them, and [TAR255997 Tidemistress Ca'zass] for Ca'zass's Head [QC96381] (the head one kill only; Wowhead 31.21% over all kills; whether the run holds 15 and 8 of them is |cffffcc00unverified|r)
 Kill [TAR256236 The Questioner] for the Ornate Shackle Key [QC96335] (one kill only; Wowhead 25.67% over all kills)
-[O]No Ornate Shackle Key: abandon The Man in the Iron Chains [QS96335]; More Valuable Than Gold and State Secrets are then never offered (96337 needs 96335: quest row [12]), so skip the Westfall leg and the Renzik line
+[O]No Ornate Shackle Key: abandon The Man in the Iron Chains [QS96335]; More Valuable Than Gold and State Secrets are then never offered (they need it handed in), so skip the Westfall leg and the Renzik line
 With the key, back at [TAR264770 Mason Connery]: [QT96335] (1,300 XP) [QA96337 More Valuable Than Gold] (5,250 XP at Connery's Trunk in Westfall; you get Mason's Note)
 Kill [TAR255702 Blazeroar] for Zarla's Journal [QC96772] (one kill only; Wowhead 15.75% over all kills)
 [O]No Zarla's Journal: abandon The Dragon's Journal [QS96772] and skip the crater lines after the run

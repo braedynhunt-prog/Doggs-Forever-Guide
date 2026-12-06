@@ -47,7 +47,7 @@ Kill [TAR12236 Lord Vyletongue] (47 elite) for the [CI17703,1 Celebrian Diamond]
 Orange wing: kill [TAR12242 Spirit of Maraudos] (46 elite) for the [CI17764,1 Gem of the Fourth Kahn]
 Kill [TAR13282 Noxxion] (48 elite) for the [CI17702,1 Celebrian Rod] (one kill only; Wowhead 51.4% over all kills)
 With all five gems and the Amulet of Spirits in the bags, use a Khan's gem to make the [CI17758,1 Amulet of Union]
-[O]No Celebrian Diamond or no Celebrian Rod: abandon Legends of Maraudon [QS7044] and skip the two Celebras lines below; The Scepter of Celebras (7046) needs 7044 handed in (quest row [12] preQuestSingle = 7044), so it goes with it
+[O]No Celebrian Diamond or no Celebrian Rod: abandon Legends of Maraudon [QS7044] and skip the two Celebras lines below; The Scepter of Celebras (7046) needs Legends of Maraudon handed in, so it goes with it
 
 [OC]|cffffffffThe inner falls|r  -  the hard part: Celebras the Cursed 49, Landslide 50, Rotgrip 50, Tinkerer Gizlock 50 (not needed), Princess Theradras 51, all elite. Which of them stand on the way is Classic knowledge, |cffffcc00unverified|r
 Kill [TAR12225 Celebras the Cursed] (49 elite); at [TAR13716 Celebras the Redeemed], who then stands there, [QT7044] (3,400 XP) [QA7046 The Scepter of Celebras] (5,700 XP: assist his ritual)
