@@ -4,11 +4,11 @@
   {
    "id": "questiedb",
    "path": "tooling/qdb/*.json",
-   "source": "QuestieDB Forever, decoded to JSON by tooling/questiedb_baked.py from the official Questie release bundle",
+   "source": "QuestieDB Forever, decoded to JSON by tooling/questiedb_baked.py from the QuestieDB release zip (github.com/Questie/QuestieDB; the game's addon updates from there, ahead of the Questie bundle - 6 Dec 2026)",
    "local_read": "tooling/qdb/META.json key \"version\"",
-   "upstream": {"method": "GET", "url": "https://api.github.com/repos/Questie/Questie/releases?per_page=20", "read": "newest release tag starting \"bundle/\"; Forever DB version = the part after \"+v\" (bundle/v12.3.1+v1.0.9 -> 1.0.9)"},
+   "upstream": {"method": "GET", "url": "https://api.github.com/repos/Questie/QuestieDB/releases?per_page=20", "read": "newest release tag of the form v<version> (v1.1.11 -> 1.1.11; the \"preview\" tag is skipped); a Questie bundle tag bundle/..+v<version> is read the same way"},
    "pull": [
-    "download {zip} from the GitHub release with tag bundle/..+v{version} (https://github.com/Questie/Questie/releases) and unzip it into a scratch folder",
+    "download QuestieDB-{version}-Forever.zip from the GitHub release v{version} (https://github.com/Questie/QuestieDB/releases) and unzip it into a new empty scratch folder",
     "python tooling/questiedb_baked.py <unzipped>\\QuestieDB\\QuestieDB_Forever.toc tooling\\qdb",
     "python tooling/check_guide.py and python tooling/verify.py --all, then review the diff before committing"
    ],

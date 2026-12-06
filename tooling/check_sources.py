@@ -47,11 +47,12 @@ def check_questiedb(src):
         local = json.load(f)['version']
     best = None
     for r in get_json(src['upstream']['url']):
-        m = re.match(r'bundle/.*\+v(\d+(?:\.\d+)*)$', r['tag_name'])
+        # QuestieDB's own releases are tagged v1.1.11; the Questie bundle was tagged bundle/v12.3.1+v1.0.9
+        m = re.match(r'(?:bundle/.*\+)?v(\d+(?:\.\d+)*)$', r['tag_name'])
         if m and (best is None or vtuple(m.group(1)) > vtuple(best[0])):
             best = (m.group(1), r['published_at'][:10], [a['name'] for a in r['assets'] if a['name'].endswith('.zip')])
     if not best:
-        raise RuntimeError('no bundle/ release in the upstream list')
+        raise RuntimeError('no v<version> release in the upstream list')
     up, date, zips = best
     if vtuple(up) > vtuple(local):
         steps = [s.format(version=up, zip=zips[0] if zips else 'the zip asset') for s in src['pull']]
