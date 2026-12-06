@@ -58,7 +58,6 @@ Make a rubbing of the Rune of Sael'hai, south of the ruins [CI10566,1] [G42.4,64
 
 [OC]|cffffffffEkkal and the Shattered Strand|r  -  north-east to Ekkal, then east to Saria Fairmoon. Ursolan's furbolgs (Timbermaw and Blackmaw, 50-52) live round 38-51,18-34; the elite Blackmaw Thralls (55-57) stand at x35-55 y24-36: go round them
 At [TAR235903 Ekkal], [QA86746 The Legashi Threat] (5,250 XP + 1g 39s 90c: 5 Legashi Satyrs, 5 Rogues and 5 Hellcallers) [G42.0,38.9 Azshara]
-[O]Only if Ekkal offers it to Alliance (Wowhead gives it no side; its DB row names Ekkal and no faction): at [TAR235903 Ekkal], [QA86752 Report to Rageroar] (530 XP: speak with Gatekeeper Rageroar at Ursolan) [G42.0,38.9 Azshara]
 At [TAR239831 Saria Fairmoon], [QT88821] (490 XP) [QA88917 Slithering Looters] (5,100 XP: the Staff of Archmage Selwyn from the Ruins of Eldarath, and Lady Sesspira's Key) [G50.6,42.7 Azshara]
 [OC]Saria's quests are one chain in the DB (QuestieDB 1.1.1): Making Contact, Slithering Looters, Highborne Tablets, Murloc Thieves, A Monumental Task, Your Final Reward, Ill Tidings, each offered when the one before is handed in; Making Contact itself needs Slay the Spitelash. The lines below take them in that order
 
@@ -73,20 +72,12 @@ Find the Tablet of Creation, the Tablet of Manipulation and the Tablet of Power 
 At [TAR239831 Saria Fairmoon], [QT88884] (5,100 XP) [QA89037 Murloc Thieves] (5,100 XP: the Memory Crystal from Razorgill near the Tower of Eldara) [G50.6,42.7 Azshara]
 
 [OC]|cffffffffKim'jael, the Legashi and Razorgill|r  -  north-east: the Thalassian Base Camp (blood elves 51-53), the Legashi Encampment (satyrs 51-53) and the Storm Bay coast (murlocs and naga 51-54)
-[O]Only with Report to Rageroar: on the way north from Saria, at [TAR236573 Gatekeeper Rageroar] at Ursolan (11 units west of Kim'jael), [QT86752] (530 XP) [QA86791 Missing Blackmaw Scouts] (530 XP: find the scouts near the Legashi camps; Korsa) [G42.4,20.9 Azshara]
 At [TAR8420 Kim'jael], [QA3601 Kim'jael Indeed!] (6,550 XP + 8s: his Compass, Scope, Stuffed Chicken and Wizzlegoober from the Thalassian Base Camp) [G53.5,21.8 Azshara]
 Loot Kim'jael's Equipment in the Thalassian Base Camp (15 crates, x56-60 y23-31) for the Compass, Scope, Stuffed Chicken and Wizzlegoober; Blood Elf Surveyors (51-52), Reclaimers (52-53) and Magister Hawkhelm (53) guard them [CI10717,1] [CI10715,1] [CI10722,1] [CI10718,1] [G57.8,27.9 Azshara]
 At [TAR8420 Kim'jael], [QT3601] (6,550 XP + 8s) [G53.5,21.8 Azshara]
 Kill 5 [TAR6200 Legashi Satyr], 5 [TAR6201 Legashi Rogue] and 5 [TAR6202 Legashi Hellcaller] in the Legashi Encampment (x51-67 y15-27); the Soulstealers and Hellraisers (53-54) to the north-east are not objectives [QC86746] [G61.4,20.9 Azshara]
 
 [OC]|cffffffffUrsolan's furbolgs|r  -  only if they offer their quests to Alliance: all thirteen have DB rows with givers and enders since QuestieDB 1.1.7 (required level 47), but Wowhead gives them no side and the givers no faction. Never counted; abandon what you cannot finish before the chapter ends
-[O]Only with Missing Blackmaw Scouts: at [TAR236770 Korsa] outside the Legashi camps, [QT86791] (530 XP) [QA86777 Master Feardred] (5,250 XP: his amulet) [G62.5,22.0 Azshara]
-[O]Only with Master Feardred: kill [TAR236496 Master Feardred] (level 53) for Feardred's Amulet [QC86777] [G61.6,25.1 Azshara]
-[O]Only with Master Feardred done: at [TAR236770 Korsa], [QT86777] (5,250 XP) [QA86792 Thinning Their Forces] (5,450 XP: 6 Legashi Hellraisers, 4 Soulstealers and 2 Blackguards outside Legashi Stronghold) [G62.5,22.0 Azshara]
-[O]Only with Thinning Their Forces: kill 6 [TAR236874 Legashi Hellraiser], 4 [TAR236867 Legashi Soulstealer] and 2 [TAR236876 Legashi Blackguard] (all 53-54) outside Legashi Stronghold [QC86792] [G65.5,18.5 Azshara]
-[O]Only with Thinning Their Forces done: at [TAR236770 Korsa], [QT86792] (5,450 XP + 1g 37s 63c) [G62.5,22.0 Azshara]
-[O]Only if Korsa sends you on: find [TAR237007 Graal] inside Legashi Stronghold (one DB spawn, at 66.6,14.6), [QA86796 Later, Satyr] (5,450 XP: help him break out) and get him out [QC86796] [G66.6,14.6 Azshara]
-[O]Only with Later, Satyr done: at [TAR236770 Korsa], [QT86796] (5,450 XP + 1g 45s 13c) [QA86797 Return to Rageroar] (530 XP: back to Gatekeeper Rageroar at Ursolan) [G62.5,22.0 Azshara]
 [O]Only if Furze offers it to Alliance: at [TAR235909 Furze], [QA86799 Encroaching Corruption] (530 XP: speak to Elder Bramblesnap about Furze's illness) [G45.3,22.3 Azshara]
 [O]Only with Encroaching Corruption: at [TAR235906 Elder Bramblesnap], [QT86799] (530 XP) [QA86804 An Unlikely Source] (3,950 XP: Legashi Firewater from the Legashi Encampment) [G42.1,20.9 Azshara]
 [O]Only with An Unlikely Source: at the Legashi Cauldron in the Legashi Encampment (the DB hands it in there since QuestieDB 1.1.7), [QT86804] (3,950 XP) [QA86925 Toil and Trouble] (5,250 XP: a Legashi Firewater Recipe from the satyrs) [G57.7,21.0 Azshara]
@@ -98,14 +89,24 @@ Kill 5 [TAR6200 Legashi Satyr], 5 [TAR6201 Legashi Rogue] and 5 [TAR6202 Legashi
 [OC]|cffffffffRazorgill|r  -  east to the Tower of Eldara coast. Storm Bay Warriors and Tidecallers (51-52), Wavethrashers and Makrinni Scrabblers (52-53) stand round him; Coralshell Lurkers (53-54) in the water
 Kill [TAR239971 Razorgill] (level 52) for the Memory Crystal [QC89037] (~88%) [G88.8,31.6 Azshara]
 
-[OC]|cffffffffBack west|r  -  Ursolan (if you hold its quests), Ekkal, Saria
-[O]Only with Return to Rageroar: at [TAR236573 Gatekeeper Rageroar] at Ursolan, beside Elder Bramblesnap, [QT86797] (530 XP) [G42.4,20.9 Azshara]
+[OC]|cffffffffBack west|r  -  Ursolan (if you hold Bramblesnap's quests), Ekkal, Saria
 [O]Only with Running Firewater: at [TAR235906 Elder Bramblesnap], [QT86927] (5,250 XP) [QA86812 Transmuted Tincture] (3,950 XP: the Satyrweed Tincture on 3 Mosshoof Coursers or Thunderhead Skystormers after weakening them) [G42.1,20.9 Azshara]
 [O]Only with Transmuted Tincture: weaken and use the Satyrweed Tincture on 3 [TAR6378 Thunderhead Skystormer] (50-51) east of Ursolan [QC86812] [G54.7,22.3 Azshara]
 [O]Only with Transmuted Tincture done: at [TAR235906 Elder Bramblesnap], [QT86812] (3,950 XP) [QA86813 Potential Panacea] (2,650 XP: give Bramblesnap's Panacea to Furze) [G42.1,20.9 Azshara]
 [O]Only with Potential Panacea: give Bramblesnap's Panacea to [TAR235909 Furze] [QC86813] [G45.3,22.3 Azshara]
 [O]Only with the panacea given: at [TAR235906 Elder Bramblesnap], [QT86813] (2,650 XP) [G42.1,20.9 Azshara]
 At [TAR235903 Ekkal], [QT86746] (5,250 XP + 1g 39s 90c) [G42.0,38.9 Azshara]
+[O]Only if Ekkal offers it now (it opens when The Legashi Threat is handed in; Wowhead gives it no side and its DB row no faction): at [TAR235903 Ekkal], [QA86752 Report to Rageroar] (530 XP: speak with Gatekeeper Rageroar at Ursolan) [G42.0,38.9 Azshara]
+[OC]|cffffcc00The furbolg war (optional):|r only with Report to Rageroar. A loop of about 60 units: Ursolan 19 north of Ekkal, Korsa 20 east of it outside the Legashi camps, back to Ursolan, then south to Saria; six quests, 17,740 XP, and the only way to Blackmaw Reclamation in chapter 70. Wowhead lists five of the six as Horde quests: if Rageroar has nothing for you after Report to Rageroar, the chain is closed to you - remember that for chapter 70 and ride on to Saria
+[O]Only with Report to Rageroar: ride north to [TAR236573 Gatekeeper Rageroar] at Ursolan, [QT86752] (530 XP) [QA86791 Missing Blackmaw Scouts] (530 XP: find the scouts near the Legashi camps; Korsa) [G42.4,20.9 Azshara]
+[O]Only with Missing Blackmaw Scouts: at [TAR236770 Korsa] outside the Legashi camps, [QT86791] (530 XP) [QA86777 Master Feardred] (5,250 XP: his amulet) [G62.5,22.0 Azshara]
+[O]Only with Master Feardred: kill [TAR236496 Master Feardred] (level 53) for Feardred's Amulet [QC86777] [G61.6,25.1 Azshara]
+[O]Only with Master Feardred done: at [TAR236770 Korsa], [QT86777] (5,250 XP) [QA86792 Thinning Their Forces] (5,450 XP: 6 Legashi Hellraisers, 4 Soulstealers and 2 Blackguards outside Legashi Stronghold) [G62.5,22.0 Azshara]
+[O]Only with Thinning Their Forces: kill 6 [TAR236874 Legashi Hellraiser], 4 [TAR236867 Legashi Soulstealer] and 2 [TAR236876 Legashi Blackguard] (all 53-54) outside Legashi Stronghold [QC86792] [G65.5,18.5 Azshara]
+[O]Only with Thinning Their Forces done: at [TAR236770 Korsa], [QT86792] (5,450 XP + 1g 37s 63c) [G62.5,22.0 Azshara]
+[O]Only if Korsa sends you on: find [TAR237007 Graal] inside Legashi Stronghold (one DB spawn, at 66.6,14.6), [QA86796 Later, Satyr] (5,450 XP: help him break out) and get him out [QC86796] [G66.6,14.6 Azshara]
+[O]Only with Later, Satyr done: at [TAR236770 Korsa], [QT86796] (5,450 XP + 1g 45s 13c) [QA86797 Return to Rageroar] (530 XP: back to Gatekeeper Rageroar at Ursolan) [G62.5,22.0 Azshara]
+[O]Only with Return to Rageroar: back at [TAR236573 Gatekeeper Rageroar] at Ursolan, beside Elder Bramblesnap, [QT86797] (530 XP). He may offer Timbermaw Reinforcements next, the lead-in to chapter 70's Blackmaw Reclamation: it is not in the guide yet [G42.4,20.9 Azshara]
 At [TAR239831 Saria Fairmoon], [QT89037] (5,100 XP) [QA89038 A Monumental Task] (5,650 XP: the Mark of the Queen from the ruins of the Ravencrest Monument) [G50.6,42.7 Azshara]
 
 [OC]|cffffffffRavencrest Monument and Pilot Xiggs|r  -  south-east. The Mark of the Queen is not in the data: the point is the Spitelash Battlemasters (53-54) and Enchantresses (54-55) that stand round the monument (x65-72 y77-92), unverified. Same giants as at Southridge Beach on the way

@@ -1,6 +1,6 @@
 Guidelime.registerGuide([[
 [N 57-58 Dire Maul East]
-[D Forever Shaman 30-60 (Braedyn)\\Dire Maul's east wing from Light's Hope Chapel: the hearth to Everlook and Rabine Saturna in Moonglade, the Reliquary of Purity from Southwind Village in Silithus and the Cenarion Hold flight point, back to Moonglade for Shards of the Felvine; Feathermoon for Lethtendris's Web and Elven Legends, the Veteran's carving at the Great Lift, Azj'Tordin at the Lariss Pavilion, then the Warpwood Quarter (Pusillin and the Crescent Key, Lethtendris, Hydrospawn, Alzzin and the Felvine Shard). Ends at the Dire Maul Meeting Stone for the north wing.]
+[D Forever Shaman 30-60 (Braedyn)\\Dire Maul's east wing from Light's Hope Chapel: the hearth to Everlook and Rabine Saturna in Moonglade, the Reliquary of Purity from Southwind Village in Silithus and the Cenarion Hold flight point, back to Moonglade for Shards of the Felvine; Feathermoon for Lethtendris's Web and Elven Legends, Azj'Tordin at the Lariss Pavilion, then the Warpwood Quarter (Pusillin and the Crescent Key, Lethtendris, Hydrospawn, Alzzin and the Felvine Shard). Ends at the Dire Maul Meeting Stone for the north wing.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 57 and you arrive at about 58. Every pickup is open to you: A Reliquary of Purity and Shards of the Felvine need 56, the others 54. Southwind Village in Silithus is 55-58 and not elite. The east wing is elite throughout: Warpwood Treants and Phase Lashers 54-55, the Wildspawn satyrs 55-57, Warpwood Guardians and Stompers 57-58, Petrified Treants 57-59; its bosses are Pimgib 56, Lethtendris, Pusillin, Zevrim Thornhoof and Hydrospawn 57 and Alzzin the Wildshaper 58, all elite. Go in with a group that carries a tank and a healer at 58 or more; at 57 you are its low end
 
@@ -30,11 +30,7 @@ At [TAR7877 Latronicus Moonspear], [QA7488 Lethtendris's Web] (7,550 XP + 1g 70s
 At [TAR14374 Scholar Runethorn], [QA7482 Elven Legends] (8,300 XP + 3g 39s at the hand-in, requires level 54: find the remains of Telmius Dreamseeker in Dire Maul West - chapter 77) [G31.7,43.5 Feralas]
 At [TAR8019 Fyldren Moonfeather], |cFFfff8a3Fly to [F Thalanaar]|r [G30.2,43.2 Feralas]
 
-[OC]|cffffffffThe Great Lift|r  -  the carving stands at the foot of the Great Lift on the Thousand Needles side, about 1,000 yards east of Thalanaar (as in chapter 26d; the road is not in the data, |cffffcc00unverified|r). Crag Stalkers and Grimtotems (25-27) are about; Brave Moonhorn and Grish Longrunner (Horde) stand by the lift: leave them alone
-At the Carving by the Great Lift, [QT92101] (6,200 XP + 1g 70s 50c) [G31.9,24.1 Thousand Needles]
-At [TAR255191 Veteran of the Third War] beside the carving, [QA92102 Praise] (6,200 XP at the hand-in: the Veteran at Mourning's Rest on Mount Hyjal - chapter 78) [G31.9,24.5 Thousand Needles]
-
-[OC]|cffffffffThe Lariss Pavilion|r  -  back west past Thalanaar and about 13 units west-north-west. Camp Mojache (Horde, level-55 Braves at x73-78 y42-47) is 4-5 units south of the pavilion: keep north of it. Ironfur Bears, Longtooth Runners and Gordunni ogres (40-43) round the pavilion are grey to you
+[OC]|cffffffffThe Lariss Pavilion|r  -  from Thalanaar about 13 units west-north-west. Camp Mojache (Horde, level-55 Braves at x73-78 y42-47) is 4-5 units south of the pavilion: keep north of it. Ironfur Bears, Longtooth Runners and Gordunni ogres (40-43) round the pavilion are grey to you
 At [TAR14355 Azj'Tordin] at the Lariss Pavilion, [QA7441 Pusillin and the Elder Azj'Tordin] (7,750 XP + 1g 75s at the hand-in, requires level 54: the Book of Incantations from Pusillin in Dire Maul East) [G76.9,37.4 Feralas]
 
 [OC]|cffffffffTo Dire Maul|r  -  about 20 units west-south-west, north of Camp Mojache, to the Meeting Stone below the ruins

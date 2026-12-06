@@ -2,7 +2,7 @@ Guidelime.registerGuide([[
 [N 42-43 Krol'dok Stronghold]
 [D Forever Shaman 30-60 (Braedyn)\\Krol'dok Stronghold at 42: Ranath Nightstride's quest and Archmage Lan'dalock's Zul'Farrak quest at the Dalaran crater, Overlord Kilgar in the Twilight's Shroud with the dungeon group, one run through the Stronghold (Nar'gurk, Zalfan Moonshadow, Overlord Mugg, the cultists' bangles), Sergeant Riftan and the Farholde Keep hand-ins, then back to the crater and on to Ironforge.]
 [GA Alliance]
-[OC]|cffffffffLevel check|r  -  this chapter wants level 42. The highest required level of its pickups is 40 (Eye of Mugg, Krol'dok No More!); Vengeance of the Highborne 37. The quests are level 41-45 and every Stronghold mob Wowhead lists is elite, but no mob level is in the data (in-game check). Overlord Kilgar in the Shroud is a level 46 elite: only with the whole group. Under 42: the Ironforge and crater legs come first anyway; for the run, join a group of 43-45 and keep to its pace. One run, never a re-run
+[OC]|cffffffffLevel check|r  -  this chapter wants level 42. The highest required level of its pickups is 40 (Eye of Mugg, which Demar Brant offers only after Bring Me His Head, and Krol'dok No More!); Vengeance of the Highborne 37. The quests are level 41-45 and every Stronghold mob Wowhead lists is elite, but no mob level is in the data (in-game check). Overlord Kilgar in the Shroud is a level 46 elite: only with the whole group. Under 42: the Ironforge and crater legs come first anyway; for the run, join a group of 43-45 and keep to its pace. One run, never a re-run
 At [TAR257087 Gretchen Mayberry], |cFFfff8a3Fly to [F Ironforge]|r (the game routes it through Thelsamar) [G60.9,80.9 Riverglades]
 
 [OC]|cffffffffIronforge|r  -  straight on to the gryphons
@@ -19,10 +19,11 @@ At [TAR268425 Ranath Nightstride], [QA96771 Vengeance of the Highborne] (4,850 X
 [OC]|cffffffffThe Twilight's Shroud|r  -  only with Bring Me His Head (94890): form the Stronghold group first and take it west past Sunnyglade to the Shroud (about 48 units from Farholde Keep, the chapter 40 road). No group for Kilgar: abandon the quest (third line below); Twilight Mementos and its two follow-ups go with it
 [O]|cFFFF0000GROUP 5|r Kill [TAR256881 Overlord Kilgar] (level 46 elite) at the west end of the Shroud for Kilgar's Head [QC94890] (100% - one kill) [G26.0,44.2 Riverglades]
 [O]At [TAR258023 Sergeant Riftan], [QT94890] (5,050 XP) [QA94983 Twilight Mementos] (4,300 XP: 8 Twilight Bangles from the cultists in Krol'dok Stronghold, back to Riftan) [G30.4,49.0 Riverglades]
+[O]Only with Bring Me His Head handed in: ride back east to Farholde Keep (about 48 units) and at [TAR257558 Demar Brant], [QA94982 Eye of Mugg] (4,850 XP + 1g 30s at the hand-in: Overlord Mugg's eye; he offers it only now). No time for the ride before the run: go in without it [G66.7,81.0 Riverglades]
 [O]No group for Kilgar: abandon Bring Me His Head [QS94890] [G30.4,49.0 Riverglades]
 
 [OC]|cffffffffKrol'dok Stronghold|r  -  |cFFFF0000GROUP 5|r. The way in is not in the data (|cffffcc00unverified|r): ask the group or the Farholde guards. Every mob Wowhead lists here is elite: Twilight Grunts, Warlocks, Outriders and Lieutenants, Twilight Commander Zarmok, Nar'gurk the Corruptor, Zalfan Moonshadow, Tunk the Blacksmith and Overlord Mugg. Mob levels and the room order are not in the data. One run, never a re-run. Your quests, with the honest label:
-[OC]|cffffcc00?|r Eye of Mugg (94982) - Overlord Mugg - |cff66ff66normal|r, one kill: Wowhead reads 41.67% because it counts every kill, quest or not. 4,850 XP + 1g 30s at Demar Brant
+[OC]|cffffcc00?|r Eye of Mugg (94982) - only if Kilgar died and Demar Brant gave it to you - Overlord Mugg - |cff66ff66normal|r, one kill: Wowhead reads 41.67% because it counts every kill, quest or not. 4,850 XP + 1g 30s at Demar Brant
 [OC]|cffffcc00?|r Vengeance of the Highborne (96771) - Zalfan Moonshadow - |cff66ff66normal|r, kill quest. 4,850 XP + 65s at Ranath
 [OC]|cffffcc00?|r Krol'dok Moulding (94980) - |cffffcc00luck|r: Tunk drops the Moulding (Wowhead 48%), which starts a quest for Alphonse Dumas in Farholde Keep. One kill only
 [OC]|cffffcc00?|r Krol'dok No More! (94969) - escort Marcus Tilwell to safety - |cffffcc00luck|r: neither the DB nor Wowhead says who gives it or where it ends. Take it if it is offered at the door or inside
@@ -34,7 +35,7 @@ At [TAR268425 Ranath Nightstride], [QA96771 Vengeance of the Highborne] (4,850 X
 Kill [TAR268423 Zalfan Moonshadow] [QC96771]
 [O]Only with Tome of Twilight: kill [TAR258964 Nar'gurk] for the Tome of Twilight [QC94984] (~43% - one kill only, then abandon)
 [O]Luck: if [TAR259256 Tunk] drops the Krol'dok Moulding (Wowhead 48%, one kill only), right-click it, [QA94980 Krol'dok Moulding] (3,300 XP + 55s, requires level 38: to Alphonse Dumas in Farholde Keep)
-Kill [TAR258968 Overlord Mugg] for the Eye of Mugg [QC94982] (one kill only; Wowhead 41.67% over all kills - if it does not drop, abandon the quest after the run). That he is the last boss is |cffffcc00unverified|r; no boss loot is listed in the data
+[O]Only with Eye of Mugg: kill [TAR258968 Overlord Mugg] for the Eye of Mugg [QC94982] (one kill only; Wowhead 41.67% over all kills - if it does not drop, abandon the quest after the run). That he is the last boss is |cffffcc00unverified|r; no boss loot is listed in the data
 [O]Only with Krol'dok No More!: hand it in where the escort ends (the ender is not in the data) [QT94969]
 [O]Krol'dok No More! taken but no one takes it: abandon it [QS94969]
 [O]No Eye of Mugg from Overlord Mugg: abandon Eye of Mugg [QS94982]
@@ -45,7 +46,7 @@ Kill [TAR258968 Overlord Mugg] for the Eye of Mugg [QC94982] (one kill only; Wow
 [O]Only with 8 Twilight Bangles: at [TAR258023 Sergeant Riftan], [QT94983] (4,300 XP) [QA94997 Lingering Essence] (3,450 XP at the hand-in: the Satchel of Cursed Mementos to Ashe Amberhall) [G30.4,49.0 Riverglades]
 
 [OC]|cffffffffFarholde Keep|r  -  back from the Stronghold (the way is |cffffcc00unverified|r); the hand-ins are beside the flight master
-At [TAR257558 Demar Brant], [QT94982] (4,850 XP + 1g 30s) [G66.7,81.0 Riverglades]
+[O]Only with the Eye of Mugg: at [TAR257558 Demar Brant], [QT94982] (4,850 XP + 1g 30s) [G66.7,81.0 Riverglades]
 [O]Only with the Tome: at [TAR257591 Ashe Amberhall], [QT94984] (4,650 XP) [G66.7,81.1 Riverglades]
 [O]Only with Lingering Essence: at [TAR257591 Ashe Amberhall], [QT94997] (3,450 XP + 55s) [QA94998 Curios of Curiosity] (3,450 XP at the hand-in: the Satchel of Mementos to Melanie Sable) [G66.7,81.1 Riverglades]
 [O]Only with Curios of Curiosity: at [TAR259287 Melanie Sable], [QT94998] (3,450 XP + 55s) [G66.2,83.4 Riverglades]

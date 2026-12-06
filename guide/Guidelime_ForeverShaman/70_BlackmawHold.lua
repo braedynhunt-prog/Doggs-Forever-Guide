@@ -28,13 +28,13 @@ Ride east from Talrendis Point to Ogtinc (about 45 units; the way up to his hut 
 At [TAR8405 Ogtinc], [QA92069 Claws That Rend, Tusks that Gore] (6,200 XP, requires level 45: the Claws of the Great Bear and the Tusks of the Unbroken from Blackmaw Hold) [G42.4,42.6 Azshara]
 [O]At [TAR235903 Ekkal], [QA97327 Blackmaw Pouches] (6,600 XP + 2g 43s at the hand-in, requires level 55: 5 Blackmaw Pouches; grind/luck, see below). Under 55 he will not offer it: skip every Blackmaw Pouches line [G42.0,38.9 Azshara]
 [OC]|cffffffffUrsolan|r  -  about 19 units north of Ekkal. The furbolgs round Ursolan (Den Watchers, Shamans and Ursas, 49-52) have no faction in the DB; chapter 55 met them. If Rageroar and Nok do not offer their quests to you, skip their lines and the matching lines after the run
-At [TAR236573 Gatekeeper Rageroar], [QA92065 Blackmaw Reclamation] (6,600 XP, requires level 47: the Head of Varrox Bleakhoof) [G42.3,20.1 Azshara]
+[O]Only if he offers it: at [TAR236573 Gatekeeper Rageroar], [QA92065 Blackmaw Reclamation] (6,600 XP, requires level 47: the Head of Varrox Bleakhoof). It needs Blackmaw Counter-Offensive handed in, the end of the furbolg chain that starts in chapter 55; without that chain he does not offer it: skip its lines [G42.3,20.1 Azshara]
 At [TAR249853 Lorekeeper Nok], beside Rageroar, [QA92066 The Twin Bears] (5,650 XP, requires level 47: the Totem of Ursoc and the Totem of Ursol inside the Hold) [G41.3,20.1 Azshara]
 
 [OC]|cffffffffBlackmaw Hold|r  -  |cFFFF0000GROUP 5|r, one run, never a re-run. New on Forever: nothing inside has a level, a room or a position in the data, so the kill lines below follow no known order. Your quests, with the honest label:
 [OC]|cffffcc00?|r Claws That Rend, Tusks that Gore (92069) - the Claws of the Great Bear from Withermaw and the Tusks of the Unbroken from Bonesnout the Unbroken - |cff66ff66normal|r, one kill each (Wowhead reads 24.31% and 27.29% because it counts every kill, quest or not). 6,200 XP at Ogtinc
 [OC]|cffffcc00?|r Get to the Roots of It (92344) - 10 Nordrassil Root Caps from a ground object inside - |cff66ff66normal|r. 5,650 XP + 1g 34s 19c at Mathrengyl
-[OC]|cffffcc00?|r Blackmaw Reclamation (92065) - the Head of Varrox Bleakhoof - |cffffcc00grind/luck|r, one kill only (Wowhead reads only 4.48% over every kill; if the head does not drop, abandon). 6,600 XP at Rageroar
+[OC]|cffffcc00?|r Only if Rageroar gave it to you: Blackmaw Reclamation (92065) - the Head of Varrox Bleakhoof - |cffffcc00grind/luck|r, one kill only (Wowhead reads only 4.48% over every kill; if the head does not drop, abandon). 6,600 XP at Rageroar
 [OC]|cffffcc00?|r The Twin Bears (92066) - the Totem of Ursoc and the Totem of Ursol, ground objects inside - |cff66ff66normal|r. 5,650 XP at Lorekeeper Nok
 [OC]|cffffcc00?|r Blackmaw Magic (97173) - the Blackmaw Ritual Totem from Elder Shaman Bloodmane - |cff66ff66normal|r, one kill (Wowhead 28.49% over every kill). 6,400 XP + 2g 27s 13c at Archmage Timear
 [OC]|cffffcc00?|r Blackmaw Pouches (97327) - 5 Blackmaw Pouches - |cffffcc00grind/luck|r: about 6% over every dropper (the bosses 9-12%, most trash 3-5%, Felfire Imps 26%), about 83 kills for 5. The pouch is a token for the Ursolan Blackmaw (its tooltip), not a quest item, so the rate is real: loot what the run gives, never farm, and abandon it after the run if you are short. The outdoor elites drop it too (3-6%): not a farm either
@@ -43,7 +43,7 @@ At [TAR249853 Lorekeeper Nok], beside Rageroar, [QA92066 The Twin Bears] (5,650 
 Kill [TAR247195 Withermaw] for the [CI249697,1 Claws of the Great Bear] (one kill only; Wowhead 24.31% over every kill)
 Kill [TAR247198 Bonesnout the Unbroken] for the [CI249696,1 Tusks of the Unbroken] (one kill only; Wowhead 27.29% over every kill)
 Kill [TAR247209 Elder Shaman Bloodmane] for the Blackmaw Ritual Totem [QC97173] (one kill only; Wowhead 28.49% over every kill)
-Kill [TAR247234 Varrox Bleakhoof] for the Head of Varrox Bleakhoof [QC92065] (one kill only; Wowhead 4.48% over every kill)
+[O]Only with Blackmaw Reclamation: kill [TAR247234 Varrox Bleakhoof] for the Head of Varrox Bleakhoof [QC92065] (one kill only; Wowhead 4.48% over every kill) [G34.8,24.4 Azshara]
 Take the Totem of Ursoc and the Totem of Ursol (ground objects; where they stand is not in the data) [CI249694,1] [CI249693,1]
 Gather 10 Nordrassil Root Caps from their ground object (where it stands is not in the data) [QC92344]
 [O]Kill everything the run passes for 5 Blackmaw Pouches [QC97327] (~6% - budget ~83 kills: the run only, never farm; the pin is the door) [G34.8,24.4 Azshara]
@@ -54,7 +54,7 @@ Gather 10 Nordrassil Root Caps from their ground object (where it stands is not 
 [O]Fewer than 5 Blackmaw Pouches: abandon Blackmaw Pouches [QS97327]
 
 [OC]|cffffffffUrsolan, Ekkal and Ogtinc|r  -  out of the door, east to Ursolan, then south past the elite line on its east side
-At [TAR236573 Gatekeeper Rageroar], [QT92065] (6,600 XP) [G42.3,20.1 Azshara]
+[O]Only with the Head of Varrox Bleakhoof: at [TAR236573 Gatekeeper Rageroar], [QT92065] (6,600 XP) [G42.3,20.1 Azshara]
 At [TAR249853 Lorekeeper Nok], [QT92066] (5,650 XP) [G41.3,20.1 Azshara]
 [O]Only with A Lost Memento: at [TAR249855 Unele], [QT92070] (5,650 XP) [G43.2,18.1 Azshara]
 [O]Only with 5 pouches: at [TAR235903 Ekkal], [QT97327] (6,600 XP + 2g 43s) [G42.0,38.9 Azshara]
