@@ -1,0 +1,194 @@
+{
+ "results": {
+  "default": {
+   "gear": {
+    "head": {
+     "id": 252605,
+     "enchant": 2543
+    },
+    "neck": {
+     "id": 15411,
+     "enchant": 856
+    },
+    "shoulder": {
+     "id": 227019
+    },
+    "back": {
+     "id": 18496,
+     "enchant": 7667
+    },
+    "chest": {
+     "id": 227024,
+     "enchant": 1891
+    },
+    "wrist": {
+     "id": 227017,
+     "enchant": 7665
+    },
+    "hands": {
+     "id": 227022,
+     "enchant": 2563
+    },
+    "waist": {
+     "id": 227018
+    },
+    "legs": {
+     "id": 252606,
+     "enchant": 2543
+    },
+    "feet": {
+     "id": 227023,
+     "enchant": 8737
+    },
+    "finger1": {
+     "id": 272406
+    },
+    "finger2": {
+     "id": 22433
+    },
+    "trinket1": {
+     "id": 22321
+    },
+    "trinket2": {
+     "id": 13965
+    },
+    "main_hand": {
+     "id": 13285,
+     "enchant": 7662
+    },
+    "ranged": {
+     "id": 272432
+    }
+   },
+   "dps": 932.4747678815614,
+   "se": 0.5313427301746144
+  },
+  "greedy": {
+   "gear": {
+    "head": {
+     "id": 252605,
+     "enchant": 2543
+    },
+    "neck": {
+     "id": 15411,
+     "enchant": 856
+    },
+    "shoulder": {
+     "id": 227003
+    },
+    "back": {
+     "id": 272411,
+     "enchant": 7667
+    },
+    "chest": {
+     "id": 227024,
+     "enchant": 1891
+    },
+    "wrist": {
+     "id": 227017,
+     "enchant": 7665
+    },
+    "hands": {
+     "id": 227022,
+     "enchant": 2563
+    },
+    "waist": {
+     "id": 227008
+    },
+    "legs": {
+     "id": 252606,
+     "enchant": 2543
+    },
+    "feet": {
+     "id": 227023,
+     "enchant": 8737
+    },
+    "finger1": {
+     "id": 22433
+    },
+    "finger2": {
+     "id": 22326
+    },
+    "trinket1": {
+     "id": 260205
+    },
+    "trinket2": {
+     "id": 19289
+    },
+    "main_hand": {
+     "id": 13285,
+     "enchant": 7662
+    },
+    "ranged": {
+     "id": 272432
+    }
+   },
+   "dps": 927.4170615838696,
+   "se": 0.5254912465015137
+  },
+  "five-thunders-8": {
+   "gear": {
+    "head": {
+     "id": 252605,
+     "enchant": 2543
+    },
+    "neck": {
+     "id": 15411,
+     "enchant": 856
+    },
+    "shoulder": {
+     "id": 227019
+    },
+    "back": {
+     "id": 18496,
+     "enchant": 7667
+    },
+    "chest": {
+     "id": 227024,
+     "enchant": 1891
+    },
+    "wrist": {
+     "id": 227017,
+     "enchant": 7665
+    },
+    "hands": {
+     "id": 227022,
+     "enchant": 2563
+    },
+    "waist": {
+     "id": 227018
+    },
+    "legs": {
+     "id": 252606,
+     "enchant": 2543
+    },
+    "feet": {
+     "id": 227023,
+     "enchant": 8737
+    },
+    "finger1": {
+     "id": 272406
+    },
+    "finger2": {
+     "id": 22433
+    },
+    "trinket1": {
+     "id": 22321
+    },
+    "trinket2": {
+     "id": 13965
+    },
+    "main_hand": {
+     "id": 13285,
+     "enchant": 7662
+    },
+    "ranged": {
+     "id": 272432
+    }
+   },
+   "dps": 932.4747678815614,
+   "se": 0.5313427301746144
+  }
+ },
+ "best": "default"
+}

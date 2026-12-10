@@ -179,6 +179,22 @@
     "rewrite data/wowhead_quest_links.json (one row per quest) and set \"pulled\" here and in the file"
    ],
    "notes": "11 Nov 2026: 139 quests in one tab, about 25 minutes with four rate-limit waits. NPCs and objects that have no spawn in QuestieDB (Groundskeeper Lomar 219, Karana 254775, Farmer Elbrim, Hurley, Marshal Ryan, the WANTED! posters...) were read from the NPC / object pages' g_mapperData in the same pull; those coordinates live in the build doc and the chapter lines, not in this file. The Series box is Wowhead's listing order, not proof of a prerequisite. The Riverglades zone listview gives no side for the Powderfuse Port quests; the quest pages say Both. 30 Nov 2026: 50 quest pages read in Chrome (raw copy data/browser/r3_pages_2026-11-30.tsv): the unlinked or side-less quests of the 46-60 pool, four Shen'dralas quests and the five Ursolan quests Wowhead's Azshara listing now marks Horde (their pages say Horde too; QuestieDB gives them no race mask); 269 rows. Rows of 11-12 Nov were not re-read, so \"pulled\" stays 2026-11-11."
+  },
+  {
+   "id": "wowsims_forever",
+   "path": "tooling/wowsims/v1.0.36/ (ignored by git: bin/wowsimcli.exe, and under repo/ the files fetched at the same tag: assets/database/db.json, ui/specs/shaman/enhancement/defaults.siml, sim/siml/SPEC.md, proto/common.proto, proto/db.proto, ui/sim/talents/trees/shaman.json)",
+   "source": "wowsims/forever, the community simulator for WoW Forever (github.com/wowsims/forever, site www.wowsims.com/forever/). Used by weights/bis60/bis.py for the level-60 gear search; nothing in the guide tooling reads it.",
+   "local_read": "TAG in weights/bis60/bis.py",
+   "version": "v1.0.36 (published 2026-12-09 21:33 UTC; item data at client build 1.60.1.71346 with hotfixes to 9 Dec 2026)",
+   "sha256": "wowsimcli_windows_amd64.zip 342ebc824a2582eb472407dea2f87cfe8a5bbcfcd89b74245c9a06b7bd9d6c03 (equal to the release's checksums.txt)",
+   "pulled": "2026-12-09",
+   "upstream": {"method": "GET", "url": "https://api.github.com/repos/wowsims/forever/releases/latest", "read": "tag_name; check_sources.py does not poll this row, compare by hand (gh api repos/wowsims/forever/releases/latest --jq .tag_name). They publish about daily."},
+   "pull": [
+    "gh release download <tag> -R wowsims/forever -p wowsimcli_windows_amd64.zip -p checksums.txt -D tooling/wowsims/<tag>; compare sha256sum with checksums.txt; unzip into tooling/wowsims/<tag>/bin",
+    "curl the repo/ files listed under \"path\" from https://raw.githubusercontent.com/wowsims/forever/<tag>/<file> into tooling/wowsims/<tag>/repo/<file>",
+    "set TAG in weights/bis60/bis.py and \"version\", \"sha256\" and \"pulled\" here; results cached under the old tag are not reused (the tag is part of the cache key)"
+   ],
+   "notes": "9 Dec 2026: Braedyn approved the download and running the program for the level-60 best-in-slot search (docs/bis-60-2026-12-09.md). The program sims a setup file (x.siml) from the command line; gear rows are written by item id as raw JSON. It does not check that a class can wear an item (a plate helm sims on a shaman), and an item id it does not know gives exit code 0 and a result with no metrics. Phase-1 items hold no raid drops (Onyxia's Lair, the Barrow Deeps and Hyjal Summit are zones without items); Molten Core and later are phase 2."
   }
  ]
 }

@@ -60,3 +60,15 @@ formula, crit per Agi / Int, base crit, Earth Shock and Lightning Shield ranks. 
   profiles.py           unchanged: BANDS stops at 40, so score_items, gear_calls, dungeon_loot and verify do not see band 50.
   weights_2026-12-03.txt the run. Write-up and Braedyn's Pawn numbers: docs/forever-enh-stat-weights.md, 3 Dec section.
   His Pawn scale is not the "recommended" set above: Spirit 1 by his word, shocks on cooldown (docs/forever-addons.md).
+
+9 Dec 2026: level-60 best in slot (bis60/)
+  The level-60 raid question is not answered by enh_weights.py (a levelling kill-speed model) but by the community
+  simulator wowsims/forever, run locally: tooling/wowsims/<tag>/ (not committed; tag, checksum and how to pull it are
+  in tooling/sources.json, row wowsims_forever).
+  bis60/bis.py          pool -> screen -> ascend -> screen2 -> ascend2 -> enchants -> final -> weights, per talent build
+                        (A = Braedyn's sheet at 60, B = the simulator's standard). Run with python -I from the repo root.
+                        Every sim is cached in bis60/results/cache.jsonl by its setup text and the simulator's tag.
+  bis60/reqcheck.py     live Wowhead tooltips of the crafted candidates: profession requirements and binding, which the
+                        simulator's database does not hold
+  bis60/report.py       the tables of docs/bis-60-2026-12-09.md from the results and bis60/results/wowhead_sources.txt
+  Write-up, assumptions, checks and what is not verified: docs/bis-60-2026-12-09.md.

@@ -1,0 +1,141 @@
+build B start set at n=4000:   1027.8 +- 1.8
+
+main_hand (start: Forest Defender's Axe) - top 8 of 129
+     +19.6  Premier High Warlord's Destroyer                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+     +19.6  Premier Grand Marshal's Demolisher                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+     +12.4  Premier High Warlord's Battle Axe                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+     +12.4  Premier High Warlord's Pulverizer                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+     +12.4  Premier Grand Marshal's Sunderer                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+     +12.4  Premier Grand Marshal's Battle Hammer                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+      +1.6  The Unstoppable Force                  ilvl 60  [out] Alterac Valley reputation vendor  LEFT OUT
+      +1.3  Brain Hacker                  ilvl 60  [unknown] no source in the simulator's data
+
+head (start: Black Dragonscale Helm) - top 8 of 44
+      +0.0  Black Dragonscale Helm                  ilvl 61  [crafted] crafted, Leatherworking
+      -1.8  Blue Dragonscale Helm                  ilvl 61  [crafted] crafted, Leatherworking
+      -6.1  Face of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -6.5  Coif of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -7.3  Cap of the Scarlet Savant                  ilvl 62  [quest] quest Cap of the Scarlet Savant (5063)
+      -7.3  Eye of Rend                  ilvl 63  [dungeon] Warchief Rend Blackhand, Blackrock Spire
+      -7.5  Chief Architect's Monocle                  ilvl 55  [dungeon] Fineous Darkvire, Blackrock Depths
+      -8.2  Spellweaver's Turban                  ilvl 63  [dungeon] General Drakkisath, Blackrock Spire
+
+neck (start: Nacreous Shell Necklace) - top 8 of 36
+      +2.6  Onyxia Tooth Pendant                  ilvl 65  [raid] quest Celebrating Good Times (7496)
+      +0.0  Nacreous Shell Necklace                  ilvl 61  [dungeon] Cannon Master Willey, Stratholme
+      -0.5  Star of Mystaria                  ilvl 63  [dungeon] Balnazzar, Stratholme
+      -3.2  Beads of Ogre Might                  ilvl 63  [quest] quest Falrin's Vendetta (8949)
+      -4.8  Horn of Ve'han                  ilvl 61  [quest] quest Work Well Done (93848)
+      -4.9  Pendant of Celerity                  ilvl 63  [dungeon] Lord Valthalak, Blackrock Spire
+      -5.1  Sentimental Locket                  ilvl 54  [dungeon] Katerina the Cleaner, Alcaz Prison
+      -7.7  Everstaring Abomination Eye                  ilvl 60  [world] Putridius, Western Plaguelands
+
+shoulder (start: Spaulders of The Five Thunders) - top 8 of 47
+      +5.0  Pauldrons of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+      +0.0  Spaulders of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+      -6.6  Soulstealer Mantle                  ilvl 60  [dungeon] Ramstein the Gorger, Stratholme
+     -10.6  Death's Clutch                  ilvl 62  [dungeon] Ras Frostwhisper, Scholomance
+     -11.4  Mantle of the Timbermaw                  ilvl 61  [crafted] crafted, Tailoring
+     -12.5  Hermit's Pauldron                  ilvl 61  [quest] quest Work Well Done (93848)
+     -12.8  Truestrike Shoulders                  ilvl 61  [dungeon] Pyroguard Emberseer, Blackrock Spire
+     -12.8  Savage Gladiator Shoulders                  ilvl 57  [dungeon] Grizzle, Blackrock Depths
+
+back (start: Arcanoweave Cloak) - top 8 of 39
+      +0.0  Arcanoweave Cloak                  ilvl 65  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+      -5.1  Howler's Furs                  ilvl 65  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+     -10.4  Cloak of Flames                  ilvl 65  [unknown] no source in the simulator's data
+     -10.4  Stalwart Cloak                  ilvl 65  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+     -13.6  Heliotrope Cloak                  ilvl 60  [dungeon] Guard Mol'dar, Dire Maul; Guard Slip'kik, Dire Maul
+     -16.0  Windserpent Scaled Cloak                  ilvl 51  [world] Arash-ethis, Feralas
+     -17.4  Royal Tribunal Cloak                  ilvl 59  [dungeon] Magistrate Barthilas, Stratholme
+     -17.5  Hide of the Wild                  ilvl 62  [crafted] crafted, Leatherworking
+
+chest (start: Chain of The Five Thunders) - top 8 of 50
+      +0.0  Chain of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -3.9  Dawn Armor                  ilvl 61  [crafted] crafted, Leatherworking
+      -7.5  Breastplate of Bloodthirst                  ilvl 62  [quest] quest Breastplate of Bloodthirst (5068)
+      -9.9  Tunic of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+     -12.4  Timbermaw Tunic                  ilvl 61  [crafted] crafted, Leatherworking
+     -13.4  Vest of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+     -13.5  Onyxia Scale Breastplate                  ilvl 62  [crafted] crafted, Leatherworking
+     -15.3  Robes of Dark Summons                  ilvl 59  [dungeon] Impaan the Imprisoner, Blackmaw Hold
+
+wrist (start: Bands of The Five Thunders) - top 8 of 40
+      +0.0  Bands of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+      -2.9  Blackmist Armguards                  ilvl 63  [dungeon] The Beast, Blackrock Spire
+      -3.0  Slashclaw Bracers                  ilvl 60  [dungeon] Halycon, Blackrock Spire
+      -4.0  Bindings of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+      -5.2  Bracers of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+      -5.4  Time-Forgotten Bindings                  ilvl 60  [unknown] no source in the simulator's data
+      -8.4  Dryad's Wrist Bindings                  ilvl 65  [out] Warsong Gulch reputation vendor  LEFT OUT
+      -9.5  Tranquil Wristguards                  ilvl 65  [crafted] crafted, Leatherworking
+
+hands (start: Gauntlets of The Five Thunders) - top 8 of 45
+      +0.0  Gauntlets of The Five Thunders                  ilvl 55  [vendor-gold] Deliana, Ironforge (gold)
+      -7.1  Skyfury Gauntlets                  ilvl 62  [quest] quest The Darkreaver Menace (97169)
+      -8.4  Fists of The Five Thunders                  ilvl 55  [vendor-gold] Deliana, Ironforge (gold)
+     -10.5  Voone's Vice Grips                  ilvl 60  [quest] quest Maxwell's Mission (5081)
+     -11.1  Spiritcaller Gloves                  ilvl 60  [crafted] crafted, Leatherworking
+     -11.3  Storm Gauntlets                  ilvl 59  [crafted] crafted, Leatherworking; crafted, Blacksmithing
+     -12.4  Stormshroud Gloves                  ilvl 62  [crafted] crafted, Leatherworking
+     -14.6  Gauntlets of Elements                  ilvl 59  [dungeon] Pyroguard Emberseer, Blackrock Spire
+
+waist (start: Girdle of The Five Thunders) - top 8 of 40
+      +0.0  Girdle of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+     -10.3  Cord of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+     -11.6  Ban'thok Sash                  ilvl 54  [dungeon] Ok'thor the Breaker, Blackrock Depths
+     -12.2  Clutch of Andros                  ilvl 61  [dungeon] Kirtonos the Herald, Scholomance
+     -14.4  Belt of the Archmage                  ilvl 62  [crafted] crafted, Tailoring
+     -15.7  Marksman's Girdle                  ilvl 61  [dungeon] Urok Doomhowl, Blackrock Spire
+     -17.4  Sash of The Five Thunders                  ilvl 65  [vendor-gold] Deliana, Ironforge (gold)
+     -21.1  Stormseeker's Girdle                  ilvl 60  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+
+legs (start: Ironfeather Leggings) - top 8 of 47
+      +2.5  Outrider's Chain Leggings                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+      +2.5  Sentinel's Chain Leggings                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+      +0.0  Ironfeather Leggings                  ilvl 61  [crafted] crafted, Leatherworking
+      -2.5  Pristine Scorpid Leggings                  ilvl 61  [crafted] crafted, Leatherworking
+      -3.0  Blademaster Leggings                  ilvl 63  [dungeon] The Beast, Blackrock Spire
+      -3.0  Kilt of The Five Thunders                  ilvl 66  [vendor-gold] Deliana, Ironforge (gold)
+      -5.3  Outrider's Lizardhide Pants                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+      -5.3  Sentinel's Lizardhide Pants                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+
+feet (start: Treads of The Five Thunders) - top 8 of 49
+      +1.0  Bloodmail Boots                  ilvl 61  [dungeon] Instructor Malicia, Scholomance; Doctor Theolen Krastinov, S
+      +0.0  Treads of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -0.3  Kayser's Boots of Precision                  ilvl 61  [dungeon] War Master Voone, Blackrock Spire
+      -0.9  Slippers of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -1.6  Greaves of Withering Despair                  ilvl 53  [dungeon] High Interrogator Gerstahn , Blackrock Depths
+      -1.9  Windreaver Greaves                  ilvl 61  [dungeon] Kirtonos the Herald, Scholomance
+      -7.7  Greaves of The Five Thunders                  ilvl 60  [vendor-gold] Deliana, Ironforge (gold)
+      -7.9  Premier Centurion's Mail Boots                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+
+finger (start: Band of the Better Half) - top 8 of 40
+      +5.3  Don Julio's Band                  ilvl 60  [out] Alterac Valley reputation vendor  LEFT OUT
+      +1.2  Warden's Signet of Ferocity                  ilvl 65  [out] PvP or reputation reward  LEFT OUT
+      +0.4  Watcher's Signet of Ferocity                  ilvl 60  [out] PvP or reputation reward  LEFT OUT
+      +0.0  Band of the Better Half                  ilvl 70  [unknown] no source in the simulator's data
+      -0.1  Ring of Demonic Guile                  ilvl 59  [dungeon] Alzzin the Wildshaper, Dire Maul
+      -0.3  Rune Band of Wizardry                  ilvl 63  [dungeon] Lord Valthalak, Blackrock Spire
+      -0.7  Tracker's Signet of Ferocity                  ilvl 68  [out] PvP or reputation reward  LEFT OUT
+      -1.5  Blackstone Ring                  ilvl 54  [dungeon] Princess Theradras, Maraudon
+
+trinket (start: Blackhand's Breadth) - top 8 of 125
+     +23.8  Gnomish Battle Chicken                  ilvl 46  [crafted] crafted, Engineering
+      +9.7  Arcanite Dragonling                  ilvl 60  [crafted] crafted, Engineering
+      +1.8  Smolderweb's Eye                  ilvl 60  [dungeon] Mother Smolderweb, Blackrock Spire
+      +0.5  Highborne Research Tablet                  ilvl 55  [quest] quest Your Final Reward (89053)
+      +0.1  Frozen Heart of the Mountain                  ilvl 55  [crafted] crafted, Enchanting
+      +0.0  Blackhand's Breadth                  ilvl 63  [quest] quest General Drakkisath's Demise (5102)
+      -0.9  Cleansed Vilebranch Medallion                  ilvl 51  [quest] quest Saving Sharpbeak (2994)
+      -2.1  Darkmoon Card: Maelstrom                  ilvl 65  [quest] quest Darkmoon Elementals Deck (7929)
+
+ranged (start: Totem of the Maelstrom) - top 8 of 10
+      +0.0  Totem of the Maelstrom                  ilvl 65  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+      -3.4  Totem of Rage                  ilvl 57  [dungeon] Magmus, Blackrock Depths
+      -3.7  Totem of the Storm                  ilvl 65  [unknown] no source in the simulator's data
+      -6.2  Burning Totem                  ilvl 65  [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+      -6.7  Totem of Thunder                  ilvl 65  [crafted] crafted, Enchanting
+      -7.7  Totem of Tides                  ilvl 62  [dungeon] Isalien, Dire Maul
+      -7.7  Totem of Sustaining                  ilvl 65  [dungeon] Instructor Malicia, Scholomance; Doctor Theolen Krastinov, S
+      -7.7  Totem of Ancestral Protection                  ilvl 45  [crafted] crafted, Enchanting

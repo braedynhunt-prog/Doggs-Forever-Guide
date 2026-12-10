@@ -1,0 +1,59 @@
+{
+ "head": {
+  "id": 252605,
+  "enchant": 2543
+ },
+ "neck": {
+  "id": 22403,
+  "enchant": 856
+ },
+ "shoulder": {
+  "id": 227019
+ },
+ "back": {
+  "id": 272411,
+  "enchant": 7667
+ },
+ "chest": {
+  "id": 227024,
+  "enchant": 1891
+ },
+ "wrist": {
+  "id": 227017,
+  "enchant": 7665
+ },
+ "hands": {
+  "id": 227006,
+  "enchant": 2563
+ },
+ "waist": {
+  "id": 227018
+ },
+ "legs": {
+  "id": 252486,
+  "enchant": 2543
+ },
+ "feet": {
+  "id": 227023,
+  "enchant": 8737
+ },
+ "finger1": {
+  "id": 272406
+ },
+ "finger2": {
+  "id": 284716
+ },
+ "trinket1": {
+  "id": 22321
+ },
+ "trinket2": {
+  "id": 13965
+ },
+ "main_hand": {
+  "id": 279260,
+  "enchant": 7662
+ },
+ "ranged": {
+  "id": 272432
+ }
+}

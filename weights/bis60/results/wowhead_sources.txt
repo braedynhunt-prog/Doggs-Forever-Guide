@@ -1,0 +1,68 @@
+# Wowhead Forever item pages, read through Chrome on 9 Dec 2026 (fetch of /forever/item=<id> from a wowhead.com tab).
+# id ## name ## page description ## listviews: name(rows): top rows by count as name/count/outof
+# count/outof = how often the item was seen in that many recorded kills or openings; no count = the page gives none.
+1263 ## Brain Hacker ## This epic two-handed axe has an item level of 60. It is looted from Shadowmage. ## dropped-by(119): Blackwing Technician/51/155661; Lava Annihilator/15/163265; Zulian Panther/13/70927
+13213 ## Smolderweb's Eye ## This blue trinket of item level 60 goes in the Trinket slot. It is looted from Mother Smolderweb. ## dropped-by(1): Mother Smolderweb/1325/5365
+13285 ## The Blackrock Slicer ## This blue two-handed axe has an item level of 58. It is looted from Spirestone Battle Lord. ## dropped-by(1): Spirestone Battle Lord/477/932
+13965 ## Blackhand's Breadth ## This blue trinket of item level 63 goes in the Trinket slot. It is a quest reward. ## reward-from-q(2): For The Horde!; General Drakkisath's Demise ~~ objective-of(1): A Small Upgrade
+14616 ## Bloodmail Boots ## This blue mail armor of item level 61 goes in the Feet slot. It is looted from Lady Illucia Barov. ## dropped-by(6): Doctor Theolen Krastinov/214/9213; Lord Alexei Barov/188/7157; Instructor Malicia/72/8400
+15411 ## Mark of Fordring ## This blue amulet of item level 63 goes in the Neck slot. It is a quest reward from In Dreams. ## reward-from-q(1): In Dreams
+18314 ## Ring of Demonic Guile ## This blue ring of item level 59 goes in the Finger slot. It is looted from Alzzin the Wildshaper. ## dropped-by(1): Alzzin the Wildshaper/380/2137
+18496 ## Heliotrope Cloak ## This blue cloak of item level 60 goes in the Back slot. It is looted from Guard Slip'kik. ## dropped-by(2): Guard Mol'dar/93/1499; Guard Slip'kik/81/1215
+18538 ## Treant's Bane ## This epic two-handed axe has an item level of 63. It is looted from Gordok Tribute. ## contained-in-object(1): Gordok Tribute/1/922
+19289 ## Darkmoon Card: Maelstrom ## This epic trinket of item level 65 goes in the Trinket slot. It is a quest reward from Darkmoon Elementals Deck. ## reward-from-q(1): Darkmoon Elementals Deck
+22321 ## Heart of Wyrmthalak ## This blue trinket of item level 61 goes in the Trinket slot. It is looted from Overlord Wyrmthalak. ## dropped-by(1): Overlord Wyrmthalak/891/5787
+22326 ## Amalgam's Band ## This blue ring of item level 63 goes in the Finger slot. It is looted from Kormok. ## dropped-by(1): Kormok/186/877
+22339 ## Rune Band of Wizardry ## This blue ring of item level 63 goes in the Finger slot. It is looted from Lord Valthalak. ## dropped-by(1): Lord Valthalak/354/1503
+22403 ## Nacreous Shell Necklace ## This blue amulet of item level 61 goes in the Neck slot. It is looted from Cannon Master Willey. ## dropped-by(1): Cannon Master Willey/728/4131
+22433 ## Don Mauricio's Band of Domination ## This blue ring of item level 63 goes in the Finger slot. It is looted from Darkmaster Gandling. ## dropped-by(1): Darkmaster Gandling/1139/8987
+252486 ## Ironfeather Leggings ## This epic leather armor of item level 61 goes in the Legs slot. It is crafted. ## created-by-spell(1): Ironfeather Leggings ~~ taught-by-item(1): Pattern: Ironfeather Leggings
+252605 ## Black Dragonscale Helm ## This epic mail armor of item level 61 goes in the Head slot. It is crafted. ## created-by-spell(1): Black Dragonscale Helm ~~ taught-by-item(1): Pattern: Black Dragonscale Helm
+252606 ## Pristine Scorpid Leggings ## This epic mail armor of item level 61 goes in the Legs slot. It is crafted. ## created-by-spell(1): Pristine Scorpid Leggings ~~ taught-by-item(1): Pattern: Pristine Scorpid Leggings
+260205 ## Highborne Research Tablet ## This green trinket of item level 55 goes in the Trinket slot. It is a quest reward from Your Final Reward. ## reward-from-q(1): Your Final Reward
+272406 ## Channeler's Ring ## This blue ring of item level 65 goes in the Finger slot. It is sold by NPCs. ## sold-by(1): Pix Xizzix
+272411 ## Arcanoweave Cloak ## This blue cloak of item level 65 goes in the Back slot. It is sold by Pix Xizzix. ## sold-by(1): Pix Xizzix
+272432 ## Totem of the Maelstrom ## This blue totem of item level 65 goes in the Relic slot. It is sold by Pix Xizzix. ## sold-by(1): Pix Xizzix
+279260 ## Forest Defender's Axe ## This epic two-handed axe has an item level of 65. It is crafted. ## created-by-spell(1): Forest Defender's Axe ~~ taught-by-item(1): Plans: Forest Defender's Axe
+3475 ## Cloak of Flames ## This epic cloak of item level 65 goes in the Back slot. ## dropped-by(10): Lieutenant General Nokhor/14/191; Colossus of Zora/5/12; Lava Surger/4/96403
+11662 ## Ban'thok Sash ## This blue cloth armor of item level 54 goes in the Waist slot. It is looted from Ok'thor the Breaker. ## dropped-by(1): Ok'thor the Breaker/276/1097
+11726 ## Savage Gladiator Chain ## This epic mail armor of item level 57 goes in the Chest slot. It is looted from Gorosh the Dervish. ## dropped-by(1): Gorosh the Dervish/53/620
+12548 ## Magni's Will ## This blue ring of item level 60 goes in the Finger slot. It is a quest reward from The Princess's Surprise. ## reward-from-q(1): The Princess's Surprise
+12752 ## Cap of the Scarlet Savant ## This epic cloth armor of item level 62 goes in the Head slot. Requires Priest, Shaman, Mage, Warlock, or Druid. It is a quest reward from Cap of the Scarlet Savant. ## reward-from-q(1): Cap of the Scarlet Savant
+13098 ## Painweaver Band ## This blue ring of item level 63 goes in the Finger slot. It is looted from General Drakkisath. ## dropped-by(1): General Drakkisath/2525/10900
+13340 ## Cape of the Black Baron ## This blue cloak of item level 63 goes in the Back slot. It is looted from Baron Rivendare. ## dropped-by(1): Baron Rivendare/1442/9686
+13374 ## Soulstealer Mantle ## This blue cloth armor of item level 60 goes in the Shoulder slot. It is looted from Ramstein the Gorger. ## dropped-by(1): Ramstein the Gorger/788/7530
+13956 ## Clutch of Andros ## This blue cloth armor of item level 61 goes in the Waist slot. It is looted from Kirtonos the Herald. ## dropped-by(1): Kirtonos the Herald/1378/7415
+14558 ## Lady Maye's Pendant ## This epic amulet of item level 64 goes in the Neck slot. It is looted from General Drakkisath. ## dropped-by(20): Lieutenant General Nokhor/12/191; Firelord/9/117188; Lava Reaver/6/62965
+14615 ## Bloodmail Gauntlets ## This blue mail armor of item level 61 goes in the Hands slot. It is looted from Lady Illucia Barov. ## dropped-by(6): Doctor Theolen Krastinov/211/9303; Lord Alexei Barov/205/7232; The Ravenian/70/9010
+15065 ## Warbear Woolies ## This blue leather armor of item level 57 goes in the Legs slot. It is crafted. ## created-by-spell(1): Warbear Woolies ~~ taught-by-item(1): Pattern: Warbear Woolies ~~ currency-for(1): Dire Warbear Woolies
+17713 ## Blackstone Ring ## This blue ring of item level 54 goes in the Finger slot. It is looted from Princess Theradras. ## dropped-by(1): Princess Theradras/2840/6612
+18317 ## Tempest Talisman ## This blue amulet of item level 58 goes in the Neck slot. It is looted from Hydrospawn. ## dropped-by(1): Hydrospawn/407/2381
+18367 ## Gordok's Gauntlets ## This blue mail armor of item level 60 goes in the Hands slot. It is a quest reward. ## reward-from-q(2): Unfinished Gordok Business; Unfinished Gordok Business
+18403 ## Dragonslayer's Signet ## This epic ring of item level 65 goes in the Finger slot. It is a quest reward. ## reward-from-q(2): For All To See; Celebrating Good Times
+18404 ## Onyxia Tooth Pendant ## This epic amulet of item level 65 goes in the Neck slot. It is a quest reward. ## reward-from-q(2): For All To See; Celebrating Good Times
+18406 ## Onyxia Blood Talisman ## This epic trinket of item level 65 goes in the Trinket slot. It is a quest reward. ## reward-from-q(2): For All To See; Celebrating Good Times
+18510 ## Hide of the Wild ## This epic cloak of item level 62 goes in the Back slot. It is crafted. ## created-by-spell(1): Hide of the Wild ~~ taught-by-item(1): Pattern: Hide of the Wild
+18537 ## Counterattack Lodestone ## This blue trinket of item level 63 goes in the Trinket slot. It is looted from Mizzle the Crafty. ## dropped-by(1): Mizzle the Crafty/-1/0 ~~ contained-in-object(1): Gordok Tribute/109/927
+19050 ## Mantle of the Timbermaw ## This blue cloth armor of item level 61 goes in the Shoulder slot. It is crafted. ## created-by-spell(1): Mantle of the Timbermaw ~~ taught-by-item(1): Pattern: Mantle of the Timbermaw ~~ currency-for(1): Rugged Mantle of the Timbermaw
+19491 ## Amulet of the Darkmoon ## This epic amulet of item level 65 goes in the Neck slot. It is a quest reward and sold by NPCs. ## reward-from-q(1): 1200 Tickets - Amulet of the Darkmoon ~~ sold-by(1): Gelvas Grimegate
+22150 ## Beads of Ogre Might ## This blue amulet of item level 63 goes in the Neck slot. It is a quest reward from Falrin's Vendetta. ## reward-from-q(1): Falrin's Vendetta
+22340 ## Pendant of Celerity ## This blue amulet of item level 63 goes in the Neck slot. It is looted from Lord Valthalak. ## dropped-by(1): Lord Valthalak/378/1537
+22395 ## Totem of Rage ## This blue totem of item level 57 goes in the Relic slot. It is looted from Magmus. ## dropped-by(1): Magmus/965/5411
+23199 ## Totem of the Storm ## This blue totem of item level 65 goes in the Relic slot. It is looted from Putridius. ## dropped-by(82): Blackwing Technician/33/155588; Skarr the Unbreakable/21/226; Qiraji Brigadier General Pax-lish/21/96 ~~ contained-in-item(3): Colossal Bag of Loot/6/2467; Thorium Lockbox/1/18794; Sack of Spoils/1/700 ~~ contained-in-object(2): Old Treasure Chest/1/982; Large Solid Chest/1/6552
+252484 ## Timbermaw Tunic ## This epic leather armor of item level 61 goes in the Chest slot. It is crafted. ## created-by-spell(1): Timbermaw Tunic ~~ taught-by-item(1): Pattern: Timbermaw Tunic
+252603 ## Red Dragonscale Leggings ## This epic mail armor of item level 61 goes in the Legs slot. It is crafted. ## created-by-spell(1): Red Dragonscale Leggings ~~ taught-by-item(1): Pattern: Red Dragonscale Leggings
+273932 ## Spiritcaller Leggings ## Item level 60, Legs. Requires Shaman. It is crafted. ## created-by-spell(1): Spiritcaller Leggings ~~ taught-by-item(1): Pattern: Spiritcaller Leggings
+273935 ## Spiritcaller Treads ## Item level 60, Feet. Requires Shaman. It is crafted. ## created-by-spell(1): Spiritcaller Treads ~~ taught-by-item(1): Pattern: Spiritcaller Treads
+275737 ## Hermit's Pauldron ## Item level 61, Shoulder. It is a quest reward from Work Well Done. ## reward-from-q(1): Work Well Done
+276540 ## Spiritcaller Mantle ## Item level 60, Shoulder. Requires Shaman. It is crafted. ## created-by-spell(1): Spiritcaller Mantle ~~ taught-by-item(1): Pattern: Spiritcaller Mantle
+276740 ## Sentimental Locket ## Item level 54, Neck. It is looted from Katerina the Cleaner. ## dropped-by(1): Katerina the Cleaner/1366/4181
+279256 ## Tranquil Wristguards ## Item level 65, Wrist. It is crafted. ## created-by-spell(1): Tranquil Wristguards ~~ taught-by-item(1): Pattern: Tranquil Wristguards
+18329 ## Arcanum of Rapidity ## It is a quest reward from Libram of Rapidity. ## reward-from-q(1): Libram of Rapidity ~~ objective-of(1): The Savage Guard - Arcanum of Rapidity
+252487 ## Mystic Rugged Armor Kit ## It is crafted. ## created-by-spell(1): Mystic Rugged Armor Kit ~~ taught-by-item(1): Pattern: Mystic Rugged Armor Kit
+# Vendors, same day. Prices as the NPC pages' "sells" lists give them.
+# Deliana, Ironforge (npc 230319): The Five Thunders pieces for gold, 6g 51s (Grasp) to 22g 19s (Leggings); the Strength pieces: Bands 8g 28s, Girdle 8g 31s, Spaulders 14g 79s, Legplates 20g 69s, Face 15g 57s, Fists 6g 71s, Treads 15g 69s, Chain 20g 90s; Pauldrons 15g 2s. No other requirement is shown on the page.
+# Pix Xizzix, Booty Bay (npc 227853), in Tarnished Undermine Reals (currency 3469): Channeler's Ring 75, Cutthroat's Signet 75, Arcanoweave Cloak 75, Howler's Furs 75, Stalwart Cloak 75, Totem of the Maelstrom 50, Burning Totem 50, Tidal Totem 50, Totem of Thunder 15, Adaptive Combat Assistant 125, Stormseeker's Girdle 100.
+# Dala Fairmaw, Mount Hyjal (npc 256629): Defender of the Barkskin for 15 Deadwood Tribal Beads (item 263439).
+# Alynsia (npc 256732) sells the enchanting formulas (Necklace - Strength 120, 2H Weapon - Spellblasting 240, Gloves - Superior Strength 240) for currency 3402; the enchants themselves are cast by an enchanter.
+# Band of the Better Half (284716): the item page has no source of any kind.

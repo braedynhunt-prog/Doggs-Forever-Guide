@@ -1,0 +1,101 @@
+build A finished set:    935.6 +- 0.5 dps at n=50000; without consumables    759.0 +- 0.9
+
+main_hand: The Blackrock Slicer [Enchant 2H Weapon - Spellblasting]
+   runners     -3.1 +-1.4  Brain Hacker (ilvl 60) [unknown] no source in the simulator's data
+   runners     -5.3 +-1.4  Treant's Bane (ilvl 63) [dungeon] Tribute, Dire Maul
+   runners     -5.7 +-1.4  Forest Defender's Axe (ilvl 65) [crafted] crafted, Blacksmithing
+   left_out   +15.9 +-1.5  Premier High Warlord's Destroyer (ilvl 65) [out] PvP or reputation reward
+   left_out   +15.9 +-1.5  Premier Grand Marshal's Demolisher (ilvl 65) [out] PvP or reputation reward
+
+head: Black Dragonscale Helm [Arcanum of Rapidity]
+   runners     -4.5 +-1.5  Face of The Five Thunders (ilvl 60) [vendor-gold] Deliana, Ironforge (gold)
+   runners     -5.1 +-1.5  Coif of The Five Thunders (ilvl 60) [vendor-gold] Deliana, Ironforge (gold)
+   runners     -5.8 +-1.5  Cap of the Scarlet Savant (ilvl 62) [quest] quest Cap of the Scarlet Savant (5063)
+   left_out   -11.8 +-1.5  Premier Warlord's Linked Helm (ilvl 65) [out] PvP or reputation reward
+   left_out   -11.8 +-1.5  Premier Field Marshal's Flatmail Helm (ilvl 65) [out] PvP or reputation reward
+
+neck: Mark of Fordring [Enchant Necklace - Strength]
+   runners     -2.3 +-1.5  Amulet of the Darkmoon (ilvl 65) [quest] quest 1200 Tickets - Amulet of the Darkmoon (7981)
+   runners     -2.6 +-1.5  Tempest Talisman (ilvl 58) [dungeon] Hydrospawn, Dire Maul
+   runners     -2.8 +-1.5  Lady Maye's Pendant (ilvl 64) [world] World Drop, ?
+   raid        -2.9 +-1.5  Onyxia Tooth Pendant (ilvl 65) [raid] quest Celebrating Good Times (7496)
+   left_out    -7.9 +-1.5  Scout's Medallion (ilvl 63) [out] PvP or reputation reward
+   left_out    -7.9 +-1.5  Sentinel's Medallion (ilvl 63) [out] PvP or reputation reward
+
+shoulder: Spaulders of The Five Thunders
+   runners    -10.6 +-1.5  Pauldrons of The Five Thunders (ilvl 65) [vendor-gold] Deliana, Ironforge (gold)
+   runners    -11.1 +-1.5  Mantle of the Timbermaw (ilvl 61) [crafted] crafted, Tailoring
+   runners    -12.9 +-1.5  Spiritcaller Mantle (ilvl 60) [crafted] crafted, Leatherworking
+   left_out   -13.9 +-1.5  Theramore Shoulderguards (ilvl 65) [out] PvP or reputation reward
+   left_out   -13.9 +-1.5  Darkspear Shoulderguards (ilvl 65) [out] PvP or reputation reward
+
+back: Heliotrope Cloak [Enchant Cloak - Agility]
+   runners     -3.7 +-1.5  Cape of the Black Baron (ilvl 63) [dungeon] Baron Rivendare, Stratholme
+   runners     -3.9 +-1.5  Hide of the Wild (ilvl 62) [crafted] crafted, Leatherworking
+   runners     -4.0 +-1.5  Arcanoweave Cloak (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   left_out    -3.5 +-1.5  Sergeant Major's Cape (ilvl 60) [out] PvP or reputation reward
+   left_out    -3.5 +-1.5  Premier Sergeant's Cloak (ilvl 60) [out] PvP or reputation reward
+
+chest: Chain of The Five Thunders [Enchant Chest - Greater Stats]
+   runners     -8.3 +-1.5  Timbermaw Tunic (ilvl 61) [crafted] crafted, Leatherworking
+   runners    -10.0 +-1.5  Tunic of The Five Thunders (ilvl 60) [vendor-gold] Deliana, Ironforge (gold)
+   runners    -12.5 +-1.5  Savage Gladiator Chain (ilvl 57) [dungeon] Gorosh the Dervish, Blackrock Depths
+   left_out   -16.4 +-1.5  Premier Warlord's Mail Armor (ilvl 65) [out] PvP or reputation reward
+   left_out   -16.4 +-1.5  Premier Field Marshal's Scalemail Armor (ilvl 65) [out] PvP or reputation reward
+
+wrist: Bands of The Five Thunders [Enchant Bracer - Greater Spellpower]
+   runners     -3.7 +-1.5  Bindings of The Five Thunders (ilvl 65) [vendor-gold] Deliana, Ironforge (gold)
+   runners     -5.8 +-1.5  Bracers of The Five Thunders (ilvl 65) [vendor-gold] Deliana, Ironforge (gold)
+   runners     -8.2 +-1.5  Tranquil Wristguards (ilvl 65) [crafted] crafted, Leatherworking
+   left_out    -8.3 +-1.5  Dryad's Wrist Bindings (ilvl 65) [out] Warsong Gulch reputation vendor
+   left_out    -8.7 +-1.5  Windtalker's Wristguards (ilvl 65) [out] Warsong Gulch reputation vendor
+
+hands: Fists of The Five Thunders [Enchant Gloves - Superior Strength]
+   runners     -9.7 +-1.5  Gauntlets of The Five Thunders (ilvl 55) [vendor-gold] Deliana, Ironforge (gold)
+   runners    -10.3 +-1.5  Bloodmail Gauntlets (ilvl 61) [dungeon] Instructor Malicia, Scholomance; Doctor Theolen Krastinov, Scholomance
+   runners    -11.1 +-1.5  Gordok's Gauntlets (ilvl 60) [quest] quest Unfinished Gordok Business (1318); quest Unfinished Gordok Busin
+   left_out   -13.4 +-1.5  Theramore Gloves (ilvl 65) [out] PvP or reputation reward
+   left_out   -13.4 +-1.5  Raider Gloves (ilvl 65) [out] PvP or reputation reward
+
+waist: Girdle of The Five Thunders
+   runners     -9.7 +-1.5  Cord of The Five Thunders (ilvl 65) [vendor-gold] Deliana, Ironforge (gold)
+   runners    -11.1 +-1.5  Ban'thok Sash (ilvl 54) [dungeon] Ok'thor the Breaker, Blackrock Depths
+   runners    -12.8 +-1.5  Clutch of Andros (ilvl 61) [dungeon] Kirtonos the Herald, Scholomance
+   left_out   -20.0 +-1.5  Highlander's Chain Girdle (ilvl 63) [out] PvP or reputation reward
+   left_out   -20.0 +-1.5  Highlander's Leather Girdle (ilvl 63) [out] PvP or reputation reward
+
+legs: Pristine Scorpid Leggings [Arcanum of Rapidity]
+   runners     -1.8 +-1.5  Ironfeather Leggings (ilvl 61) [crafted] crafted, Leatherworking
+   runners     -8.8 +-1.5  Spiritcaller Leggings (ilvl 60) [crafted] crafted, Leatherworking
+   runners    -10.9 +-1.5  Warbear Woolies (ilvl 57) [crafted] crafted, Leatherworking
+   left_out    -5.1 +-1.5  Outrider's Lizardhide Pants (ilvl 65) [out] PvP or reputation reward
+   left_out    -5.1 +-1.5  Sentinel's Lizardhide Pants (ilvl 65) [out] PvP or reputation reward
+   NOTE without consumables Ironfeather Leggings is ahead by +1.7
+
+feet: Treads of The Five Thunders [Mystic Rugged Armor Kit]
+   runners     -1.6 +-1.5  Slippers of The Five Thunders (ilvl 60) [vendor-gold] Deliana, Ironforge (gold)
+   runners     -7.1 +-1.5  Spiritcaller Treads (ilvl 60) [crafted] crafted, Leatherworking
+   runners     -7.9 +-1.5  Greaves of The Five Thunders (ilvl 60) [vendor-gold] Deliana, Ironforge (gold)
+   left_out    -7.0 +-1.5  Premier Centurion's Mail Boots (ilvl 65) [out] PvP or reputation reward
+   left_out    -7.0 +-1.5  Premier Knight-Champion's Scalemail Boots (ilvl 65) [out] PvP or reputation reward
+
+finger: Channeler's Ring + Don Mauricio's Band of Domination
+   runners     -1.1 +-1.5  Magni's Will (ilvl 60) [quest] quest The Princess's Surprise (4363)
+   runners     -1.5 +-1.5  Painweaver Band (ilvl 63) [dungeon] General Drakkisath, Blackrock Spire
+   runners     -2.2 +-1.5  Amalgam's Band (ilvl 63) [dungeon] Kormok, Scholomance
+   raid        +2.5 +-1.5  Dragonslayer's Signet (ilvl 65) [raid] quest Celebrating Good Times (7496)
+   left_out    +2.1 +-1.5  Warden's Signet of Brilliance (ilvl 65) [out] PvP or reputation reward
+   left_out    +1.4 +-1.5  Watcher's Signet of Brilliance (ilvl 60) [out] PvP or reputation reward
+
+trinket: Darkmoon Card: Maelstrom + Highborne Research Tablet
+   runners     -3.2 +-1.5  Counterattack Lodestone (ilvl 63) [dungeon] Tribute, Dire Maul
+   runners     -3.6 +-1.5  Blackhand's Breadth (ilvl 63) [quest] quest General Drakkisath's Demise (5102)
+   runners     -4.1 +-1.5  Adaptive Combat Assistant (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   raid       -14.7 +-1.5  Onyxia Blood Talisman (ilvl 65) [raid] quest Celebrating Good Times (7496)
+   left_out   -14.7 +-1.5  Rune of Perfection (ilvl 45) [out] Warsong Gulch reputation vendor
+   left_out   -14.7 +-1.5  Frostwolf Insignia Rank 1 (ilvl 60) [out] PvP or reputation reward
+
+ranged: Totem of the Maelstrom
+   runners     -2.0 +-1.5  Burning Totem (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   runners     -3.7 +-1.5  Totem of the Storm (ilvl 65) [unknown] no source in the simulator's data
+   runners     -5.1 +-1.5  Totem of Rage (ilvl 57) [dungeon] Magmus, Blackrock Depths

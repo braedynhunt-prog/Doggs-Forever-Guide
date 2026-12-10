@@ -1,0 +1,25 @@
+start set: Band of the Better Half is ruled out, Don Mauricio's Band of Domination takes its place
+
+== build A, start default:    907.6 +- 0.9
+   pass 1 main_hand  -> The Blackrock Slicer      912.1 +- 1.0
+   pass 1 neck       -> Mark of Fordring      918.5 +- 1.0
+   pass 1 back       -> Heliotrope Cloak      920.9 +- 1.0
+   pass 1 hands      -> Fists of The Five Thunders      930.7 +- 1.0
+   pass 1 legs       -> Pristine Scorpid Leggings      932.5 +- 1.0
+   end:    932.5 +- 1.0
+
+== build A, start greedy:    908.8 +- 1.0
+   pass 1 shoulder   -> Pauldrons of The Five Thunders      913.7 +- 1.0
+   pass 1 back       -> Arcanoweave Cloak      925.3 +- 1.0
+   pass 1 ranged     -> Totem of the Maelstrom      927.4 +- 1.0
+   end:    927.4 +- 1.0
+
+== build A, start five-thunders-8:    903.9 +- 1.0
+   pass 1 main_hand  -> The Blackrock Slicer      908.9 +- 1.0
+   pass 1 head       -> Black Dragonscale Helm      911.8 +- 1.0
+   pass 1 neck       -> Mark of Fordring      918.4 +- 1.0
+   pass 1 back       -> Heliotrope Cloak      921.0 +- 1.0
+   pass 1 legs       -> Pristine Scorpid Leggings      932.5 +- 1.0
+   end:    932.5 +- 1.0
+
+best start for build A: default  932.5

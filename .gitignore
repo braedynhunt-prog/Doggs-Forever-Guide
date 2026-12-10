@@ -17,3 +17,8 @@ scrape.log
 
 # Claude Code per-machine settings
 .claude/settings.local.json
+
+# wowsims/forever simulator download (program and pinned inputs; tag and checksum are in tooling/sources.json)
+tooling/wowsims/
+# generated setup files of the level-60 gear search (39 MB; rebuilt by weights/bis60/bis.py, results are in cache.jsonl)
+weights/bis60/results/work/

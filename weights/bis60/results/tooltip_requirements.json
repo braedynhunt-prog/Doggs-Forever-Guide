@@ -1,0 +1,572 @@
+{
+ "pulled": "2026-12-09",
+ "source": "nether.wowhead.com/forever/tooltip/item/<id>",
+ "items": {
+  "10725": {
+   "name": "Gnomish Battle Chicken",
+   "requires": [
+    "Engineering (230)"
+   ],
+   "binds": "picked up",
+   "req_level": ""
+  },
+  "11607": {
+   "name": "Dark Iron Sunderer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52"
+  },
+  "11608": {
+   "name": "Dark Iron Pulverizer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50"
+  },
+  "11811": {
+   "name": "Smoking Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50"
+  },
+  "12624": {
+   "name": "Wildthorn Mail",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49"
+  },
+  "12632": {
+   "name": "Storm Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54"
+  },
+  "12641": {
+   "name": "Invulnerable Mail",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "12769": {
+   "name": "Bleakwood Hew",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49"
+  },
+  "12772": {
+   "name": "Inlaid Thorium Hammer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49"
+  },
+  "12775": {
+   "name": "Huge Thorium Battleaxe",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51"
+  },
+  "12776": {
+   "name": "Enchanted Battlehammer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51"
+  },
+  "12784": {
+   "name": "Arcanite Reaper",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58"
+  },
+  "12796": {
+   "name": "Hammer of the Titans",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58"
+  },
+  "13503": {
+   "name": "Alchemist's Stone",
+   "requires": [
+    "Alchemy (275)"
+   ],
+   "binds": "picked up",
+   "req_level": "45"
+  },
+  "14134": {
+   "name": "Cloak of Fire",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50"
+  },
+  "15048": {
+   "name": "Blue Dragonscale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52"
+  },
+  "15049": {
+   "name": "Blue Dragonscale Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54"
+  },
+  "15050": {
+   "name": "Black Dragonscale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53"
+  },
+  "15051": {
+   "name": "Black Dragonscale Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55"
+  },
+  "15052": {
+   "name": "Black Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "15053": {
+   "name": "Volcanic Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52"
+  },
+  "15055": {
+   "name": "Volcanic Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "15056": {
+   "name": "Stormshroud Armor",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52"
+  },
+  "15057": {
+   "name": "Stormshroud Pants",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50"
+  },
+  "15058": {
+   "name": "Stormshroud Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54"
+  },
+  "15062": {
+   "name": "Devilsaur Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55"
+  },
+  "15063": {
+   "name": "Devilsaur Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53"
+  },
+  "15065": {
+   "name": "Warbear Woolies",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52"
+  },
+  "15066": {
+   "name": "Ironfeather Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53"
+  },
+  "15067": {
+   "name": "Ironfeather Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49"
+  },
+  "15138": {
+   "name": "Onyxia Scale Cloak",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55"
+  },
+  "15141": {
+   "name": "Onyxia Scale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "16009": {
+   "name": "Voice Amplification Modulator",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": ""
+  },
+  "16022": {
+   "name": "Arcanite Dragonling",
+   "requires": [
+    "Engineering (300)"
+   ],
+   "binds": "equipped",
+   "req_level": "50"
+  },
+  "18405": {
+   "name": "Belt of the Archmage",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "18504": {
+   "name": "Girdle of Insight",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "18509": {
+   "name": "Chromatic Cloak",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "18510": {
+   "name": "Hide of the Wild",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "18634": {
+   "name": "Gyrofreeze Ice Reflector",
+   "requires": [
+    "Engineering (260)"
+   ],
+   "binds": "equipped",
+   "req_level": "47"
+  },
+  "18637": {
+   "name": "Major Recombobulator",
+   "requires": [
+    "Engineering (275)"
+   ],
+   "binds": "",
+   "req_level": ""
+  },
+  "18638": {
+   "name": "Hyper-Radiant Flame Reflector",
+   "requires": [
+    "Engineering (290)"
+   ],
+   "binds": "equipped",
+   "req_level": "53"
+  },
+  "18639": {
+   "name": "Ultra-Flash Shadow Reflector",
+   "requires": [
+    "Engineering (300)"
+   ],
+   "binds": "equipped",
+   "req_level": "55"
+  },
+  "19044": {
+   "name": "Might of the Timbermaw",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53"
+  },
+  "19049": {
+   "name": "Timbermaw Brawlers",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "19050": {
+   "name": "Mantle of the Timbermaw",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "20295": {
+   "name": "Blue Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55"
+  },
+  "20296": {
+   "name": "Green Dragonscale Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51"
+  },
+  "20479": {
+   "name": "Spitfire Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "20480": {
+   "name": "Spitfire Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "20481": {
+   "name": "Spitfire Bracers",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "21278": {
+   "name": "Stormshroud Gloves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57"
+  },
+  "228176": {
+   "name": "Totem of Thunder",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60"
+  },
+  "249443": {
+   "name": "Totem of Ancestral Protection",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "40"
+  },
+  "249453": {
+   "name": "Radiant Staff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45"
+  },
+  "249454": {
+   "name": "Dreamstaff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45"
+  },
+  "249469": {
+   "name": "Frozen Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50"
+  },
+  "249470": {
+   "name": "Molten Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50"
+  },
+  "249473": {
+   "name": "Dormant Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50"
+  },
+  "250613": {
+   "name": "Thorium Greatmace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50"
+  },
+  "250617": {
+   "name": "Stormcarver",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58"
+  },
+  "252483": {
+   "name": "Dawn Armor",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252484": {
+   "name": "Timbermaw Tunic",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252486": {
+   "name": "Ironfeather Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252539": {
+   "name": "Prowler's Leather Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45"
+  },
+  "252572": {
+   "name": "Skirmisher's Mail Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45"
+  },
+  "252603": {
+   "name": "Red Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252604": {
+   "name": "Blue Dragonscale Helm",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252605": {
+   "name": "Black Dragonscale Helm",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "252606": {
+   "name": "Pristine Scorpid Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56"
+  },
+  "260819": {
+   "name": "EZ-Thro Field Transporter: Gadgetzan",
+   "requires": [],
+   "binds": "used",
+   "req_level": "55"
+  },
+  "260820": {
+   "name": "SAF-T Emergency Ripper: Everlook",
+   "requires": [],
+   "binds": "used",
+   "req_level": "55"
+  },
+  "260821": {
+   "name": "EZ and SAF Field Transporter: Mt. Hyjal",
+   "requires": [],
+   "binds": "used",
+   "req_level": "60"
+  },
+  "260824": {
+   "name": "Gnomish Poultryizer",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60"
+  },
+  "273932": {
+   "name": "Spiritcaller Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273933": {
+   "name": "Spiritcaller Grips",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273934": {
+   "name": "Spiritcaller Spaulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273935": {
+   "name": "Spiritcaller Treads",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273936": {
+   "name": "Spiritcaller Pants",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273937": {
+   "name": "Spiritcaller Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273938": {
+   "name": "Spiritcaller Epaulets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "273939": {
+   "name": "Spiritcaller Greaves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "276538": {
+   "name": "Spiritcaller Kilt",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "276539": {
+   "name": "Spiritcaller Gloves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "276540": {
+   "name": "Spiritcaller Mantle",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "276541": {
+   "name": "Spiritcaller Boots",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279249": {
+   "name": "Totem of Urgency",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279253": {
+   "name": "Outlaw's Collar",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279256": {
+   "name": "Tranquil Wristguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279257": {
+   "name": "Mourning Handguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279260": {
+   "name": "Forest Defender's Axe",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "279269": {
+   "name": "Fel Cape",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60"
+  },
+  "284716": {
+   "name": "Band of the Better Half",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60"
+  }
+ }
+}
