@@ -49,7 +49,9 @@ def rate(count, outof):
 def where(row, src, tips):
     iid, cls, lab = row["id"], row["cls"], row["src"]
     lv = src.get(iid, {})
-    if iid in DELIANA: return "Deliana, Ironforge: %s" % gold(DELIANA[iid])
+    # 10 Dec 2026: QuestieDB holds the Tier 0.5 quest chain at Deliana (shaman quests 97447-97450); the gold price
+    # is her vendor listing, and whether it opens before the quest step is done is not verified.
+    if iid in DELIANA: return "Deliana, Ironforge: Tier 0.5 quest chain (vendor price %s)" % gold(DELIANA[iid])
     if iid in PIX: return "Pix Xizzix, Booty Bay: %d Tarnished Undermine Reals" % PIX[iid]
     if cls == "crafted":
         prof = lab.replace("crafted, ", "")

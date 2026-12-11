@@ -62,6 +62,7 @@
 252487 ## Mystic Rugged Armor Kit ## It is crafted. ## created-by-spell(1): Mystic Rugged Armor Kit ~~ taught-by-item(1): Pattern: Mystic Rugged Armor Kit
 # Vendors, same day. Prices as the NPC pages' "sells" lists give them.
 # Deliana, Ironforge (npc 230319): The Five Thunders pieces for gold, 6g 51s (Grasp) to 22g 19s (Leggings); the Strength pieces: Bands 8g 28s, Girdle 8g 31s, Spaulders 14g 79s, Legplates 20g 69s, Face 15g 57s, Fists 6g 71s, Treads 15g 69s, Chain 20g 90s; Pauldrons 15g 2s. No other requirement is shown on the page.
+# 10 Dec 2026: QuestieDB 1.1.11 holds the Tier 0.5 quest chain at the same NPC (shaman quests 97447-97450, trading in The Elements pieces); whether her vendor list opens before a quest step is done is not verified. See docs/bis-60-2026-12-09.md, 10 Dec section.
 # Pix Xizzix, Booty Bay (npc 227853), in Tarnished Undermine Reals (currency 3469): Channeler's Ring 75, Cutthroat's Signet 75, Arcanoweave Cloak 75, Howler's Furs 75, Stalwart Cloak 75, Totem of the Maelstrom 50, Burning Totem 50, Tidal Totem 50, Totem of Thunder 15, Adaptive Combat Assistant 125, Stormseeker's Girdle 100.
 # Dala Fairmaw, Mount Hyjal (npc 256629): Defender of the Barkskin for 15 Deadwood Tribal Beads (item 263439).
 # Alynsia (npc 256732) sells the enchanting formulas (Necklace - Strength 120, 2H Weapon - Spellblasting 240, Gloves - Superior Strength 240) for currency 3402; the enchants themselves are cast by an enchanter.

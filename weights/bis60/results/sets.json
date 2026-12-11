@@ -1,0 +1,146 @@
+{
+ "A": [
+  {
+   "variant": "final set (6 Five Thunders)",
+   "swaps": {},
+   "dps": 936.3794026944411,
+   "delta": 0.0,
+   "ci95": 1.4726671598110637,
+   "n": 12500
+  },
+  {
+   "variant": "8 Five Thunders (Face + Legplates)",
+   "swaps": {
+    "head": 227021,
+    "legs": 227020
+   },
+   "dps": 921.3503628957601,
+   "delta": -15.02903979868097,
+   "ci95": 1.470076297009248,
+   "n": 12500
+  },
+  {
+   "variant": "Black Dragon Mail 3 (chest, shoulders, legs)",
+   "swaps": {
+    "chest": 15050,
+    "shoulder": 15051,
+    "legs": 15052
+   },
+   "dps": 888.7269596726682,
+   "delta": -47.65244302177291,
+   "ci95": 1.458741206098114,
+   "n": 12500
+  },
+  {
+   "variant": "Black Dragon Mail 2 (chest, legs)",
+   "swaps": {
+    "chest": 15050,
+    "legs": 15052
+   },
+   "dps": 891.4501454461597,
+   "delta": -44.929257248281374,
+   "ci95": 1.452732098006166,
+   "n": 12500
+  },
+  {
+   "variant": "Devilsaur 2 (hands, legs)",
+   "swaps": {
+    "hands": 15063,
+    "legs": 15062
+   },
+   "dps": 910.8580457454161,
+   "delta": -25.52135694902495,
+   "ci95": 1.4588912067005497,
+   "n": 12500
+  },
+  {
+   "variant": "The Elements 8 (dungeon set 1)",
+   "swaps": {
+    "head": 16667,
+    "shoulder": 16669,
+    "chest": 16666,
+    "wrist": 16671,
+    "hands": 16672,
+    "waist": 16673,
+    "legs": 16668,
+    "feet": 16670
+   },
+   "dps": 858.8676966035578,
+   "delta": -77.51170609088331,
+   "ci95": 1.4204719587405155,
+   "n": 12500
+  }
+ ],
+ "B": [
+  {
+   "variant": "final set (6 Five Thunders)",
+   "swaps": {},
+   "dps": 1032.872007937768,
+   "delta": 0.0,
+   "ci95": 1.4469295415556835,
+   "n": 12500
+  },
+  {
+   "variant": "8 Five Thunders (Face + Legplates)",
+   "swaps": {
+    "head": 227021,
+    "legs": 227020
+   },
+   "dps": 1015.2041755592861,
+   "delta": -17.66783237848199,
+   "ci95": 1.4421167602660951,
+   "n": 12500
+  },
+  {
+   "variant": "Black Dragon Mail 3 (chest, shoulders, legs)",
+   "swaps": {
+    "chest": 15050,
+    "shoulder": 15051,
+    "legs": 15052
+   },
+   "dps": 986.0892279246368,
+   "delta": -46.78278001313129,
+   "ci95": 1.4402423635244215,
+   "n": 12500
+  },
+  {
+   "variant": "Black Dragon Mail 2 (chest, legs)",
+   "swaps": {
+    "chest": 15050,
+    "legs": 15052
+   },
+   "dps": 980.0941339956812,
+   "delta": -52.7778739420869,
+   "ci95": 1.4245120941915954,
+   "n": 12500
+  },
+  {
+   "variant": "Devilsaur 2 (hands, legs)",
+   "swaps": {
+    "hands": 15063,
+    "legs": 15062
+   },
+   "dps": 1002.7573254387207,
+   "delta": -30.114682499047376,
+   "ci95": 1.4316148625112013,
+   "n": 12500
+  },
+  {
+   "variant": "The Elements 8 (dungeon set 1)",
+   "swaps": {
+    "head": 16667,
+    "shoulder": 16669,
+    "chest": 16666,
+    "wrist": 16671,
+    "hands": 16672,
+    "waist": 16673,
+    "legs": 16668,
+    "feet": 16670
+   },
+   "dps": 946.4950502914633,
+   "delta": -86.37695764630485,
+   "ci95": 1.3928564546371482,
+   "n": 12500
+  }
+ ]
+}

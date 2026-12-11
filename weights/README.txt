@@ -71,4 +71,10 @@ formula, crit per Agi / Int, base crit, Earth Shock and Lightning Shield ranks. 
   bis60/reqcheck.py     live Wowhead tooltips of the crafted candidates: profession requirements and binding, which the
                         simulator's database does not hold
   bis60/report.py       the tables of docs/bis-60-2026-12-09.md from the results and bis60/results/wowhead_sources.txt
+  bis60/sets.py         10 Dec: other sets (eight Five Thunders, Black Dragon Mail, Devilsaur, The Elements) swapped into
+                        the finished lists; bis60/results/sets.json
+  bis60/render_html.py  builds docs/bis-60-2026-12-09.html from the write-up, for reading in a browser; re-run it after
+                        any edit to the .md
+  10 Dec correction: the Five Thunders pieces are the Tier 0.5 quest chain at Deliana (QuestieDB, shaman quests
+  97447-97450), not simply sold for gold; the write-up's 10 Dec section has the steps.
   Write-up, assumptions, checks and what is not verified: docs/bis-60-2026-12-09.md.
