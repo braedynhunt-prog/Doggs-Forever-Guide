@@ -70,5 +70,16 @@ Weights: weapon DPS 14, Str 2, AP 1, Int 1.15 (13 Nov 2026: Mental Dexterity is 
 ( Pawn: v1: "Forever 2H Enh 50+": Class=Shaman, Spec=Enhancement, Dps=14, Strength=2, Ap=1, Intellect=1.7, Agility=1.1, Spirit=1, Stamina=0.25, SpellDamage=1, ExpertiseRating=7, HitRating=6, CritRating=17, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
 ```
 
+**12 Dec 2026: level 60, raids.** Two raid scales from the simulator's stat weights (`weights/bis60/results/weights_A.json` and `weights_B.json`, wowsims/forever v1.0.36 of 9 Dec, one raid boss with raid buffs; attack power = 1). They are for raid gear at 60 only; the 50+ line above stays the levelling and dungeon scale. Spirit and Stamina are 0 because they add no damage in that fight. Units: the installed Pawn 2.14.12 reads the Forever tooltip lines "Improves your chance to hit by N%", "Improves your chance to get a critical strike by N%", "Reduces chance to be Dodged or Parried by N%" and "Increases your attack speed and casting speed by N%" as HitRating, CritRating, ExpertiseRating and HasteRating (`TooltipParsing.lua` lines 237-284, read 10 Dec), so all four numbers are per 1%. Hit cannot be one number: it is worth this much only until the gear holds 2% (his build, Tidal Focus 5/5) or 6% (raid spec) and nothing after, so Pawn overrates hit once the set is at the cap. Neither line has been imported in game yet.
+
+His build, 34 / 6 / 11:
+```
+( Pawn: v1: "Forever 2H Enh 60 raid": Class=Shaman, Spec=Enhancement, Dps=14.4, Strength=2.2, Ap=1, Intellect=2, Agility=1.6, Spirit=0, Stamina=0, SpellDamage=1.8, ExpertiseRating=56, HitRating=80, CritRating=42, HasteRating=33, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
+```
+Raid spec, 33 / 17 / 1 (the simulator's standard build):
+```
+( Pawn: v1: "Forever 2H Enh 60 raid spec": Class=Shaman, Spec=Enhancement, Dps=14.1, Strength=2.2, Ap=1, Intellect=2.3, Agility=1.6, Spirit=0, Stamina=0, SpellDamage=2.1, ExpertiseRating=56, HitRating=87, CritRating=46, HasteRating=30, IsOffHand=-1000000, IsPlate=-1000000, IsSword=-1000000, Is2HSword=-1000000, IsPolearm=-1000000, IsBow=-1000000, IsGun=-1000000, IsCrossbow=-1000000, IsThrown=-1000000, IsWand=-1000000, IsWarglaive=-1000000 )
+```
+
 ## Sources (checked 1 Nov 2026)
 CurseForge pages: leatrix-plus (file 9275554), leatrix-maps, deadly-boss-mods (file 9335631), deadly-boss-mods-dbm-dungeons (file 9335679), dbm-vanilla (file 9336008), gtfo (file 9208630), lootoptimizer-forever, loot-triage, rarescanner, pawn, auctionator, road-to-sixty (file 9391639, checked 2 Nov 2026), journeytracker.dev (2 Nov 2026). Guides: wowforever.be/guides/built-in-ui-tools, wofwforever.com built-in UI setup (4 Oct), wowforeverinfo.com/guides/addons (23 Oct), Blizzard forum thread "Threat Meter" (Forever beta).

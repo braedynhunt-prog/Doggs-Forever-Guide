@@ -1,0 +1,25 @@
+{
+ "note": "wowsims/forever v1.0.36, the two finished sets of weights/bis60/results/final_A.json and final_B.json, 2,000 fights each, with and without consumables; run 10 Dec 2026 to read mana and shield casts",
+ "runs": {
+  "A_cons": {
+   "dps": 934.9841662582234,
+   "secondsOomAvg": 0,
+   "iterations": 2000
+  },
+  "A_nocons": {
+   "dps": 758.5344367293239,
+   "secondsOomAvg": 31.402983069888503,
+   "iterations": 2000
+  },
+  "B_cons": {
+   "dps": 1033.4599696686137,
+   "secondsOomAvg": 0.163072881396,
+   "iterations": 2000
+  },
+  "B_nocons": {
+   "dps": 800.9059415974427,
+   "secondsOomAvg": 59.676445447548495,
+   "iterations": 2000
+  }
+ }
+}
