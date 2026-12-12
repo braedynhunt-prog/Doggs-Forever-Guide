@@ -86,3 +86,12 @@ money  24_Gnomeregan.lua:56  quest: "3 silver" quoted but 2951 The Sparklematic 
 money  02_LochModan.lua:37  vendor: "10c" for Mild Spices: tooltip sell price 1c gives 4c - 7c
 money  19_Wetlands2.lua:51  vendor: tooltip for Dragonslayer's Lance has no sell price, "75 silver" unchecked
 money  02_LochModan.lua:49  trainer: Buliwyf Stonehand (11865) is not in tooling/trainer_costs.json
+tar  83_FiveThunders.lua:98  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:104  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:109  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:116  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:122  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:129  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:131  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:134  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  83_FiveThunders.lua:138  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
