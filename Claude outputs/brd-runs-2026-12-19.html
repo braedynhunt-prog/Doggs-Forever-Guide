@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackrock Depths: the two visits</title>
+<style>
+:root{
+  --bg:#15120f; --panel:#1f1b17; --panel2:#272219; --line:#3a3229;
+  --text:#ece4d8; --muted:#a99d8c; --faint:#7d7264;
+  --v1:#e9a53f; --v1bg:rgba(233,165,63,.14);
+  --v2:#62b6dc; --v2bg:rgba(98,182,220,.14);
+  --ony:#c9a0f5; --warn:#f0785a;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f5f0e7; --panel:#fffaf1; --panel2:#f0e8da; --line:#d8ccb9;
+    --text:#2a241d; --muted:#6a5f51; --faint:#8d8273;
+    --v1:#a8650a; --v1bg:rgba(168,101,10,.11);
+    --v2:#1c6f96; --v2bg:rgba(28,111,150,.10);
+    --ony:#7440b8; --warn:#b8401f;
+  }
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0 auto;max-width:1180px;padding:28px 20px 60px;background:var(--bg);color:var(--text);
+  font:15px/1.5 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:30px;letter-spacing:.2px}
+h2{font-size:21px;margin:38px 0 4px}
+h3{font-size:13px;font-family:inherit;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin:20px 0 6px}
+p{margin:6px 0}
+.lede{color:var(--muted);max-width:74ch}
+.muted{color:var(--muted)}
+.copy:focus-visible,input:focus-visible,.reset:focus-visible{outline:2px solid var(--v2);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 14px;color:var(--muted);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:22px;height:12px;border-radius:3px;display:inline-block}
+.sw.v1{background:var(--v1)} .sw.v2{background:var(--v2)}
+.sw.d{background:none;border:1.5px dashed var(--muted)}
+.sw.t{background:none;border:1.5px solid var(--faint)}
+
+/* map */
+.map{display:grid;grid-template-columns:1fr 1fr;gap:12px 34px;align-items:stretch}
+.room{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px 12px;grid-column:var(--c);grid-row:var(--r)}
+.room::before{content:"";position:absolute;left:26px;top:-13px;width:2px;height:12px;background:var(--line)}
+.room.first::before{display:none}
+.room.branch::before{left:-35px;top:24px;width:34px;height:2px}
+.sidehead{grid-column:2;grid-row:2;align-self:end;color:var(--muted);font-size:13px;padding:0 2px}
+.sidehead b{color:var(--text);font-family:Georgia,serif;font-size:16px;font-weight:600;display:block}
+.room .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.room .name{font-family:Georgia,serif;font-size:17px;font-weight:600}
+.room .sub{color:var(--muted);font-size:13px}
+.room .boss{color:var(--faint);font-size:13px;margin-top:2px}
+.door{display:inline-block;margin:-2px 0 6px;font-size:12px;font-weight:600;color:var(--warn);border:1px solid var(--warn);border-radius:5px;padding:1px 7px}
+.pills{display:flex;gap:5px;white-space:nowrap}
+.pill{font-size:11px;font-weight:700;border-radius:20px;padding:1px 8px;border:1.5px solid transparent}
+.pill.v1.on{background:var(--v1);color:var(--bg)} .pill.v2.on{background:var(--v2);color:var(--bg)}
+.pill.v1.maybe{border:1.5px dashed var(--v1);color:var(--v1)} .pill.v2.maybe{border:1.5px dashed var(--v2);color:var(--v2)}
+.pill.through{border-color:var(--faint);color:var(--faint);font-weight:600}
+.chips{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.chip{font-size:13px;border-radius:6px;padding:3px 8px;border-left:4px solid}
+.chip.v1{border-color:var(--v1);background:var(--v1bg)} .chip.v2{border-color:var(--v2);background:var(--v2bg)}
+.chip.soft{background:none;border:1.5px dashed;border-left-width:4px;border-left-style:solid}
+.chip.soft.v1{border-color:var(--v1)} .chip.soft.v2{border-color:var(--v2)}
+.chip i{font-style:normal;color:var(--muted)}
+
+/* visits */
+.visits{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.visit{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px 18px;border-top:5px solid}
+.visit.v1{border-top-color:var(--v1)} .visit.v2{border-top-color:var(--v2)}
+.visit h2{margin:0}
+.visit .req{color:var(--muted);font-size:14px}
+.tell{background:var(--panel2);border-radius:9px;padding:10px 12px;margin-top:6px}
+.tell .lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.tell .line{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.tell q{quotes:none;font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.tell .say{margin-top:8px}
+.tell .say q{font-weight:400}
+.copy{font:inherit;font-size:12px;flex:none;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:3px 9px;cursor:pointer}
+.heads{color:var(--muted);font-size:13.5px;margin-top:8px}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{border-top:1px solid var(--line)}
+ul.list li:first-child{border-top:0}
+label.item{display:grid;grid-template-columns:22px 1fr auto;gap:8px;padding:7px 0;cursor:pointer;align-items:start}
+label.item input{margin:3px 0 0;width:16px;height:16px;accent-color:var(--v2)}
+.v1 label.item input{accent-color:var(--v1)}
+label.item .t b{font-weight:600}
+label.item .s{display:block;color:var(--muted);font-size:13px}
+label.item .xp{color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;padding-top:1px}
+label.item:has(input:checked) .t{color:var(--faint);text-decoration:line-through}
+.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:0 6px;margin-left:4px;vertical-align:1px;border:1px solid}
+.tag.ony{color:var(--ony);border-color:var(--ony)}
+.tag.cond{color:var(--muted);border-color:var(--faint);border-style:dashed;font-weight:600}
+ul.wrong{margin:0;padding-left:18px}
+ul.wrong li{margin:5px 0}
+.total{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:14px}
+.total b{color:var(--text);font-variant-numeric:tabular-nums}
+.reset{font:inherit;font-size:12px;color:var(--muted);background:none;border:0;text-decoration:underline;cursor:pointer;padding:0}
+.why li,.src li{margin:5px 0}
+.why,.src{padding-left:18px;max-width:90ch}
+.src{color:var(--muted);font-size:13.5px}
+@media (max-width:820px){
+  .map,.visits{grid-template-columns:1fr}
+  .room,.sidehead{grid-column:1;grid-row:auto}
+  .sidehead{margin-top:14px}
+  .room.branch::before{left:26px;top:-13px;width:2px;height:12px}
+}
+@media print{ .copy,.reset{display:none} body{max-width:none} }
+</style>
+</head>
+<body>
+
+<h1>Blackrock Depths: the two visits</h1>
+<p class="lede">Chapters 63 and 69 of the guide as of version 2026.12.19: what you hold going in, what you do inside and in which room, where you hand in afterwards, and what to tell the group. Ticks are remembered in this browser.</p>
+
+<h2>Why two visits</h2>
+<ul class="why">
+  <li><b>King Magni's chain leaves the dungeon in the middle.</b> You find Kharan in the prison, carry the news to Magni in Ironforge, and only then does Magni give The Fate of the Kingdom (the Emperor).</li>
+  <li><b>So does the Onyxia attunement.</b> You find Marshal Windsor in the prison and hand Abandoned Hope in at Morgan's Vigil. Only after that can the Crumpled Up Note drop inside.</li>
+  <li><b>Levels.</b> The route first gets here at about 52. Angerforge, Argelmach and Magmus are 57, the Emperor 59: the second visit wants 56 or more.</li>
+  <li><b>The key.</b> The first visit earns your own Shadowforge Key at Franclorn's monument. The second visit needs one in the group to get past the West Garrison door.</li>
+</ul>
+
+<h2>The dungeon, entrance at the top</h2>
+<div class="legend">
+  <span><i class="sw v1"></i>visit 1 does a quest here</span>
+  <span><i class="sw v2"></i>visit 2 does a quest here</span>
+  <span><i class="sw d"></i>only if the group goes that way, or only if still open</span>
+  <span><i class="sw t"></i>walked through, nothing to do</span>
+</div>
+<div id="map" class="map"></div>
+<p class="muted" style="font-size:13px;margin-top:10px">A schematic of the order of the rooms, not a drawing of the dungeon. The order comes from a guide page that is itself based on Classic; nobody has checked it in the Forever instance.</p>
+
+<h2>The visits</h2>
+<div id="visits" class="visits"></div>
+
+<h2>What this rests on</h2>
+<ul class="src">
+  <li>Quests, XP, boss levels and the abandon rules: chapters 63 and 69 of the guide, version 2026.12.19.</li>
+  <li>Prerequisites and the two keys (Prison Cell Key from Gerstahn, Shadowforge Key from Dark Iron Legacy): QuestieDB 1.1.11 in the repo, compared on 19 Dec with the 1.1.15 in the game folder for these quests; nothing that matters here differs.</li>
+  <li>Room order, the key doors and the words "arena run" and "lava run": the Warcraft Tavern Blackrock Depths guide (Forever and Classic pages), read 19 Dec 2026. The Forever page says it is based on Classic because the dungeon was not open in the beta.</li>
+  <li>From Classic and unchecked on Forever: the keg trick for Hurley, the Vault's coffers, that Franclorn is seen only as a ghost, that the arena leads to Fineous without a key, that the cells need the Prison Cell Key and whether it stays in your bags between visits.</li>
+  <li>The lines to tell a group are suggestions in ordinary Classic wording, not taken from any source.</li>
+</ul>
+
+<script>
+"use strict";
+
+var ROOMS = [
+  { id:"det",  c:1, r:1, name:"Detention Block", sub:"The prison. You stand in it as you come in.", boss:"High Interrogator Gerstahn 52, Lord Roccor 51, Houndmaster Grebmar 52" },
+  { id:"ring", c:1, r:2, name:"Ring of Law", sub:"The arena, through the prison's east gate.", boss:"Two waves, then one random gladiator, 53-56" },
+  { id:"eg",   c:1, r:3, name:"East Garrison", sub:"Above the arena. The side wing branches off here.", boss:"No boss" },
+  { id:"wg",   c:1, r:4, name:"West Garrison", door:"Shadowforge Key door", sub:"Anvilrage Marshals and Captains, 54-56.", boss:"General Angerforge 57" },
+  { id:"man",  c:1, r:5, name:"The Manufactory", sub:"Golems, 54-56.", boss:"Golem Lord Argelmach 57" },
+  { id:"gg",   c:1, r:6, name:"The Grim Guzzler", sub:"The bar, over the bridge from the Manufactory.", boss:"Ribbly Screwspigot 53, Mistress Nagmara 54, Hurley Blackbreath, Plugger Spazzring and Phalanx 55" },
+  { id:"deep", c:1, r:7, name:"Chamber of Enchantment to the Iron Hall", sub:"With the Summoners' Tomb and the Lyceum on the way.", boss:"Ambassador Flamelash 57, the Seven 55-56, Magmus 57" },
+  { id:"seat", c:1, r:8, name:"The Imperial Seat", sub:"", boss:"Emperor Dagran Thaurissan 59, Princess Moira 58" },
+  { id:"shrine", c:2, r:3, name:"Shrine of Thaurissan", sub:"Round the arena's upper ring from the East Garrison. Franclorn's monument stands here.", boss:"Pyromancer Loregrain 52" },
+  { id:"hall",   c:2, r:4, name:"Hall of Crafting", sub:"Through the Domicile.", boss:"Fineous Darkvire 54, on the winding ramp" },
+  { id:"vault",  c:2, r:5, name:"The Black Vault", sub:"Off the Hall of Crafting's balcony.", boss:"Warder Stilgiss 55-56, Verek 55, Watchman Doomgrip 55" },
+  { id:"city",   c:2, r:6, name:"Shadowforge City", sub:"Over the bridge from the Hall of Crafting.", boss:"Lord Incendius 55, at the Black Anvil" },
+  { id:"hwy",    c:2, r:7, name:"Dark Iron Highway", sub:"Also reached straight from the prison through the Shadowforge Gate (the key, or Lockpicking 250).", boss:"Bael'Gar 54. No quest of yours." }
+];
+var MAIN = ["det","ring","eg","wg","man","gg","deep","seat"];
+var SIDE = ["shrine","hall","vault","city","hwy"];
+
+var R1 = [[1,"req"]], R2 = [[2,"req"]], O2 = [[2,"opt"]];
+var BOTH = [[1,"req"],[2,"req"]];
+var EARLY = [[1,"early"],[2,"req"]];
+var FIN = [[1,"req"],[2,"ifopen"]];
+
+var BEFORE = [
+  { id:"b_pyron", seq:1, runs:R1, t:"Overmaster Pyron", s:"From Jalinda Sprig, Morgan's Vigil. Kill Pyron (52 elite) in the quarry outside the dungeon door, with the group, before you go in." },
+  { id:"b_kharan", seq:2, runs:R1, t:"Kharan Mighthammer", s:"From King Magni, Ironforge. Needs level 50 and Archesonus's two quests handed in." },
+  { id:"b_windsor", seq:3, runs:R1, ony:1, t:"Marshal Windsor", s:"From Marshal Maxwell, Morgan's Vigil, at the end of the delivery chain (Dragonkin Menace, The True Masters, Ragged John)." },
+  { id:"b_dil", seq:4, runs:FIN, t:"Dark Iron Legacy", s:"From Franclorn Forgewright, a spirit inside Blackrock Mountain. Classic shows him only to the dead." },
+  { id:"b_heart", seq:5, runs:EARLY, t:"The Heart of the Mountain", s:"From Maxwort Uberglint, Flame Crest. Needs level 50." },
+  { id:"b_hur", seq:6, runs:R2, t:"Hurley Blackbreath", s:"From Ragnar Thunderbrew, Kharanos. You take it in chapter 63 and carry it until this visit." },
+  { id:"b_rib", seq:7, runs:R2, t:"Ribbly Screwspigot", s:"From Yuka Screwspigot at Flame Crest, on the ride to the mountain." },
+  { id:"b_inc", seq:8, runs:R2, t:"Incendius!", s:"Jalinda Sprig gives it when you hand in Overmaster Pyron." },
+  { id:"b_fate", seq:9, runs:R2, t:"The Fate of the Kingdom", s:"King Magni gives it when you hand in The Bearer of Bad News." },
+  { id:"b_hope", seq:10, runs:R2, ony:1, t:"Abandoned Hope handed in", s:"At Marshal Maxwell after visit 1. Nothing to carry: the Crumpled Up Note cannot drop until this is done." },
+  { id:"b_sfkey", seq:11, runs:R2, t:"A Shadowforge Key in the group", s:"The West Garrison door needs it. Yours if Dark Iron Legacy was handed in on visit 1; otherwise ask before the group forms." },
+  { id:"b_cell", seq:12, runs:R2, t:"The Prison Cell Key", s:"If the one from visit 1 is still in your bags, good. If not, Gerstahn has to die again before Windsor's cell opens." },
+  { id:"b_good", seq:13, runs:O2, t:"The Good Stuff", s:"From Oralius, Morgan's Vigil. 20 Dark Iron Fanny Packs at 6-9% a dwarf: loot what drops, never farm." }
+];
+
+var INSIDE = [
+  { id:"i_packs", seq:1, runs:O2, t:"All run long:", x:"loot the Dark Iron Fanny Packs the dwarves drop (The Good Stuff)." },
+  { id:"i_gerst", room:"det", seq:10, runs:R1, short:"Gerstahn: Prison Cell Key", t:"Kill High Interrogator Gerstahn (52)", x:"for the Prison Cell Key. It opens both cells." },
+  { id:"i_kharan", room:"det", seq:11, runs:R1, xp:8000, short:"Kharan Mighthammer's cell", t:"Kharan Mighthammer's cell:", x:"hand in Kharan Mighthammer, take Kharan's Tale, listen, hand it in, take The Bearer of Bad News." },
+  { id:"i_windsor", room:"det", seq:12, runs:R1, ony:1, xp:5450, short:"Marshal Windsor's cell", t:"Marshal Windsor's cell:", x:"hand in Marshal Windsor, take Abandoned Hope." },
+  { id:"i_note", room:"det", seq:13, runs:R2, ony:1, xp:6200, short:"Crumpled Up Note to Windsor", t:"The prison first:", x:"when A Crumpled Up Note drops, right-click it, hand it to Marshal Windsor in his cell and take A Shred of Hope.", s:"The database lists most Dark Iron dwarves in the dungeon as droppers, with no rate. Without the note the next three Onyxia lines wait for another run." },
+  { id:"i_ring", room:"ring", seq:20, runs:BOTH, path:1, t:"The Ring of Law:", x:"two waves and one gladiator. No quest; the way on opens after it." },
+  { id:"i_fin", room:"hall", seq:30, runs:FIN, short:"Fineous: Ironfel", t:"Kill Fineous Darkvire (54)", x:"for Ironfel. One kill only.", s:"From the East Garrison above the arena, round the ring to the Shrine, then through the Domicile to the Hall of Crafting. No key needed." },
+  { id:"i_mon", room:"shrine", seq:31, runs:FIN, xp:5100, short:"Monument: Dark Iron Legacy", t:"Monument of Franclorn Forgewright:", x:"place Ironfel and hand in Dark Iron Legacy. The reward is the Shadowforge Key." },
+  { id:"i_vault", room:"vault", seq:34, runs:EARLY, short:"Secret Safe: Heart of the Mountain", t:"The Vault:", x:"take the Heart of the Mountain from the Secret Safe.", s:"Classic: open the Relic Coffers with the Dark Keepers' keys, then Watchman Doomgrip (55) comes out and the safe opens after him." },
+  { id:"i_inc", room:"city", seq:36, runs:R2, short:"Lord Incendius", t:"Kill Lord Incendius (55)", x:"at the Black Anvil (Incendius!)." },
+  { id:"i_ang", room:"wg", seq:40, runs:R2, ony:1, short:"Angerforge: Lost Information", t:"Kill General Angerforge (57)", x:"for Marshal Windsor's Lost Information. Needs A Shred of Hope in the log." },
+  { id:"i_arg", room:"man", seq:41, runs:R2, ony:1, short:"Argelmach: Lost Information", t:"Kill Golem Lord Argelmach (57)", x:"for the second piece." },
+  { id:"i_rib", room:"gg", seq:50, runs:R2, short:"Ribbly's Head", t:"Kill Ribbly Screwspigot (53)", x:"for Ribbly's Head. He is friendly until attacked. One kill only." },
+  { id:"i_hur", room:"gg", seq:51, runs:R2, short:"Hurley: Lost Thunderbrew Recipe", t:"Hurley Blackbreath (55):", x:"loot the Lost Thunderbrew Recipe from him or his Cronies. One event only.", s:"Classic: breaking the Thunderbrew Lager kegs brings him out." },
+  { id:"i_emp", room:"seat", seq:70, runs:R2, xp:8050, short:"Emperor, then Moira", t:"Kill Emperor Dagran Thaurissan (59).", x:"Leave Princess Moira alive: hand in The Fate of the Kingdom to her and take The Princess's Surprise." },
+  { id:"i_pillow", seq:75, runs:O2, t:"Chambermaid Pillaclencher's Pillow:", x:"if you see it, loot it and right-click it (Look at the Size of It!).", s:"Its place is not in the data." },
+  { id:"i_jail", room:"det", seq:90, runs:R2, ony:1, xp:6200, short:"Windsor: Jail Break!", t:"Walk back to the prison:", x:"hand in A Shred of Hope to Windsor, take Jail Break! and escort him out alive." }
+];
+
+var AFTER = [
+  { id:"a_yuka", seq:10, runs:R2, xp:2650, t:"Yuka Screwspigot, Flame Crest:", x:"Ribbly Screwspigot." },
+  { id:"a_maxwort", seq:11, runs:EARLY, xp:5650, t:"Maxwort Uberglint, Flame Crest:", x:"The Heart of the Mountain, if you have the Heart." },
+  { id:"a_jal1", seq:20, runs:R1, xp:5100, t:"Jalinda Sprig, Morgan's Vigil:", x:"Overmaster Pyron. Take Incendius!" },
+  { id:"a_jal2", seq:21, runs:R2, xp:5800, t:"Jalinda Sprig, Morgan's Vigil:", x:"Incendius!" },
+  { id:"a_ora", seq:22, runs:O2, xp:5800, t:"Oralius, Morgan's Vigil:", x:"The Good Stuff, only with 20 packs." },
+  { id:"a_max1", seq:23, runs:R1, ony:1, xp:5450, t:"Marshal Maxwell, Morgan's Vigil:", x:"Abandoned Hope. Do not put it off: the note of visit 2 cannot drop before this." },
+  { id:"a_max2", seq:24, runs:R2, ony:1, xp:7750, t:"Marshal Maxwell, Morgan's Vigil:", x:"Jail Break! Take Stormwind Rendezvous (chapter 72)." },
+  { id:"a_evo", seq:30, runs:O2, xp:4700, t:"Evonice Sootsmoker, Thorium Point:", x:"Look at the Size of It!, only with the pillow." },
+  { id:"a_mag1", seq:50, runs:R1, xp:6400, t:"King Magni, Ironforge:", x:"The Bearer of Bad News. Take The Fate of the Kingdom." },
+  { id:"a_mag2", seq:51, runs:R2, xp:9650, t:"King Magni, Ironforge:", x:"The Princess's Surprise." },
+  { id:"a_rag", seq:52, runs:R2, xp:7050, t:"Ragnar Thunderbrew, Kharanos:", x:"Hurley Blackbreath." }
+];
+
+var WRONG = [
+  { runs:R1, x:"No Ironfel from Fineous, or the group leaves out the side wing or the Vault: nothing to abandon. Dark Iron Legacy and The Heart of the Mountain stay in the log for visit 2." },
+  { runs:R1, x:"No Shadowforge Key of your own after this visit: visit 2 needs a key holder in the group." },
+  { runs:R2, x:"No head from Ribbly, or no recipe from Hurley: abandon that quest. The dungeon is not run again for it." },
+  { runs:R2, x:"No Ironfel from Fineous on this visit: abandon Dark Iron Legacy. The group will not do the Vault: abandon The Heart of the Mountain." },
+  { runs:R2, x:"The group cannot kill the Emperor: abandon The Fate of the Kingdom. No re-run." },
+  { runs:R2, x:"Fewer than 20 Dark Iron Fanny Packs: abandon The Good Stuff." },
+  { runs:R2, x:"<b>The Onyxia attunement is the one thing worth another run.</b> No note, a missing piece of Lost Information or a failed escort: keep the quests and go in again. The note can drop on any run once Abandoned Hope is handed in." }
+];
+
+var VISITS = {
+  1: { title:"Visit 1 (chapter 63)", req:"Level 52 or more. A group with a tank and a healer at 52 or more.",
+       lfg:"Enh shaman LFG BRD prison + arena, then Fineous for the Shadowforge Key quest. Short run, no key needed.",
+       say:"I need Pyron outside on the way in, Gerstahn for the cell key, both cells in the prison, then Fineous and the monument in the Shrine. The Vault too if you are up for it.",
+       heads:["Everything here is 51-54 apart from the gladiator (53-56) and the Vault (55-56).",
+              "Groups asking for an \"arena run\" stop at the Ring of Law and reset; a \"lava run\" skips the whole dungeon for the Molten Bridge. Neither does your quests."] },
+  2: { title:"Visit 2 (chapter 69)", req:"Level 56 or more. A tank and a healer at 58 or more; at 54-55 you are the group's low end.",
+       lfg:"Enh shaman LFG BRD full run to Emperor. Need Incendius, Angerforge + Golem Lord for the Onyxia attunement, Ribbly + Hurley in the Guzzler, and the jailbreak at the end.",
+       say:"Can we clear the prison first? I need the Crumpled Up Note and a stop at Windsor before Angerforge. In the Guzzler I need Ribbly and Hurley. Please leave Moira alive at the Emperor, and I need the escort out of the prison at the end.",
+       heads:["Ask about the walk back for the escort before the group forms. It is the step groups most often will not do."] }
+};
+
+function modeOf(item, run){
+  for (var i = 0; i < item.runs.length; i++) if (item.runs[i][0] === run) return item.runs[i][1];
+  return null;
+}
+function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+function byRun(arr, run){
+  return arr.filter(function(it){ return modeOf(it, run); }).sort(function(p, q){ return (p.seq || 0) - (q.seq || 0); });
+}
+function soft(m){ return m === "early" || m === "ifopen"; }
+function esc(s){ return s.replace(/"/g, "&quot;"); }
+
+function renderMap(){
+  var deepest = { 1:{ main:-1, side:-1 }, 2:{ main:-1, side:-1 } };
+  [1,2].forEach(function(run){
+    INSIDE.forEach(function(it){
+      if (!it.room || !modeOf(it, run)) return;
+      var mi = MAIN.indexOf(it.room), si = SIDE.indexOf(it.room);
+      if (mi > deepest[run].main) deepest[run].main = mi;
+      if (si > deepest[run].side) deepest[run].side = si;
+    });
+    if (deepest[run].side >= 0 && deepest[run].main < 2) deepest[run].main = 2;
+  });
+  var html = '<div class="sidehead"><b>Side wing</b>Branches off at the East Garrison. No key needed that way.</div>';
+  ROOMS.forEach(function(room){
+    var isSide = room.c === 2, idx = isSide ? SIDE.indexOf(room.id) : MAIN.indexOf(room.id);
+    var pills = "", chips = "";
+    [1,2].forEach(function(run){
+      var here = INSIDE.filter(function(it){ return it.room === room.id && modeOf(it, run); });
+      var firm = here.some(function(it){ return !soft(modeOf(it, run)) && !it.path; });
+      var maybe = here.some(function(it){ return soft(modeOf(it, run)); });
+      var reach = idx <= (isSide ? deepest[run].side : deepest[run].main);
+      if (firm) pills += '<span class="pill v' + run + ' on">Visit ' + run + '</span>';
+      else if (maybe) pills += '<span class="pill v' + run + ' maybe">Visit ' + run + '</span>';
+      else if (reach) pills += '<span class="pill through">visit ' + run + ' walks through</span>';
+      here.forEach(function(it){
+        if (it.path) return;
+        var m = modeOf(it, run), note = m === "early" ? " <i>if the group goes this way</i>" : m === "ifopen" ? " <i>if still open</i>" : "";
+        chips += '<div class="chip v' + run + (soft(m) ? " soft" : "") + '">' + it.short + (it.ony ? ' <span class="tag ony">Onyxia</span>' : "") + note + '</div>';
+      });
+    });
+    html += '<div class="room' + (idx === 0 ? (isSide ? " branch" : " first") : "") + '" style="--c:' + room.c + ';--r:' + room.r + '">' +
+      (room.door ? '<div class="door">' + room.door + '</div>' : "") +
+      '<div class="top"><span class="name">' + room.name + '</span><span class="pills">' + pills + '</span></div>' +
+      (room.sub ? '<div class="sub">' + room.sub + '</div>' : "") +
+      '<div class="boss">' + room.boss + '</div>' +
+      (chips ? '<div class="chips">' + chips + '</div>' : "") + '</div>';
+  });
+  document.getElementById("map").innerHTML = html;
+}
+
+function line(it, run){
+  var m = modeOf(it, run), key = "brd2:" + run + ":" + it.id, checked = false;
+  try { checked = localStorage.getItem(key) === "1"; } catch (e) {}
+  var tags = "";
+  if (it.ony) tags += '<span class="tag ony">Onyxia</span>';
+  if (m === "early") tags += '<span class="tag cond">only if the group goes that way</span>';
+  if (m === "ifopen") tags += '<span class="tag cond">only if still open</span>';
+  if (m === "opt") tags += '<span class="tag cond">optional</span>';
+  return '<li><label class="item"><input type="checkbox" data-k="' + key + '"' + (checked ? " checked" : "") + '>' +
+    '<span class="t"><b>' + it.t + '</b>' + (it.x ? " " + it.x : "") + tags + (it.s ? '<span class="s">' + it.s + '</span>' : "") + '</span>' +
+    '<span class="xp">' + (it.xp ? fmt(it.xp) + " XP" : "") + '</span></label></li>';
+}
+
+function renderVisits(){
+  var html = "";
+  [1,2].forEach(function(run){
+    var v = VISITS[run], total = 0;
+    INSIDE.concat(AFTER).forEach(function(it){ if (modeOf(it, run) === "req" && it.xp) total += it.xp; });
+    var wrong = WRONG.filter(function(w){ return modeOf(w, run); });
+    html += '<section class="visit v' + run + '"><h2>' + v.title + '</h2><div class="req">' + v.req + '</div>' +
+      '<h3>Tell the group</h3><div class="tell">' +
+        '<div class="lbl">Looking-for-group line</div><div class="line"><q>' + v.lfg + '</q><button type="button" class="copy" data-copy="' + esc(v.lfg) + '">Copy</button></div>' +
+        '<div class="say"><div class="lbl">At the door</div><div class="line"><q>' + v.say + '</q><button type="button" class="copy" data-copy="' + esc(v.say) + '">Copy</button></div></div>' +
+        v.heads.map(function(h){ return '<div class="heads">' + h + '</div>'; }).join("") +
+      '</div>' +
+      '<h3>Before you go in</h3><ul class="list">' + byRun(BEFORE, run).map(function(it){ return line(it, run); }).join("") + '</ul>' +
+      '<h3>Inside, in order</h3><ul class="list">' + byRun(INSIDE, run).map(function(it){ return line(it, run); }).join("") + '</ul>' +
+      '<h3>Hand in afterwards</h3><ul class="list">' + byRun(AFTER, run).map(function(it){ return line(it, run); }).join("") + '</ul>' +
+      '<h3>If it goes wrong</h3><ul class="wrong">' + wrong.map(function(w){ return "<li>" + w.x + "</li>"; }).join("") + '</ul>' +
+      '<div class="total"><span>Quest XP on the plain lines, if everything drops</span><b>' + fmt(total) + '</b></div>' +
+      '<div style="margin-top:8px"><button type="button" class="reset" data-reset="' + run + '">Clear the ticks of visit ' + run + '</button></div>' +
+      '</section>';
+  });
+  document.getElementById("visits").innerHTML = html;
+}
+
+function copyText(text, btn){
+  function done(){ var old = btn.textContent; btn.textContent = "Copied"; setTimeout(function(){ btn.textContent = old; }, 1200); }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); done(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+  else fallback();
+}
+
+document.addEventListener("click", function(ev){
+  var el = ev.target;
+  if (!el.getAttribute) return;
+  if (el.getAttribute("data-copy")) {
+    copyText(el.getAttribute("data-copy"), el);
+  } else if (el.getAttribute("data-reset")) {
+    var run = el.getAttribute("data-reset");
+    Array.prototype.forEach.call(document.querySelectorAll('input[data-k^="brd2:' + run + ':"]'), function(box){
+      box.checked = false;
+      try { localStorage.removeItem(box.getAttribute("data-k")); } catch (e) {}
+    });
+  }
+});
+document.addEventListener("change", function(ev){
+  var k = ev.target.getAttribute && ev.target.getAttribute("data-k");
+  if (!k) return;
+  try { if (ev.target.checked) localStorage.setItem(k, "1"); else localStorage.removeItem(k); } catch (e) {}
+});
+
+renderMap();
+renderVisits();
+</script>
+</body>
+</html>
