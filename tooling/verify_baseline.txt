@@ -52,13 +52,12 @@ tar  40_RivergladesII.lua:38  Farholde Scout [G29.3,45.7] is 21.1 from the neare
 tar  52_SearingGorge.lua:56  Remains of a Paladin (6912) has no spawn in Badlands (no spawn data in the DB at all)
 tar  52_SearingGorge.lua:63  Archaedas (2748) has no spawn in Badlands (no spawn data in the DB at all)
 tar  53_TanarisII.lua:40  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
-tar  63_BurningSteppesBRD.lua:74  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  63_BurningSteppesBRD.lua:86  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  63_BurningSteppesBRD.lua:91  Fineous Darkvire (9056) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:33  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:44  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:45  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  69_BlackrockDepthsII.lua:54  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  63_BurningSteppesBRD.lua:73  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
+tar  63_BurningSteppesBRD.lua:84  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:36  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:47  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:48  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  69_BlackrockDepthsII.lua:64  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  70_BlackmawHold.lua:46  Varrox Bleakhoof (247234) has no spawn in Azshara (no spawn data in the DB at all)
 tar  71_MountHyjalII.lua:24  Deadwood Den Guardian [G23.3,66.5] is 14.7 from the nearest spawn 37.9,68.4
 tar  71_MountHyjalII.lua:76  Deadwood Totemic [G23.3,66.5] is 10.3 from the nearest spawn 33.1,69.8

@@ -7,6 +7,9 @@
 # 6 Dec 2026 (2), QuestieDB 1.1.11: Eye of Mugg 94982 is optional (43); Lifted by Legacy 92101 (75) and its Praise 92102 (78)
 # are out (not offered to a dwarf); Return to Jereman 99670, Power Wash 96301 and Challenger of the Gods 93521 are out (78);
 # Ends Meet 93567 is optional (78). Blackmaw Reclamation 92065 stays in 70 but is conditional in the chapter.
+# 19 Dec 2026 (docs/audit-2026-12-19.md): the Grim Guzzler lies deep in Blackrock Depths, so Ribbly Screwspigot 4136 and
+# Hurley Blackbreath 4126 moved from 63 to 69 (69 visits Dun Morogh, zone 1, for the Kharanos hand-in) and Dark Iron
+# Legacy 3802 from 69 to 63. The kill figures of 63 and 69 are unchanged and unmeasured for the new run shapes.
 start 41.8
 share 0.8
 == 42 Riverglades: pickups and loose ends | wants 42 | zones 16591
@@ -68,7 +71,7 @@ opt: 624 625 2993 626
 == 62 49-50 Alcaz Prison | wants 52 | kill 20000 | zones 440 15 11 267 36 40 1519 16620
 95194 95196 95198 96335 95262 95263 96381 96772 96337 96377 95264
 == 63 49-50 Blackrock Depths I | wants 52 | kill 35000 | zones 1519 46 44 1537 1 51 1584 1585 10074
-3823 3824 3825 3702 3701 3371 3801 4341 4342 4136 4296 4726 4262 4126 4361 4182 4183 4184 4185 4186 4223 4224 4241 4242
+3823 3824 3825 3702 3701 3371 3801 3802 4341 4342 4296 4726 4262 4361 4182 4183 4184 4185 4186 4223 4224 4241 4242
 opt:
 == 64 50-52 Western Plaguelands | wants 53 | zones 1537 28
 5090 5401 5092 5215 5021 5216 5217 5219 5220 5222 5223
@@ -85,8 +88,8 @@ opt: 3374
 == 68 54-55 Mount Hyjal | wants 55 | zones 139 618 616 493
 96833 94479 95568 95569 93747 93759 95611 90487 96796 91754 91755 91770 95766 95320 95318 95319 95378 95379 96435 96321 96131 92612 96209 95006 92008 92594 92009 93773
 opt: 95317 96262 7066 95380 95316
-== 69 55-56 Blackrock Depths II | wants 56 | kill 35000 | zones 618 148 11 46 51 1537 1584 1585 10074
-3802 4362 4123 4263 4363 4264 4282 4322
+== 69 55-56 Blackrock Depths II | wants 56 | kill 35000 | zones 618 148 11 46 51 1537 1 1584 1585 10074
+4136 4126 4362 4123 4263 4363 4264 4282 4322
 opt: 4286 7704
 == 70 55-56 Blackmaw Hold | wants 56 | kill 25000 | zones 1537 267 36 618 16 1657 141 148 16554
 96812 92345 4986 92065 92066 92069 92344 97173
