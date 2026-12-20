@@ -53,6 +53,7 @@ At [TAR11556 Salfa] outside the tunnel mouth, [QT8465] (560 XP). The DB puts thr
 
 [OC]|cffffffffDonova Snowden|r  -  11 units south of the tunnel mouth by the hot springs
 [O]Only if you hold It's a Secret to Everybody: at [TAR9298 Donova Snowden], [QT3908] (5,100 XP + 1g 2s) [G31.3,45.2 Winterspring]
+At [TAR249550 Wennzut Togglespring], about 4 units west of Donova, [QA92094 Rocket Gnomes] (600 XP at the hand-in: his brother Fenwick Togglespring in Mount Hyjal, chapter 71; requires level 52) [G27.7,44.1 Winterspring]
 [OC]|cffffffffDonova's chain - only at level 52|r  -  if you are 51, skip down to "Everlook"; Threat of the Winterfall and the Firewater chain stay closed. Threat of the Winterfall: 5,800 XP, 1g 80s 42c; the Firewater chain, only if the flask drops, two more trips through the tunnel for 17,400 XP and 3g 62s 50c
 At [TAR9298 Donova Snowden], [QA5082 Threat of the Winterfall] (5,800 XP + 1g 80s 42c: 8 Winterfall Pathfinders, 8 Winterfall Den Watchers and 8 Winterfall Totemics) [G31.3,45.2 Winterspring]
 Kill 8 [TAR7442 Winterfall Pathfinder] (53-54), 8 [TAR7441 Winterfall Totemic] (54-55) and 8 [TAR7440 Winterfall Den Watcher] (55-56) in the camp east of Donova (x39-42 y42-45: 9 Pathfinders, 8 Totemics, 1 Den Watcher) and the camp by the tunnel mouth (x30-34 y35-38: 10 Pathfinders, 7 Totemics, 3 Den Watchers). Only four Den Watchers stand in the two camps: kill them, then the rest while they respawn (the respawn time is |cffffcc00unverified|r) [QC5082] [G40.5,43.5 Winterspring]

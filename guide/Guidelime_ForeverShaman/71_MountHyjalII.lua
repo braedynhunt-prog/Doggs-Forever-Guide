@@ -10,6 +10,7 @@ At [TAR11138 Maethrya], |cFFfff8a3Fly to [F Tainted Foothills]|r (the flight poi
 At [TAR257753 Curious Crow], [QT96930] (620 XP) [QA96931 Heading Up the Mountain] (620 XP at the hand-in: touch the Crow Effigy on the bridge above the Cradle of Tranquility and Jereman comes - later in this chapter) [G48.3,85.7 Mount Hyjal]
 
 [OC]|cffffffffWest along the south to Fenwick Togglespring|r  -  about 23 units west (about 800 yards). Keep south of the Bone Pile at 40.8,80.3, where the Awakened Fel Ash Slime (58 elite) stands; Tainted Hyjal Bears and Tainted Grovewalkers (56-57) are on the way. |cFFFF0000Danger:|r the Head Scratcher's walk reaches Fenwick's tree (x24-26 y76.5-77.5): look before you stop
+[O]Only if you hold Rocket Gnomes (from Wennzut Togglespring in Winterspring): at [TAR249549 Fenwick Togglespring], [QT92094] (600 XP) [G25.3,75.9 Mount Hyjal]
 At [TAR249549 Fenwick Togglespring], stuck in his tree, [QA92702 Branch Out] (580 XP: a sturdy branch long enough to reach him) [G25.3,75.9 Mount Hyjal]
 Pick up the Sturdy Tree Branch on the ground [QC92702] [G24.8,77.7 Mount Hyjal]
 At [TAR249549 Fenwick Togglespring], [QT92702] (580 XP) [QA92064 Tree Free] (580 XP: break the branch that holds him) [G25.3,75.9 Mount Hyjal]
@@ -46,6 +47,9 @@ At [TAR264089 Eluneth], [QA90865 Eyes of the Watchers] (6,200 XP + 1g 70s 50c: 8
 At [TAR255009 Veteran of the Third War], [QA92100 Anywhere But Here] (4,650 XP + 1g 27s 88c at the hand-in: his Embroidered Scabbard on the Elderwild overlook) [G20.4,59.3 Mount Hyjal]
 At [TAR244517 Sefira Everbright], [QA92449 Blight No More] (6,200 XP: 3 Forgotten Soldiers and 12 Fleshflay Raveners) [G15.7,54.7 Mount Hyjal]
 At [TAR249968 Hnaz Blunderflame], [QA95027 Feathers in Flight] (6,000 XP: Hyjal Owl Feathers from the owl nests in the south, later in this chapter) [G15.6,50.0 Mount Hyjal]
+[O]At the [TAR265796 Wild Chicken] (level 5, friendly), about 3 units north-west of Hnaz, [QA96601 CLUCK! CLUCK!] (540 XP: bring it something special; requires level 54). How the chicken comes to offer the quest is not in the data: Classic's chicken quest starts by using the /chicken emote on it until it turns friendly, |cffffcc00unverified|r. If it offers nothing, skip the two lines below [G14.4,47.1 Mount Hyjal]
+[O]With CLUCK! CLUCK!: pick the [CI274958,1 Especially Delicious Berries] from the Especially Delicious Berry Bush, 3 units north [G13.5,44.3 Mount Hyjal]
+[O]With the berries: back at the [TAR265796 Wild Chicken], use the /cheer emote on it (the quest text asks for it), then [QT96601] (540 XP) [G14.4,47.1 Mount Hyjal]
 At [TAR248419 Mirt], [QA96674 Ewe Wandered Off] (2,900 XP: 6 Escaped Sheep) [G15.9,52.7 Mount Hyjal]
 Capture 6 [TAR265962 Escaped Sheep] (level 5, friendly; 29 spawns at x9-16 y46-55, thickest round 13.3,50.9) and bring them back (how a sheep is captured is |cffffcc00unverified|r) [QC96674] [G13.3,50.9 Mount Hyjal]
 At [TAR248419 Mirt], [QT96674] (2,900 XP) [G15.9,52.7 Mount Hyjal]
