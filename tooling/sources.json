@@ -56,15 +56,6 @@
    "notes": "Staleness is a proxy, as for wowhead_xp. Forever item stats changed between 24 Sep and 29 Oct for most items spot-checked (e.g. 270256, 271096), so item_tooltips.json is unreliable for scoring. A partial cache (a few test items) still counts as fresh by date; check its item count."
   },
   {
-   "id": "pandaquest_forever",
-   "path": "(not downloaded)",
-   "source": "PandaQuest community addon, Database/Forever/Overrides/Wowhead.lua: Forever quest/NPC data generated from Wowhead (GPL-3, third-party, treat as untrusted)",
-   "local_read": "none, not used by any tool yet",
-   "upstream": {"method": "GET", "url": "https://raw.githubusercontent.com/vem882/pandaquest/main/PandaQuest/Database/Forever/Overrides/Wowhead.lua", "read": "INFO \"empty\" if its quests = {} table is empty; INFO \"HAS DATA (N rewardXP entries)\" if it holds rewardXP entries (comment lines ignored)"},
-   "pull": [],
-   "notes": "Informational only. Empty on 29 Oct 2026. If it fills after launch it is a possible scriptable source of Forever quest XP (rewardXP) and NPC data."
-  },
-  {
    "id": "forever_db",
    "path": "(not downloaded)",
    "source": "salty-max/wow-data community SQLite of Forever data; third-party, treat as untrusted",

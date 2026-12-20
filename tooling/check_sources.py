@@ -129,17 +129,6 @@ def check_item_tooltips(src, latest):
     return 'OK', head, [], []
 
 
-def check_pandaquest(src):
-    text = get_text(src['upstream']['url'])
-    code = '\n'.join(l for l in text.splitlines() if not l.lstrip().startswith('--'))
-    n = len(re.findall(r'\brewardXP\s*=', code))
-    if n:
-        return 'INFO', 'HAS DATA (%d rewardXP entries). %s' % (n, src['notes']), [], []
-    if re.search(r'\bquests\s*=\s*\{\s*\}', code):
-        return 'INFO', 'empty (quests = {}). %s' % src['notes'], [], []
-    return 'INFO', 'quests table is not empty but has no rewardXP entries. %s' % src['notes'], [], []
-
-
 def check_forever_db(src):
     r = max(get_json(src['upstream']['url']), key=lambda x: x['published_at'])
     return 'INFO', 'unused, third-party; newest release %s (%s). %s' % (r['tag_name'], r['published_at'][:10], src['notes']), [], []
@@ -213,7 +202,7 @@ def main():
 
     checks = [('questiedb', check_questiedb), ('client', with_wago(check_client)), ('wowhead_xp', with_wago(check_wowhead)),
               ('item_tooltips', with_wago(check_item_tooltips)), ('trainer_costs', with_wago(check_trainer_costs)), ('drop_rates', with_wago(check_drop_rates)), ('spell_tooltips', with_wago(check_drop_rates)), ('wowhead_quest_links', with_wago(check_drop_rates)), ('forever_db', check_forever_db),
-              ('pandaquest_forever', check_pandaquest), ('probe', check_probe), ('polestar', check_polestar),
+              ('probe', check_probe), ('polestar', check_polestar),
               ('foreverdb_stats', check_page_build), ('wclbox_spells', check_page_build)]
     code = 0
     for sid, fn in checks:

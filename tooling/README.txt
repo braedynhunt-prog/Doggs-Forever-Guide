@@ -256,3 +256,20 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
   check_guide.py       new finding "bracket Guidelime cannot read (the chapter will not load)": Guidelime takes every [..] of a
                        line as a tag and drops the whole chapter on one whose first 3, 2 or 1 characters are not one of its
                        codes. "quest row [12]" in a note had kept chapters 54 and 62 out of the guide list since they were written.
+
+20 Dec 2026 - QuestieDB 1.1.15, client 71542, quest XP for the unplayed zones
+  qdb\                 refreshed to QuestieDB Forever 1.1.15 (release v1.1.15 of github.com/Questie/QuestieDB, published 15 Dec
+                       11:02 UTC, QuestieDB-1.1.15-Forever.zip 8,443,078 bytes, pulled 20 Dec 00:54 local; the same version as the
+                       QuestieDB in his AddOns folder). Contract 5 -> 6, row layouts unchanged (36 / 15 / 7 / 16 columns). Quests +27
+                       (6,133), 1,908 rows changed (1,354 reputation reward only); npc +20 (15,590), 1,175 changed; object +72
+                       (7,567), 364 changed; item +166 (24,144), 1,783 changed. Checked on a scratch mirror before the swap:
+                       check_guide.py identical (27), verify.py 12 new lines, two of them in unplayed chapters (the Fallen
+                       Skyborne of 67:35 and 73:22). 1.1.11 is in git history. Record: docs\audit-2026-12-20.md.
+  client\1.60.1.71542\ the twelve tables for the 17 Dec build; diff in client\README.txt.
+  data\zone_*.json     31 of the 78 zone files re-pulled through Chrome (the zones holding a quest of chapters 67b-82), one
+                       download, one ingest per zone; raw copies in data\browser\zone_<id>_2026-12-20.tsv. No XP or required
+                       level changed on a quest ahead; 73 new rows.
+  sources.json         the pandaquest_forever row is removed (upstream file gone, 404), with check_pandaquest in
+                       check_sources.py.
+  guidelib.py          ALTERNATES: 67b_ShortcutToHyjal.lua = False (standalone, on no chain).
+  baselines            check_guide 27 rows (three renumbered); verify 96 -> 95 rows.
