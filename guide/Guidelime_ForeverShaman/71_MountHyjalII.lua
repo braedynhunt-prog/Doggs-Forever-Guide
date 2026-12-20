@@ -45,7 +45,6 @@ At [TAR260661 Suma Mossmane], [QA93825 Barkbound Blessings] (6,000 XP + 1g 57s 5
 At [TAR264089 Eluneth], [QA90865 Eyes of the Watchers] (6,200 XP + 1g 70s 50c: 8 Watcher's Eyes from the Eternal Sentries) [G18.8,62.0 Mount Hyjal]
 At [TAR255009 Veteran of the Third War], [QA92100 Anywhere But Here] (4,650 XP + 1g 27s 88c at the hand-in: his Embroidered Scabbard on the Elderwild overlook) [G20.4,59.3 Mount Hyjal]
 At [TAR244517 Sefira Everbright], [QA92449 Blight No More] (6,200 XP: 3 Forgotten Soldiers and 12 Fleshflay Raveners) [G15.7,54.7 Mount Hyjal]
-[O]Only if you hold The Western Post (chapter 68's optional chain): at [TAR244517 Sefira Everbright], [QT91881] (600 XP) [G15.7,54.7 Mount Hyjal]
 At [TAR249968 Hnaz Blunderflame], [QA95027 Feathers in Flight] (6,000 XP: Hyjal Owl Feathers from the owl nests in the south, later in this chapter) [G15.6,50.0 Mount Hyjal]
 At [TAR248419 Mirt], [QA96674 Ewe Wandered Off] (2,900 XP: 6 Escaped Sheep) [G15.9,52.7 Mount Hyjal]
 Capture 6 [TAR265962 Escaped Sheep] (level 5, friendly; 29 spawns at x9-16 y46-55, thickest round 13.3,50.9) and bring them back (how a sheep is captured is |cffffcc00unverified|r) [QC96674] [G13.3,50.9 Mount Hyjal]

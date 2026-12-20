@@ -44,13 +44,10 @@ At [TAR248366 Fraxinus], [QT91770] (580 XP) [QA95766 Fine Feathered Friend] (580
 
 [OC]|cffffffffSouth-west: the Curious Crow|r  -  about 5 units west of the outpost
 At [TAR257753 Curious Crow] (friendly), [QT95766] (580 XP) [QA95320 A Curious Question] (600 XP at the hand-in: the imprisoned demon, Felflick) [G48.3,85.7 Mount Hyjal]
-[OC]|cffffcc00Optional: the Curious Crow's chain|r  -  four quests, 22,500 XP and 4g 33s 13c. Its cost: Fel Ash Experimentation Notes at ~39% (about 19 Ashen Acolytes more than Taste of Ash needs), 8 Fel-Slime Ooze from Noxious Slimes at ~36% (about 22 kills where the DB has a single slime point, by Ketharas), 10 pinecones round the Crow, and one more walk from the flight point to the Crow and the Ashen Reign at the end of the chapter. Skip every [O] line of the chain if you do not want it
-[O]At [TAR257753 Curious Crow], [QA95317 Notation, Notation, Notation] (6,000 XP + 1g 57s 50c: 12 Fel Ash Experimentation Notes from Ashen Acolytes) [G48.3,85.7 Mount Hyjal]
 
 [OC]|cffffffffThe Ashen Reign|r  -  about 12 units north, the cult camp at x41-51 y66-80: Ashen Acolytes (56-57, 57 spawn points on Wowhead), Subjugated Assistants (56-57), the four named warlocks (58, normal) and Overseer Myoleth (58 rare) at x49-52 y71-74; the Tainted Grovewalkers (56-57) to the south are friendly to both factions in the DB (|cffffcc00unverified|r). Felflick (56, friendly) stands in the middle of the camp. Under 55: pull at the edge and keep the 58s for full health and mana
 At [TAR263757 Felflick], [QT95320] (600 XP) [QA95318 Taste of Ash] (6,000 XP: 12 Ashen Acolytes) [G48.6,73.5 Mount Hyjal]
 Kill 12 [TAR260422 Ashen Acolyte] (56-57) [QC95318] [G48.0,70.5 Mount Hyjal]
-[O]Kill [TAR260422 Ashen Acolyte] for 12 Fel Ash Experimentation Notes [QC95317] (drop quest, ~39% - budget ~31 kills, Taste of Ash's 12 included) [G48.0,70.5 Mount Hyjal]
 At [TAR263757 Felflick], [QT95318] (6,000 XP) [QA95319 Crystalline Collection] (6,000 XP: 8 Fel-Slime Crystals and 1 Pristine Fel-Slime Crystal) [G48.6,73.5 Mount Hyjal]
 Collect 8 Fel-Slime Crystals from the Crystallized Fel-Slime south of the camp (21 points at x41-48 y73-86) [CI274412,8] [G44.8,79.2 Mount Hyjal]
 Take the Pristine Fel-Slime Crystal from the Pristine Crystallized Fel-Slime (one point) [CI268990,1] [G48.1,82.6 Mount Hyjal]
@@ -66,12 +63,8 @@ At the Bone Pile near the slime pools, about 10 units south-west, [QT96435] (620
 [O]The elite stands awake on the pile and you cannot reach it: abandon A Fitting End [QS96435] [G40.8,80.3 Mount Hyjal]
 At [TAR278305 Velician] (a Wild God, friendly), about 4 units west, [QA96321 The Dying God] (620 XP at the hand-in: the Faintly Glowing Staff to the Curious Crow) [G36.7,78.2 Mount Hyjal]
 At [TAR257753 Curious Crow], about 12 units east, [QT96321] (620 XP) [QA96131 An Oldstone But An Old Friend] (620 XP at the hand-in: Ketharas) [G48.3,85.7 Mount Hyjal]
-[O]Only with the 12 notes: at [TAR257753 Curious Crow], [QT95317] (6,000 XP + 1g 57s 50c) [QA95380 A Prolific Source] (6,000 XP: 8 Fel-Slime Ooze) [QA96262 Prickly Pinecones] (4,500 XP: 10 Prickly Pinecones) [G48.3,85.7 Mount Hyjal]
-[O]Collect 10 Prickly Pinecones under the healthy trees round the Crow (12 points at x40-52 y82-90) [QC96262] [G46.7,86.2 Mount Hyjal]
-[O]At [TAR257753 Curious Crow], [QT96262] (4,500 XP + 1g 18s 13c) [G48.3,85.7 Mount Hyjal]
 
 [OC]|cffffffffBack east to Ketharas|r  -  about 25 units east along the south of the foothills
-[O]Kill [TAR243509 Noxious Slime] (56-57) for 8 Fel-Slime Ooze [QC95380] (drop quest, ~36% - budget ~22 kills; the DB has a single Noxious Slime point, here by Ketharas, and no spread: if they are not here or round the slime pools of the Ashen Reign, leave it - the abandon line follows the flight back) [G71.0,77.5 Mount Hyjal]
 At [TAR256222 Ketharas], [QT96131] (620 XP) [QA92612 Aid from Moonglade] (620 XP at the hand-in: Dendrite Starblaze in Nighthaven, Moonglade) [G73.3,81.9 Mount Hyjal]
 |cFFfff8a3Hearth to [H Everlook]|r (on cooldown: Astral Recall uses the same bind, or fly from Bluebell for 10s 20c) [G73.3,81.9 Mount Hyjal]
 
@@ -89,12 +82,8 @@ At [TAR10897 Sindrayl], |cFFfff8a3Fly to [F Everlook]|r (10s 20c) [G48.1,67.3 Mo
 At [TAR228216 Nami], [QT92008] (2,900 XP) [QA92009 Crate Expectations] (5,800 XP at the hand-in: the crate to Kaylaena) [G61.3,36.9 Winterspring]
 At [TAR11138 Maethrya], |cFFfff8a3Fly to [F Tainted Foothills]|r (3s 30c) [G62.3,36.6 Winterspring]
 
-[OC]|cffffffffBack in the foothills|r  -  about 23 units north-north-east from the flight point to Kaylaena, then the Crow's chain if you are doing it, then Ketharas
+[OC]|cffffffffBack in the foothills|r  -  about 23 units north-north-east from the flight point to Kaylaena, then Ketharas
 At [TAR249235 Kaylaena Springwhisper], [QT92594] (4,350 XP + 1g 25s 42c) [QT92009] (5,800 XP + 1g 45s) [QA92011 Rubble Rummage] (6,200 XP at the hand-in: scrap from the old Horde base in Dae'gun, chapter 78) [G60.1,61.2 Mount Hyjal]
-[O]No 8 Fel-Slime Ooze: abandon A Prolific Source [QS95380] and skip the Crow lines below [G60.1,61.2 Mount Hyjal]
-[O]Only with 8 Fel-Slime Ooze: at [TAR257753 Curious Crow], about 27 units south-west, [QT95380] (6,000 XP + 1g 57s 50c) [QA95316 The Experimental Method] (6,000 XP: destroy the Ashen Reign workstations with the pinecones) [G48.3,85.7 Mount Hyjal]
-[O]Use the [UI273323 Slimy Pinecone] on the Ashen Reign workstations in the cult camp [QC95316] (the workstations have no position in the data, |cffffcc00unverified|r) [G46.5,71.0 Mount Hyjal]
-[O]At [TAR257753 Curious Crow], [QT95316] (6,000 XP) [QA91881 The Western Post] (600 XP at the hand-in: Sefira Everbright at Elderwild, chapter 71) [G48.3,85.7 Mount Hyjal]
 At [TAR256222 Ketharas], [QT93773] (3,100 XP) [QA96930 The Capricious Corvid] (620 XP at the hand-in: the Curious Crow, chapter 71) [QA92171 Taking to New Heights] (620 XP at the hand-in: Skylord Omnuron at the Shrine of Aviana, chapter 71) [G73.3,81.9 Mount Hyjal]
 |cFFfff8a3Hearth to [H Everlook]|r (on cooldown: Astral Recall uses the same bind, or fly from Bluebell for 10s 20c) [G73.3,81.9 Mount Hyjal]
 

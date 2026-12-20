@@ -1,6 +1,6 @@
 Guidelime.registerGuide([[
 [N 55-56 Blackmaw Hold]
-[D Forever Shaman 30-60 (Braedyn)\\Blackmaw Hold, new on Forever, in one run from Ironforge: the Southshore flight to the Dalaran crater (Thicker Than Water, Archmage Timear's Blackmaw Magic), the hearth to Everlook and the direct flight to Talrendis Point (Commander Truesong), Darnassus (the Glyphed Oaken Branch, Mathrengyl Bearwalker's root caps), then Ogtinc, Ekkal and Ursolan in Azshara and the run; back by Darnassus, the Auberdine boat to Southshore and the crater, and the hearth to Everlook.]
+[D Forever Shaman 30-60 (Braedyn)\\Blackmaw Hold, new on Forever, in one run from Ironforge: the Southshore flight to the Dalaran crater (Thicker Than Water, Archmage Timear's Blackmaw Magic), the hearth to Everlook and the direct flight to Talrendis Point (Commander Truesong), Darnassus (the Glyphed Oaken Branch if you hold it, Mathrengyl Bearwalker's root caps), then Ogtinc, Ekkal and Ursolan in Azshara and the run; back by Darnassus, the Auberdine boat to Southshore and the crater, and the hearth to Everlook.]
 [GA Alliance]
 [OC]|cffffffffLevel check|r  -  this chapter wants level 56. Nothing inside Blackmaw Hold has a level in the data; the Blackmaw and Legashi elites outside its door are 55-57, its quests are level 55-60 and its boss loot requires 52-57, so expect a 56-57 dungeon (|cffffcc00unverified|r). Every pickup is open at 55: Blackmaw Pouches needs 55, Blackmaw Magic 52, the Ursolan quests and A Lost Memento 47, the rest 45; under 55 (not expected) Ekkal will not offer Blackmaw Pouches: skip its lines. At 55 you are the low end of the group: look for one with a tank and a healer at 57 or more. If the group cannot take a boss, abandon its quest after the run: one run, never a re-run. Short of 56 and no such group: one more Blackrock Depths run with a group (chapter 63's first run or chapter 69's full run) is worth about 35,000 XP in kills, about a fifth of a level - your choice, not a step
 At [TAR1573 Gryth Thurden], about 18 units east of the High Seat, |cFFfff8a3Fly to [F Southshore]|r (3s 30c, a direct flight) [G55.5,47.7 Ironforge]
@@ -18,7 +18,8 @@ At [TAR239822 Commander Truesong], [QA92345 Beneath Nordrassil] (560 XP at the h
 At [TAR12577 Jarrodenus], |cFFfff8a3Fly to [F Rut'theran Village]|r (7s 30c; no direct path in the flight table, the game routes it through Auberdine) [G11.9,77.6 Azshara]
 
 [OC]|cffffffffDarnassus|r  -  through the portal in Rut'theran Village (its position is not in the data) and north through the city to the Cenarion Enclave
-At [TAR4217 Mathrengyl Bearwalker] in the Cenarion Enclave, [QT92345] (560 XP) [QT4986] (5,800 XP) [G35.4,8.4 Darnassus]
+At [TAR4217 Mathrengyl Bearwalker] in the Cenarion Enclave, [QT92345] (560 XP) [G35.4,8.4 Darnassus]
+[O]Only if you hold Glyphed Oaken Branch: at [TAR4217 Mathrengyl Bearwalker], [QT4986] (5,800 XP) [G35.4,8.4 Darnassus]
 At [TAR4217 Mathrengyl Bearwalker], [QA92344 Get to the Roots of It] (5,650 XP + 1g 34s 19c at the hand-in, requires level 45: 10 Nordrassil Root Caps in Blackmaw Hold) [G35.4,8.4 Darnassus]
 [OC]Back through the portal to Rut'theran Village
 At [TAR3838 Vesprystus], |cFFfff8a3Fly to [F Talrendis Point]|r (7s 30c, through Auberdine) [G58.4,94.0 Teldrassil]

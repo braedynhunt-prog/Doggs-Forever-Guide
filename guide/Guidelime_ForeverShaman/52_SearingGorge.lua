@@ -2,7 +2,7 @@ Guidelime.registerGuide([[
 [N 44-46 Searing Gorge]
 [D Forever Shaman 30-60 (Braedyn)\\The eastern trip at 45: Tiara of the Deep to Tabetha, the Menethil boat, The Witch Doctor's Head at the Dalaran crater, Nekrum's Medallion and the Divination at Nethergarde Keep, the second Uldaman run on the way only if a chain opened in chapter 39e, then the Searing Gorge by the Badlands road (Dorius, the outhouse, the Thorium Brotherhood board and Hansel's three hunts) and the Explorers' League in Ironforge.]
 [GA Alliance]
-[OC]|cffffffffLevel check|r  -  this chapter wants level 45: the Thorium Brotherhood board and Hansel's quests (7729, 7723, 7724, 7727, 7722) and the four Explorers' League pickups (2963, 3448, 3450, 3451) cannot be accepted below 45; their mobs are 45-49. The hand-ins on the way (Tabetha, the crater, Nethergarde) and the Gorge quests that need 40-43 (Dorius, Caught!, Kalaran) come first. Still 44 at Thorium Point: kill Dark Iron Slavers (45-46) on the Cauldron's north rim until 45 (they count for the board quest once you have it, and the Outhouse Key can drop from them). Never accept a pickup under its level. Short of the level: one more dungeon run with a group (Zul'Farrak from 44; Krol'dok Stronghold or Uldaman before that) is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
+[OC]|cffffffffLevel check|r  -  this chapter wants level 45: the Thorium Brotherhood board and Hansel's quests (7729, 7723, 7724, 7727, 7722) and the four Explorers' League pickups (2963, 3448, 3450, 3451) cannot be accepted below 45; their mobs are 45-49. The hand-ins on the way (Tabetha, the crater, Nethergarde) and the Gorge quests that need 40-43 (Dorius, Caught!, Velarok) come first. Still 44 at Thorium Point: kill Dark Iron Slavers (45-46) on the Cauldron's north rim until 45 (they count for the board quest once you have it, and the Outhouse Key can drop from them). Never accept a pickup under its level. Short of the level: one more dungeon run with a group (Zul'Farrak from 44; Krol'dok Stronghold or Uldaman before that) is worth about 15,000-20,000 XP in kills, about a sixth of a level - your choice, not a step
 
 [OC]|cffffffffTheramore and Tabetha|r  -  flight to Theramore, Tabetha, then the boat
 At [TAR7823 Bera Stonehammer], |cFFfff8a3Fly to [F Theramore]|r [G51.0,29.3 Tanaris]
@@ -76,22 +76,22 @@ At the Wooden Outhouse, [QT4449] (3,900 XP) [G65.6,62.2 Searing Gorge]
 At [TAR8284 Dorius Stonetender], start the escort and follow him north (his path and any ambush are not in the data; Classic: he is ambushed and dies and leaves the letter, unverified). Dark Iron Kidnappers (42-45) stand on the way at 67-70,32-36 [QC3367] [G63.9,61.0 Searing Gorge]
 Click the Singed Letter, [QT3367] (4,400 XP) [QA3368 Suntara Stones] (4,400 XP at Curator Thorius in Ironforge, end of this chapter) [G74.5,19.3 Searing Gorge]
 
-[OC]|cffffffffThorium Point|r  -  west across the Gorge, about 37 units; the flight point, then Kalaran's tale. Kalaran's quest is the only one of his chain this guide takes
+[OC]|cffffffffThorium Point|r  -  west across the Gorge, about 37 units; the flight point, then Velarok's tale. Velarok's quest is the only one of his chain this guide takes
 Ride west to Thorium Point; at [TAR2941 Lanie Reed], get the [P Thorium Point] flight path [G37.9,30.9 Searing Gorge]
-At [TAR8479 Kalaran Windblade] on the Cauldron's west lip (Slave Workers, Slavers and Taskmasters within 2 units; a Dark Iron Sentry, 48 elite, about 3 units off), [QA3441 Divine Retribution] (440 XP: listen to his story) [G39.1,39.0 Searing Gorge]
-Listen to [TAR8479 Kalaran Windblade]'s story [QC3441] [G39.1,39.0 Searing Gorge]
-At [TAR8479 Kalaran Windblade], [QT3441] (440 XP) [G39.1,39.0 Searing Gorge]
+At [TAR8479 Velarok Windblade] on the Cauldron's west lip (Slave Workers, Slavers and Taskmasters within 2 units; a Dark Iron Sentry, 48 elite, about 3 units off), [QA3441 Divine Retribution] (440 XP: listen to his story) [G39.1,39.0 Searing Gorge]
+Listen to [TAR8479 Velarok Windblade]'s story [QC3441] [G39.1,39.0 Searing Gorge]
+At [TAR8479 Velarok Windblade], [QT3441] (440 XP) [G39.1,39.0 Searing Gorge]
 
 [OC]|cffffffffLevel 45|r  -  45 now? If not, kill [TAR5844 Dark Iron Slaver] (45-46) on the Cauldron's north rim (about 43,43) until you are; the board and Hansel's quests below all need 45
 Click the Wanted/Missing/Lost & Found board, [QA7729 JOB OPPORTUNITY: Culling the Competition] (4,400 XP + 1g 18s 50c at Taskmaster Scrange: 15 Dark Iron Slavers and 15 Dark Iron Taskmasters) [G37.6,26.5 Searing Gorge]
-At [TAR14627 Hansel Heavyhands], [QA7723 Curse These Fat Fingers] (4,550 XP + 70s: 20 Heavy War Golems) [QA7724 Fiery Menace!] (4,550 XP + 70s: 20 Greater Lava Spiders) [QA7727 Incendosaurs? Whateverosaur is More Like It] (4,550 XP + 70s: 20 Incendosaurs) [G38.6,27.8 Searing Gorge]
+At [TAR14627 Hansel Heavyhands], [QA7723 Curse These Fat Fingers] (4,550 XP + 70s: 20 Heavy War Golems) [QA7724 Fiery Menace!] (4,550 XP + 70s: 20 Searing Lava Spiders) [QA7727 Incendosaurs? Whateverosaur is More Like It] (4,550 XP + 70s: 20 Incendosaurs) [G38.6,27.8 Searing Gorge]
 At [TAR14624 Master Smith Burninate], [QA7722 What the Flux?] (4,700 XP + 1g 4s 13c: the Secret Plans: Fiery Flux in the Slag Pit) [G38.8,28.5 Searing Gorge]
 
 [OC]|cffffffffThe Cauldron|r  -  lowest mobs first. None of the quest mobs is elite, but Dark Iron Sentries (48 elite, six of them) walk among the Slavers and Taskmasters (x34-49 y35-62): keep clear of them
 Kill 15 [TAR5844 Dark Iron Slaver] (45-46) and 15 [TAR5846 Dark Iron Taskmaster] (47-48) round the Cauldron [QC7729] [G42.8,42.8 Searing Gorge]
 Keep killing [TAR5844 Dark Iron Slaver] and Taskmasters until the Grimesilt Outhouse Key drops (5.1% a kill - budget ~20 kills, covered by the 30 above; the Kidnappers, Lookouts and Steamsmiths drop it too), then use the [UI11818 Grimesilt Outhouse Key] to start [QA4451 The Key to Freedom] (5,250 XP at the Wooden Outhouse) [G42.8,42.8 Searing Gorge]
 Kill 20 [TAR5854 Heavy War Golem] (47-49) round the Cauldron [QC7723] [G40.8,49.2 Searing Gorge]
-Kill 20 [TAR5858 Greater Lava Spider] (47-49) on the west and south-west plateaus [QC7724] [G29.5,59.2 Searing Gorge]
+Kill 20 [TAR5858 Searing Lava Spider] (47-49) on the west and south-west plateaus [QC7724] [G29.5,59.2 Searing Gorge]
 Down in the Slag Pit, kill 20 [TAR9318 Incendosaur] (47-49; only 13 spawns, expect to wait on respawns) [QC7727] [G48.4,28.0 Searing Gorge]
 Loot the Secret Plans: Fiery Flux in the Slag Pit [QC7722]. |cFFFF0000Danger:|r Overseer Maltorius (50 elite) and a Dark Iron Sentry (48 elite) stand beside the plans in the DB, and Slave Master Blackheart (50, rare) 2 units off: take the plans when Maltorius is turned away or pulled off by someone else (unverified) [G40.5,35.7 Searing Gorge]
 

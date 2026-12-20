@@ -21,7 +21,8 @@ At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Light's Hope Chapel]|r (10s 20c,
 At [TAR11035 Betina Bigglezink], [QA5529 Plagued Hatchlings] (6,200 XP + 2g 11s 75c at the hand-in, requires level 55: 20 Plagued Hatchlings in Scholomance) [G71.7,49.9 Eastern Plaguelands]
 At [TAR12617 Khaelyn Steelwing], |cFFfff8a3Fly to [F Chillwind Camp]|r (10s 20c, a direct path) [G71.8,49.6 Eastern Plaguelands]
 
-[OC]|cffffffffChillwind Camp|r  -  Valorfist, Arbington and Weldon Barov stand within a unit of each other, beside the flight master
+[OC]|cffffffffChillwind Camp|r  -  Valorfist, Arbington and Weldon Barov stand within a unit of each other, beside the flight master; Pureheart stands 1.5 units north of it
+[O]Only if you hold The Everlook Report: at [TAR10840 Argent Officer Pureheart], [QT6028] (2,550 XP + 40s) [G43.0,83.6 Western Plaguelands]
 At [TAR10838 Commander Ashlam Valorfist], [QA5097 All Along the Watchtowers] (5,800 XP + 1g 80s 42c at the hand-in, requires level 50: mark the four Andorhal towers with the Beacon Torch) [G42.7,84.0 Western Plaguelands]
 At [TAR11023 Weldon Barov] (60 elite, friendly), [QA5343 Barov Family Fortune] (6,600 XP + 2g 88s at the hand-in, requires level 52: the four deeds of the Barov fortune in Scholomance) [G43.5,83.7 Western Plaguelands]
 

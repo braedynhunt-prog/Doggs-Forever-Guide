@@ -74,7 +74,7 @@ At [TAR6019 Hornizz Brimbuzzle] on the west side of the Kodo Graveyard, [QT6132]
 
 [OC]|cffffffffThe Valley of Spears|r  -  far south-east. Undead Ravagers (37-38; Wowhead says up to 45) and Outcast Necromancers (39-40) share the valley (x58-65 y82-92). 30 kills on 26 spawns: the camp respawns while you work the magnets
 Kill [TAR11561 Undead Ravager], 30 in all [QC261] [G63.3,88.6 Desolace]
-Place the [UI15848 Crate of Ghost Magnets] at 63.7,91.9 and kill the [TAR11560 Magrami Spectre] it draws until you have 8 Ghost-o-plasm (100%) [QC6134] [G64.2,91.6 Desolace]
+Place the [UI15848 Crate of Ghost Magnets] at 63.7,91.9 and kill the [TAR11560 Centaur Spectre] it draws until you have 8 Ghost-o-plasm (100%) [QC6134] [G64.2,91.6 Desolace]
 At [TAR6019 Hornizz Brimbuzzle], [QT6134] [G47.8,61.8 Desolace]
 [OC]If you missed Gizelton Caravan (5943) on the first pass, this is the second chance at the caravan's southern stop (45.4,75.3)
 At [TAR11438 Bibbly F'utzbuckle], [QT5501] [QT79229] [QA79235 On the Lam] (1,550 XP on hand-in: find one of the Desolace marauders - Tokal in Booty Bay, carried to chapter 37) [G62.3,39.0 Desolace]

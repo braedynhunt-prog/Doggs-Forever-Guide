@@ -10,11 +10,9 @@ At [TAR11138 Maethrya], |cFFfff8a3Fly to [F Summit of Eternity]|r (you took the 
 [OC]|cffffffffThe Summit of Eternity|r  -  every giver stands within about 5 units of the flight master. The camp guards (Hyjal Sentinels, 60 elite, and Hyjal Protectors 55) carry no faction in the DB; that they are friendly is |cffffcc00unverified|r. Wowhead also lists a few Blackthorne Cultist and Adept spawns inside the camp (x69-71 y47-51): look before you dismount
 At [TAR40833 Tiala Whitemane], [QA93407 A Thorn in the Paw] (6,600 XP + 2g 33s, requires level 57: 18 Thorn Seeds from the Thorn Bushes in the cult ground) [G68.8,50.6 Mount Hyjal]
 At [TAR254915 Thisalee Crow], [QA93584 Cult Closure] (6,600 XP + 2g 43s: 10 Blackthorne Cultists and 10 Blackthorne Adepts, done at the end of the chapter) [G69.0,50.0 Mount Hyjal]
-[O]At [TAR264795 Marn Euhorn], [QA92017 Cleansing Winds] (4,800 XP + 1g 59s 56c: 5 Grand Hippogryph Feathers from Mountain Squallclimbers, ~43%, and 3 Oily Chimaera Hair from Wildbreath Chimaeroks, ~46% - drop quest, ~19 kills; it opens Rootwork and Arch Absolution, 3,300 XP each) [G68.3,46.7 Mount Hyjal]
 At [TAR243815 Sebelia], [QA93197 Mending Communications] (3,100 XP at the hand-in: the mail parcels to Innkeeper Vizzie in Everlook, the last stop of this chapter) [G70.9,51.5 Mount Hyjal]
 
 [OC]|cffffffffWest past Dae'gun|r  -  about 28 units west along the south edge of Dae'gun (y 46-49), past Renalard at 60.0,49.4, to the Cradle of Tranquility (the road is |cffffcc00unverified|r). Calcified Excrement for Rubble Rummage lies on this edge (49.0,44.0, 52.0,47.6, 53.0,46.3, 56.5,46.3, 59.8,44.0, 60.2,46.5, 61.8,47.5): loot what you pass. Wildbreath Chimaeroks (58-59, normal) roam the whole zone
-[O]With Cleansing Winds: kill the [TAR249490 Wildbreath Chimaerok] you meet on the chapter's paths for 3 Oily Chimaera Hair [CI274288,3] (~46% - drop quest, budget ~7 kills; 256 spawn points from x17 to x83) [G54.1,45.8 Mount Hyjal]
 Unsealing Blackthorne Pact (from Master Mathias Shaw in chapter 72): at [TAR249234 Johun "Punchy" Dillas], at the north edge of the Cradle, [QT96676] (8,050 XP) [G43.9,37.8 Mount Hyjal]
 At [TAR249052 Witherbeard], [QA95793 Stemming the Demon Tide] (6,400 XP + 2g 5s 56c: 12 Felguard Sentinels) [G43.7,31.9 Mount Hyjal]
 [OC]|cFFFF0000Danger:|r Yashiro stands inside the ground of Jezerelle the Swaying (61 rare elite, 10 spawn points at x46-50 y30-34): come in from the west and leave the same way
@@ -26,13 +24,6 @@ Kill 12 [TAR249229 Felguard Sentinel] in and round the west block [QC95793] [G50
 Collect 8 Abandoned Supplies from the crates (19 spawn points: 6 at x49-52 y35-38 and one at 49.5,31.7 in the west block, the rest at x53-60 y31-44) [QC96971] [G50.0,37.3 Mount Hyjal]
 Collect 5 Frayed Wire from the Tangles of Wire, 5 Warped Metal Scrap from the Tarnished Shield Domes and Rusting Metal Chunks, and 5 Calcified Excrement [QC92011]. The west block holds 6 wire tangles and 13 scrap objects (x48-52 y30-42) and 2 excrement (46.6,34.5 and 47.6,35.4); more excrement lies on the south edge (above) and the north edge (x55-60 y26-29). Items per object are |cffffcc00unverified|r [G49.4,32.3 Mount Hyjal]
 
-[OC]|cffffffffMaerion (optional)|r  -  only with Demon Hunter's Hunter, or for Maerion's Misery. Maerion Thaelemaches stands in the north-east at 63.4,26.1, about 16 units from the west block, inside Doomguard Xarkul's ground (61 elite, x57-65 y26-38); the north edge (x59-61 y24-27) has the fewest elites in Dae'gun and a few Felguard Sentinels
-[O]At [TAR267097 Maerion Thaelemaches], [QA97009 Maerion's Misery] (6,400 XP + 1g 84s: 12 Felhound Spikes from Defiling Hounds, ~35% - drop quest, ~34 kills) [G63.4,26.1 Mount Hyjal]
-[O]Kill [TAR249230 Defiling Hound] (58-59) for 12 Felhound Spikes [QC97009] (~35% - budget ~34 kills; the DB knows one spawn, 64.4,35.4, in the Legion Hulk's ground: where the others walk is not in the data) [G64.4,35.4 Mount Hyjal]
-[O]At [TAR267097 Maerion Thaelemaches], [QT97009] (6,400 XP + 1g 84s) [QA97010 Blind Vengeance] (3,200 XP: throw an Explosive Runeshard from the top of the Horde Mage Tower) [G63.4,26.1 Mount Hyjal]
-[O]Climb the Horde Mage Tower, about 12 units south-west of Maerion and 4 units east of Yashiro (the data puts it at the Dae'gun Horde Tower of Avalanche of Corruption), and throw an Explosive Runeshard from its top [QC97010]. |cFFFF0000Danger:|r it stands in the middle of the Doomguards (58-59 elite) [G53.2,32.7 Mount Hyjal]
-[O]At [TAR267097 Maerion Thaelemaches], [QT97010] (3,200 XP) [G63.4,26.1 Mount Hyjal]
-
 [OC]|cffffffffThe bonfires and back to Yashiro|r
 Light the South Bonfire and the Southeast Bonfire [QC96959]. They are not in the data: by their names they stand on the south and south-east side of the ruins (|cffffcc00unverified|r) - look along the south edge from 52,46 to 60,46, where the Doomguards reach down to y 46 [G56.8,44.0 Mount Hyjal]
 At [TAR267121 Yashiro], [QT96959] (3,200 XP) [G49.3,32.6 Mount Hyjal]
@@ -42,7 +33,6 @@ At [TAR249052 Witherbeard], [QT95793] (6,400 XP + 2g 5s 56c) [G43.7,31.9 Mount H
 At [TAR267109 Galvinquam Leafsyre], [QA96979 Sacred Refreshment] (1,500 XP, requires level 56: fill his drinking gourd at "the waterfall ahead") [G32.9,54.4 Mount Hyjal]
 Fill Galvinquam's Drinking Gourd at the waterfall beside Jereman, about 13 units north-east of Galvinquam [QC96979] [G41.5,45.0 Mount Hyjal]
 At [TAR267109 Galvinquam Leafsyre], [QT96979] (1,500 XP) [QA96991 Trail Assist] (4,800 XP at the hand-in: Galvinquam's Belongings to Marn Euhorn at the summit) [G32.9,54.4 Mount Hyjal]
-[O]With Cleansing Winds: kill [TAR249491 Mountain Squallclimber] (58-59) for 5 Grand Hippogryph Feathers [CI274287,5] (~43% - drop quest, budget ~12 kills; the DB knows one spawn, 36.5,66.8, 12 units south of Galvinquam: where the rest fly is not in the data) [G36.5,66.8 Mount Hyjal]
 
 [OC]|cffffffffMourning's Rest and Elderwild|r  -  the Veteran stands 6 units west of Galvinquam by the broken cannon, Sefira 12 units further west in Elderwild; the straight line crosses Mourning's Rest (x18-29 y45-63). |cFFFF0000Danger:|r the Spectral Frostwyrm (61 elite, 27 spawn points at x22-32 y45-59) and the Death Wailer (61 rare elite, 57 points over x15-37 y45-74) walk the ruin; the Fleshflay Raveners, Forgotten Soldiers and Eternal Sentries there are 57-58, normal
 Praise (93551, from Lake Everstill in chapter 72): at the [TAR265375 Veteran of the Third War] by the broken cannon, [QT93551] (6,200 XP) [G27.5,50.9 Mount Hyjal]
@@ -57,8 +47,6 @@ At [TAR244517 Sefira Everbright], [QT92591] (6,400 XP) [QA91688 To the Summit of
 At [TAR259695 Renalard], [QT96971] (4,800 XP + 1g 38s) [G60.0,49.4 Mount Hyjal]
 At [TAR254915 Thisalee Crow], [QT91688] (640 XP + 9s) [G69.0,50.0 Mount Hyjal]
 At [TAR264795 Marn Euhorn], [QT96991] (4,800 XP + 1g 38s) [G68.3,46.7 Mount Hyjal]
-[O]Only with 5 feathers and 3 hair: at [TAR264795 Marn Euhorn], [QT92017] (4,800 XP + 1g 59s 56c) [QA92016 Rootwork] (3,300 XP: examine the roots of Nordrassil in the Well of Eternity) [QA96302 Arch Absolution] (3,300 XP: ward the air round Archimonde's remains with Marn's incense) [G68.3,46.7 Mount Hyjal]
-[O]Cleansing Winds is not complete: abandon it [QS92017] [G68.3,46.7 Mount Hyjal]
 
 [OC]|cffffffffThe Blackthorne cult|r  -  north of the camp, x68-85 y22-50: Blackthorne Cultists and Adepts (60, normal; 142 and 117 Wowhead spawn points) and 27 Thorn Bushes at x72-80 y35-45. |cFFFF0000Danger:|r the densest elite ground of the zone: Blackthorne Priests (60 elite, 107 points, x68-82 y22-48) and Blackthorne Couriers (60 elite, 112 points, x69-85 y26-48) stand among the cultists everywhere; Ve'han Talongrasp (60 elite) round the Bookshelf at x74-78 y31-38; Ghansurok (61 elite) in the north at x69-73 y21-29; a Blackthorne Outrunner (60 elite) at 70.8,34.6. The thorn bushes with the fewest elites near them are the outer ones (71.8,38.6, 78.0,40.7 and 79.5,36.4); pull the cultists one at a time towards the camp. A second player makes this leg much safer
 Loot 18 Thorn Seeds from the Thorn Bushes (27 spawn points at x72-80 y35-45; seeds per bush |cffffcc00unverified|r) [QC93407] [G74.6,39.8 Mount Hyjal]
@@ -70,12 +58,9 @@ At [TAR254915 Thisalee Crow], [QT93584] (6,600 XP + 2g 43s) [QA96303 Memory Mist
 Plant thorn seeds near the inn, the storage tower and the group of trees of the camp (the inn is Sebelia's; the tower and the trees are not in the data) [QC93547] [G70.9,51.5 Mount Hyjal]
 At [TAR40833 Tiala Whitemane], [QT93547] (1,650 XP + 23s) [G68.8,50.6 Mount Hyjal]
 Reactivate the Northern, Western and Southern Sentinel Stones round the cult ground [QC93127]. They are not in the data: the quest text puts them north, west and south of the cultists (|cffffcc00unverified|r), with the elites of the Danger line above between them [G74.6,39.8 Mount Hyjal]
-Use the [UI273857 Enchanted Branch] to release 5 wisps round Nordrassil [QC96303]. Where Nordrassil stands on this map is not in the data (|cffffcc00unverified|r); the summit camp is the nearest known point [G69.0,50.0 Mount Hyjal]
-[O]With Rootwork: examine the roots of Nordrassil in the Well of Eternity [QC92016] [G68.3,46.7 Mount Hyjal]
-[O]With Arch Absolution: burn Marn's incense at Archimonde's remains, about 7 units north of Marn inside the cult ground [QC96302]. |cFFFF0000Danger:|r Blackthorne Priests and Couriers (60 elite) stand all round the point [G70.6,40.4 Mount Hyjal]
+Use the [UI273857 Enchanted Branch] to release 5 wisps round Nordrassil [QC96303]. The data's target for it is the [TAR249493 Nightsaber Guardian] (57-59, normal; 105 points at x70-79 y22-46 in the cult ground north of the camp, the nearest at 71.5,45.5); whether the branch is used on a Guardian or beside one is |cffffcc00unverified|r. The elites of the cult's Danger line stand among them [G73.0,42.7 Mount Hyjal]
 At [TAR40833 Tiala Whitemane], [QT93127] (4,950 XP) [G68.8,50.6 Mount Hyjal]
 At [TAR254915 Thisalee Crow], [QT96303] (3,300 XP) [G69.0,50.0 Mount Hyjal]
-[O]Only with Rootwork and Arch Absolution done: at [TAR264795 Marn Euhorn], [QT92016] (3,300 XP) [QT96302] (3,300 XP) [G68.3,46.7 Mount Hyjal]
 
 [OC]|cffffffffSouth: Kaylaena and Ketharas|r  -  Kaylaena's workshop is 17 units south-west of the camp, Ketharas 25 units south-east of her in the Tainted Foothills (the roads are |cffffcc00unverified|r). |cFFFF0000Danger:|r Ghansurok (61 elite, 17 spawn points at x54-65 y61-80) reaches within 2 units of Kaylaena; Sunderbark (56 elite, x58-66 y68-83) and Celastrus the Bitter (57 elite, x61-70 y68-81) roam the foothills between her and Ketharas: ride east out of the workshop to about x72 first, then south
 At [TAR249235 Kaylaena Springwhisper], [QT92011] (6,200 XP) [QA92328 Siegecraft] (1,450 XP: turn the two gears and connect the two battery terminals on her Glaive Thrower) [G60.1,61.2 Mount Hyjal]

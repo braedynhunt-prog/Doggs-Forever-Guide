@@ -54,7 +54,7 @@ At [TAR1071 Longbraid the Grim] at the south gate, [QT472] [G49.8,18.3 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1074 Motley Garmason], [QA303 The Dark Iron War] (25 elites: 10 Dwarves, 5 Tunnelers, 5 Saboteurs, 5 Demolitionists) [G49.7,18.2 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1073 Ashlan Stonesmirk], [QA88756 Bring Back a Bang] (3 Stolen Explosives from objects in the Dark Iron camps) [G50.0,18.2 Wetlands]
 (requires level 28) At [TAR1075 Rhag Garmason], [QA631 The Thandol Span] [G49.9,18.2 Wetlands]
-[O]|cFFFF0000GROUP 3+|r At [TAR5683 Comar Villard] north of the gate, [QA87318 Hearts of the Lost] [G49.9,12.6 Wetlands]
+[O]|cFFFF0000GROUP 3+|r At [TAR5683 Corma Villard] north of the gate, [QA87318 Hearts of the Lost] [G49.9,12.6 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR271322 Essene Villard], [QT87318] [QA88757 Accessories of the Lost] (the DB chains the three: Hearts, Accessories, Sentiments - Comar, Essene, items, Essene, Comar) [G51.5,9 Wetlands]
 Click Ebenezer Rustlocke's corpse beside the span, [QT631] [QA632 The Thandol Span] [G51.3,8 Wetlands]
 [OC]Two Dark Iron Saboteurs (28-29 ELITE, ~2,600 HP in the Classic DB) stand at the corpse. TUGs' advice: do not fight them, click the corpse and run back the way you came
@@ -75,7 +75,7 @@ At [TAR1075 Rhag Garmason], [QT632] [QA633 The Thandol Span] [G49.9,18.2 Wetland
 [O]|cFFFF0000GROUP 3+|r At [TAR1072 Roggo Harlbarrow], [QT87491] [G49.9,18.1 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR1073 Ashlan Stonesmirk], [QT88756] [G50.0,18.2 Wetlands]
 [O]|cFFFF0000GROUP 3+|r At [TAR271322 Essene Villard], [QT88757] [QA88758 Sentiments of the Lost] [G51.5,9 Wetlands]
-[O]|cFFFF0000GROUP 3+|r At [TAR5683 Comar Villard], [QT88758] [G49.9,12.6 Wetlands]
+[O]|cFFFF0000GROUP 3+|r At [TAR5683 Corma Villard], [QT88758] [G49.9,12.6 Wetlands]
 
 [OC]|cffffffffArathi hop|r  -  the Thandol Span is 631-633 for 7,500 XP plus 634 for 1,250, and it leads north into Arathi. Everything below is within 45 units of the bridge until the run to Refuge Pointe
 Cross the span into Arathi. Dark Iron Shadowcasters (31-32), Bombardiers (30-31) and a Supplier (all non-elite) stand around the cache: pull them one at a time, casters first. Click the Cache of Explosives - the cache is on the ledge under the south end of the span: drop down from the Arathi end [QC633] [G48.8,88 Arathi Highlands]
