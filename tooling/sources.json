@@ -186,6 +186,19 @@
     "set TAG in weights/bis60/bis.py and \"version\", \"sha256\" and \"pulled\" here; results cached under the old tag are not reused (the tag is part of the cache key)"
    ],
    "notes": "9 Dec 2026: Braedyn approved the download and running the program for the level-60 best-in-slot search (docs/bis-60-2026-12-09.md). The program sims a setup file (x.siml) from the command line; gear rows are written by item id as raw JSON. It does not check that a class can wear an item (a plate helm sims on a shaman), and an item id it does not know gives exit code 0 and a result with no metrics. Phase-1 items hold no raid drops (Onyxia's Lair, the Barrow Deeps and Hyjal Summit are zones without items); Molten Core and later are phase 2."
+  },
+  {
+   "id": "wowhead_skinned_from",
+   "path": "data/browser/item_8170_skinned_from_2026-12-21.txt",
+   "source": "Wowhead Forever item page of Rugged Leather (item 8170), the skinned-from Listview: every NPC Wowhead has seen skinned for it, as id|name|minlevel|maxlevel|classification|type|zone ids|count|outof, rows joined by ' ;; ' on one line. Used by chapter 84 (Skinning to 300) to confirm that its mobs are skinnable; levels and spawns come from QuestieDB.",
+   "local_read": "\"pulled\" below",
+   "pulled": "2026-12-21",
+   "upstream": {"method": "browser only (www.wowhead.com returns 403 to a shell)", "read": "check_sources.py does not poll this row; pull again when chapter 84 is edited after a client build that changes creatures"},
+   "pull": [
+    "open https://www.wowhead.com/forever/item=8170 in Chrome and, from that tab, fetch('/forever/item=8170'); cut the data array of the Listview with id 'skinned-from' and parse it",
+    "render the joined rows in a <pre> inside an <article>, read them with get_page_text, write the file and compare length and the sum*31 mod 1e9+7 hash computed in the page"
+   ],
+   "notes": "21 Dec 2026: 315 NPCs, 14,901 characters, hash 607695135. classification 0 = normal, 1 = elite, 2 = rare elite, 4 = rare, 3 = boss. Mobs that give only Thick Leather or lower are not on this list."
   }
  ]
 }
