@@ -293,7 +293,10 @@ ALTERNATES = {'11s_DarkshoreShort.lua': '11_Darkshore.lua',   # alternate chapte
               # 20 Dec 2026: standalone shortcut for a level-54 shaman who skips chapters 64-67: the flight points, the
               # Everlook bind and the quests later chapters lean on, plus the Nethergarde chain (its quests repeat
               # chapters 62 and 64-67). On no chain (docs/audit-2026-12-20.md).
-              '67b_ShortcutToHyjal.lua': False}
+              '67b_ShortcutToHyjal.lua': False,
+              # 21 Dec 2026: standalone Skinning chapter (250 to 300 in north Felwood and round Everlook), opened by hand;
+              # it holds no quest and every step holds on the skill. On no chain (docs/audit-2026-12-21.md).
+              '84_SkinningTo300.lua': False}
 CHAIN_RACE = {}
 def _bn(f): return os.path.basename(f)
 CHAINS = {'Human': lambda f: not _bn(f).startswith('01') and _bn(f) not in ALTERNATES,
