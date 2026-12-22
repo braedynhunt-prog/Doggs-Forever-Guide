@@ -1,9 +1,11 @@
-"""Leveling sheet, 21 Dec 2026: rebuild page 9, add three raid-gear pages after it, move the shopping page to 13.
+"""Leveling sheet, 21 Dec 2026: rebuild pages 7 to 9, add three raid-gear pages after them, move the shopping page to 13.
 
     python -I build_raid_pages.py <sheet_in.html> <sheet_out.html> [--dump]
 
 The sheet that goes in is the ten-page one of 12 Dec 2026 (pages 6-10 from ../sheet-60-2026-12-12/build_sheet.py).
-Pages 1-8 and the shopping page keep their content; only "Page N of 10" and three page references change.
+Pages 1-6 and the shopping page keep their content; only "Page N of 10" and three page references change.
+(The first build of the day rebuilt page 9 only, as planned; Braedyn then chose to have pages 7 and 8 rebuilt too,
+so that pages 7 to 12 read from one simulator version and page 7 loses a chapter note the guide no longer backs.)
 Every number on the new pages is computed here from weights/bis60/results-v1.0.115 (the searches, the set
 comparison sets.json, the mana and hit checks checks.json), the Wowhead Forever item pull of 21 Dec
 (wowhead_items_2026-12-21.txt in the same folder) and his Auctionator scan.
@@ -319,7 +321,7 @@ def page_gear(n, pid, mode, part, slots, extra="", small=None):
     if mode == "pre":
         title, name = "Gear at 60", "Gear at 60 (%d of 3)" % part
         rules = ('<ul class="rules"><li><b>Each slot:</b> the best item that is no raid drop, then three runners-up and the dps they lose. Your build 34 / 6 / 11: %s dps on this list '
-                 '(sim %s of %s). Checked again on %s: every pick of pages 7 and 8 holds, one trinket changed here. Raid drops: pages 10 to 12.</li></ul>' % (num(FA["dps"]), SIMV, SIM_DAY, SIM_DAY))
+                 '(sim %s of %s). Raid drops: pages 10 to 12.</li></ul>' % (num(FA["dps"]), SIMV, SIM_DAY))
     else:
         title, name = "Raid gear at 60", "Raid gear at 60 (%d of 3)" % part
         rules = ('<ul class="rules"><li><b>Each slot:</b> the best item with raid drops counted (Onyxia, the Barrow Deeps, Hyjal Summit), then three runners-up and the dps they lose. '
@@ -396,16 +398,19 @@ def once(a, b):
     assert t.count(a) == 1, (t.count(a), a[:70])
     t = t.replace(a, b)
 assert t.count('<section class="page"') == 10
-# the old page 9 goes out whole, the new one and the raid pages come in before the shopping page
-m9 = "<!-- ============ PAGE 9 : GEAR AT 60, PART 3 ============ -->"
+# the old pages 7 to 9 go out whole, the new ones and the raid pages come in before the shopping page
+m7 = "<!-- ============ PAGE 7 : GEAR AT 60, PART 1 ============ -->"
 m10 = "<!-- ============ PAGE 10 : TIER 0.5 SHOPPING ============ -->"
-assert t.count(m9) == 1 and t.count(m10) == 1
-i, j = t.index(m9), t.index(m10)
-t = t[:i] + NL.join([P9, P10, P11, P12]) + NL + t[j:]
+assert t.count(m7) == 1 and t.count(m10) == 1
+i, j = t.index(m7), t.index(m10)
+assert t[i:j].count('<section class="page"') == 3
+P7 = page_gear(7, "p7", "pre", 1, ["Two-hander", "Head", "Neck", "Shoulders", "Cloak", "Chest"])
+P8 = page_gear(8, "p8", "pre", 2, ["Wrists", "Hands", "Waist", "Legs", "Feet", "Rings"])
+t = t[:i] + NL.join([P7, P8, P9, P10, P11, P12]) + NL + t[j:]
 once(m10, "<!-- ============ PAGE 13 : TIER 0.5 SHOPPING ============ -->")
 once('<section class="page" id="p10">' + NL + "<header>" + NL + "  <h1>Dogg &middot; Tier 0.5 shopping", '<section class="page" id="p13">' + NL + "<header>" + NL + "  <h1>Dogg &middot; Tier 0.5 shopping")
 once("Page 10 of 10 &middot; Shopping", "Page 13 of 13 &middot; Shopping")
-for n in range(1, 9): once("Page %d of 10" % n, "Page %d of %d" % (n, TOTAL))
+for n in range(1, 7): once("Page %d of 10" % n, "Page %d of %d" % (n, TOTAL))
 assert "of 10 &middot;" not in t
 once("at your scan of 10 Dec (page 10).", "at your scan of 10 Dec (page 13).")
 once("Raid spec and Pawn: page 9.</p>", "Raid gear and Pawn: pages 9 to 12.</p>")     # no longer than the old text: the strip must stay at two lines
