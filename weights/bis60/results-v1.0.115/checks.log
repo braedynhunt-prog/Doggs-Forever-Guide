@@ -1,0 +1,8 @@
+pre_A_cons       dps   935.6  seconds without mana   0.0  hit rating on gear 20  expertise rating on gear 10
+pre_A_nocons     dps   758.6  seconds without mana  31.8  hit rating on gear 20  expertise rating on gear 10
+pre_B_cons       dps  1034.6  seconds without mana   0.2  hit rating on gear 60  expertise rating on gear 0
+pre_B_nocons     dps   797.0  seconds without mana  62.7  hit rating on gear 60  expertise rating on gear 0
+raid_A_cons      dps  1078.3  seconds without mana   0.0  hit rating on gear 21  expertise rating on gear 70
+raid_A_nocons    dps   888.1  seconds without mana  49.1  hit rating on gear 21  expertise rating on gear 70
+raid_B_cons      dps  1164.5  seconds without mana   1.4  hit rating on gear 62  expertise rating on gear 41
+raid_B_nocons    dps   914.0  seconds without mana  76.9  hit rating on gear 62  expertise rating on gear 41

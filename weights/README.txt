@@ -78,3 +78,17 @@ formula, crit per Agi / Int, base crit, Earth Shock and Lightning Shield ranks. 
   10 Dec correction: the Five Thunders pieces are the Tier 0.5 quest chain at Deliana (QuestieDB, shaman quests
   97447-97450), not simply sold for gold; the write-up's 10 Dec section has the steps.
   Write-up, assumptions, checks and what is not verified: docs/bis-60-2026-12-09.md.
+
+21 Dec 2026: the search again on simulator v1.0.115, which holds the raid drops (bis60/)
+  bis60/bis.py          now takes a mode: bis.py <step> A|B pre|raid. pre leaves raid drops out of the search and runs one
+                        round from the 9 Dec finished sets; raid counts every source and starts from four sets. Results go
+                        to bis60/results-<tag>/<mode>/, pools, tooltips and the cache to bis60/results-<tag>/. The 9 Dec
+                        results in bis60/results/ are read for the pre-raid start and never written.
+  bis60/run_all.sh      one build's whole run (pre, then raid), a log line per step in results-<tag>/run_<build>.log
+  bis60/reqcheck.py     now reads every crafted, raid, no-source and trinket candidate (481 tooltips on 21 Dec)
+  bis60/sets21.py       set tables on the new lists: the 9 Dec rows, two crafted tier pieces, how many raid tier pieces
+  bis60/checks21.py     seconds without mana and the hit and expertise on gear of the four finished sets
+  bis60/report21.py     the tables of docs/bis-60-2026-12-21.md; reads the Wowhead pull of 21 Dec, three text files in
+                        results-<tag>/ (items, the second pass with recipes and quests, the tier tokens)
+  report.py and sets.py are the 9 Dec scripts and still read bis60/results/; the sheet builder of 12 Dec imports report.py.
+  Write-up: docs/bis-60-2026-12-21.md (the 9 Dec one stays as the record of that day).

@@ -1,0 +1,1252 @@
+{
+ "gear": {
+  "head": {
+   "id": 278488,
+   "enchant": 2543
+  },
+  "neck": {
+   "id": 279498,
+   "enchant": 856
+  },
+  "shoulder": {
+   "id": 280956
+  },
+  "back": {
+   "id": 278917,
+   "enchant": 7667
+  },
+  "chest": {
+   "id": 278509,
+   "enchant": 1891
+  },
+  "wrist": {
+   "id": 278948,
+   "enchant": 7665
+  },
+  "hands": {
+   "id": 279503,
+   "enchant": 2563
+  },
+  "waist": {
+   "id": 278616
+  },
+  "legs": {
+   "id": 278414,
+   "enchant": 2543
+  },
+  "feet": {
+   "id": 280953,
+   "enchant": 8491
+  },
+  "finger1": {
+   "id": 278921
+  },
+  "finger2": {
+   "id": 278433
+  },
+  "trinket1": {
+   "id": 22321
+  },
+  "trinket2": {
+   "id": 19289
+  },
+  "main_hand": {
+   "id": 278217,
+   "enchant": 1900
+  },
+  "ranged": {
+   "id": 278963
+  }
+ },
+ "dps": 1075.6875072559653,
+ "ci95": 0.5717857722607256,
+ "n": 50000,
+ "no_consumables": 889.0673161046647,
+ "slots": {
+  "main_hand": {
+   "worn": [
+    {
+     "name": "Wyr'raendor, the Rotcleaver",
+     "id": 278217,
+     "enchant": "Enchant Weapon - Crusader",
+     "cls": "raid",
+     "src": "Ancient of Decay, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Abysswalker Greathammer",
+     "id": 280206,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Gharalis the Abyssal, Hyjal Summit",
+     "delta": -4.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Worldspine Maul",
+     "id": 278427,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Valdrus Blackthorne, Hyjal Summit",
+     "delta": -11.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Blackmaw Chopper",
+     "id": 278669,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Elder Tangleclaw, The Barrow Deeps",
+     "delta": -26.2,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "The Blackrock Slicer",
+     "id": 13285,
+     "ilvl": 58,
+     "cls": "dungeon",
+     "src": "Spirestone Battle Lord, Blackrock Spire",
+     "delta": -39.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Brain Hacker",
+     "id": 1263,
+     "ilvl": 60,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -42.0,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Premier High Warlord's Destroyer",
+     "id": 272682,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -10.8,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Grand Marshal's Demolisher",
+     "id": 272858,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -10.8,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Abysswalker Greathammer",
+    "delta": -4.3,
+    "ci95": 1.5
+   }
+  },
+  "head": {
+   "worn": [
+    {
+     "name": "Thaloruun, Crown of the Wild King",
+     "id": 278488,
+     "enchant": "Arcanum of Rapidity",
+     "cls": "raid",
+     "src": "Valdrus Blackthorne, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Tempestwing Circlet",
+     "id": 278280,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Sylvestris Dusksong, Hyjal Summit",
+     "delta": -7.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Black Dragonscale Helm",
+     "id": 252605,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -8.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Spiritcaller Crown",
+     "id": 280957,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Onyxia, Onyxia's Lair",
+     "delta": -12.0,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Face of The Five Thunders",
+     "id": 227021,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -12.1,
+     "ci95": 1.6
+    },
+    {
+     "name": "Coif of The Five Thunders",
+     "id": 227002,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -13.4,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Premier Warlord's Linked Helm",
+     "id": 272543,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -19.5,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Field Marshal's Flatmail Helm",
+     "id": 274188,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -19.5,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Tempestwing Circlet",
+    "delta": -3.6,
+    "ci95": 1.5
+   }
+  },
+  "neck": {
+   "worn": [
+    {
+     "name": "Locket of Forbidden Love",
+     "id": 279498,
+     "enchant": "Enchant Necklace - Strength",
+     "cls": "raid",
+     "src": "Darlissa, The Barrow Deeps"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Seed of Unreason",
+     "id": 278271,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "Ancient of Decay, Hyjal Summit",
+     "delta": -2.5,
+     "ci95": 1.6
+    },
+    {
+     "name": "Gorget of Remorse",
+     "id": 278475,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Nythus the Dreambound, Hyjal Summit",
+     "delta": -9.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Great Bear's Mark",
+     "id": 278323,
+     "ilvl": 68,
+     "cls": "raid",
+     "src": "Elder Minderel, Hyjal Summit",
+     "delta": -11.8,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Mark of Fordring",
+     "id": 15411,
+     "ilvl": 63,
+     "cls": "quest",
+     "src": "quest In Dreams (5944)",
+     "delta": -9.5,
+     "ci95": 1.6
+    },
+    {
+     "name": "Tempest Talisman",
+     "id": 18317,
+     "ilvl": 58,
+     "cls": "dungeon",
+     "src": "Hydrospawn, Dire Maul",
+     "delta": -11.5,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Scout's Medallion",
+     "id": 19534,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Sentinel's Medallion",
+     "id": 19538,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.3,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Seed of Unreason",
+    "delta": -0.7,
+    "ci95": 1.5
+   }
+  },
+  "shoulder": {
+   "worn": [
+    {
+     "name": "Spiritcaller Spaulders",
+     "id": 280956,
+     "enchant": "",
+     "cls": "raid",
+     "src": "Kathris, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Spiritcaller Spaulders",
+     "id": 273934,
+     "ilvl": 60,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -2.4,
+     "ci95": 1.6
+    },
+    {
+     "name": "Mantle of Malignant Ascension",
+     "id": 279482,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Valdrus Blackthorne, Hyjal Summit",
+     "delta": -7.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Spaulders of The Five Thunders",
+     "id": 227019,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -13.1,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Mantle of the Timbermaw",
+     "id": 19050,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Tailoring",
+     "delta": -12.0,
+     "ci95": 1.6
+    },
+    {
+     "name": "Shroud of the Nathrezim",
+     "id": 18720,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Balnazzar, Stratholme",
+     "delta": -14.1,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Theramore Pauldrons",
+     "id": 271955,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -14.1,
+     "ci95": 1.6
+    },
+    {
+     "name": "Theramore Epaulets",
+     "id": 271956,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -14.1,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Spiritcaller Spaulders",
+    "delta": -3.2,
+    "ci95": 1.5
+   }
+  },
+  "back": {
+   "worn": [
+    {
+     "name": "Drape of the Black March",
+     "id": 278917,
+     "enchant": "Enchant Cloak - Agility",
+     "cls": "raid",
+     "src": "raid drop (boss not in the simulator's data)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Drape of the Black Thorn",
+     "id": 278215,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "Bandalar, Summit Guardian, Hyjal Summit",
+     "delta": -4.0,
+     "ci95": 1.6
+    },
+    {
+     "name": "Sapphiron Drape",
+     "id": 17078,
+     "ilvl": 68,
+     "cls": "raid",
+     "src": "Onyxia, Onyxia's Lair",
+     "delta": -4.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Shroud of Bygone Thrones",
+     "id": 278514,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "Old Gloomlurker, Hyjal Summit",
+     "delta": -5.3,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Heliotrope Cloak",
+     "id": 18496,
+     "ilvl": 60,
+     "cls": "dungeon",
+     "src": "Guard Mol'dar, Dire Maul; Guard Slip'kik, Dire Maul",
+     "delta": -6.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Hide of the Wild",
+     "id": 18510,
+     "ilvl": 62,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -10.0,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Sergeant Major's Cape",
+     "id": 16337,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -8.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Sergeant's Cloak",
+     "id": 272578,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -8.6,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Drape of the Black Thorn",
+    "delta": -3.2,
+    "ci95": 1.5
+   }
+  },
+  "chest": {
+   "worn": [
+    {
+     "name": "Vest of the Lightless Sky",
+     "id": 278509,
+     "enchant": "Enchant Chest - Greater Stats",
+     "cls": "raid",
+     "src": "Bandalar, Summit Guardian, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Ritualforged Breastplate",
+     "id": 280210,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Valdrus Blackthorne, Hyjal Summit",
+     "delta": -6.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Dawn Armor",
+     "id": 252483,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -8.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Scarletfang Vest",
+     "id": 278935,
+     "ilvl": 68,
+     "cls": "raid",
+     "src": "Khalith the Dreadspinner, The Barrow Deeps",
+     "delta": -16.7,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Breastplate of Bloodthirst",
+     "id": 12757,
+     "ilvl": 62,
+     "cls": "quest",
+     "src": "quest Breastplate of Bloodthirst (5068)",
+     "delta": -12.0,
+     "ci95": 1.6
+    },
+    {
+     "name": "Timbermaw Tunic",
+     "id": 252484,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -15.8,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Premier Warlord's Linked Armor",
+     "id": 272542,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -24.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Field Marshal's Flatmail Armor",
+     "id": 274187,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -24.3,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Ritualforged Breastplate",
+    "delta": -5.9,
+    "ci95": 1.5
+   }
+  },
+  "wrist": {
+   "worn": [
+    {
+     "name": "Destructive Bindings",
+     "id": 278948,
+     "enchant": "Enchant Bracer - Greater Spellpower",
+     "cls": "raid",
+     "src": "raid drop (boss not in the simulator's data)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Kindred Bands",
+     "id": 278499,
+     "ilvl": 75,
+     "cls": "raid",
+     "src": "Sylvestris Dusksong, Hyjal Summit",
+     "delta": -6.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Dreamsap Wristguards",
+     "id": 278542,
+     "ilvl": 68,
+     "cls": "raid",
+     "src": "Elder Minderel, Hyjal Summit",
+     "delta": -9.9,
+     "ci95": 1.6
+    },
+    {
+     "name": "Nightwarden Bindings",
+     "id": 278977,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Cache of the Warden, The Barrow Deeps",
+     "delta": -11.5,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Slashclaw Bracers",
+     "id": 13211,
+     "ilvl": 60,
+     "cls": "dungeon",
+     "src": "Halycon, Blackrock Spire",
+     "delta": -15.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Blackmist Armguards",
+     "id": 12966,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "The Beast, Blackrock Spire",
+     "delta": -15.9,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Windtalker's Wristguards",
+     "id": 19582,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": -21.8,
+     "ci95": 1.6
+    },
+    {
+     "name": "Forest Stalker's Bracers",
+     "id": 19587,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": -22.1,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Kindred Bands",
+    "delta": -4.3,
+    "ci95": 1.5
+   }
+  },
+  "hands": {
+   "worn": [
+    {
+     "name": "Talons of the Iron Raven",
+     "id": 279503,
+     "enchant": "Enchant Gloves - Superior Strength",
+     "cls": "raid",
+     "src": "raid drop (boss not in the simulator's data)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Starbreaker Gauntlets",
+     "id": 278496,
+     "ilvl": 75,
+     "cls": "raid",
+     "src": "Bandalar, Summit Guardian, Hyjal Summit",
+     "delta": -3.1,
+     "ci95": 1.6
+    },
+    {
+     "name": "Gloves of Distant Self",
+     "id": 278971,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "raid drop (boss not in the simulator's data)",
+     "delta": -3.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Grips of Tortured Worlds",
+     "id": 278923,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "raid drop (boss not in the simulator's data)",
+     "delta": -5.2,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Fists of The Five Thunders",
+     "id": 227022,
+     "ilvl": 55,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -12.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Bloodmail Gauntlets",
+     "id": 14615,
+     "ilvl": 61,
+     "cls": "dungeon",
+     "src": "Instructor Malicia, Scholomance; Doctor Theolen Krastinov, Scholomance; Lorekeeper Polkelt, Scholomance ...",
+     "delta": -14.5,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Premier Champion's Linked Gauntlets",
+     "id": 272539,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Lieutenant Commander's Flatmail Gauntlets",
+     "id": 274184,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.2,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Starbreaker Gauntlets",
+    "delta": 0.6,
+    "ci95": 1.5
+   }
+  },
+  "waist": {
+   "worn": [
+    {
+     "name": "Winterhide Cinch",
+     "id": 278616,
+     "enchant": "",
+     "cls": "raid",
+     "src": "Chillhowl, The Barrow Deeps"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Belt of Faded Steps",
+     "id": 278416,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "Old Gloomlurker, Hyjal Summit",
+     "delta": -2.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Darklash Girdle",
+     "id": 278951,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Umbrinoth, The Barrow Deeps",
+     "delta": -3.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Belt of the Archmage",
+     "id": 18405,
+     "ilvl": 62,
+     "cls": "crafted",
+     "src": "crafted, Tailoring",
+     "delta": -3.5,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Cord of The Five Thunders",
+     "id": 227008,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -7.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Windseeker's Belt",
+     "id": 272410,
+     "ilvl": 60,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -8.4,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Highlander's Chain Girdle",
+     "id": 20043,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -9.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Highlander's Leather Girdle",
+     "id": 20045,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -9.6,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Belt of Faded Steps",
+    "delta": -1.1,
+    "ci95": 1.5
+   }
+  },
+  "legs": {
+   "worn": [
+    {
+     "name": "Miststalker Leggings",
+     "id": 278414,
+     "enchant": "Arcanum of Rapidity",
+     "cls": "raid",
+     "src": "Old Gloomlurker, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Pristine Scorpid Leggings",
+     "id": 252606,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -4.4,
+     "ci95": 1.6
+    },
+    {
+     "name": "Leggings of Ancient Council",
+     "id": 278443,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Council of Thorns, Hyjal Summit",
+     "delta": -5.4,
+     "ci95": 1.6
+    },
+    {
+     "name": "Spiritcaller Leggings",
+     "id": 280954,
+     "ilvl": 72,
+     "cls": "raid",
+     "src": "Cache of the Warden, The Barrow Deeps",
+     "delta": -5.6,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Ironfeather Leggings",
+     "id": 252486,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -6.5,
+     "ci95": 1.6
+    },
+    {
+     "name": "Spiritcaller Leggings",
+     "id": 273932,
+     "ilvl": 60,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -9.3,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Outrider's Lizardhide Pants",
+     "id": 22741,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -8.7,
+     "ci95": 1.6
+    },
+    {
+     "name": "Sentinel's Lizardhide Pants",
+     "id": 22750,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -8.7,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Pristine Scorpid Leggings",
+    "delta": -5.5,
+    "ci95": 1.5
+   }
+  },
+  "feet": {
+   "worn": [
+    {
+     "name": "Spiritcaller Treads",
+     "id": 280953,
+     "enchant": "Forceful Rugged Armor Kit",
+     "cls": "raid",
+     "src": "Tracker Stillwind, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Spiritcaller Treads",
+     "id": 273935,
+     "ilvl": 60,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -2.9,
+     "ci95": 1.6
+    },
+    {
+     "name": "Blackthorne Boots",
+     "id": 278501,
+     "ilvl": 75,
+     "cls": "raid",
+     "src": "Elder Minderel, Hyjal Summit",
+     "delta": -13.0,
+     "ci95": 1.6
+    },
+    {
+     "name": "Footpads of Secret Trysts",
+     "id": 278966,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Darlissa, The Barrow Deeps",
+     "delta": -14.8,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Treads of The Five Thunders",
+     "id": 227023,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -18.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Slippers of The Five Thunders",
+     "id": 227007,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -20.0,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Premier Centurion's Mail Boots",
+     "id": 273336,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Premier Knight-Champion's Scalemail Boots",
+     "id": 274198,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.2,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Spiritcaller Treads",
+    "delta": -3.0,
+    "ci95": 1.5
+   }
+  },
+  "finger": {
+   "worn": [
+    {
+     "name": "Ring of Violet Diamonds",
+     "id": 278921,
+     "enchant": "",
+     "cls": "raid",
+     "src": "Amethrax, The Barrow Deeps"
+    },
+    {
+     "name": "Loop of Lingering Echoes",
+     "id": 278433,
+     "enchant": "",
+     "cls": "raid",
+     "src": "Gharalis the Abyssal, Hyjal Summit"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Nighthunt Signet",
+     "id": 278547,
+     "ilvl": 70,
+     "cls": "raid",
+     "src": "Sylvestris Dusksong, Hyjal Summit",
+     "delta": -5.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Dragonslayer's Signet",
+     "id": 18403,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "quest Celebrating Good Times (7496)",
+     "delta": -5.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Ring of Feral Hunger",
+     "id": 279512,
+     "ilvl": 65,
+     "cls": "raid",
+     "src": "Trash, The Barrow Deeps",
+     "delta": -6.2,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Don Mauricio's Band of Domination",
+     "id": 22433,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Darkmaster Gandling, Scholomance",
+     "delta": -8.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Engraved Band",
+     "id": 260219,
+     "ilvl": 62,
+     "cls": "quest",
+     "src": "quest Blackmaw Reclamation (92065)",
+     "delta": -10.0,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Warden's Signet of Brilliance",
+     "id": 275982,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -6.1,
+     "ci95": 1.6
+    },
+    {
+     "name": "Watcher's Signet of Brilliance",
+     "id": 275977,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -7.1,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Nighthunt Signet",
+    "delta": -5.6,
+    "ci95": 1.5
+   }
+  },
+  "trinket": {
+   "worn": [
+    {
+     "name": "Heart of Wyrmthalak",
+     "id": 22321,
+     "enchant": "",
+     "cls": "dungeon",
+     "src": "Overlord Wyrmthalak, Blackrock Spire"
+    },
+    {
+     "name": "Darkmoon Card: Maelstrom",
+     "id": 19289,
+     "enchant": "",
+     "cls": "quest",
+     "src": "quest Darkmoon Elementals Deck (7929)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Highborne Research Tablet",
+     "id": 260205,
+     "ilvl": 55,
+     "cls": "quest",
+     "src": "quest Your Final Reward (89053)",
+     "delta": -2.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Counterattack Lodestone",
+     "id": 18537,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Tribute, Dire Maul",
+     "delta": -4.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Cleansed Vilebranch Icon",
+     "id": 270276,
+     "ilvl": 51,
+     "cls": "quest",
+     "src": "quest Saving Sharpbeak (2994)",
+     "delta": -4.4,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Hand of Justice",
+     "id": 11815,
+     "ilvl": 58,
+     "cls": "dungeon",
+     "src": "Emperor Dagran Thaurissan, Blackrock Depths",
+     "delta": -3.2,
+     "ci95": 1.6
+    },
+    {
+     "name": "Blackhand's Breadth",
+     "id": 13965,
+     "ilvl": 63,
+     "cls": "quest",
+     "src": "quest General Drakkisath's Demise (5102)",
+     "delta": -5.2,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [
+    {
+     "name": "Rune of Perfection",
+     "id": 21565,
+     "ilvl": 45,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": -9.6,
+     "ci95": 1.6
+    },
+    {
+     "name": "Frostwolf Insignia Rank 1",
+     "id": 17690,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -17.7,
+     "ci95": 1.6
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Highborne Research Tablet",
+    "delta": -0.0,
+    "ci95": 1.5
+   }
+  },
+  "ranged": {
+   "worn": [
+    {
+     "name": "Totem of Elders",
+     "id": 278963,
+     "enchant": "",
+     "cls": "raid",
+     "src": "Elder Tangleclaw, The Barrow Deeps"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Burning Totem",
+     "id": 272433,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -1.4,
+     "ci95": 1.6
+    },
+    {
+     "name": "Totem of the Maelstrom",
+     "id": 272432,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -2.3,
+     "ci95": 1.6
+    },
+    {
+     "name": "Totem of the Storm",
+     "id": 23199,
+     "ilvl": 65,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -4.0,
+     "ci95": 1.6
+    }
+   ],
+   "nonraid": [
+    {
+     "name": "Totem of Rage",
+     "id": 22395,
+     "ilvl": 57,
+     "cls": "dungeon",
+     "src": "Magmus, Blackrock Depths",
+     "delta": -5.5,
+     "ci95": 1.6
+    },
+    {
+     "name": "Totem of Tides",
+     "id": 22345,
+     "ilvl": 62,
+     "cls": "dungeon",
+     "src": "Isalien, Dire Maul",
+     "delta": -8.5,
+     "ci95": 1.6
+    }
+   ],
+   "left_out": [],
+   "no_consumables_best_runner": {
+    "name": "Burning Totem",
+    "delta": 1.4,
+    "ci95": 1.5
+   }
+  }
+ }
+}

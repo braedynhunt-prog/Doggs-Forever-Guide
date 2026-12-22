@@ -1,0 +1,147 @@
+1263 ## Brain Hacker ## dropped-by ## D140:Blackwing Technician/51/155661/2677/1; Lava Annihilator/15/163265/2717/1; Zulian Panther/13/70927/1977/1; Razzashi Serpent/12/60490/1977/1
+3475 ## Cloak of Flames ## dropped-by ## D12:Lieutenant General Nokhor/14/191/1377,440/3; Colossus of Zora/5/12/1377/3; Lava Surger/4/96403/2717/1; Lava Annihilator/3/163265/2717/1
+10249 ## Master's Cloak ## dropped-by,contained-in-item,contained-in-object ## D152:Nefarian/691/17318/2677/3; Gahz'ranka/285/8753/1977/3; Lava Annihilator/259/163265/2717/1; Firelord/226/117437/2717/1 ##  ##  ## O1:Old Treasure Chest/30/1511/-1,-3,2057 ## I6:13247/Quartermaster Zigris' Footlocker/75/3993; 21528/Colossal Bag of Loot/18/2467; 21513/Ahn'Qiraj War Effort Supplies/9/10035
+11662 ## Ban'thok Sash ## dropped-by ## D1:Ok'thor the Breaker/459/1786/1584/1
+11815 ## Hand of Justice ## dropped-by ## D1:Emperor Dagran Thaurissan/1904/11155/1584/1
+12103 ## Star of Mystaria ## dropped-by ## D3:Grand Crusader Dathrohan/2272/12309/2017/1; Balnazzar/1/1/139/1; Balnazzar/-1/0/2017/1
+12548 ## Magni's Will ## reward-from-q ##  ## Q1:4363/The Princess's Surprise
+12752 ## Cap of the Scarlet Savant ## reward-from-q ##  ## Q1:5063/Cap of the Scarlet Savant
+12757 ## Breastplate of Bloodthirst ## reward-from-q ##  ## Q1:5068/Breastplate of Bloodthirst
+12966 ## Blackmist Armguards ## dropped-by ## D1:The Beast/2875/14664/1583/3
+13211 ## Slashclaw Bracers ## dropped-by ## D1:Halycon/2359/10401/1583/1
+13213 ## Smolderweb's Eye ## dropped-by ## D1:Mother Smolderweb/3033/11674/1583/1
+13285 ## The Blackrock Slicer ## dropped-by ## D1:Spirestone Battle Lord/912/1751/1583/2
+13374 ## Soulstealer Mantle ## dropped-by ## D1:Ramstein the Gorger/1630/15666/2017/1
+13965 ## Blackhand's Breadth ## reward-from-q ##  ## Q2:4974/For The Horde!; 5102/General Drakkisath's Demise
+14558 ## Lady Maye's Pendant ## dropped-by ## D27:Lieutenant General Nokhor/12/191/1377,440/3; Firelord/9/117188/2717/1; Lava Reaver/6/62965/2717/1; Ancient Core Hound/5/70346/2717/1
+14615 ## Bloodmail Gauntlets ## dropped-by ## D6:Doctor Theolen Krastinov/455/18958/2057/1; Lord Alexei Barov/412/15016/2057/1; The Ravenian/140/18452/2057/1; Lady Illucia Barov/113/16449/2057/1
+15141 ## Onyxia Scale Breastplate ## created-by-spell
+15411 ## Mark of Fordring ## reward-from-q ##  ## Q1:5944/In Dreams
+17078 ## Sapphiron Drape ## dropped-by ## D1:Onyxia/102/1242//3
+17713 ## Blackstone Ring ## dropped-by ## D1:Princess Theradras/5118/11864/2100/1
+18204 ## Eskhandar's Pelt ## dropped-by ## D2:Lord Kazzak/285/1693/4/3; Chillhowl/163/2985/16871/1
+18314 ## Ring of Demonic Guile ## dropped-by ## D1:Alzzin the Wildshaper/688/3951/2557/1
+18317 ## Tempest Talisman ## dropped-by ## D1:Hydrospawn/856/4760/2557/1
+18367 ## Gordok's Gauntlets ## reward-from-q ##  ## Q2:1318/Unfinished Gordok Business; 7703/Unfinished Gordok Business
+18403 ## Dragonslayer's Signet ## reward-from-q ##  ## Q2:7491/For All To See; 7496/Celebrating Good Times
+18405 ## Belt of the Archmage ## created-by-spell,taught-by-item
+18496 ## Heliotrope Cloak ## dropped-by ## D2:Guard Mol'dar/196/3037/2557/1; Guard Slip'kik/164/2432/2557/1
+18510 ## Hide of the Wild ## created-by-spell,taught-by-item
+18537 ## Counterattack Lodestone ## dropped-by,contained-in-object ## D1:Mizzle the Crafty/-1/0/2557/1 ##  ##  ## O1:Gordok Tribute/193/1701/2557
+18538 ## Treant's Bane ## contained-in-object ##  ##  ##  ## O1:Gordok Tribute/1/1701/2557
+18720 ## Shroud of the Nathrezim ## dropped-by ## D2:Grand Crusader Dathrohan/2216/12309/2017/1; Balnazzar/-1/0/2017/1
+19050 ## Mantle of the Timbermaw ## created-by-spell,taught-by-item
+19289 ## Darkmoon Card: Maelstrom ## reward-from-q ##  ## Q1:7929/Darkmoon Elementals Deck
+19491 ## Amulet of the Darkmoon ## reward-from-q,sold-by ##  ## Q1:7981/1200 Tickets - Amulet of the Darkmoon ## S1:14828/Gelvas Grimegate/12,215/[[0,[[515,1200]],[]]]
+20133 ## Skyfury Gauntlets ## reward-from-q ##  ## Q2:8258/The Darkreaver Menace; 97169/The Darkreaver Menace
+22150 ## Beads of Ogre Might ## reward-from-q ##  ## Q1:8949/Falrin's Vendetta
+22321 ## Heart of Wyrmthalak ## dropped-by ## D1:Overlord Wyrmthalak/1943/12888/1583/1
+22326 ## Amalgam's Band ## dropped-by ## D1:Kormok/431/2056/2057/1
+22339 ## Rune Band of Wizardry ## dropped-by ## D1:Lord Valthalak/873/3579/1583/3
+22345 ## Totem of Tides ## dropped-by ## D1:Isalien/119/851/2557/1
+22395 ## Totem of Rage ## dropped-by ## D1:Magmus/1750/9998/1584/1
+22403 ## Nacreous Shell Necklace ## dropped-by ## D1:Cannon Master Willey/1473/8458/2017/1
+22433 ## Don Mauricio's Band of Domination ## dropped-by ## D1:Darkmaster Gandling/2328/18628/2057/1
+23199 ## Totem of the Storm ## dropped-by,contained-in-item,contained-in-object ## D112:Blackwing Technician/33/155588/2677/1; Skarr the Unbreakable/26/308/357/2; Qiraji Brigadier General Pax-lish/21/96/440,1377/1; The Razza/20/319/357/2 ##  ##  ## O1:Large Solid Chest/1/6552/-1,-3,-6,-1 ## I3:21528/Colossal Bag of Loot/6/2467; 5759/Thorium Lockbox/1/18794; 20601/Sack of Spoils/1/700
+23200 ## Totem of Sustaining ## dropped-by ## D6:Doctor Theolen Krastinov/1619/18958/2057/1; Lord Alexei Barov/1323/15016/2057/1; Instructor Malicia/492/17320/2057/1; The Ravenian/477/18452/2057/1
+227001 ## Bindings of The Five Thunders ## reward-from-q,sold-by ##  ## Q2:84160/An Earnest Proposition; 97447/An Earnest Proposition ## S2:230317/Mokvar/1637/[[98952]]; 230319/Deliana/1537/[[89057]]
+227002 ## Coif of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[132891]]; 230319/Deliana/1537/[[147656]] ##  ## I1:227398/Eruption's Helm and Chestpiece Set/9/9
+227003 ## Pauldrons of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[150214]]; 230319/Deliana/1537/[[141868]] ##  ## I1:227376/Eruption's Boots, Legs, and Shoulders Set/13/14
+227006 ## Gauntlets of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[75748]]; 230319/Deliana/1537/[[75748]] ##  ## I1:227351/Eruption's Gloves and Belt Set/31/36
+227007 ## Slippers of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[159262]]; 230319/Deliana/1537/[[150414]] ##  ## I1:227376/Eruption's Boots, Legs, and Shoulders Set/9/14
+227008 ## Cord of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[95912]]; 230319/Deliana/1537/[[95912]] ##  ## I1:227351/Eruption's Gloves and Belt Set/32/36
+227009 ## Bracers of The Five Thunders ## reward-from-q,sold-by ##  ## Q2:84160/An Earnest Proposition; 97447/An Earnest Proposition ## S2:230317/Mokvar/1637/[[101917]]; 230319/Deliana/1537/[[91725]]
+227014 ## Grasp of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[72400]]; 230319/Deliana/1537/[[72400]] ##  ## I1:227350/Relief's Gloves and Belt Set/53/60
+227015 ## Greaves of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[152248]]; 230319/Deliana/1537/[[143790]] ##  ## I1:227375/Relief's Boots, Legs, and Shoulders Set/21/26
+227016 ## Tunic of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[172428]]; 230319/Deliana/1537/[[191587]] ##  ## I1:227397/Relief's Helm and Chestpiece Set/9/10
+227017 ## Bands of The Five Thunders ## reward-from-q,sold-by ##  ## Q2:84160/An Earnest Proposition; 97447/An Earnest Proposition ## S2:230317/Mokvar/1637/[[97461]]; 230319/Deliana/1537/[[87715]]
+227018 ## Girdle of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[92398]]; 230319/Deliana/1537/[[92398]] ##  ## I1:227352/Impact's Gloves and Belt Set/116/154
+227019 ## Spaulders of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[147964]]; 230319/Deliana/1537/[[139744]] ##  ## I1:227377/Impact's Boots, Legs, and Shoulders Set/63/74
+227021 ## Face of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[132378]]; 230319/Deliana/1537/[[147087]] ##  ## I1:227399/Impact's Helm and Chestpiece Set/38/41
+227022 ## Fists of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[74627]]; 230319/Deliana/1537/[[74627]] ##  ## I1:227352/Impact's Gloves and Belt Set/135/154
+227023 ## Treads of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[156914]]; 230319/Deliana/1537/[[148196]] ##  ## I1:227377/Impact's Boots, Legs, and Shoulders Set/47/74
+227024 ## Chain of The Five Thunders ## sold-by,contained-in-item ##  ##  ## S2:230317/Mokvar/1637/[[177693]]; 230319/Deliana/1537/[[197436]] ##  ## I1:227399/Impact's Helm and Chestpiece Set/26/41
+252483 ## Dawn Armor ## created-by-spell,taught-by-item
+252484 ## Timbermaw Tunic ## created-by-spell,taught-by-item
+252486 ## Ironfeather Leggings ## created-by-spell,taught-by-item
+252603 ## Red Dragonscale Leggings ## created-by-spell,taught-by-item
+252605 ## Black Dragonscale Helm ## created-by-spell,taught-by-item
+252606 ## Pristine Scorpid Leggings ## created-by-spell,taught-by-item
+260205 ## Highborne Research Tablet ## reward-from-q ##  ## Q1:89053/Your Final Reward
+260219 ## Engraved Band ## reward-from-q ##  ## Q1:92065/Blackmaw Reclamation
+270275 ## Cleansed Vilebranch Medallion ## reward-from-q ##  ## Q1:2994/Saving Sharpbeak
+270276 ## Cleansed Vilebranch Icon ## reward-from-q ##  ## Q1:2994/Saving Sharpbeak
+272406 ## Channeler's Ring ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[],[[272407,1]]]]
+272408 ## Cutthroat's Signet ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,75]],[]]]
+272410 ## Windseeker's Belt ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,100]],[]]]
+272411 ## Arcanoweave Cloak ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,75]],[]]]
+272414 ## Howler's Furs ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,75]],[]]]
+272415 ## Stalwart Cloak ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,75]],[]]]
+272432 ## Totem of the Maelstrom ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,50]],[]]]
+272433 ## Burning Totem ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,50]],[]]]
+272437 ## Adaptive Combat Assistant ## sold-by ##  ##  ## S1:227853/Pix Xizzix/33/[[0,[[3469,125]],[]]]
+273932 ## Spiritcaller Leggings ## created-by-spell,taught-by-item
+273933 ## Spiritcaller Grips ## created-by-spell,taught-by-item
+273934 ## Spiritcaller Spaulders ## created-by-spell,taught-by-item
+273935 ## Spiritcaller Treads ## created-by-spell,taught-by-item
+276740 ## Sentimental Locket ## dropped-by ## D1:Katerina the Cleaner/1879/5702/16620/1
+278215 ## Drape of the Black Thorn ## dropped-by ## D1:Bandalar, Summit Guardian/309/2805/16597/1
+278217 ## Wyr'raendor, the Rotcleaver ## dropped-by ## D1:Ancient of Decay/243/2175/16597/1
+278247 ## Hood of Twisted Renewal ## dropped-by ## D1:Ancient of Decay/242/2175/16597/1
+278263 ## Spritewing Mantle ## dropped-by ## D1:Vaelorian/164/1478/16597/1
+278271 ## Seed of Unreason ## dropped-by ## D1:Ancient of Decay/244/2175/16597/1
+278280 ## Tempestwing Circlet ## dropped-by ## D1:Sylvestris Dusksong/198/1476/16597/1
+278304 ## Prism of Duality ## dropped-by ## D1:Anara Chillwind/177/1303/16597/1
+278307 ## Starshaper Vestments ## dropped-by ## D1:Anara Chillwind/130/1303/16597/1
+278308 ## Moonsplitter Cord ## dropped-by ## D1:Anara Chillwind/82/1303/16597/1
+278311 ## Ring of Last Light ## dropped-by ## D1:Anara Chillwind/155/1303/16597/1
+278314 ## Chain of the Dark Elder ## dropped-by ## D1:Elder Minderel/52/873/16597/1
+278320 ## Waistband of Ala'ro ## dropped-by ## D1:Elder Minderel/88/873/16597/1
+278323 ## Great Bear's Mark ## dropped-by ## D1:Elder Minderel/49/873/16597/1
+278412 ## Cloak of the Unerring ## dropped-by ## D1:Tracker Stillwind/114/797/16597/1
+278414 ## Miststalker Leggings ## dropped-by ## D1:Old Gloomlurker/133/2219/16597/1
+278416 ## Belt of Faded Steps ## dropped-by ## D1:Old Gloomlurker/242/2219/16597/1
+278427 ## Worldspine Maul ## dropped-by ## D1:Valdrus Blackthorne/45/336/16597/1
+278433 ## Loop of Lingering Echoes ## dropped-by ## D1:Gharalis the Abyssal/28/414//1
+278443 ## Leggings of Ancient Council ## dropped-by ## D2:Mave Whisperwind/29/250/16597/1; Elder Sendariel/-1/0/16597/1
+278475 ## Gorget of Remorse ## dropped-by,contained-in-object ## D1:Nythus the Dreambound/-1/0/16597/1 ##  ##  ## O1:Dreambound Cache/33/266/-1
+278488 ## Thaloruun, Crown of the Wild King ## dropped-by ## D1:Valdrus Blackthorne/11/336/16597/1
+278496 ## Starbreaker Gauntlets ## dropped-by ## D1:Bandalar, Summit Guardian/74/2805/16597/1
+278499 ## Kindred Bands ## dropped-by ## D1:Sylvestris Dusksong/49/1476/16597/1
+278501 ## Blackthorne Boots ## dropped-by ## D1:Elder Minderel/30/873/16597/1
+278509 ## Vest of the Lightless Sky ## dropped-by ## D1:Bandalar, Summit Guardian/365/2805/16597/1
+278514 ## Shroud of Bygone Thrones ## dropped-by ## D1:Old Gloomlurker/293/2219/16597/1
+278539 ## Astral Veil ## dropped-by ## D1:Vaelorian/157/1478/16597/1
+278542 ## Dreamsap Wristguards ## dropped-by ## D1:Elder Minderel/109/873/16597/1
+278547 ## Nighthunt Signet ## dropped-by ## D1:Sylvestris Dusksong/163/1476/16597/1
+278616 ## Winterhide Cinch ## dropped-by ## D1:Chillhowl/346/2985/16871/1
+278669 ## Blackmaw Chopper ## dropped-by ## D1:Elder Tangleclaw/321/2525/16871/1
+278917 ## Drape of the Black March
+278921 ## Ring of Violet Diamonds ## dropped-by ## D1:Amethrax/104/2010/16871/1
+278923 ## Grips of Tortured Worlds ## dropped-by ## D1:Umbrinoth/2/9/16871/1
+278931 ## Breastplate of the Drowned Moon ## dropped-by ## D1:Well of Sorrow/191/1698/16871/1
+278935 ## Scarletfang Vest ## dropped-by ## D1:Khalith the Dreadspinner/160/2525/16871/1
+278941 ## Songwood Grasps ## contained-in-object ##  ##  ##  ## O1:Del'lynar's Effects/77/561/-1
+278948 ## Destructive Bindings
+278951 ## Darklash Girdle ## dropped-by ## D1:Umbrinoth/2/9/16871/1
+278963 ## Totem of Elders ## dropped-by ## D1:Elder Tangleclaw/314/2525/16871/1
+278966 ## Footpads of Secret Trysts ## dropped-by ## D1:Darlissa/100/679/16871/1
+278971 ## Gloves of Distant Self ## contained-in-object ##  ##  ##  ## O1:Del'lynar's Effects/27/561/-1
+278977 ## Nightwarden Bindings ## contained-in-object ##  ##  ##  ## O1:Cache of the Warden/14/144/-1
+278990 ## Left Tusk of Umbrinoth
+279256 ## Tranquil Wristguards ## created-by-spell,taught-by-item
+279260 ## Forest Defender's Axe ## created-by-spell,taught-by-item
+279482 ## Mantle of Malignant Ascension ## dropped-by ## D1:Valdrus Blackthorne/58/336/16597/1
+279497 ## Warbelt of the Wildlord ## dropped-by ## D1:Elder Tangleclaw/72/2525/16871/1
+279498 ## Locket of Forbidden Love ## dropped-by ## D1:Darlissa/18/679/16871/1
+279503 ## Talons of the Iron Raven ## contained-in-object ##  ##  ##  ## O1:Cache of the Warden/2/144/-1
+279512 ## Ring of Feral Hunger ## dropped-by ## D40:Frost Elemental/342/26088/16871/1; Blackmaw Shaman/50/2205/16871/1; Deepscar Brute/41/1644/16871/1; Deepscar Wendigo/39/2025/16871/1
+280206 ## Abysswalker Greathammer ## dropped-by ## D1:Gharalis the Abyssal/59/414//1
+280210 ## Ritualforged Breastplate ## dropped-by ## D1:Valdrus Blackthorne/49/336/16597/1
+280212 ## Band of Fallen Ambition ## dropped-by ## D1:Valdrus Blackthorne/13/336/16597/1
+280952 ## Spiritcaller Grips ## reward-from-q ##  ## Q1:99015/Blood Pact
+280953 ## Spiritcaller Treads
+280954 ## Spiritcaller Leggings
+280955 ## Spiritcaller Armor
+280956 ## Spiritcaller Spaulders ## reward-from-q ##  ## Q1:98981/The Weight of the World
+280957 ## Spiritcaller Crown ## reward-from-q ##  ## Q1:98969/The Eyes of the Spire

@@ -1,0 +1,48 @@
+-- build A, pre-raid
+A | finished set                                   |   937.4 |   +0.0 +-1.5
+A | 8 Five Thunders (Face + Legplates)             |   923.5 |  -13.8 +-1.5
+A | Black Dragon Mail 3 (chest, shoulders, legs)   |   889.6 |  -47.7 +-1.5
+A | Black Dragon Mail 2 (chest, legs)              |   893.7 |  -43.6 +-1.5
+A | Devilsaur 2 (hands, legs)                      |   911.3 |  -26.1 +-1.5
+A | The Elements 8 (dungeon set 1)                 |   859.7 |  -77.7 +-1.4
+A | crafted Spiritcaller: legs                     |   932.1 |   -5.2 +-1.5
+A | crafted Spiritcaller: feet                     |   935.7 |   -1.7 +-1.5
+A | crafted Spiritcaller: shoulders                |   931.6 |   -5.8 +-1.5
+A | crafted Spiritcaller: hands                    |   923.8 |  -13.5 +-1.5
+A | crafted Spiritcaller x2: legs + feet           |   938.3 |   +0.9 +-1.5
+A | crafted Spiritcaller x2: legs + shoulders      |   933.6 |   -3.7 +-1.5
+A | crafted Spiritcaller x2: legs + hands          |   925.4 |  -12.0 +-1.5
+A | crafted Spiritcaller x2: shoulders + feet      |   945.7 |   +8.4 +-1.5
+-- build A, raid; the other tier slots wear: head Thaloruun, Crown of the Wild King, shoulder Mantle of Malignant Ascension, chest Vest of the Lightless Sky, hands Talons of the Iron Raven, legs Miststalker Leggings, feet Blackthorne Boots
+A | no tier piece                                  |  1063.6 |  -12.9 +-1.6
+A | 2: shoulders, feet                             |  1076.5 |   +0.0 +-1.6
+A | 3: + legs                                      |  1070.9 |   -5.6 +-1.6
+A | 4: + hands                                     |  1061.6 |  -15.0 +-1.6
+A | 4: + chest                                     |  1061.6 |  -15.0 +-1.6
+A | 5: all but the head                            |  1073.5 |   -3.0 +-1.6
+A | 5: all but the hands                           |  1060.0 |  -16.5 +-1.6
+A | 6: all                                         |  1059.0 |  -17.5 +-1.6
+-- build B, pre-raid
+B | finished set                                   |  1034.4 |   +0.0 +-1.5
+B | 8 Five Thunders (Face + Legplates)             |  1016.6 |  -17.8 +-1.5
+B | Black Dragon Mail 3 (chest, shoulders, legs)   |   986.9 |  -47.5 +-1.5
+B | Black Dragon Mail 2 (chest, legs)              |   981.3 |  -53.1 +-1.5
+B | Devilsaur 2 (hands, legs)                      |  1004.3 |  -30.1 +-1.5
+B | The Elements 8 (dungeon set 1)                 |   949.8 |  -84.6 +-1.4
+B | crafted Spiritcaller: legs                     |  1028.2 |   -6.1 +-1.5
+B | crafted Spiritcaller: feet                     |  1033.1 |   -1.3 +-1.5
+B | crafted Spiritcaller: shoulders                |  1021.0 |  -13.4 +-1.5
+B | crafted Spiritcaller: hands                    |  1019.7 |  -14.7 +-1.5
+B | crafted Spiritcaller x2: legs + feet           |  1032.2 |   -2.1 +-1.5
+B | crafted Spiritcaller x2: legs + shoulders      |  1021.5 |  -12.9 +-1.5
+B | crafted Spiritcaller x2: legs + hands          |  1019.0 |  -15.4 +-1.5
+B | crafted Spiritcaller x2: shoulders + feet      |  1034.5 |   +0.1 +-1.5
+-- build B, raid; the other tier slots wear: head Thaloruun, Crown of the Wild King, shoulder Mantle of Malignant Ascension, chest Breastplate of the Drowned Moon, hands Talons of the Iron Raven, legs Miststalker Leggings, feet Blackthorne Boots
+B | no tier piece                                  |  1138.7 |  -26.9 +-1.6
+B | 2: shoulders, feet                             |  1153.4 |  -12.3 +-1.6
+B | 3: + legs                                      |  1148.6 |  -17.0 +-1.6
+B | 4: + hands                                     |  1150.1 |  -15.5 +-1.7
+B | 4: + chest                                     |  1152.6 |  -13.0 +-1.6
+B | 5: all but the head                            |  1165.6 |   +0.0 +-1.7
+B | 5: all but the hands                           |  1157.0 |   -8.6 +-1.6
+B | 6: all                                         |  1152.5 |  -13.1 +-1.7

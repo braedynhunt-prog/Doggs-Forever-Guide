@@ -173,19 +173,19 @@
   },
   {
    "id": "wowsims_forever",
-   "path": "tooling/wowsims/v1.0.36/ (ignored by git: bin/wowsimcli.exe, and under repo/ the files fetched at the same tag: assets/database/db.json, ui/specs/shaman/enhancement/defaults.siml, sim/siml/SPEC.md, proto/common.proto, proto/db.proto, ui/sim/talents/trees/shaman.json)",
+   "path": "tooling/wowsims/v1.0.115/ (ignored by git: bin/wowsimcli.exe, and under repo/ the files fetched at the same tag: assets/database/db.json, ui/specs/shaman/enhancement/defaults.siml, ui/specs/shaman/enhancement/gear_sets/pre_raid.gear.siml, ui/specs/shaman/enhancement/presets.ts, sim/siml/SPEC.md, sim/shaman/item_sets.go, proto/common.proto, proto/db.proto, ui/sim/talents/trees/shaman.json). The 9 Dec copy, tooling/wowsims/v1.0.36/, is still on disk for the 9 Dec results.",
    "source": "wowsims/forever, the community simulator for WoW Forever (github.com/wowsims/forever, site www.wowsims.com/forever/). Used by weights/bis60/bis.py for the level-60 gear search; nothing in the guide tooling reads it.",
    "local_read": "TAG in weights/bis60/bis.py",
-   "version": "v1.0.36 (published 2026-12-09 21:33 UTC; item data at client build 1.60.1.71346 with hotfixes to 9 Dec 2026)",
-   "sha256": "wowsimcli_windows_amd64.zip 342ebc824a2582eb472407dea2f87cfe8a5bbcfcd89b74245c9a06b7bd9d6c03 (equal to the release's checksums.txt)",
-   "pulled": "2026-12-09",
+   "version": "v1.0.115 (published 2026-12-21 20:00 UTC; item data at client build 1.60.1.71542; 7,899 items, 419 of them raid drops of Onyxia's Lair, the Barrow Deeps and Hyjal Summit, which v1.0.36 of 9 Dec did not hold. Random-suffix rows carry their stats under unitStats.stats since this version.)",
+   "sha256": "wowsimcli_windows_amd64.zip 9c0de53922d0157099e6b695cf50ff021123369c3ce8812eca7427107bfb7de6 (equal to the release's checksums.txt)",
+   "pulled": "2026-12-21",
    "upstream": {"method": "GET", "url": "https://api.github.com/repos/wowsims/forever/releases/latest", "read": "tag_name; check_sources.py does not poll this row, compare by hand (gh api repos/wowsims/forever/releases/latest --jq .tag_name). They publish about daily."},
    "pull": [
     "gh release download <tag> -R wowsims/forever -p wowsimcli_windows_amd64.zip -p checksums.txt -D tooling/wowsims/<tag>; compare sha256sum with checksums.txt; unzip into tooling/wowsims/<tag>/bin",
     "curl the repo/ files listed under \"path\" from https://raw.githubusercontent.com/wowsims/forever/<tag>/<file> into tooling/wowsims/<tag>/repo/<file>",
     "set TAG in weights/bis60/bis.py and \"version\", \"sha256\" and \"pulled\" here; results cached under the old tag are not reused (the tag is part of the cache key)"
    ],
-   "notes": "9 Dec 2026: Braedyn approved the download and running the program for the level-60 best-in-slot search (docs/bis-60-2026-12-09.md). The program sims a setup file (x.siml) from the command line; gear rows are written by item id as raw JSON. It does not check that a class can wear an item (a plate helm sims on a shaman), and an item id it does not know gives exit code 0 and a result with no metrics. Phase-1 items hold no raid drops (Onyxia's Lair, the Barrow Deeps and Hyjal Summit are zones without items); Molten Core and later are phase 2."
+   "notes": "9 Dec 2026: Braedyn approved the download and running the program for the level-60 best-in-slot search (docs/bis-60-2026-12-09.md). The program sims a setup file (x.siml) from the command line; gear rows are written by item id as raw JSON. It does not check that a class can wear an item (a plate helm sims on a shaman), and an item id it does not know gives exit code 0 and a result with no metrics. Phase-1 items hold no raid drops (Onyxia's Lair, the Barrow Deeps and Hyjal Summit are zones without items); Molten Core and later are phase 2. 21 Dec 2026: v1.0.115 pulled on his go-ahead for the second search with raid loot (docs/bis-60-2026-12-21.md, results in weights/bis60/results-v1.0.115/). The sentence about phase-1 raid drops holds for v1.0.36 only. The data still holds no profession requirement and no class restriction, and it lets two crafted Artisan's Tier pieces be worn where the live tooltip says one."
   },
   {
    "id": "wowhead_skinned_from",

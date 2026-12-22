@@ -1,0 +1,452 @@
+{
+ "gear": {
+  "head": {
+   "id": 278488,
+   "enchant": 2543
+  },
+  "neck": {
+   "id": 279498,
+   "enchant": 856
+  },
+  "shoulder": {
+   "id": 280956
+  },
+  "back": {
+   "id": 278917,
+   "enchant": 7667
+  },
+  "chest": {
+   "id": 278509,
+   "enchant": 1891
+  },
+  "wrist": {
+   "id": 278948,
+   "enchant": 7665
+  },
+  "hands": {
+   "id": 279503,
+   "enchant": 2563
+  },
+  "waist": {
+   "id": 278616
+  },
+  "legs": {
+   "id": 278414,
+   "enchant": 2543
+  },
+  "feet": {
+   "id": 280953,
+   "enchant": 8491
+  },
+  "finger1": {
+   "id": 278921
+  },
+  "finger2": {
+   "id": 278433
+  },
+  "trinket1": {
+   "id": 22321
+  },
+  "trinket2": {
+   "id": 19289
+  },
+  "main_hand": {
+   "id": 278217,
+   "enchant": 1900
+  },
+  "ranged": {
+   "id": 278963
+  }
+ },
+ "dps": 1077.206583547057,
+ "se": 0.7232785182313813,
+ "table": {
+  "head": {
+   "current": 2543,
+   "options": [
+    [
+     -3.2,
+     1506,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -4.4,
+     1508,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -4.4,
+     2544,
+     "Arcanum of Focus"
+    ],
+    [
+     -5.0,
+     1509,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -7.2,
+     1503,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -7.2,
+     1504,
+     "Lesser Arcane Amalgamation"
+    ]
+   ]
+  },
+  "neck": {
+   "current": 856,
+   "options": [
+    [
+     -0.1,
+     8218,
+     "Enchant Necklace - Spell Power"
+    ],
+    [
+     -0.5,
+     904,
+     "Enchant Necklace - Agility"
+    ],
+    [
+     -0.8,
+     8219,
+     "Enchant Necklace - Healing Power"
+    ],
+    [
+     -2.2,
+     925,
+     "Enchant Necklace - Deflection"
+    ]
+   ]
+  },
+  "shoulder": {
+   "current": 0,
+   "options": [
+    [
+     0.0,
+     2483,
+     "Flame Mantle of the Dawn"
+    ],
+    [
+     0.0,
+     2484,
+     "Frost Mantle of the Dawn"
+    ],
+    [
+     0.0,
+     2485,
+     "Arcane Mantle of the Dawn"
+    ],
+    [
+     0.0,
+     2486,
+     "Nature Mantle of the Dawn"
+    ],
+    [
+     0.0,
+     2487,
+     "Shadow Mantle of the Dawn"
+    ],
+    [
+     0.0,
+     2488,
+     "Chromatic Mantle of the Dawn"
+    ]
+   ]
+  },
+  "back": {
+   "current": 7667,
+   "options": [
+    [
+     -0.6,
+     247,
+     "Enchant Cloak - Minor Agility"
+    ],
+    [
+     -0.6,
+     849,
+     "Enchant Cloak - Lesser Agility"
+    ],
+    [
+     -2.3,
+     65,
+     "Enchant Cloak - Minor Resistance"
+    ],
+    [
+     -2.3,
+     256,
+     "Enchant Cloak - Lesser Fire Resistance"
+    ],
+    [
+     -2.3,
+     744,
+     "Enchant Cloak - Lesser Protection"
+    ],
+    [
+     -2.3,
+     783,
+     "Enchant Cloak - Minor Protection"
+    ]
+   ]
+  },
+  "chest": {
+   "current": 1891,
+   "options": [
+    [
+     -1.4,
+     1893,
+     "Enchant Chest - Major Intellect"
+    ],
+    [
+     -1.4,
+     928,
+     "Enchant Chest - Stats"
+    ],
+    [
+     -1.7,
+     913,
+     "Enchant Chest - Superior Intellect"
+    ],
+    [
+     -2.2,
+     866,
+     "Enchant Chest - Lesser Stats"
+    ],
+    [
+     -2.4,
+     857,
+     "Enchant Chest - Greater Intellect"
+    ],
+    [
+     -2.7,
+     8491,
+     "Forceful Rugged Armor Kit"
+    ]
+   ]
+  },
+  "wrist": {
+   "current": 7665,
+   "options": [
+    [
+     -1.2,
+     1885,
+     "Enchant Bracer - Superior Strength"
+    ],
+    [
+     -2.0,
+     927,
+     "Enchant Bracer - Greater Strength"
+    ],
+    [
+     -2.4,
+     7656,
+     "Enchant Bracer - Superior Agility"
+    ],
+    [
+     -2.5,
+     1901,
+     "Enchant Bracer - Superior Intellect"
+    ],
+    [
+     -2.9,
+     1887,
+     "Enchant Bracer - Greater Agility"
+    ],
+    [
+     -2.9,
+     856,
+     "Enchant Bracer - Strength"
+    ]
+   ]
+  },
+  "hands": {
+   "current": 2563,
+   "options": [
+    [
+     -2.2,
+     8207,
+     "Enchant Gloves - Greater Strength"
+    ],
+    [
+     -3.1,
+     931,
+     "Enchant Gloves - Minor Haste"
+    ],
+    [
+     -3.4,
+     8213,
+     "Enchant Gloves - Natural Power"
+    ],
+    [
+     -3.7,
+     8206,
+     "Enchant Gloves - Greater Agility"
+    ],
+    [
+     -4.0,
+     927,
+     "Enchant Gloves - Strength"
+    ],
+    [
+     -4.4,
+     1887,
+     "Enchant Gloves - Agility"
+    ]
+   ]
+  },
+  "waist": {
+   "current": 0,
+   "options": []
+  },
+  "legs": {
+   "current": 2543,
+   "options": [
+    [
+     -3.2,
+     1506,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -4.4,
+     1508,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -4.4,
+     2544,
+     "Arcanum of Focus"
+    ],
+    [
+     -5.0,
+     8491,
+     "Forceful Rugged Armor Kit"
+    ],
+    [
+     -5.0,
+     1509,
+     "Lesser Arcane Amalgamation"
+    ],
+    [
+     -5.1,
+     8492,
+     "Mystic Rugged Armor Kit"
+    ]
+   ]
+  },
+  "feet": {
+   "current": 8491,
+   "options": [
+    [
+     0.5,
+     1887,
+     "Enchant Boots - Greater Agility"
+    ],
+    [
+     -0.1,
+     8492,
+     "Mystic Rugged Armor Kit"
+    ],
+    [
+     -0.4,
+     8488,
+     "Forceful Thick Armor Kit"
+    ],
+    [
+     -0.5,
+     8489,
+     "Mystic Thick Armor Kit"
+    ],
+    [
+     -0.5,
+     904,
+     "Enchant Boots - Agility"
+    ],
+    [
+     -0.8,
+     8485,
+     "Mystic Heavy Armor Kit"
+    ]
+   ]
+  },
+  "trinket1": {
+   "current": 0,
+   "options": []
+  },
+  "trinket2": {
+   "current": 0,
+   "options": []
+  },
+  "main_hand": {
+   "current": 1900,
+   "options": [
+    [
+     -2.5,
+     7662,
+     "Enchant 2H Weapon - Spellblasting"
+    ],
+    [
+     -6.0,
+     8211,
+     "Enchant 2H Weapon - Mighty Spell Power"
+    ],
+    [
+     -8.6,
+     34,
+     "Weapon Counterweight"
+    ],
+    [
+     -10.4,
+     803,
+     "Enchant Weapon - Fiery Weapon"
+    ],
+    [
+     -12.8,
+     8215,
+     "Enchant 2H Weapon - Strength"
+    ],
+    [
+     -13.4,
+     8212,
+     "Enchant 2H Weapon - Mighty Healing Power"
+    ]
+   ]
+  },
+  "ranged": {
+   "current": 0,
+   "options": [
+    [
+     0.0,
+     30,
+     "Crude Scope"
+    ],
+    [
+     0.0,
+     32,
+     "Standard Scope"
+    ],
+    [
+     0.0,
+     33,
+     "Accurate Scope"
+    ],
+    [
+     0.0,
+     663,
+     "Deadly Scope"
+    ],
+    [
+     0.0,
+     664,
+     "Sniper Scope"
+    ],
+    [
+     0.0,
+     8720,
+     "SAF-T Ultra Precision Scope"
+    ]
+   ]
+  }
+ }
+}

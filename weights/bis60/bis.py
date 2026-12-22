@@ -2,33 +2,49 @@
 Level-60 gear search for the 2H Enhancement shaman on the wowsims/forever simulator (9 Dec 2026).
 
 Run from the repo root, isolated because it reads downloaded files:
-    python -I weights/bis60/bis.py pool                 candidate pools per slot -> results/pools.json
-    python -I weights/bis60/bis.py base A|B             sim the build's starting set
-    python -I weights/bis60/bis.py screen A|B           every candidate swapped into the starting set
-    python -I weights/bis60/bis.py ascend A|B           slot-by-slot improvement from three starts
-    python -I weights/bis60/bis.py screen2 A|B          the whole pool again, on the best set of that search
-    python -I weights/bis60/bis.py ascend2 A|B          a second improvement round from that set
-    python -I weights/bis60/bis.py enchants A|B         enchant alternatives on the best set
-    python -I weights/bis60/bis.py final A|B            best set at a high count, runners-up, left-out items
-    python -I weights/bis60/bis.py weights A|B          stat weights at the best set
+    python -I weights/bis60/bis.py pool                     candidate pools per slot -> results-<TAG>/pools.json
+    python -I weights/bis60/bis.py base A|B pre|raid        sim the build's starting set
+    python -I weights/bis60/bis.py screen A|B pre|raid      every candidate swapped into the starting set
+    python -I weights/bis60/bis.py ascend A|B pre|raid      slot-by-slot improvement from the mode's starts
+    python -I weights/bis60/bis.py screen2 A|B raid         the whole pool again, on the best set of that search
+    python -I weights/bis60/bis.py ascend2 A|B raid         a second improvement round from that set
+    python -I weights/bis60/bis.py enchants A|B pre|raid    enchant alternatives on the best set
+    python -I weights/bis60/bis.py final A|B pre|raid       best set at a high count, runners-up, left-out items
+    python -I weights/bis60/bis.py weights A|B pre|raid     stat weights at the best set
+
+Two modes since 21 Dec 2026 (the simulator holds raid loot since v1.0.37):
+    pre    raid drops stay out of the search. It starts from the finished set of the 9 Dec run (results/final_<build>.json,
+           v1.0.36): the whole pool is screened on that set and searched once from it.
+    raid   raid drops count. Three starts and a full-set start, a second screening and a second round, as on 9 Dec.
+Results go to results-<TAG>/<mode>/; the pools, the tooltip check and the sim cache are shared in results-<TAG>/.
+The 9 Dec results (results/, v1.0.36) are not written to.
 
 The simulator (program, item database, default setup) is pinned under tooling/wowsims/<TAG>/ (not committed;
-tag and checksum in tooling/sources.json). Record: docs/bis-60-2026-12-09.md.
+tag and checksum in tooling/sources.json). Records: docs/bis-60-2026-12-09.md, docs/bis-60-2026-12-21.md.
 """
 import sys, json, os, re, subprocess, hashlib, itertools, math
 from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-TAG = "v1.0.36"
+TAG = "v1.0.115"
 ROOT = Path(__file__).resolve().parents[2]
 SIMDIR = ROOT / "tooling" / "wowsims" / TAG
 EXE = SIMDIR / "bin" / "wowsimcli.exe"
 DB = SIMDIR / "repo" / "assets" / "database" / "db.json"
 DEFAULTS = SIMDIR / "repo" / "ui" / "specs" / "shaman" / "enhancement" / "defaults.siml"
-OUT = Path(__file__).resolve().parent / "results"
-WORK = OUT / "work"
-CACHE = OUT / "cache.jsonl"
+HERE = Path(__file__).resolve().parent
+PREV = HERE / "results"                 # the 9 Dec run on v1.0.36; read for the pre-raid start, never written
+BASE = HERE / ("results-" + TAG)        # shared by both modes: pools.json, tooltip_requirements.json, cache.jsonl
+MODE = "raid"
+OUT = BASE / MODE                       # set_mode() moves it
+WORK = PREV / "work"                    # the generated setup files (ignored by git)
+CACHE = BASE / "cache.jsonl"
+
+def set_mode(mode):
+    global MODE, OUT
+    if mode not in ("pre", "raid"): raise SystemExit("mode is pre or raid, not " + repr(mode))
+    MODE, OUT = mode, BASE / mode
 NL = chr(10)
 BT = chr(96)
 
@@ -65,6 +81,15 @@ VENDORS = {
     230317: ("horde", "Mokvar, Orgrimmar"), 14754: ("horde", "Kelm Hargunth"),
 }
 RAID_QUESTS = {7496, 7491}   # the Onyxia head hand-ins
+# Raid epics of v1.0.115 that carry no source in the simulator's data (item level 65 to 75, ids 266151-286014, none of
+# them in the v1.0.36 data). Live tooltips read 21 Dec 2026: all bind when picked up, level 60, no profession.
+RAID_NO_SOURCE = {279503, 279499, 280573, 278990, 278987, 278978, 278972, 278948, 278946, 278925, 278924, 278923, 278922,
+                  278917, 278913, 278655, 278608, 278476, 278448, 278444, 278441, 278408, 266153, 278975, 278971, 278945,
+                  278943, 278941, 278940, 278937, 278671, 266152, 266151}
+# Wear limits the search keeps (db.json limitCategory / limitQuantity). Category 708 is "Artisan's Tier", the crafted
+# Spiritcaller pieces: the data says 2 at once, the live tooltip of 21 Dec says "Unique-Equipped: Artisan's Tier (1)".
+# The search keeps the tooltip's 1; the two-piece case is tested by itself (sets21.py).
+LIMIT_OVERRIDE = {708: 1}
 PROFESSIONS = {1: "Alchemy", 2: "Blacksmithing", 3: "Enchanting", 4: "Engineering", 8: "Leatherworking", 11: "Tailoring"}
 HAS_PROFESSIONS = {8, 10}    # Leatherworking, Skinning (his save file, 9 Dec 2026)
 
@@ -90,7 +115,8 @@ def item_stats(i, suffix=0):
     st = {int(k): float(v) for k, v in sc.get("stats", {}).items()}
     if suffix:
         pts = sc.get("randPropPoints", 0)
-        for idx, v in enumerate(db()["_suffix"][suffix]["stats"]):
+        row = db()["_suffix"][suffix]
+        for idx, v in enumerate(row["stats"] if "stats" in row else row["unitStats"]["stats"]):   # v1.0.36 / v1.0.115
             if v: st[idx] = st.get(idx, 0.0) + math.floor(pts * v / 10000.0)
     return st
 
@@ -140,6 +166,7 @@ def classify(i):
             cls, lab = VENDORS.get(sb["npcId"], ("vendor-unknown", f"{sb.get('npcName')} ({sb['npcId']})"))
             found.append((cls, lab))
     if not found:
+        if i["id"] in RAID_NO_SOURCE: return "raid", "raid drop (boss not in the simulator's data)"
         if i.get("randomSuffixOptions"): return "world", "world drop (random suffix; no source in the simulator's data)"
         return "unknown", "no source in the simulator's data"
     order = ["dungeon", "quest", "crafted", "world", "vendor-gold", "vendor-reals", "vendor-beads", "vendor-darkmoon",
@@ -152,12 +179,13 @@ def classify(i):
     return best, "; ".join(labels[:3]) + (" ..." if len(labels) > 3 else "")
 
 # Items the simulator's data would let through but he cannot get, found while vetting the screening (9 Dec 2026).
-EXCLUDE = {284716: "Band of the Better Half: no source in the simulator's data and none on its Wowhead Forever page"}
+EXCLUDE = {284716: "Band of the Better Half: no source in the simulator's data and none on its Wowhead Forever page",
+           286014: "Ravenlock's War Horn: its only effect summons a helper against one boss (live tooltip, 21 Dec 2026)"}
 
 def tooltip_block(i):
     """A reason the live tooltip gives against the item (weights/bis60/reqcheck.py), or ''. The database holds no
     'Requires Engineering' for trinkets such as the Gnomish Battle Chicken, and does not say how an item binds."""
-    f = OUT / "tooltip_requirements.json"
+    f = BASE / "tooltip_requirements.json"
     if not f.exists(): return ""
     global _tips
     try: _tips
@@ -167,6 +195,7 @@ def tooltip_block(i):
     mine = ("Leatherworking", "Skinning")
     need = [r for r in t.get("requires", []) if not r.startswith(mine)]
     if need: return "requires " + ", ".join(need)
+    if t.get("classes") and "Shaman" not in t["classes"]: return "classes: " + t["classes"]
     profs = [s["crafted"].get("profession") for s in i.get("sources", []) if "crafted" in s]
     if t.get("binds") == "picked up" and profs and not any(p in HAS_PROFESSIONS for p in profs):
         return "binds when picked up and is made with " + ", ".join(PROFESSIONS.get(p, str(p)) for p in profs)
@@ -198,6 +227,7 @@ def build_pools(min_ilvl=50, top_n=25):
             cands.append(dict(id=i["id"], name=i["name"], suffix=sfx,
                               suffix_name=(d["_suffix"][sfx]["name"] if sfx else ""), ilvl=ilvl(i), ep=round(ep_of(i, sfx), 1),
                               cls=cls, src=label, unique=bool(i.get("unique")), set=i.get("setName", ""),
+                              bind=i.get("bindType", 0),
                               effect=bool(i.get("itemEffects")), req_prof=rp or 0, quality=i.get("quality", 0)))
         cands.sort(key=lambda c: -c["ep"])
         cands = cands[:2]           # the two best suffixes of a random-suffix item
@@ -208,9 +238,14 @@ def build_pools(min_ilvl=50, top_n=25):
             c = sorted(src[g], key=lambda c: -c["ep"])
             if g in ("main_hand", "trinket", "ranged"):
                 keep = c if name == "pool" else c[:12]
+            elif name == "left_out":
+                keep = c[:8]
             else:
-                n = top_n if name == "pool" else 8
-                keep = c[:n] + [x for x in c[n:] if (x["effect"] or x["set"]) and x["ilvl"] >= 55 and name == "pool"]
+                # raid drops and the rest are cut apart, so that neither crowds the other out of the slot
+                keep = []
+                for part in ([x for x in c if x["cls"] != "raid"], [x for x in c if x["cls"] == "raid"]):
+                    keep += part[:top_n] + [x for x in part[top_n:] if (x["effect"] or x["set"]) and x["ilvl"] >= 55]
+                keep.sort(key=lambda c: -c["ep"])
             out.setdefault(g, {})[name] = keep
             out[g][name + "_total"] = len(c)
     out["_blocked"] = sorted(set(blocked))
@@ -277,7 +312,9 @@ def cache():
         if CACHE.exists():
             for ln in open(CACHE, encoding="utf-8"):
                 if ln.strip():
-                    r = json.loads(ln); _cache[r["key"]] = r
+                    try: r = json.loads(ln)
+                    except ValueError: continue      # a line cut by two runs writing at once; that sim is run again
+                    _cache[r["key"]] = r
     return _cache
 
 def sim(build, gear, iterations, **kw):
@@ -316,10 +353,37 @@ def spec_of(cand, slot, base_gear):
 def load(name):
     return json.load(open(OUT / name, encoding="utf-8"))
 
-def save(name, obj):
-    OUT.mkdir(parents=True, exist_ok=True)
-    with open(OUT / name, "w", encoding="utf-8", newline=NL) as fh:
+def save(name, obj, folder=None):
+    folder = folder or OUT
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / name, "w", encoding="utf-8", newline=NL) as fh:
         json.dump(obj, fh, indent=1); fh.write(NL)
+
+def load_pools():
+    return json.load(open(BASE / "pools.json", encoding="utf-8"))
+
+def prev_final(build):
+    """The finished set of the 9 Dec run (v1.0.36), enchants included. Every id must still be in the database."""
+    gear = json.load(open(PREV / f"final_{build}.json", encoding="utf-8"))["gear"]
+    missing = [s["id"] for s in gear.values() if s["id"] not in db()["_items"]]
+    if missing: raise SystemExit(f"9 Dec set of build {build}: ids not in the {TAG} database: {missing}")
+    return {slot: dict(spec) for slot, spec in gear.items()}
+
+def valid(gear):
+    """False when the set wears a unique item twice or more pieces of a limit category than may be worn at once."""
+    d = db()["_items"]
+    for slots in GROUP_SLOTS.values():
+        a, b = gear.get(slots[0]), gear.get(slots[1])
+        if a and b and a["id"] == b["id"]:
+            if d[a["id"]].get("unique") or a.get("randomSuffix", 0) == b.get("randomSuffix", 0): return False
+    count = {}
+    for spec in gear.values():
+        it = d[spec["id"]]
+        cat = it.get("limitCategory")
+        if cat:
+            count[cat] = count.get(cat, 0) + 1
+            if count[cat] > LIMIT_OVERRIDE.get(cat, it.get("limitQuantity") or 1): return False
+    return True
 
 def name_of(spec):
     if not spec: return "-"
@@ -339,24 +403,32 @@ def start_gear(pools):
         if not spec: continue
         cls, _ = classify(d["_items"][spec["id"]])
         g = GROUPS[d["_items"][spec["id"]]["type"]]
-        if cls in ("out", "horde", "raid"):
+        if cls in ("out", "horde") or (cls == "raid" and MODE == "pre"):
             for c in pools[g]["pool"]:
+                if c["cls"] == "raid" and MODE == "pre": continue
                 if c["id"] in used or (c["unique"] and any((gear.get(s) or {}).get("id") == c["id"] for s in SLOTS)): continue
-                gear[slot] = spec_of(c, slot, gear); used.add(c["id"]); break
+                g2 = dict(gear); g2[slot] = spec_of(c, slot, gear)
+                if not valid(g2): continue
+                gear = g2; used.add(c["id"]); break
         used.add(gear[slot]["id"])
     return gear
+
+def spiritcaller_gear(gear):
+    """gear with the six raid pieces of The Spiritcaller's Rage (the Enhancement tier set) in their slots."""
+    out = dict(gear)
+    for i in db()["items"]:
+        if i.get("setName") == "The Spiritcaller's Rage" and classify(i)[0] == "raid":
+            slot = GROUPS[i["type"]]
+            out[slot] = spec_of(dict(id=i["id"], suffix=0), slot, out)
+    return out
 
 def allowed_ids(pools):
     return {g: {(c["id"], c.get("suffix", 0)) for c in pools[g]["pool"]} for g in GROUP_ORDER}
 
 def conflicts(gear, slot, cand):
-    """A unique item already worn in the twin slot."""
-    for g, slots in GROUP_SLOTS.items():
-        if slot in slots:
-            other = slots[1 - slots.index(slot)]
-            o = gear.get(other)
-            if o and o["id"] == cand["id"] and cand["unique"]: return True
-    return False
+    """cand in slot would break a wear rule: a unique item worn twice, or a limit category over its count."""
+    g2 = dict(gear); g2[slot] = spec_of(cand, slot, gear)
+    return not valid(g2)
 
 def fmt(r): return f"{r['dps']:8.1f} +-{1.96 * r['se']:4.1f}"
 
@@ -365,12 +437,15 @@ def fmt(r): return f"{r['dps']:8.1f} +-{1.96 * r['se']:4.1f}"
 # ------------------------------------------------------------------------------------------------------------------
 def cmd_pool():
     pools = build_pools()
-    save("pools.json", pools)
+    save("pools.json", pools, BASE)
     print("slot        simmed  of allowed | left out (pvp/rep) kept of")
     for g in GROUP_ORDER:
         p = pools[g]
         print(f"{g:10s} {len(p['pool']):6d}  {p['pool_total']:6d}     | {len(p['left_out']):4d} {p['left_out_total']:5d}")
     d = db()
+    for g in GROUP_ORDER:
+        raid = sum(1 for c in pools[g]["pool"] if c["cls"] == "raid")
+        print(f"   {g:10s} raid drops {raid:4d}, other {len(pools[g]['pool']) - raid:4d}")
     print(NL + "The simulator's default set:")
     for slot, spec in default_gear().items():
         cls, lab = classify(d["_items"][spec["id"]])
@@ -384,9 +459,14 @@ def cmd_pool():
     print(NL + "kept out by a tooltip requirement or a missing source:")
     for name, why in pools["_blocked"]: print(f"  {name}: {why}")
 
+def first_gear(build, pools):
+    """The set the first screening and search of the mode start from."""
+    return prev_final(build) if MODE == "pre" else start_gear(pools)
+
 def cmd_base(build, iterations=12500):
-    pools = load("pools.json")
-    gear = start_gear(pools)
+    pools = load_pools()
+    gear = first_gear(build, pools)
+    if not valid(gear): raise SystemExit("the start set breaks a wear limit")
     r = sim(build, gear, iterations)
     print(f"build {build} start set: {fmt(r)} dps  (n {r['n']})  {r['warn']}")
     for slot in SLOTS:
@@ -397,21 +477,22 @@ def cmd_screen(build, iterations=4000, second=False):
     if second: iterations = 3000
     """second=True: screen the whole pool again on the first search's best set, so the candidates the second
     search tries do not depend on the set the first screening happened to start from."""
-    pools = load("pools.json")
+    pools = load_pools()
     if second:
         asc = load(f"ascend_{build}.json")
         gear = dict(asc["results"][asc["best"]]["gear"])
     else:
-        gear = start_gear(pools)
+        gear = first_gear(build, pools)
     out_name = f"screen2_{build}.json" if second else f"screen_{build}.json"
     base = sim(build, gear, iterations)
-    print(f"build {build} {'best set of the first search' if second else 'start set'} at n={iterations}: {fmt(base)}")
+    print(f"build {build} [{MODE}] {'best set of the first search' if second else 'start set'} at n={iterations}: {fmt(base)}")
     res = {}
     for g in GROUP_ORDER:
         slot = GROUP_SLOTS.get(g, [g])[-1]      # rings and trinkets are screened in the second slot
         rows = []
         for which in ("pool", "left_out"):
             for c in pools[g][which]:
+                if MODE == "pre" and c["cls"] == "raid": continue
                 if conflicts(gear, slot, c): continue
                 g2 = dict(gear); g2[slot] = spec_of(c, slot, gear)
                 r = sim(build, g2, iterations)
@@ -434,6 +515,7 @@ def best_in_slot(build, gear, g, cands, iterations, cur_r):
         for c in cands:
             if (gear.get(slot) or {}).get("id") == c["id"] and (gear.get(slot) or {}).get("randomSuffix", 0) == c.get("suffix", 0): continue
             g2 = dict(gear); g2[slot] = spec_of(c, slot, gear)
+            if not valid(g2): continue
             r = sim(build, g2, iterations)
             if r["dps"] - best_r["dps"] > 2.0 * math.hypot(r["se"], best_r["se"]):
                 best_gear, best_r, changed = g2, r, True
@@ -441,6 +523,7 @@ def best_in_slot(build, gear, g, cands, iterations, cur_r):
         for a, b in itertools.combinations_with_replacement(cands, 2):
             if a["id"] == b["id"] and (a["unique"] or a.get("suffix", 0) == b.get("suffix", 0)): continue
             g2 = dict(gear); g2[slots[0]] = spec_of(a, slots[0], gear); g2[slots[1]] = spec_of(b, slots[1], gear)
+            if not valid(g2): continue
             if {(g2[s]["id"], g2[s].get("randomSuffix", 0)) for s in slots} == {(gear[s]["id"], gear[s].get("randomSuffix", 0)) for s in slots}: continue
             r = sim(build, g2, iterations)
             if r["dps"] - best_r["dps"] > 2.0 * math.hypot(r["se"], best_r["se"]):
@@ -458,9 +541,12 @@ def latest(build, stem):
 
 def cmd_ascend(build, iterations=12500, top_k=6, second=False):
     scr = load(f"screen2_{build}.json" if second else f"screen_{build}.json")
-    allow = allowed_ids(load("pools.json"))
-    # pre-raid: raid rewards are tried afterwards, on the finished set (cmd_final)
-    tops = {g: [x for x in rows if x["which"] == "pool" and x["cls"] != "raid" and (x["id"], x.get("suffix", 0)) in allow[g]][:top_k]
+    pools = load_pools()
+    allow = allowed_ids(pools)
+    by_key = {g: {(x["id"], x.get("suffix", 0)): x for x in pools[g]["pool"]} for g in GROUP_ORDER}
+    # pre mode: raid drops stay out of the search. Rings and trinkets get two more candidates, they are tried as pairs.
+    tops = {g: [x for x in rows if x["which"] == "pool" and (MODE == "raid" or x["cls"] != "raid")
+                and (x["id"], x.get("suffix", 0)) in allow[g]][:top_k + (2 if g in GROUP_SLOTS else 0)]
             for g, rows in scr["slots"].items()}
     d = db()
     # the screening's start set, minus pieces that were ruled out after it ran
@@ -487,24 +573,37 @@ def cmd_ascend(build, iterations=12500, top_k=6, second=False):
             b = next((x for x in picks[1:] if x["id"] != a["id"] or not a["unique"]), None)
             greedy[slots[0]] = spec_of(a, slots[0], greedy)
             if b: greedy[slots[1]] = spec_of(b, slots[1], greedy)
-    starts["greedy"] = greedy
-    full = dict(scr["gear"])
-    names = {i["id"]: i for i in d["items"]}
-    ok = all(pid in names and classify(names[pid])[0] not in ("out", "horde") for pid in FIVE_THUNDERS_8.values())
-    if ok:
-        for slot, pid in FIVE_THUNDERS_8.items():
-            full[slot] = spec_of(dict(id=pid, suffix=0), slot, full)
-        starts["five-thunders-8"] = full
-    if second:
+    if MODE == "pre":
+        # one round from the 9 Dec finished set, which the screening ran on
+        starts = {"9dec-final": dict(scr["gear"])}
+    elif second:
         starts = {"first-best": dict(scr["gear"])}
+    else:
+        if valid(greedy): starts["greedy"] = greedy
+        else: print("the best-of-each-slot set breaks a wear limit and is not used as a start")
+        # the pre-raid set: this run's when it is finished, else the 9 Dec one
+        f = BASE / "pre" / f"enchants_{build}.json"
+        starts["pre-raid"] = json.load(open(f, encoding="utf-8"))["gear"] if f.exists() else prev_final(build)
+        print("pre-raid start: " + ("this run's finished pre-raid set" if f.exists() else "the 9 Dec finished set"))
+        # the tier set whole: a slot-by-slot search cannot walk into a five-piece bonus
+        starts["spiritcaller-6"] = spiritcaller_gear(scr["gear"])
     results = {}
     for sname, gear in starts.items():
+        if not valid(gear): raise SystemExit(f"start {sname} breaks a wear limit")
         cur = sim(build, gear, iterations)
-        print(f"{NL}== build {build}, start {sname}: {fmt(cur)}")
+        print(f"{NL}== build {build} [{MODE}], start {sname}: {fmt(cur)}")
         for rnd in range(1, 6):
             any_change = False
             for g in GROUP_ORDER:
                 cands = list(tops[g])
+                if g in GROUP_SLOTS:
+                    # The worn pair are candidates too. The screening puts each ring and trinket into the second slot,
+                    # so the piece worn in the first slot is in no screening row; without this line the pair search
+                    # could only drop it (found 21 Dec: a raid ring pair that a runner-up beat by 5.6).
+                    have = {(c["id"], c.get("suffix", 0)) for c in cands}
+                    for s in GROUP_SLOTS[g]:
+                        k = (gear[s]["id"], gear[s].get("randomSuffix", 0))
+                        if k not in have and k in by_key[g]: cands.append(by_key[g][k]); have.add(k)
                 gear, cur, changed = best_in_slot(build, gear, g, cands, iterations, cur)
                 if changed:
                     any_change = True
@@ -587,7 +686,7 @@ def swap_delta(build, gear, g, cand, iterations, base, **kw):
 def cmd_final(build, n_final=50000, n_alt=12500, runners=3):
     gear = load(f"enchants_{build}.json")["gear"]
     scr = latest(build, "screen")
-    allow = allowed_ids(load("pools.json"))
+    allow = allowed_ids(load_pools())
     final = sim(build, gear, n_final)
     base = sim(build, gear, n_alt)
     base_nc = sim(build, gear, n_alt, consumables=False)
@@ -600,11 +699,15 @@ def cmd_final(build, n_final=50000, n_alt=12500, runners=3):
         cur = [gear[s] for s in GROUP_SLOTS.get(g, [g]) if gear.get(s)]
         info = dict(worn=[dict(name=name_of(s), id=s["id"], enchant=enchant_name(s),
                                cls=classify(d["_items"][s["id"]])[0], src=classify(d["_items"][s["id"]])[1]) for s in cur],
-                    runners=[], raid=[], left_out=[])
+                    runners=[], nonraid=[], left_out=[])
         def not_worn(x): return (x["id"], x.get("suffix", 0)) not in worn and (x["which"] != "pool" or (x["id"], x.get("suffix", 0)) in allow[g])
-        picks = [x for x in rows if x["which"] == "pool" and x["cls"] != "raid" and not_worn(x)][:runners]
+        # pre mode: runners-up without raid drops (the raid list is the other mode). raid mode: any source, and the
+        # two best pieces that are no raid drop as a second list, for the slots where the raid piece is far off.
+        picks = [x for x in rows if x["which"] == "pool" and (MODE == "raid" or x["cls"] != "raid") and not_worn(x)][:runners]
+        nonraid = [] if MODE == "pre" else [x for x in rows if x["which"] == "pool" and x["cls"] != "raid" and not_worn(x)
+                                            and x not in picks][:2]
         for kind, lst in (("runners", picks),
-                          ("raid", [x for x in rows if x["cls"] == "raid" and x["which"] == "pool" and not_worn(x)]),
+                          ("nonraid", nonraid),
                           ("left_out", [x for x in rows if x["which"] == "left_out"][:2])):
             for x in lst:
                 r = swap_delta(build, gear, g, x, n_alt, base)
@@ -620,7 +723,7 @@ def cmd_final(build, n_final=50000, n_alt=12500, runners=3):
             if r: info["no_consumables_best_runner"] = dict(name=top["name"], delta=round(r[0], 1), ci95=round(1.96 * math.hypot(r[1], base_nc["se"]), 1))
         out["slots"][g] = info
         print(f"{NL}{g}: " + " + ".join(w["name"] + (" [" + w["enchant"] + "]" if w["enchant"] else "") for w in info["worn"]))
-        for kind in ("runners", "raid", "left_out"):
+        for kind in ("runners", "nonraid", "left_out"):
             for r in info[kind]:
                 print(f"   {kind:8s} {r['delta']:+7.1f} +-{r['ci95']:3.1f}  {r['name']} (ilvl {r['ilvl']}) [{r['cls']}] {r['src'][:70]}")
         nc = info.get("no_consumables_best_runner")
@@ -650,8 +753,11 @@ def cmd_weights(build, n=50000):
 def main():
     a = sys.argv[1:]
     if not a: raise SystemExit(__doc__)
-    if a[0] == "pool": cmd_pool()
-    elif a[0] == "base": cmd_base(a[1])
+    if a[0] == "pool": cmd_pool(); return
+    if len(a) < 3: raise SystemExit("usage: bis.py <step> A|B pre|raid")
+    set_mode(a[2])
+    if a[0] in ("screen2", "ascend2") and MODE == "pre": raise SystemExit("the pre mode has one round")
+    if a[0] == "base": cmd_base(a[1])
     elif a[0] == "screen": cmd_screen(a[1])
     elif a[0] == "ascend": cmd_ascend(a[1])
     elif a[0] == "screen2": cmd_screen(a[1], second=True)

@@ -1,0 +1,46 @@
+pre-raid start: this run's finished pre-raid set
+
+== build A [raid], start default:   1019.2 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King     1023.4 +- 1.1
+   pass 1 back       -> Cloak of the Verdant Conclave     1035.9 +- 1.1
+   pass 1 wrist      -> Vambraces of Echoing Stone     1043.3 +- 1.1
+   pass 1 hands      -> Starbreaker Gauntlets     1054.6 +- 1.1
+   pass 1 waist      -> Winterhide Cinch     1061.9 +- 1.1
+   end:   1061.9 +- 1.1
+
+== build A [raid], start greedy:   1020.3 +- 1.1
+   pass 1 neck       -> Seed of Unreason     1023.2 +- 1.1
+   pass 1 back       -> Drape of the Black March     1030.0 +- 1.1
+   pass 1 chest      -> Vest of the Lightless Sky     1038.8 +- 1.1
+   pass 1 wrist      -> Destructive Bindings     1051.5 +- 1.1
+   pass 1 legs       -> Miststalker Leggings     1056.2 +- 1.1
+   pass 1 trinket    -> Darkmoon Card: Maelstrom + Highborne Research Tablet     1059.1 +- 1.1
+   pass 2 neck       -> Locket of Forbidden Love     1061.6 +- 1.1
+   pass 2 finger     -> Loop of Lingering Echoes + Nighthunt Signet     1065.3 +- 1.1
+   end:   1065.3 +- 1.1
+
+== build A [raid], start pre-raid:    937.4 +- 1.0
+   pass 1 main_hand  -> Wyr'raendor, the Rotcleaver      967.8 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King      980.5 +- 1.1
+   pass 1 neck       -> Locket of Forbidden Love      992.8 +- 1.1
+   pass 1 back       -> Cloak of the Verdant Conclave     1002.3 +- 1.1
+   pass 1 wrist      -> Vambraces of Echoing Stone     1003.8 +- 1.1
+   pass 1 hands      -> Talons of the Iron Raven     1017.6 +- 1.1
+   pass 1 waist      -> Moonsplitter Cord     1021.9 +- 1.1
+   pass 1 legs       -> Miststalker Leggings     1025.4 +- 1.1
+   pass 1 feet       -> Spiritcaller Treads     1035.8 +- 1.1
+   pass 1 finger     -> Loop of Lingering Echoes + Ring of Last Light     1045.1 +- 1.1
+   pass 1 ranged     -> Totem of Elders     1046.7 +- 1.1
+   pass 2 shoulder   -> Spiritcaller Spaulders     1059.3 +- 1.1
+   pass 2 chest      -> Chain of the Dark Elder     1064.2 +- 1.1
+   end:   1064.2 +- 1.1
+
+== build A [raid], start spiritcaller-6:   1018.5 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King     1032.1 +- 1.1
+   pass 1 back       -> Cloak of the Verdant Conclave     1044.0 +- 1.1
+   pass 1 wrist      -> Vambraces of Echoing Stone     1052.6 +- 1.1
+   pass 1 hands      -> Starbreaker Gauntlets     1054.6 +- 1.1
+   pass 1 waist      -> Winterhide Cinch     1061.9 +- 1.1
+   end:   1061.9 +- 1.1
+
+best start for build A: greedy  1065.3

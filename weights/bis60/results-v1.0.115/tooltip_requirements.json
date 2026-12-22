@@ -1,0 +1,3391 @@
+{
+ "pulled": "2026-12-21",
+ "source": "nether.wowhead.com/forever/tooltip/item/<id>",
+ "items": {
+  "744": {
+   "name": "Thunderbrew's Boot Flask",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "812": {
+   "name": "Glowing Brightwood Staff",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "833": {
+   "name": "Lifestone",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "944": {
+   "name": "Elemental Mage Staff",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "1263": {
+   "name": "Brain Hacker",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "1404": {
+   "name": "Tidal Charm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "36",
+   "classes": ""
+  },
+  "1443": {
+   "name": "Jeweled Amulet of Cainwyn",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "1490": {
+   "name": "Guardian Talisman",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "1607": {
+   "name": "Soulkeeper",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "1713": {
+   "name": "Ankh of Life",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "40",
+   "classes": ""
+  },
+  "2802": {
+   "name": "Blazing Emblem",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "38",
+   "classes": ""
+  },
+  "2820": {
+   "name": "Nifty Stopwatch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "2915": {
+   "name": "Taran Icebreaker",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "47",
+   "classes": ""
+  },
+  "3475": {
+   "name": "Cloak of Flames",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "4130": {
+   "name": "Smotts' Compass",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "5079": {
+   "name": "Cold Basilisk Eye",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "35",
+   "classes": ""
+  },
+  "7734": {
+   "name": "Six Demon Bag",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "46",
+   "classes": ""
+  },
+  "8663": {
+   "name": "Mithril Insignia",
+   "requires": [
+    "Blacksmithing (210)"
+   ],
+   "binds": "",
+   "req_level": "",
+   "classes": ""
+  },
+  "10418": {
+   "name": "Glimmering Mithril Insignia",
+   "requires": [
+    "Blacksmithing (225)"
+   ],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "10455": {
+   "name": "Chained Essence of Eranikus",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "10659": {
+   "name": "Shard of the Splithooves",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "10725": {
+   "name": "Gnomish Battle Chicken",
+   "requires": [
+    "Engineering (230)"
+   ],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "10779": {
+   "name": "Demon's Blood",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "11122": {
+   "name": "Carrot on a Stick",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "11302": {
+   "name": "Uther's Strength",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "47",
+   "classes": ""
+  },
+  "11607": {
+   "name": "Dark Iron Sunderer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52",
+   "classes": ""
+  },
+  "11608": {
+   "name": "Dark Iron Pulverizer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50",
+   "classes": ""
+  },
+  "11810": {
+   "name": "Force of Will",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "11811": {
+   "name": "Smoking Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "11815": {
+   "name": "Hand of Justice",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "53",
+   "classes": ""
+  },
+  "11819": {
+   "name": "Second Wind",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "54",
+   "classes": ""
+  },
+  "11832": {
+   "name": "Burst of Knowledge",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "53",
+   "classes": ""
+  },
+  "11905": {
+   "name": "Linken's Boomerang",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "12065": {
+   "name": "Ward of the Elements",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "12624": {
+   "name": "Wildthorn Mail",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "12632": {
+   "name": "Storm Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54",
+   "classes": ""
+  },
+  "12641": {
+   "name": "Invulnerable Mail",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "12769": {
+   "name": "Bleakwood Hew",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "12772": {
+   "name": "Inlaid Thorium Hammer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "12775": {
+   "name": "Huge Thorium Battleaxe",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "12776": {
+   "name": "Enchanted Battlehammer",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "12784": {
+   "name": "Arcanite Reaper",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58",
+   "classes": ""
+  },
+  "12796": {
+   "name": "Hammer of the Titans",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58",
+   "classes": ""
+  },
+  "12805": {
+   "name": "Orb of Fire",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "12930": {
+   "name": "Briarwood Reed",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "13000": {
+   "name": "Staff of Hale Magefire",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "13001": {
+   "name": "Maiden's Circle",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "13003": {
+   "name": "Lord Alexander's Battle Axe",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "13013": {
+   "name": "Elder Wizard's Mantle",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "13046": {
+   "name": "Blanchard's Stout",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "45",
+   "classes": ""
+  },
+  "13047": {
+   "name": "Twig of the World Tree",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "13090": {
+   "name": "Breastplate of the Chosen",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "58",
+   "classes": ""
+  },
+  "13135": {
+   "name": "Lordly Armguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54",
+   "classes": ""
+  },
+  "13164": {
+   "name": "Heart of the Scale",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "13171": {
+   "name": "Smokey's Lighter",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "13209": {
+   "name": "Seal of the Dawn",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "13213": {
+   "name": "Smolderweb's Eye",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "13382": {
+   "name": "Cannonball Runner",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "13503": {
+   "name": "Alchemist's Stone",
+   "requires": [
+    "Alchemy (275)"
+   ],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "13515": {
+   "name": "Ramstein's Lightning Bolts",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "13544": {
+   "name": "Spectral Essence",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "13965": {
+   "name": "Blackhand's Breadth",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "13966": {
+   "name": "Mark of Tyranny",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "13968": {
+   "name": "Eye of the Beast",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "14023": {
+   "name": "Barov Peasant Caller",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "14134": {
+   "name": "Cloak of Fire",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50",
+   "classes": ""
+  },
+  "14465": {
+   "name": "Elunarian Belt",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "14557": {
+   "name": "The Lion Horn of Stormwind",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58",
+   "classes": ""
+  },
+  "15048": {
+   "name": "Blue Dragonscale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52",
+   "classes": ""
+  },
+  "15049": {
+   "name": "Blue Dragonscale Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54",
+   "classes": ""
+  },
+  "15050": {
+   "name": "Black Dragonscale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "15051": {
+   "name": "Black Dragonscale Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "15052": {
+   "name": "Black Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "15053": {
+   "name": "Volcanic Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52",
+   "classes": ""
+  },
+  "15055": {
+   "name": "Volcanic Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "15056": {
+   "name": "Stormshroud Armor",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52",
+   "classes": ""
+  },
+  "15057": {
+   "name": "Stormshroud Pants",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "50",
+   "classes": ""
+  },
+  "15058": {
+   "name": "Stormshroud Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "54",
+   "classes": ""
+  },
+  "15062": {
+   "name": "Devilsaur Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "15063": {
+   "name": "Devilsaur Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "15065": {
+   "name": "Warbear Woolies",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "52",
+   "classes": ""
+  },
+  "15066": {
+   "name": "Ironfeather Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "15067": {
+   "name": "Ironfeather Shoulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "49",
+   "classes": ""
+  },
+  "15138": {
+   "name": "Onyxia Scale Cloak",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "15141": {
+   "name": "Onyxia Scale Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "15867": {
+   "name": "Prismcharm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "15873": {
+   "name": "Ragged John's Neverending Cup",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "16009": {
+   "name": "Voice Amplification Modulator",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "",
+   "classes": ""
+  },
+  "16022": {
+   "name": "Arcanite Dragonling",
+   "requires": [
+    "Engineering (300)"
+   ],
+   "binds": "equipped",
+   "req_level": "50",
+   "classes": ""
+  },
+  "17064": {
+   "name": "Shard of the Scale",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "17078": {
+   "name": "Sapphiron Drape",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "17744": {
+   "name": "Heart of Noxxion",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "46",
+   "classes": ""
+  },
+  "17759": {
+   "name": "Mark of Resolution",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "17774": {
+   "name": "Mark of the Chosen",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "18204": {
+   "name": "Eskhandar's Pelt",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "18205": {
+   "name": "Eskhandar's Collar",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "18370": {
+   "name": "Vigilance Charm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "57",
+   "classes": ""
+  },
+  "18371": {
+   "name": "Mindtap Talisman",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "18403": {
+   "name": "Dragonslayer's Signet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "18404": {
+   "name": "Onyxia Tooth Pendant",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "18405": {
+   "name": "Belt of the Archmage",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "18406": {
+   "name": "Onyxia Blood Talisman",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "18471": {
+   "name": "Royal Seal of Eldre'Thalas",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": "Shaman"
+  },
+  "18504": {
+   "name": "Girdle of Insight",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "18509": {
+   "name": "Chromatic Cloak",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "18510": {
+   "name": "Hide of the Wild",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "18537": {
+   "name": "Counterattack Lodestone",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "58",
+   "classes": ""
+  },
+  "18634": {
+   "name": "Gyrofreeze Ice Reflector",
+   "requires": [
+    "Engineering (260)"
+   ],
+   "binds": "equipped",
+   "req_level": "47",
+   "classes": ""
+  },
+  "18637": {
+   "name": "Major Recombobulator",
+   "requires": [
+    "Engineering (275)"
+   ],
+   "binds": "",
+   "req_level": "",
+   "classes": ""
+  },
+  "18638": {
+   "name": "Hyper-Radiant Flame Reflector",
+   "requires": [
+    "Engineering (290)"
+   ],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "18639": {
+   "name": "Ultra-Flash Shadow Reflector",
+   "requires": [
+    "Engineering (300)"
+   ],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "18706": {
+   "name": "Arena Master",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "18709": {
+   "name": "Arena Wristguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "45",
+   "classes": ""
+  },
+  "18807": {
+   "name": "Helm of Latent Power",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "18813": {
+   "name": "Ring of Binding",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "18951": {
+   "name": "Evonice's Landin' Pilla",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "19024": {
+   "name": "Arena Grand Master",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "19044": {
+   "name": "Might of the Timbermaw",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "53",
+   "classes": ""
+  },
+  "19049": {
+   "name": "Timbermaw Brawlers",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "19050": {
+   "name": "Mantle of the Timbermaw",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "19141": {
+   "name": "Luffa",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "19287": {
+   "name": "Darkmoon Card: Heroism",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "19288": {
+   "name": "Darkmoon Card: Blue Dragon",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "19289": {
+   "name": "Darkmoon Card: Maelstrom",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "19290": {
+   "name": "Darkmoon Card: Twisting Nether",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "19812": {
+   "name": "Rune of the Dawn",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "19979": {
+   "name": "Hook of the Master Angler",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "20295": {
+   "name": "Blue Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "55",
+   "classes": ""
+  },
+  "20296": {
+   "name": "Green Dragonscale Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "51",
+   "classes": ""
+  },
+  "20479": {
+   "name": "Spitfire Breastplate",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "20480": {
+   "name": "Spitfire Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "20481": {
+   "name": "Spitfire Bracers",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "20522": {
+   "name": "Feral Staff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "20525": {
+   "name": "Earthen Sigil",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "21278": {
+   "name": "Stormshroud Gloves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "57",
+   "classes": ""
+  },
+  "22268": {
+   "name": "Draconic Infused Emblem",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "58",
+   "classes": ""
+  },
+  "22273": {
+   "name": "Moonshadow Hood",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "22321": {
+   "name": "Heart of Wyrmthalak",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "23199": {
+   "name": "Totem of the Storm",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "191312": {
+   "name": "Failsafe Phylactery",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "208424": {
+   "name": "Sun Shades",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "219326": {
+   "name": "Seed of Renewal",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "219345": {
+   "name": "Infernal Lasso",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "221518": {
+   "name": "Whisper",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "228166": {
+   "name": "Key to the Kingdom",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "228176": {
+   "name": "Totem of Thunder",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "249443": {
+   "name": "Totem of Ancestral Protection",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "40",
+   "classes": ""
+  },
+  "249453": {
+   "name": "Radiant Staff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "249454": {
+   "name": "Dreamstaff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "249469": {
+   "name": "Frozen Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "249470": {
+   "name": "Molten Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "249473": {
+   "name": "Dormant Heart of the Mountain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "250613": {
+   "name": "Thorium Greatmace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "250617": {
+   "name": "Stormcarver",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "58",
+   "classes": ""
+  },
+  "252483": {
+   "name": "Dawn Armor",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252484": {
+   "name": "Timbermaw Tunic",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252486": {
+   "name": "Ironfeather Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252539": {
+   "name": "Prowler's Leather Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "252572": {
+   "name": "Skirmisher's Mail Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "252603": {
+   "name": "Red Dragonscale Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252604": {
+   "name": "Blue Dragonscale Helm",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252605": {
+   "name": "Black Dragonscale Helm",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "252606": {
+   "name": "Pristine Scorpid Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "56",
+   "classes": ""
+  },
+  "260205": {
+   "name": "Highborne Research Tablet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "260308": {
+   "name": "Hyjal Postal Clasp",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "260819": {
+   "name": "EZ-Thro Field Transporter: Gadgetzan",
+   "requires": [],
+   "binds": "used",
+   "req_level": "55",
+   "classes": ""
+  },
+  "260820": {
+   "name": "SAF-T Emergency Ripper: Everlook",
+   "requires": [],
+   "binds": "used",
+   "req_level": "55",
+   "classes": ""
+  },
+  "260821": {
+   "name": "EZ and SAF Field Transporter: Mt. Hyjal",
+   "requires": [],
+   "binds": "used",
+   "req_level": "60",
+   "classes": ""
+  },
+  "260824": {
+   "name": "Gnomish Poultryizer",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "266151": {
+   "name": "Twisted Bough of the World Tree",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Priest, Shaman, Druid"
+  },
+  "266152": {
+   "name": "Bough of the World Tree",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Priest, Shaman, Druid"
+  },
+  "266153": {
+   "name": "Taldramir, the Whispering Wood",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Priest, Shaman, Druid"
+  },
+  "268873": {
+   "name": "Defender of the Barkskin",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "269741": {
+   "name": "Scented Runewood Brooch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "270226": {
+   "name": "Golden Banana",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "270275": {
+   "name": "Cleansed Vilebranch Medallion",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "270276": {
+   "name": "Cleansed Vilebranch Icon",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "272437": {
+   "name": "Adaptive Combat Assistant",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "272438": {
+   "name": "Weakness Analyzer",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "272439": {
+   "name": "Serenity Field",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "272440": {
+   "name": "Defender's Grip Stabilizer",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "273932": {
+   "name": "Spiritcaller Leggings",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273933": {
+   "name": "Spiritcaller Grips",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273934": {
+   "name": "Spiritcaller Spaulders",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273935": {
+   "name": "Spiritcaller Treads",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273936": {
+   "name": "Spiritcaller Pants",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273937": {
+   "name": "Spiritcaller Gauntlets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273938": {
+   "name": "Spiritcaller Epaulets",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "273939": {
+   "name": "Spiritcaller Greaves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "274386": {
+   "name": "Toy Soldier",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "274420": {
+   "name": "Wisepaw Totem",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "53",
+   "classes": ""
+  },
+  "274615": {
+   "name": "Heart of the Primeval",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "274641": {
+   "name": "Theka's Last Breath",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "42",
+   "classes": ""
+  },
+  "274648": {
+   "name": "The Desert Rose",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "42",
+   "classes": ""
+  },
+  "275009": {
+   "name": "Emblem of Slamming",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "42",
+   "classes": ""
+  },
+  "275347": {
+   "name": "Lichbane",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "276337": {
+   "name": "Thaelemaches' Talisman",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "",
+   "classes": ""
+  },
+  "276538": {
+   "name": "Spiritcaller Kilt",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "276539": {
+   "name": "Spiritcaller Gloves",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "276540": {
+   "name": "Spiritcaller Mantle",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "276541": {
+   "name": "Spiritcaller Boots",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "276743": {
+   "name": "Fingerbreaker Stamp",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "48",
+   "classes": ""
+  },
+  "276744": {
+   "name": "Zarla's Snack Pouch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "50",
+   "classes": ""
+  },
+  "277556": {
+   "name": "Razza's Heart",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "277557": {
+   "name": "Skarr's Broken Gauntlet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "277558": {
+   "name": "Mushgog's Crown of Thorns",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "277559": {
+   "name": "Shen'dralar Relic",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "277844": {
+   "name": "Mirage Mirror",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "277910": {
+   "name": "Mysticbloom Seed",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "277950": {
+   "name": "Wastewanderer Rations",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "278204": {
+   "name": "Wildkeeper's Cord",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278205": {
+   "name": "Longwatch Handguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278206": {
+   "name": "Dreamcaller's Visage",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278208": {
+   "name": "Seed of Eternity",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278210": {
+   "name": "Moonwake Bands",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278211": {
+   "name": "Grovewalker Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278212": {
+   "name": "Mantle of the Greatstag",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278213": {
+   "name": "Stormroot Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278215": {
+   "name": "Drape of the Black Thorn",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278217": {
+   "name": "Wyr'raendor, the Rotcleaver",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278229": {
+   "name": "Soulrip Staff",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278236": {
+   "name": "Robe of Withered Boughs",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278237": {
+   "name": "Mask of Festering Madness",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278238": {
+   "name": "Thornrot Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278247": {
+   "name": "Hood of Twisted Renewal",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278248": {
+   "name": "Leggings of Forgotten Duty",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278250": {
+   "name": "Sporebloom Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278251": {
+   "name": "Blightbark Hauberk",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278254": {
+   "name": "Footwraps of the Fallen Watch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278255": {
+   "name": "Echoesworn Brigandine",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278256": {
+   "name": "Belt of Endless Marches",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278257": {
+   "name": "Spiritbound Wristguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278259": {
+   "name": "Phantom Commander Cloak",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278263": {
+   "name": "Spritewing Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278264": {
+   "name": "Vaelorian's Clutches",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278266": {
+   "name": "Legionstriders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278269": {
+   "name": "Basaltus' Seal",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278270": {
+   "name": "Decayer's Drape",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278271": {
+   "name": "Seed of Unreason",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278272": {
+   "name": "Belt of Restorative Gales",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278273": {
+   "name": "Roostkeeper's Visage",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278274": {
+   "name": "Summitrider Footpads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278275": {
+   "name": "Cuirass of the Broken Oath",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278280": {
+   "name": "Tempestwing Circlet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278294": {
+   "name": "Dusksong Dungarees",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278295": {
+   "name": "Girdle of Soothing Winds",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278298": {
+   "name": "Skywarden Pendant",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278299": {
+   "name": "Robe of Veiled Stars",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278300": {
+   "name": "Astral Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278301": {
+   "name": "Phasewalkers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278302": {
+   "name": "Crown of the Crescent Hunt",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278304": {
+   "name": "Prism of Duality",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278307": {
+   "name": "Starshaper Vestments",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278308": {
+   "name": "Moonsplitter Cord",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278309": {
+   "name": "Starfall Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278311": {
+   "name": "Ring of Last Light",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278312": {
+   "name": "Frozen Shoulderpads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278313": {
+   "name": "Cowl of Winter's Grace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278314": {
+   "name": "Chain of the Dark Elder",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278317": {
+   "name": "Shroud of Vitality",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278318": {
+   "name": "Headdress of Enduring Faith",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278319": {
+   "name": "Leggings of the White Summit",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278320": {
+   "name": "Waistband of Ala'ro",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278321": {
+   "name": "Snowdrift Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278323": {
+   "name": "Great Bear's Mark",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278389": {
+   "name": "Wildweave Pants",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278390": {
+   "name": "Godhunter Grips",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278392": {
+   "name": "Grovemender's Cinch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278395": {
+   "name": "Band of the Bound Wyrm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278407": {
+   "name": "Gloves of Flourishing Grace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278408": {
+   "name": "Chaps of Faded Reverie",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278409": {
+   "name": "Ashleaf Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278410": {
+   "name": "Spaulders of the King's Hunt",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278412": {
+   "name": "Cloak of the Unerring",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278413": {
+   "name": "Mirewoven Mitts",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278414": {
+   "name": "Miststalker Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278416": {
+   "name": "Belt of Faded Steps",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278417": {
+   "name": "Helm of the Murkwatch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278419": {
+   "name": "Old Gloomlurker Eye",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278420": {
+   "name": "Robe of Unseen Whispers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "278421": {
+   "name": "Spaulders of Lost Paths",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278422": {
+   "name": "Gloomhide Chestguard",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278426": {
+   "name": "Gloomrunner's Ring",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278427": {
+   "name": "Worldspine Maul",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278428": {
+   "name": "Cincture of Possession",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278429": {
+   "name": "Dreambound Husk",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278431": {
+   "name": "Pauldrons of the Hollow God",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278433": {
+   "name": "Loop of Lingering Echoes",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278434": {
+   "name": "Specterskin Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278435": {
+   "name": "Bands of the Abyss",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278436": {
+   "name": "Leggings of Borrowed Flesh",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278438": {
+   "name": "Soulwake Gauntlets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278440": {
+   "name": "Totem of The Undergrove",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278441": {
+   "name": "Dreamless Sky Epaulets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278442": {
+   "name": "Sunken Spaulders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278443": {
+   "name": "Leggings of Ancient Council",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278444": {
+   "name": "Boots of Emerald Lightning",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278446": {
+   "name": "Cloak of the Verdant Conclave",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278448": {
+   "name": "Lucid Slumber Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278449": {
+   "name": "Tunic of the Restless",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278450": {
+   "name": "Phantomspeaker Mask",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278453": {
+   "name": "Whisperchain Amulet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278455": {
+   "name": "Footwraps of Serenity",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278456": {
+   "name": "Rootbinder's Boots",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278457": {
+   "name": "Starsong Circlet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278458": {
+   "name": "Bracers of Natural Order",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278463": {
+   "name": "Shriekstep Slippers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278464": {
+   "name": "Gloves of Bitter Service",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278473": {
+   "name": "Sky-Shorn Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278475": {
+   "name": "Gorget of Remorse",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278476": {
+   "name": "Bark of the Scale",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278477": {
+   "name": "Sorlandris, Branch of a Thousand Shapes",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278480": {
+   "name": "Foreststalker Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278481": {
+   "name": "Final Bloom Spaulders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278487": {
+   "name": "Wild God's Favor",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278488": {
+   "name": "Thaloruun, Crown of the Wild King",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278495": {
+   "name": "King's Covenant",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278496": {
+   "name": "Starbreaker Gauntlets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278497": {
+   "name": "Cord of Ancient Burden",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278498": {
+   "name": "Astraea's Promise",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278499": {
+   "name": "Kindred Bands",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278501": {
+   "name": "Blackthorne Boots",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278502": {
+   "name": "Stillwind's Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278503": {
+   "name": "Boots of Hidden Tracks",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278504": {
+   "name": "Gharalis' Nightmare",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278505": {
+   "name": "Shackles of Lost Sisters",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278506": {
+   "name": "Ring of Root and Star",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278508": {
+   "name": "Last Seer's Handwraps",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278509": {
+   "name": "Vest of the Lightless Sky",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278510": {
+   "name": "Thunderwake Handguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278511": {
+   "name": "Kaldorei Resistance Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278514": {
+   "name": "Shroud of Bygone Thrones",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278519": {
+   "name": "Votive Ring",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278520": {
+   "name": "Moonscribe Trousers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278522": {
+   "name": "Footpads of the Sisterhood",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278524": {
+   "name": "Moon Guard Warhelm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278538": {
+   "name": "Oath of Elune",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278539": {
+   "name": "Astral Veil",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278541": {
+   "name": "Vest of Unshackled Beasts",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278542": {
+   "name": "Dreamsap Wristguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278544": {
+   "name": "Wildfang Chainmail",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278546": {
+   "name": "Shockseed Amulet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278547": {
+   "name": "Nighthunt Signet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278548": {
+   "name": "Sash of the Broodmother",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278550": {
+   "name": "Regent's Veil",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278552": {
+   "name": "Grips of Influence",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278553": {
+   "name": "Prestor's Stride",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278556": {
+   "name": "Sayaadstep Sandals",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278607": {
+   "name": "Auroral Epaulets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278608": {
+   "name": "Demonhide Harness",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278611": {
+   "name": "Legguards of Bitter Cold",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278615": {
+   "name": "Crown of the Hollow Queen",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278616": {
+   "name": "Winterhide Cinch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278655": {
+   "name": "Felclaw Gauntlets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278656": {
+   "name": "Snowrunners",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278659": {
+   "name": "Webwoven Sash",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278660": {
+   "name": "Twin Fang Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278662": {
+   "name": "Garb of Endless Gleam",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278663": {
+   "name": "Cabochon-Stitched Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278664": {
+   "name": "Gallowsbough",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278669": {
+   "name": "Blackmaw Chopper",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278671": {
+   "name": "Parallax",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278913": {
+   "name": "Umbrinoth's Heart",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278914": {
+   "name": "Crystalheart Skullcap",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278917": {
+   "name": "Drape of the Black March",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278918": {
+   "name": "Gemcutter's Grips",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278919": {
+   "name": "Pulsewalker Boots",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278921": {
+   "name": "Ring of Violet Diamonds",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278922": {
+   "name": "Legion Commander Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278923": {
+   "name": "Grips of Tortured Worlds",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278924": {
+   "name": "Mooncrusher Handguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278925": {
+   "name": "Skullforged Pauldrons",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278927": {
+   "name": "Purified Loop",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278928": {
+   "name": "Manaflow Bracers",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278929": {
+   "name": "Moonmist Mask",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278930": {
+   "name": "Stillwater Striders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278931": {
+   "name": "Breastplate of the Drowned Moon",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278933": {
+   "name": "Riptide Pendant",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278934": {
+   "name": "Dreadspun Legwraps",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278935": {
+   "name": "Scarletfang Vest",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278936": {
+   "name": "Mask of the Dreadmother",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278937": {
+   "name": "Flickerstep Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278939": {
+   "name": "The Hanging Thread",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278940": {
+   "name": "Circlet of Preserved Moments",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278941": {
+   "name": "Songwood Grasps",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278942": {
+   "name": "Gravesilk Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278943": {
+   "name": "Bracers of Elsewhere",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278945": {
+   "name": "The Uncertain Circle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278946": {
+   "name": "Deepburn Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278947": {
+   "name": "Hands of the Ancestors",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278948": {
+   "name": "Destructive Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278951": {
+   "name": "Darklash Girdle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278958": {
+   "name": "Greatbear Legguards",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278959": {
+   "name": "Skyhowl Spaulder",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278962": {
+   "name": "Omenfur Pelt",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278963": {
+   "name": "Totem of Elders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278964": {
+   "name": "Darlissa's Embrace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278965": {
+   "name": "Lover's Guile",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278966": {
+   "name": "Footpads of Secret Trysts",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278967": {
+   "name": "Kilt of Eternal Devotion",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278970": {
+   "name": "Legwraps of Gathering Flame",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278971": {
+   "name": "Gloves of Distant Self",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278972": {
+   "name": "Hood of Fractured Halls",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278973": {
+   "name": "Warhide Vest",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278975": {
+   "name": "Inverted Stopwatch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278976": {
+   "name": "Footpads of Final Judgment",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278977": {
+   "name": "Nightwarden Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278978": {
+   "name": "Bracers of Unending Watch",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278980": {
+   "name": "Hunter's Trophy",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278981": {
+   "name": "Signet of Darkhallow",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278986": {
+   "name": "Defiance Waistcord",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278987": {
+   "name": "Doomwarden Spaulders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278988": {
+   "name": "Legionmaster's Handgrips",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278990": {
+   "name": "Left Tusk of Umbrinoth",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "278991": {
+   "name": "Ancient Verdict",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279047": {
+   "name": "Black Court Bindings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279249": {
+   "name": "Totem of Urgency",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279253": {
+   "name": "Outlaw's Collar",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279256": {
+   "name": "Tranquil Wristguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279257": {
+   "name": "Mourning Handguards",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279260": {
+   "name": "Forest Defender's Axe",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279269": {
+   "name": "Fel Cape",
+   "requires": [],
+   "binds": "equipped",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279482": {
+   "name": "Mantle of Malignant Ascension",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279484": {
+   "name": "Shawl of the Seventh Vision",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279485": {
+   "name": "Gloves of Unbound Thought",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279487": {
+   "name": "Shoulders of the First Priestess",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279488": {
+   "name": "Nightsaber Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279489": {
+   "name": "Starcaller Cord",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279491": {
+   "name": "Stagspeaker Sash",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279492": {
+   "name": "Boots of Gentle Rain",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279494": {
+   "name": "Vambraces of Echoing Stone",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279495": {
+   "name": "Leggings of Overwhelming Power",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279497": {
+   "name": "Warbelt of the Wildlord",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279498": {
+   "name": "Locket of Forbidden Love",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279499": {
+   "name": "Paradox Band",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279503": {
+   "name": "Talons of the Iron Raven",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279511": {
+   "name": "Rootsilk Cuffs",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279512": {
+   "name": "Ring of Feral Hunger",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279514": {
+   "name": "Springtide Sash",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279515": {
+   "name": "Howling Peak Helm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279516": {
+   "name": "Overgrowth Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "279518": {
+   "name": "Nordrassil's Ward",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280032": {
+   "name": "Bolt's Charged Eyeball",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "58",
+   "classes": ""
+  },
+  "280060": {
+   "name": "Lucky Shovelnose Tuft",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "55",
+   "classes": ""
+  },
+  "280065": {
+   "name": "Behemoth Bones",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "280071": {
+   "name": "Flamebreak Talisman",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "56",
+   "classes": ""
+  },
+  "280074": {
+   "name": "Scalding Flamehoof",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "57",
+   "classes": ""
+  },
+  "280205": {
+   "name": "Cloak of Wild Majesty",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280206": {
+   "name": "Abysswalker Greathammer",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280208": {
+   "name": "Bracers of the Unmade King",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280209": {
+   "name": "Gloves of Stolen Divinity",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280210": {
+   "name": "Ritualforged Breastplate",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280212": {
+   "name": "Band of Fallen Ambition",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280213": {
+   "name": "Darkened Apotheosis Signet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280573": {
+   "name": "Right Tusk of Umbrinoth",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  },
+  "280944": {
+   "name": "Spiritcaller Epaulets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280945": {
+   "name": "Spiritcaller Greaves",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280947": {
+   "name": "Spiritcaller Pants",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280949": {
+   "name": "Spiritcaller Gauntlets",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280950": {
+   "name": "Spiritcaller Breastplate",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280951": {
+   "name": "Spiritcaller Helmet",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280952": {
+   "name": "Spiritcaller Grips",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280953": {
+   "name": "Spiritcaller Treads",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280954": {
+   "name": "Spiritcaller Leggings",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280955": {
+   "name": "Spiritcaller Armor",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280956": {
+   "name": "Spiritcaller Spaulders",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280957": {
+   "name": "Spiritcaller Crown",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280958": {
+   "name": "Spiritcaller Gloves",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280959": {
+   "name": "Spiritcaller Boots",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280960": {
+   "name": "Spiritcaller Kilt",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280961": {
+   "name": "Spiritcaller Embrace",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280962": {
+   "name": "Spiritcaller Mantle",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "280963": {
+   "name": "Spiritcaller Headdress",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": "Shaman"
+  },
+  "282778": {
+   "name": "Mark of the Red Flight",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "41",
+   "classes": ""
+  },
+  "284100": {
+   "name": "Horseman's Unyielding Shroud",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "57",
+   "classes": ""
+  },
+  "284102": {
+   "name": "Signet of the Soulless Rider",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "57",
+   "classes": ""
+  },
+  "284231": {
+   "name": "Sayaad Charm",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "58",
+   "classes": ""
+  },
+  "286556": {
+   "name": "Winds of Tanaris",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "48",
+   "classes": ""
+  },
+  "286641": {
+   "name": "Cannibal's Cleaver",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "45",
+   "classes": ""
+  },
+  "286646": {
+   "name": "Gill's Gills",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "35",
+   "classes": ""
+  },
+  "291869": {
+   "name": "Wild God's Blessing",
+   "requires": [],
+   "binds": "picked up",
+   "req_level": "60",
+   "classes": ""
+  }
+ }
+}

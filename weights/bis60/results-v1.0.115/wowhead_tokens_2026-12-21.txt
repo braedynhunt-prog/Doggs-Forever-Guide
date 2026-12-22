@@ -1,0 +1,12 @@
+# The tier tokens of the shaman's group ("of the Harbinger") and their errand quests, Wowhead Forever item and quest
+# pages read through Chrome on 21 Dec 2026. Typed from the values the pages returned (no file check as for the
+# two pull files beside this one). One line per tier slot:
+#   slot ## tier piece (item id) ## token (item id) ## dropped by: name/count/outof ## quest (id) ## what the quest asks
+# Every quest starts and ends at Loren Ravenlock (npc 268044), Mount Hyjal, needs level 60, and is not sharable.
+# The other two token groups ("of the Sentinel", "of the Warden") drop from the same bosses at similar counts.
+head ## Spiritcaller Crown (280957) ## Corrupted Helm of the Harbinger (279033) ## Onyxia/721/1242 ## The Eyes of the Spire (98969) ## Blackrock Spire: the Eye of Blackhand (Rend Blackhand) and the Eye of Drakkisath (General Drakkisath)
+shoulder ## Spiritcaller Spaulders (280956) ## Corrupted Pauldrons of the Harbinger (279030) ## Kathris/763/1393 ## The Weight of the World (98981) ## Stratholme: the Mantle of The Grand Crusader and the Shattered Pauldron of Rivendare
+chest ## Spiritcaller Armor (280955) ## Corrupted Chestguard of the Harbinger (279026) ## Valdrus Blackthorne/185/336 ## Heart of Flesh, Heart of Stone (99019) ## the Shaper's Terrace: the Matriarch's Beating Heart and the Stone Heart of the Watcher
+hands ## Spiritcaller Grips (280952) ## Corrupted Gloves of the Harbinger (279036) ## Ravus/240/659 ## Blood Pact (99015) ## Dire Maul: the Blood of Immol'thar
+legs ## Spiritcaller Leggings (280954) ## Corrupted Leggings of the Harbinger (279039) ## Cache of the Warden/54/144 ## A Kingly Tribute (99027) ## Dire Maul: the Crown Jewels of Eldre'Thalas from the Gordok Tribute chest
+feet ## Spiritcaller Treads (280953) ## Corrupted Boots of the Harbinger (279042) ## Tracker Stillwind/452/797 ## The Path of Frost (99036) ## Scholomance: an Everfrost Sample and Gandling's Signet Ring

@@ -1,0 +1,189 @@
+{
+ "note": "wowsims/forever v1.0.115, the four finished sets of results-v1.0.115, 2000 fights each",
+ "runs": {
+  "pre_A_cons": {
+   "dps": 935.6024128367183,
+   "secondsOomAvg": 0,
+   "iterations": 2000,
+   "hit_rating_on_gear": 20.0,
+   "expertise_rating_on_gear": 10.0,
+   "casts_per_fight": {
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 59.15,
+    "spell 408345": 15.84,
+    "spell 10497": 1.0,
+    "spell 10414": 13.56,
+    "spell 17364": 21.08,
+    "spell 11374": 0.35,
+    "{\"itemId\": 13444, \"rank\": 0, \"tag\": 0}": 2.0,
+    "spell 10587": 10.24,
+    "spell 10442": 1.0,
+    "spell 15208": 14.71,
+    "{\"itemId\": 12662, \"rank\": 0, \"tag\": 0}": 1.14,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 93.36,
+    "spell 425336": 1.45,
+    "spell 10614": 1.0,
+    "spell 408510": 3.85,
+    "spell 10448": 14.07
+   }
+  },
+  "pre_A_nocons": {
+   "dps": 758.6121461478336,
+   "secondsOomAvg": 31.84315201186901,
+   "iterations": 2000,
+   "hit_rating_on_gear": 20.0,
+   "expertise_rating_on_gear": 10.0,
+   "casts_per_fight": {
+    "spell 15208": 14.66,
+    "spell 10614": 1.0,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 89.13,
+    "spell 10414": 13.12,
+    "spell 408345": 13.0,
+    "spell 10497": 1.0,
+    "spell 425336": 1.46,
+    "spell 17364": 21.17,
+    "spell 10442": 1.0,
+    "spell 10448": 13.8,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 58.31,
+    "spell 10587": 8.86,
+    "spell 408510": 3.48
+   }
+  },
+  "pre_B_cons": {
+   "dps": 1034.5504259552433,
+   "secondsOomAvg": 0.19825364214000002,
+   "iterations": 2000,
+   "hit_rating_on_gear": 60.0,
+   "expertise_rating_on_gear": 0,
+   "casts_per_fight": {
+    "spell 10442": 1.0,
+    "spell 408345": 24.53,
+    "spell 10497": 1.0,
+    "spell 10448": 8.07,
+    "spell 10414": 22.35,
+    "spell 425336": 1.45,
+    "spell 17364": 21.52,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 86.06,
+    "spell 11374": 0.52,
+    "{\"itemId\": 13444, \"rank\": 0, \"tag\": 0}": 2.0,
+    "spell 10614": 1.0,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 59.13,
+    "spell 15208": 14.72,
+    "spell 10587": 5.0,
+    "{\"itemId\": 12662, \"rank\": 0, \"tag\": 0}": 1.72
+   }
+  },
+  "pre_B_nocons": {
+   "dps": 796.9562359927186,
+   "secondsOomAvg": 62.748457327143505,
+   "iterations": 2000,
+   "hit_rating_on_gear": 60.0,
+   "expertise_rating_on_gear": 0,
+   "casts_per_fight": {
+    "spell 10614": 1.0,
+    "spell 10414": 20.48,
+    "spell 10448": 8.06,
+    "spell 17364": 21.46,
+    "spell 15208": 14.58,
+    "spell 10497": 1.0,
+    "spell 10442": 1.0,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 80.65,
+    "spell 425336": 1.47,
+    "spell 10587": 3.6,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 58.14,
+    "spell 408345": 14.45
+   }
+  },
+  "raid_A_cons": {
+   "dps": 1078.302060323703,
+   "secondsOomAvg": 0,
+   "iterations": 2000,
+   "hit_rating_on_gear": 21.0,
+   "expertise_rating_on_gear": 70.0,
+   "casts_per_fight": {
+    "spell 10448": 11.0,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 105.19,
+    "spell 11374": 0.54,
+    "spell 10442": 1.0,
+    "spell 10587": 10.11,
+    "spell 408345": 15.87,
+    "spell 408510": 4.17,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 66.85,
+    "spell 10614": 1.0,
+    "spell 425336": 1.46,
+    "spell 10497": 1.0,
+    "spell 10414": 17.07,
+    "spell 15208": 13.63,
+    "{\"itemId\": 13444, \"rank\": 0, \"tag\": 0}": 2.0,
+    "spell 17364": 21.19,
+    "{\"itemId\": 12662, \"rank\": 0, \"tag\": 0}": 1.85
+   }
+  },
+  "raid_A_nocons": {
+   "dps": 888.1270809539474,
+   "secondsOomAvg": 49.076640433761,
+   "iterations": 2000,
+   "hit_rating_on_gear": 21.0,
+   "expertise_rating_on_gear": 70.0,
+   "casts_per_fight": {
+    "spell 425336": 1.46,
+    "spell 10497": 1.0,
+    "spell 17364": 21.2,
+    "spell 10587": 8.12,
+    "spell 10442": 1.0,
+    "spell 15208": 13.54,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 101.03,
+    "spell 10414": 15.59,
+    "spell 10448": 11.4,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 66.21,
+    "spell 10614": 1.0,
+    "spell 408510": 3.77,
+    "spell 408345": 11.52
+   }
+  },
+  "raid_B_cons": {
+   "dps": 1164.514048470182,
+   "secondsOomAvg": 1.4355718577284997,
+   "iterations": 2000,
+   "hit_rating_on_gear": 62.0,
+   "expertise_rating_on_gear": 41.0,
+   "casts_per_fight": {
+    "spell 425336": 1.47,
+    "spell 11374": 0.57,
+    "spell 10614": 1.0,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 66.68,
+    "spell 15208": 14.38,
+    "{\"itemId\": 13444, \"rank\": 0, \"tag\": 0}": 2.0,
+    "spell 10497": 1.0,
+    "spell 10448": 8.0,
+    "{\"itemId\": 12662, \"rank\": 0, \"tag\": 0}": 1.93,
+    "spell 17364": 23.4,
+    "spell 10587": 5.0,
+    "spell 10442": 1.0,
+    "spell 408345": 22.83,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 96.49,
+    "spell 10414": 22.56
+   }
+  },
+  "raid_B_nocons": {
+   "dps": 914.0324122584791,
+   "secondsOomAvg": 76.8518082391825,
+   "iterations": 2000,
+   "hit_rating_on_gear": 62.0,
+   "expertise_rating_on_gear": 41.0,
+   "casts_per_fight": {
+    "spell 10448": 8.0,
+    "{\"otherId\": \"OtherActionAttack\", \"rank\": 0, \"tag\": 14}": 65.88,
+    "spell 10442": 1.0,
+    "spell 10414": 20.22,
+    "spell 425336": 1.47,
+    "spell 15208": 14.26,
+    "spell 10614": 1.0,
+    "{\"otherId\": \"OtherActionManaGain\", \"rank\": 0, \"tag\": 0}": 91.31,
+    "spell 17364": 22.96,
+    "spell 408345": 11.61,
+    "spell 10587": 3.3,
+    "spell 10497": 1.0
+   }
+  }
+ }
+}

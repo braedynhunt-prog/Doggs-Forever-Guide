@@ -1,0 +1,41 @@
+pre-raid start: this run's finished pre-raid set
+
+== build B [raid], start default:   1146.5 +- 1.1
+   pass 1 back       -> Cloak of the Verdant Conclave     1156.1 +- 1.1
+   pass 1 wrist      -> Destructive Bindings     1161.6 +- 1.1
+   end:   1161.6 +- 1.1
+
+== build B [raid], start greedy:   1082.7 +- 1.2
+   pass 1 main_hand  -> Blackmaw Chopper     1086.7 +- 1.1
+   pass 1 neck       -> Seed of Unreason     1088.7 +- 1.1
+   pass 1 wrist      -> Destructive Bindings     1102.9 +- 1.1
+   pass 1 hands      -> Songwood Grasps     1117.4 +- 1.1
+   pass 1 waist      -> Moonsplitter Cord     1127.3 +- 1.1
+   pass 1 finger     -> Loop of Lingering Echoes + Ring of Last Light     1132.9 +- 1.1
+   pass 2 main_hand  -> Wyr'raendor, the Rotcleaver     1135.5 +- 1.2
+   pass 2 neck       -> Locket of Forbidden Love     1143.0 +- 1.2
+   pass 2 trinket    -> Highborne Research Tablet + Cleansed Vilebranch Medallion     1150.3 +- 1.1
+   end:   1150.3 +- 1.1
+
+== build B [raid], start pre-raid:   1034.4 +- 1.1
+   pass 1 main_hand  -> Wyr'raendor, the Rotcleaver     1063.7 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King     1074.5 +- 1.1
+   pass 1 neck       -> Locket of Forbidden Love     1078.9 +- 1.1
+   pass 1 chest      -> Vest of the Lightless Sky     1084.0 +- 1.1
+   pass 1 wrist      -> Vambraces of Echoing Stone     1093.4 +- 1.1
+   pass 1 hands      -> Talons of the Iron Raven     1098.4 +- 1.1
+   pass 1 waist      -> Moonsplitter Cord     1106.9 +- 1.1
+   pass 1 legs       -> Miststalker Leggings     1112.4 +- 1.1
+   pass 1 feet       -> Spiritcaller Treads     1122.6 +- 1.1
+   pass 1 finger     -> Ring of Last Light + Channeler's Ring     1126.3 +- 1.1
+   pass 1 trinket    -> Highborne Research Tablet + Heart of Wyrmthalak     1128.8 +- 1.1
+   pass 2 shoulder   -> Spiritcaller Spaulders     1136.6 +- 1.1
+   pass 2 wrist      -> Destructive Bindings     1149.7 +- 1.1
+   end:   1149.7 +- 1.1
+
+== build B [raid], start spiritcaller-6:   1145.8 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King     1158.4 +- 1.1
+   pass 1 wrist      -> Destructive Bindings     1163.2 +- 1.2
+   end:   1163.2 +- 1.2
+
+best start for build B: spiritcaller-6  1163.2
