@@ -273,3 +273,9 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        check_sources.py.
   guidelib.py          ALTERNATES: 67b_ShortcutToHyjal.lua = False (standalone, on no chain).
   baselines            check_guide 27 rows (three renumbered); verify 96 -> 95 rows.
+
+23 Dec 2026 - chapter 83 ends after stage 3
+  baselines            verify 95 -> 86 rows (the nine Bodley rows of the removed stage 5 lines, taken out by hand);
+                       check_guide unchanged (27 rows).
+  wowsims              v1.0.130 pulled beside v1.0.115 for weights/bis60/stages23.py (sources.json, row
+                       wowsims_forever); bis.py still names v1.0.115. Record: docs/audit-2026-12-23.md.
