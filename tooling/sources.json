@@ -179,6 +179,7 @@
    "version": "v1.0.115 (published 2026-12-21 20:00 UTC; item data at client build 1.60.1.71542; 7,899 items, 419 of them raid drops of Onyxia's Lair, the Barrow Deeps and Hyjal Summit, which v1.0.36 of 9 Dec did not hold. Random-suffix rows carry their stats under unitStats.stats since this version.)",
    "sha256": "wowsimcli_windows_amd64.zip 9c0de53922d0157099e6b695cf50ff021123369c3ce8812eca7427107bfb7de6 (equal to the release's checksums.txt)",
    "pulled": "2026-12-21",
+   "second_copy": "v1.0.130 (published 2026-12-23 09:26 UTC), pulled 2026-12-23 into tooling/wowsims/v1.0.130/ beside v1.0.115, for weights/bis60/stages23.py only; wowsimcli_windows_amd64.zip 71d544733cd8335d8f8721c25f3eddacd57239c6de6d462a61dda02dec95529c (equal to the release's checksums.txt). TAG in bis.py still names v1.0.115. The finished pre-raid lists read 35 to 39 dps lower on it (docs/bis-60-2026-12-21.md, 23 Dec section). From this version on the program reports crashes to its authors unless DO_NOT_TRACK is set; stages23.py sets it.",
    "upstream": {"method": "GET", "url": "https://api.github.com/repos/wowsims/forever/releases/latest", "read": "tag_name; check_sources.py does not poll this row, compare by hand (gh api repos/wowsims/forever/releases/latest --jq .tag_name). They publish about daily."},
    "pull": [
     "gh release download <tag> -R wowsims/forever -p wowsimcli_windows_amd64.zip -p checksums.txt -D tooling/wowsims/<tag>; compare sha256sum with checksums.txt; unzip into tooling/wowsims/<tag>/bin",
