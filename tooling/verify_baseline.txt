@@ -70,15 +70,6 @@ tar  76_DireMaulNorth.lua:16  Captain Kromcrush (14325) has no spawn in Feralas 
 tar  77_DireMaulWest.lua:28  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
 tar  77_DireMaulWest.lua:35  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
 tar  82_UpperBlackrockSpire.lua:42  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  83_FiveThunders.lua:98  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:104  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:109  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:116  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:122  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:129  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:131  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:134  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
-tar  83_FiveThunders.lua:138  Bodley (16033) has no spawn in Burning Steppes (spawns in zones ['10074'])
 gates  01b_DunMorogh.lua:13  Camping 101: Cooking needs Cooking 1 but the route has not learned Cooking yet
 gates  01b_DunMorogh.lua:14  Camping 101: Fishing needs Fishing 1 but the route has not learned Fishing yet
 gates  01b_DunMorogh.lua:14  Camping 101: First Aid needs First Aid 1 but the route has not learned First Aid yet
