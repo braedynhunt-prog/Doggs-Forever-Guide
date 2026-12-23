@@ -49,7 +49,7 @@ tar  39b_RazorfenDowns.lua:23  Belnistrasz (8516) has no spawn in The Barrens (n
 tar  39b_RazorfenDowns.lua:27  Amnennar the Coldbringer (7358) has no spawn in The Barrens (no spawn data in the DB at all)
 tar  39c_Alterac.lua:48  Scarlet Commander Mograine (3976) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
 tar  39c_Alterac.lua:49  High Inquisitor Whitemane (3977) has no spawn in Tirisfal Glades (no spawn data in the DB at all)
-tar  40_RivergladesII.lua:38  Farholde Scout [G29.3,45.7] is 21.2 from the nearest spawn 42.9,61.9
+tar  40_RivergladesII.lua:38  Farholde Scout [G29.3,45.7] is 21.2 from the nearest spawn 42.9,62.0
 tar  52_SearingGorge.lua:56  Remains of a Paladin (6912) has no spawn in Badlands (no spawn data in the DB at all)
 tar  52_SearingGorge.lua:63  Archaedas (2748) has no spawn in Badlands (no spawn data in the DB at all)
 tar  53_TanarisII.lua:40  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
