@@ -279,3 +279,13 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        check_guide unchanged (27 rows).
   wowsims              v1.0.130 pulled beside v1.0.115 for weights/bis60/stages23.py (sources.json, row
                        wowsims_forever); bis.py still names v1.0.115. Record: docs/audit-2026-12-23.md.
+
+23 Dec 2026 - QuestieDB 1.1.16
+  qdb                  refreshed to QuestieDB Forever 1.1.16 (release v1.1.16 of github.com/Questie/QuestieDB, published 22 Dec
+                       09:26 UTC, QuestieDB-1.1.16-Forever.zip 8,454,874 bytes, pulled 23 Dec 14:58 local; the same version as
+                       the QuestieDB in his AddOns folder, TOC byte-equal). Contract 6 -> 7, row layouts unchanged (36 / 15 / 7 /
+                       16 columns). Quests +17 (6,150), 120 rows changed; npc +79 (15,669), 1,064 changed; object +6 (7,573),
+                       186 changed; item +63 (24,207), 1,615 changed. 19 Ursolan quests gained requiredMinRep (Timbermaw Hold
+                       576 at Neutral), three of them in chapter 70. Compared in memory before the swap: check_guide.py
+                       identical (27), verify.py one row. 1.1.15 is in git history. Record: docs/audit-2026-12-23.md, second part.
+  baselines            verify: the Farholde Scout row of 40:38 (nearest spawn 42.9,61.9 -> 42.9,62.0), replaced by hand.
