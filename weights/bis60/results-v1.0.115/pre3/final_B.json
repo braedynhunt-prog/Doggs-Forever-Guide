@@ -1,0 +1,986 @@
+{
+ "gear": {
+  "head": {
+   "id": 252605,
+   "enchant": 2543
+  },
+  "neck": {
+   "id": 22403,
+   "enchant": 856
+  },
+  "shoulder": {
+   "id": 13374
+  },
+  "back": {
+   "id": 272411,
+   "enchant": 7667
+  },
+  "chest": {
+   "id": 252484,
+   "enchant": 1891
+  },
+  "wrist": {
+   "id": 227017,
+   "enchant": 7665
+  },
+  "hands": {
+   "id": 227022,
+   "enchant": 2563
+  },
+  "waist": {
+   "id": 227018
+  },
+  "legs": {
+   "id": 252486,
+   "enchant": 2543
+  },
+  "feet": {
+   "id": 273935,
+   "enchant": 8492
+  },
+  "finger1": {
+   "id": 272406
+  },
+  "finger2": {
+   "id": 18314
+  },
+  "trinket1": {
+   "id": 270276
+  },
+  "trinket2": {
+   "id": 22321
+  },
+  "main_hand": {
+   "id": 13285,
+   "enchant": 7662
+  },
+  "ranged": {
+   "id": 272432
+  }
+ },
+ "dps": 1020.4561503547607,
+ "ci95": 0.5238797155395267,
+ "n": 50000,
+ "no_consumables": 789.2294283279408,
+ "slots": {
+  "main_hand": {
+   "worn": [
+    {
+     "name": "The Blackrock Slicer",
+     "id": 13285,
+     "enchant": "Enchant 2H Weapon - Spellblasting",
+     "cls": "dungeon",
+     "src": "Spirestone Battle Lord, Blackrock Spire"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Treant's Bane",
+     "id": 18538,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Tribute, Dire Maul",
+     "delta": 1.4,
+     "ci95": 1.4
+    },
+    {
+     "name": "Brain Hacker",
+     "id": 1263,
+     "ilvl": 60,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -0.4,
+     "ci95": 1.4
+    },
+    {
+     "name": "Forest Defender's Axe",
+     "id": 279260,
+     "ilvl": 65,
+     "cls": "crafted",
+     "src": "crafted, Blacksmithing",
+     "delta": -0.8,
+     "ci95": 1.4
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Premier High Warlord's Destroyer",
+     "id": 272682,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": 27.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Premier Grand Marshal's Demolisher",
+     "id": 272858,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": 27.2,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Treant's Bane",
+    "delta": 8.8,
+    "ci95": 1.3
+   }
+  },
+  "head": {
+   "worn": [
+    {
+     "name": "Black Dragonscale Helm",
+     "id": 252605,
+     "enchant": "Arcanum of Rapidity",
+     "cls": "crafted",
+     "src": "crafted, Leatherworking"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Cap of the Scarlet Savant",
+     "id": 12752,
+     "ilvl": 62,
+     "cls": "quest",
+     "src": "quest Cap of the Scarlet Savant (5063)",
+     "delta": -5.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Helm of Latent Power",
+     "id": 18807,
+     "ilvl": 62,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -11.8,
+     "ci95": 1.5
+    },
+    {
+     "name": "Outlaw's Collar",
+     "id": 279253,
+     "ilvl": 65,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -14.2,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Premier Warlord's Mail Helm",
+     "id": 273341,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -11.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Premier Field Marshal's Scalemail Helm",
+     "id": 274203,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -11.2,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Cap of the Scarlet Savant",
+    "delta": -9.3,
+    "ci95": 1.4
+   }
+  },
+  "neck": {
+   "worn": [
+    {
+     "name": "Nacreous Shell Necklace",
+     "id": 22403,
+     "enchant": "Enchant Necklace - Strength",
+     "cls": "dungeon",
+     "src": "Cannon Master Willey, Stratholme"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Beads of Ogre Might",
+     "id": 22150,
+     "ilvl": 63,
+     "cls": "quest",
+     "src": "quest Falrin's Vendetta (8949)",
+     "delta": -2.5,
+     "ci95": 1.5
+    },
+    {
+     "name": "Star of Mystaria",
+     "id": 12103,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Balnazzar, Stratholme",
+     "delta": -3.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Sentimental Locket",
+     "id": 276740,
+     "ilvl": 54,
+     "cls": "dungeon",
+     "src": "Katerina the Cleaner, Alcaz Prison",
+     "delta": -4.4,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Frostwolf Advisor's Pendant",
+     "id": 19096,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.3,
+     "ci95": 1.5
+    },
+    {
+     "name": "Stormpike Sage's Pendant",
+     "id": 19098,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -18.3,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Beads of Ogre Might",
+    "delta": -2.9,
+    "ci95": 1.4
+   }
+  },
+  "shoulder": {
+   "worn": [
+    {
+     "name": "Soulstealer Mantle",
+     "id": 13374,
+     "enchant": "",
+     "cls": "dungeon",
+     "src": "Ramstein the Gorger, Stratholme"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Spaulders of The Five Thunders",
+     "id": 227019,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": 3.5,
+     "ci95": 1.5
+    },
+    {
+     "name": "Mantle of the Timbermaw",
+     "id": 19050,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Tailoring",
+     "delta": -4.3,
+     "ci95": 1.5
+    },
+    {
+     "name": "Hermit's Pauldron",
+     "id": 275737,
+     "ilvl": 61,
+     "cls": "quest",
+     "src": "quest Work Well Done (93848)",
+     "delta": -4.9,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Theramore Shoulderguards",
+     "id": 272957,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -7.5,
+     "ci95": 1.5
+    },
+    {
+     "name": "Darkspear Shoulderguards",
+     "id": 272958,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -7.5,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Spaulders of The Five Thunders",
+    "delta": -0.3,
+    "ci95": 1.4
+   }
+  },
+  "back": {
+   "worn": [
+    {
+     "name": "Arcanoweave Cloak",
+     "id": 272411,
+     "enchant": "Enchant Cloak - Agility",
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Howler's Furs",
+     "id": 272414,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -4.5,
+     "ci95": 1.5
+    },
+    {
+     "name": "Cloak of Flames",
+     "id": 3475,
+     "ilvl": 65,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -9.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Stalwart Cloak",
+     "id": 272415,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -9.9,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Sergeant Major's Cape",
+     "id": 16337,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -16.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Premier Sergeant's Cloak",
+     "id": 272578,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -16.9,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Howler's Furs",
+    "delta": -4.2,
+    "ci95": 1.4
+   }
+  },
+  "chest": {
+   "worn": [
+    {
+     "name": "Timbermaw Tunic",
+     "id": 252484,
+     "enchant": "Enchant Chest - Greater Stats",
+     "cls": "crafted",
+     "src": "crafted, Leatherworking"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Chain of The Five Thunders",
+     "id": 227024,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": 9.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Onyxia Scale Breastplate",
+     "id": 15141,
+     "ilvl": 62,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -2.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Savage Gladiator Chain",
+     "id": 11726,
+     "ilvl": 57,
+     "cls": "dungeon",
+     "src": "Gorosh the Dervish, Blackrock Depths",
+     "delta": -4.4,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Premier Warlord's Mail Armor",
+     "id": 273340,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -5.3,
+     "ci95": 1.5
+    },
+    {
+     "name": "Premier Field Marshal's Scalemail Armor",
+     "id": 274202,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -5.3,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Chain of The Five Thunders",
+    "delta": 7.8,
+    "ci95": 1.4
+   }
+  },
+  "wrist": {
+   "worn": [
+    {
+     "name": "Bands of The Five Thunders",
+     "id": 227017,
+     "enchant": "Enchant Bracer - Greater Spellpower",
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Tranquil Wristguards",
+     "id": 279256,
+     "ilvl": 65,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -0.7,
+     "ci95": 1.5
+    },
+    {
+     "name": "Bindings of The Five Thunders",
+     "id": 227001,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -3.1,
+     "ci95": 1.5
+    },
+    {
+     "name": "Bracers of The Five Thunders",
+     "id": 227009,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -4.9,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Dryad's Wrist Bindings",
+     "id": 19595,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": 0.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Windtalker's Wristguards",
+     "id": 19582,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": -1.1,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Tranquil Wristguards",
+    "delta": -3.6,
+    "ci95": 1.4
+   }
+  },
+  "hands": {
+   "worn": [
+    {
+     "name": "Fists of The Five Thunders",
+     "id": 227022,
+     "enchant": "Enchant Gloves - Superior Strength",
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Bloodmail Gauntlets",
+     "id": 14615,
+     "ilvl": 61,
+     "cls": "dungeon",
+     "src": "Instructor Malicia, Scholomance; Doctor Theolen Krastinov, Scholomance; Lorekeeper Polkelt, Scholomance ...",
+     "delta": -3.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Gordok's Gauntlets",
+     "id": 18367,
+     "ilvl": 60,
+     "cls": "quest",
+     "src": "quest Unfinished Gordok Business (1318); quest Unfinished Gordok Business (7703)",
+     "delta": -3.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Gauntlets of The Five Thunders",
+     "id": 227006,
+     "ilvl": 55,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -9.0,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Theramore Handguards",
+     "id": 271950,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -4.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Raider Handguards",
+     "id": 272101,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -4.6,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Bloodmail Gauntlets",
+    "delta": -6.8,
+    "ci95": 1.4
+   }
+  },
+  "waist": {
+   "worn": [
+    {
+     "name": "Girdle of The Five Thunders",
+     "id": 227018,
+     "enchant": "",
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Ban'thok Sash",
+     "id": 11662,
+     "ilvl": 54,
+     "cls": "dungeon",
+     "src": "Ok'thor the Breaker, Blackrock Depths",
+     "delta": -3.7,
+     "ci95": 1.5
+    },
+    {
+     "name": "Belt of the Archmage",
+     "id": 18405,
+     "ilvl": 62,
+     "cls": "crafted",
+     "src": "crafted, Tailoring",
+     "delta": -5.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Cord of The Five Thunders",
+     "id": 227008,
+     "ilvl": 65,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -9.4,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Highlander's Mail Girdle",
+     "id": 20044,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -12.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Highlander's Lizardhide Girdle",
+     "id": 20046,
+     "ilvl": 63,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -12.2,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Ban'thok Sash",
+    "delta": -8.1,
+    "ci95": 1.4
+   }
+  },
+  "legs": {
+   "worn": [
+    {
+     "name": "Ironfeather Leggings",
+     "id": 252486,
+     "enchant": "Arcanum of Rapidity",
+     "cls": "crafted",
+     "src": "crafted, Leatherworking"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Pristine Scorpid Leggings",
+     "id": 252606,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -0.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Red Dragonscale Leggings",
+     "id": 252603,
+     "ilvl": 61,
+     "cls": "crafted",
+     "src": "crafted, Leatherworking",
+     "delta": -9.4,
+     "ci95": 1.5
+    },
+    {
+     "name": "Leggings of Destruction",
+     "id": 18524,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "King Gordok, Dire Maul",
+     "delta": -13.0,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Outrider's Lizardhide Pants",
+     "id": 22741,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -4.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Sentinel's Lizardhide Pants",
+     "id": 22750,
+     "ilvl": 65,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -4.9,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Pristine Scorpid Leggings",
+    "delta": -3.4,
+    "ci95": 1.4
+   }
+  },
+  "feet": {
+   "worn": [
+    {
+     "name": "Spiritcaller Treads",
+     "id": 273935,
+     "enchant": "Mystic Rugged Armor Kit",
+     "cls": "crafted",
+     "src": "crafted, Leatherworking"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Treads of The Five Thunders",
+     "id": 227023,
+     "ilvl": 60,
+     "cls": "vendor-gold",
+     "src": "Deliana, Ironforge (gold)",
+     "delta": -0.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Dragonrider Boots",
+     "id": 18102,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Warchief Rend Blackhand, Blackrock Spire",
+     "delta": -8.8,
+     "ci95": 1.5
+    },
+    {
+     "name": "Omnicast Boots",
+     "id": 11822,
+     "ilvl": 59,
+     "cls": "dungeon",
+     "src": "Golem Lord Argelmach, Blackrock Depths",
+     "delta": -10.0,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Premier Centurion's Mail Boots",
+     "id": 273336,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -6.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Premier Knight-Champion's Scalemail Boots",
+     "id": 274198,
+     "ilvl": 68,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -6.2,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Treads of The Five Thunders",
+    "delta": 0.2,
+    "ci95": 1.4
+   }
+  },
+  "finger": {
+   "worn": [
+    {
+     "name": "Channeler's Ring",
+     "id": 272406,
+     "enchant": "",
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)"
+    },
+    {
+     "name": "Ring of Demonic Guile",
+     "id": 18314,
+     "enchant": "",
+     "cls": "dungeon",
+     "src": "Alzzin the Wildshaper, Dire Maul"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Rune Band of Wizardry",
+     "id": 22339,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Lord Valthalak, Blackrock Spire",
+     "delta": 0.1,
+     "ci95": 1.5
+    },
+    {
+     "name": "Cutthroat's Signet",
+     "id": 272408,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -0.9,
+     "ci95": 1.5
+    },
+    {
+     "name": "Blackstone Ring",
+     "id": 17713,
+     "ilvl": 54,
+     "cls": "dungeon",
+     "src": "Princess Theradras, Maraudon",
+     "delta": -1.1,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Don Julio's Band",
+     "id": 19325,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "Alterac Valley reputation vendor",
+     "delta": 6.4,
+     "ci95": 1.5
+    },
+    {
+     "name": "Warden's Signet of Ferocity",
+     "id": 275981,
+     "ilvl": 70,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": 1.8,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Rune Band of Wizardry",
+    "delta": -4.6,
+    "ci95": 1.4
+   }
+  },
+  "trinket": {
+   "worn": [
+    {
+     "name": "Cleansed Vilebranch Icon",
+     "id": 270276,
+     "enchant": "",
+     "cls": "quest",
+     "src": "quest Saving Sharpbeak (2994)"
+    },
+    {
+     "name": "Heart of Wyrmthalak",
+     "id": 22321,
+     "enchant": "",
+     "cls": "dungeon",
+     "src": "Overlord Wyrmthalak, Blackrock Spire"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Darkmoon Card: Maelstrom",
+     "id": 19289,
+     "ilvl": 65,
+     "cls": "quest",
+     "src": "quest Darkmoon Elementals Deck (7929)",
+     "delta": 0.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Counterattack Lodestone",
+     "id": 18537,
+     "ilvl": 63,
+     "cls": "dungeon",
+     "src": "Tribute, Dire Maul",
+     "delta": -2.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Adaptive Combat Assistant",
+     "id": 272437,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -2.6,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [
+    {
+     "name": "Rune of Perfection",
+     "id": 21565,
+     "ilvl": 45,
+     "cls": "out",
+     "src": "Warsong Gulch reputation vendor",
+     "delta": -5.1,
+     "ci95": 1.5
+    },
+    {
+     "name": "Frostwolf Insignia Rank 1",
+     "id": 17690,
+     "ilvl": 60,
+     "cls": "out",
+     "src": "PvP or reputation reward",
+     "delta": -13.7,
+     "ci95": 1.5
+    }
+   ],
+   "no_consumables_best_runner": {
+    "name": "Darkmoon Card: Maelstrom",
+    "delta": 1.9,
+    "ci95": 1.4
+   }
+  },
+  "ranged": {
+   "worn": [
+    {
+     "name": "Totem of the Maelstrom",
+     "id": 272432,
+     "enchant": "",
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)"
+    }
+   ],
+   "runners": [
+    {
+     "name": "Totem of the Storm",
+     "id": 23199,
+     "ilvl": 65,
+     "cls": "unknown",
+     "src": "no source in the simulator's data",
+     "delta": -3.6,
+     "ci95": 1.5
+    },
+    {
+     "name": "Totem of Rage",
+     "id": 22395,
+     "ilvl": 57,
+     "cls": "dungeon",
+     "src": "Magmus, Blackrock Depths",
+     "delta": -4.2,
+     "ci95": 1.5
+    },
+    {
+     "name": "Burning Totem",
+     "id": 272433,
+     "ilvl": 65,
+     "cls": "vendor-reals",
+     "src": "Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)",
+     "delta": -6.1,
+     "ci95": 1.5
+    }
+   ],
+   "nonraid": [],
+   "left_out": [],
+   "no_consumables_best_runner": {
+    "name": "Totem of the Storm",
+    "delta": -3.2,
+    "ci95": 1.4
+   }
+  }
+ }
+}

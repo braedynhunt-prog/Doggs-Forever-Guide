@@ -1,0 +1,72 @@
+{
+ "gear": {
+  "head": {
+   "id": 252605,
+   "enchant": 2543
+  },
+  "neck": {
+   "id": 22403,
+   "enchant": 856
+  },
+  "shoulder": {
+   "id": 13374
+  },
+  "back": {
+   "id": 272411,
+   "enchant": 7667
+  },
+  "chest": {
+   "id": 252484,
+   "enchant": 1891
+  },
+  "wrist": {
+   "id": 227017,
+   "enchant": 7665
+  },
+  "hands": {
+   "id": 227022,
+   "enchant": 2563
+  },
+  "waist": {
+   "id": 227018
+  },
+  "legs": {
+   "id": 252486,
+   "enchant": 2543
+  },
+  "feet": {
+   "id": 273935,
+   "enchant": 8492
+  },
+  "finger1": {
+   "id": 272406
+  },
+  "finger2": {
+   "id": 18314
+  },
+  "trinket1": {
+   "id": 270276
+  },
+  "trinket2": {
+   "id": 22321
+  },
+  "main_hand": {
+   "id": 13285,
+   "enchant": 7662
+  },
+  "ranged": {
+   "id": 272432
+  }
+ },
+ "swapped": [
+  {
+   "group": "shoulder",
+   "slot": "shoulder",
+   "id": 13374,
+   "name": "Soulstealer Mantle",
+   "delta": 4.3,
+   "ci95": 1.5
+  }
+ ],
+ "note": "the 21 Dec list with the chain stopped after stage 3: shoulders, chest and feet from stages.json, enchants as on 21 Dec"
+}

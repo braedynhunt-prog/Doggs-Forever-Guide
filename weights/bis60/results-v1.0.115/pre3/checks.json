@@ -1,0 +1,33 @@
+{
+ "note": "wowsims/forever v1.0.115, the two stop-after-stage-3 lists of pre3/, 2000 fights each",
+ "runs": {
+  "pre_A_cons": {
+   "dps": 925.3193611285442,
+   "secondsOomAvg": 0,
+   "iterations": 2000,
+   "hit_rating_on_gear": 20.0,
+   "expertise_rating_on_gear": 0
+  },
+  "pre_A_nocons": {
+   "dps": 750.060792484591,
+   "secondsOomAvg": 38.1388972164355,
+   "iterations": 2000,
+   "hit_rating_on_gear": 20.0,
+   "expertise_rating_on_gear": 0
+  },
+  "pre_B_cons": {
+   "dps": 1021.6181038814627,
+   "secondsOomAvg": 0.399891350648,
+   "iterations": 2000,
+   "hit_rating_on_gear": 60.0,
+   "expertise_rating_on_gear": 0
+  },
+  "pre_B_nocons": {
+   "dps": 788.2080327110572,
+   "secondsOomAvg": 66.481433750179,
+   "iterations": 2000,
+   "hit_rating_on_gear": 60.0,
+   "expertise_rating_on_gear": 0
+  }
+ }
+}
