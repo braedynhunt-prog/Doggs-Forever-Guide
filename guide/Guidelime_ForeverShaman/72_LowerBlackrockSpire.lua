@@ -23,7 +23,7 @@ Onyxia attunement: at [TAR1748 Highlord Bolvar Fordragon], [QT6403] (9,950 XP + 
 Ride out of Stormwind to Goldshire; in the Lion's Pride Inn at [TAR2329 Michelle Belle], [QT96077] (6,200 XP) [G43.4,65.6 Elwynn Forest]
 
 [OC]|cffffffffLake Everstill|r  -  east along the road through Elwynn into Redridge and on to Lakeshire (the road is not in the data, |cffffcc00unverified|r). The Weathered Anchor lies on the shore about 5 units east of the Lakeshire flight master, with the Veteran beside it
-Ride east into Redridge; at the Weathered Anchor on the shore of Lake Everstill, [QT93510] (6,200 XP) [G30.4,57.0 Redridge Mountains]
+Ride east into Redridge to the Weathered Anchor beside the wrecked boat on the shore of Lake Everstill: use the Embroidered Scabbard, ask the Veteran to share the memory and wait by him - the quest completes two to three minutes later, when he fades (do not use the scabbard again meanwhile; if it stays stuck, /reload or change layer). Then at the anchor, [QT93510] (6,200 XP) [G30.4,57.0 Redridge Mountains]
 At [TAR255305 Veteran of the Third War] beside the anchor, [QA93551 Praise] (6,200 XP at the hand-in: the Veteran at Mourning's Rest on Mount Hyjal - chapter 78) [G30.5,57.0 Redridge Mountains]
 At [TAR931 Ariena Stormfeather], |cFFfff8a3Fly to [F Morgan's Vigil]|r [G25.5,59.4 Redridge Mountains]
 
