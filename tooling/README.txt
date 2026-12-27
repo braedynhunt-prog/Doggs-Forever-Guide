@@ -289,3 +289,15 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        576 at Neutral), three of them in chapter 70. Compared in memory before the swap: check_guide.py
                        identical (27), verify.py one row. 1.1.15 is in git history. Record: docs/audit-2026-12-23.md, second part.
   baselines            verify: the Farholde Scout row of 40:38 (nearest spawn 42.9,61.9 -> 42.9,62.0), replaced by hand.
+
+27 Dec 2026 - QuestieDB 1.1.17
+  qdb                  refreshed to QuestieDB Forever 1.1.17 (release v1.1.17 of github.com/Questie/QuestieDB, published 25 Dec
+                       21:31 UTC, QuestieDB-1.1.17-Forever.zip 8,454,865 bytes, pulled 27 Dec 18:36 local; the same version as
+                       the QuestieDB in his AddOns folder, TOC byte-equal). Contract 7, row layouts unchanged (36 / 15 / 7 /
+                       16 columns). Quests +2 (6,152), 28 rows changed; npc +1 (15,670), 15 changed; object +1 (7,574),
+                       1 changed; item +0 (24,207), 3 changed. No prerequisite, starter, ender or required-level change in a
+                       quest of chapters 73-84; five guide quests changed in other fields (1070, 1085, 5154, 8152, 8461).
+                       Compared in scratch before the swap: check_guide.py identical (27), verify.py one row less. 1.1.16 is
+                       in git history. Record: docs/audit-2026-12-27.md, fourth part.
+  baselines            verify: the Rapid Escape row of 67:95 is gone (the DB now names the Argent Medic as finisher), removed
+                       by hand.
