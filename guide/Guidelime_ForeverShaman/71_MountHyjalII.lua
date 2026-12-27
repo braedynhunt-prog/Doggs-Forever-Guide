@@ -25,19 +25,11 @@ At [TAR256978 Brerufa], [QA93952 Balance Through Strength] (4,500 XP + 1g 18s 13
 Kill 9 [TAR252063 Deadwood Den Guardian] (56-57) in the western Deadwood camp just north-east of Brerufa (21 of their 108 Wowhead spawns at x22-25 y62-71; the Totemics and Fel-Tenders among them are not on a quest yet) [QC93952] [G23.3,66.5 Mount Hyjal]
 At [TAR256978 Brerufa], [QT93952] (4,500 XP + 1g 18s 13c) [QA92111 Of Friend and Fur] (600 XP at the hand-in: Osi in the burrow) [G20.6,71.7 Mount Hyjal]
 
-[OC]|cffffffffInside the burrow|r  -  every furbolg below stands within 2 units of 21,79, about 8 units south of Brerufa. Neither elder needs Meet the Elders first in the DB; if one will not offer his quest yet, take it when you meet him for Meet the Elders below
+[OC]|cffffffffInside the burrow|r  -  every furbolg below stands within 2 units of 21,79, about 8 units south of Brerufa
 At [TAR256646 Osi Mistpaw], [QT92111] (600 XP) [QA93831 Sweetpaw Jam] (4,500 XP: 30 Bear Berries) [G21.1,80.2 Mount Hyjal]
-At [TAR256626 Fennar Mossmane], [QA93828 Herbs of the Hollow] (3,000 XP: 10 Dried Hanging Herbs round the burrow) [QA93830 Water of Hyjal] (3,000 XP: fill his waterskin at the pond outside the Deadwood den, later in this chapter) [G20.2,78.0 Mount Hyjal]
-At [TAR256629 Dala Fairmaw], [QA93834 Burrow Beetles] (3,000 XP: 10 Burrow Beetle Bits) [G21.1,78.5 Mount Hyjal]
-At [TAR256627 Elder Mistpaw], [QA93832 Shatter the Stonewatchers] (4,650 XP + 1g 27s 88c: 6 Eternal Sentries at Mourning's Rest, later in this chapter) [G21.8,79.0 Mount Hyjal]
-At [TAR256650 Elder Pinespeaker], [QA95108 Mystic Mix] (4,650 XP + 1g 27s 88c at Elder Mistpaw: 2 Deadwood Death Mystics and 2 Deadwood Cauldrons in Deadwood Den, later in this chapter) [G21.8,79.4 Mount Hyjal]
-Kill [TAR256714 Burrow Beetle] (56-57; 11 spawns inside the burrow) for 10 Burrow Beetle Bits [QC93834] (100% - 10 kills) [G21.5,78.5 Mount Hyjal]
-Collect 10 Dried Hanging Herbs round the burrow (the herbs are not in the data; where they hang is |cffffcc00unverified|r) [QC93828] [G21.3,79.0 Mount Hyjal]
 Collect 30 Bear Berries from the bushes east of the burrow, between it and Fenwick's tree (23 of their 83 spawns at x23-31 y73-83, more round Brerufa and the western camp; the Head Scratcher's walk crosses the east end of this field) [QC93831] [G26.5,76.5 Mount Hyjal]
 At [TAR256646 Osi Mistpaw], [QT93831] (4,500 XP) [QA91697 Meet the Elders] (600 XP at the hand-in: Elder Mistpaw) [G21.1,80.2 Mount Hyjal]
 [OC][A Shaman] |cffffcc00Reward (93831):|r the Sweetpaw Jam: eat it seated for 10 seconds and you are well fed for 15 minutes, 15% faster in Hyjal and 5% more XP from kills (tooltip). Eat it before Mourning's Rest
-At [TAR256626 Fennar Mossmane], [QT93828] (3,000 XP) [G20.2,78.0 Mount Hyjal]
-At [TAR256629 Dala Fairmaw], [QT93834] (3,000 XP; the reward is a Major Rejuvenation Potion) [G21.1,78.5 Mount Hyjal]
 Talk to [TAR256650 Elder Pinespeaker] (Meet the Elders asks you to speak with both elders) [QC91697] [G21.8,79.4 Mount Hyjal]
 At [TAR256627 Elder Mistpaw], [QT91697] (600 XP) [QA93826 Deal Dread to Deadwood] (6,000 XP at Elder Pinespeaker: 8 Deadwood Totemics and 8 Deadwood Fel-Tenders) [G21.8,79.0 Mount Hyjal]
 At [TAR260661 Suma Mossmane], [QA93825 Barkbound Blessings] (6,000 XP + 1g 57s 50c: 12 Moonveil Moss) [G20.8,79.8 Mount Hyjal]
@@ -57,7 +49,7 @@ At the Embroidered Scabbard on the overlook, about 7 units west, [QT92100] (4,65
 Use the Embroidered Scabbard and hear the Veteran's story; at [TAR255038 Veteran of the Third War], [QT96550] (1,550 XP) [QA93510 Wake Memories] (6,200 XP at the hand-in: the Weathered Anchor at Lake Everstill in Redridge - the Blackrock Spire chapter). A dwarf is offered Wake Memories only; his other quest, Lifted by Legacy, goes to other races [G8.8,46.5 Mount Hyjal]
 
 [OC]|cffffffffMourning's Rest|r  -  the ruined Alliance base about 9 units east of Elderwild (x18-29 y45-63). The Fleshflay Raveners, Forgotten Soldiers and Eternal Sentries (57-58) stand thickest at x22-27 y48-57; the Scourge Reanimators (59-60) among them are not needed. |cFFFF0000Danger:|r the Death Wailer (61 rare elite) and the Spectral Frostwyrm (61 elite) walk this same ground: look before every pull and work from the west edge. Eat the Sweetpaw Jam first
-Kill 12 [TAR249228 Fleshflay Ravener] and 3 [TAR249247 Forgotten Soldier] [QC92449], and [TAR249237 Eternal Sentry]: 6 for Shatter the Stonewatchers [QC93832] and 8 Watcher's Eyes [QC90865] (~70% - budget ~12 Sentries; the first 6 count for both) [G24.2,53.1 Mount Hyjal]
+Kill 12 [TAR249228 Fleshflay Ravener] and 3 [TAR249247 Forgotten Soldier] [QC92449], and [TAR249237 Eternal Sentry] for 8 Watcher's Eyes [QC90865] (~70% - budget ~12 Sentries) [G24.2,53.1 Mount Hyjal]
 At [TAR255683 Shalla'kal], about 7 units east of the ruin's middle, [QA93615 Kits and Cats] (4,500 XP: find her three kittens - Whisperfur on the way back south, Brie and Solstice in the Cradle of Tranquility) [G31.3,50.3 Mount Hyjal]
 
 [OC]|cffffffffBack to Elderwild|r  -  Sefira and Daythor stand 2.6 units apart: their errands are walk-and-talk
@@ -69,9 +61,7 @@ At [TAR264521 Daythor Brellan], [QT94832] (620 XP) [QA96077 Belle's Ring] (6,200
 [OC]|cffffffffSouth again: Deadwood Den, the western camp and the owl nests|r  -  past Eluneth to Whisperfur and the den (about 8 units east of Eluneth), back west through the western Deadwood camp, then south-east to the nests and west to the burrow
 At [TAR264089 Eluneth], [QT90865] (6,200 XP + 1g 70s 50c) [G18.8,62.0 Mount Hyjal]
 Find [TAR255771 Whisperfur], one of Shalla'kal's kittens (how a kitten is found - a click, a word or a follow - is |cffffcc00unverified|r) [G26.8,61.9 Mount Hyjal]
-[OC]|cffffffffDeadwood Den|r  -  at x25-32 y56-62. The Death Mystics (58) stand all through it, seven of their 24 spawns on the west side (x24.7-27.6 y59-62). |cFFFF0000Danger:|r the six Murkborn Elementals (59 elite) stand at x29.7-32.5 y59.5-60.8: stay west of x 29 unless you take the optional Matriarch quests. Whether the den is a cave, and where its cauldrons and the pond outside it are, is not in the data (|cffffcc00unverified|r)
-Kill 2 [TAR259876 Deadwood Death Mystic] (58) on the den's west side and destroy 2 Deadwood Cauldrons in the den [QC95108] [G26.4,60.3 Mount Hyjal]
-Fill Fennar's waterskin at the pond outside the den (the pond is not in the data; the marker is the den's west side) [QC93830] [G26.0,61.5 Mount Hyjal]
+[OC]|cffffffffDeadwood Den|r  -  at x25-32 y56-62, entered only for the optional Matriarch quests. |cFFFF0000Danger:|r the six Murkborn Elementals (59 elite) stand at x29.7-32.5 y59.5-60.8, beside the Matriarch's cage. Whether the den is a cave is not in the data (|cffffcc00unverified|r)
 [O]At the [TAR244425 Barkskin Matriarch] in her cage, [QA91698 Barkskin Breakout] (4,650 XP + 1g 27s 88c: a Deadwood Key from a Deadwood Warden). |cFFFF0000Danger:|r a Murkborn Elemental (59 elite) has a spawn point one unit from the cage: only if none is standing there [G31.5,58.6 Mount Hyjal]
 [O]Kill [TAR259874 Deadwood Warden] (58; the western ones at x27.5-29 y58.8-61.8) for the Deadwood Key [QC91698] (~34% - budget ~3 kills) [G28.2,59.4 Mount Hyjal]
 [O]At the [TAR244425 Barkskin Matriarch], [QT91698] (4,650 XP + 1g 27s 88c) [QA91696 Open Season] (6,200 XP at Brerufa: escort her out of the den) [G31.5,58.6 Mount Hyjal]
@@ -84,8 +74,6 @@ Collect Hyjal Owl Feathers from the Hyjal Owl Nests until Feathers in Flight com
 [OC]|cffffffffBack to the burrow|r  -  about 11 units west of the nests
 At [TAR256650 Elder Pinespeaker], [QT93826] (6,000 XP + 1g 77s 19c) [G21.8,79.4 Mount Hyjal]
 At [TAR260661 Suma Mossmane], [QT93825] (6,000 XP + 1g 57s 50c) [G20.8,79.8 Mount Hyjal]
-At [TAR256627 Elder Mistpaw], [QT95108] (4,650 XP + 1g 27s 88c) [QT93832] (4,650 XP + 1g 27s 88c) [G21.8,79.0 Mount Hyjal]
-At [TAR256626 Fennar Mossmane], [QT93830] (3,000 XP) [G20.2,78.0 Mount Hyjal]
 
 [OC]|cffffffffNorth to Elderwild, then east to the Cradle|r  -  about 30 units north to Hnaz, then about 26 units east along the north edge of Mourning's Rest into the Cradle of Tranquility (x27-44 y35-52: Predatory Hyjal Stags and Children of Tortolla 57-58, Ghostfang Alphas 56-57)
 At [TAR249968 Hnaz Blunderflame], [QT95027] (6,000 XP) [G15.6,50.0 Mount Hyjal]
