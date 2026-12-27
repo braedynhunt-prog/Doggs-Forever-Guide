@@ -46,15 +46,12 @@ Kill 12 [TAR249228 Fleshflay Ravener] and 3 [TAR249247 Forgotten Soldier] [QC924
 When a Forgotten Soldier dies, the [TAR255009 Veteran of the Third War] can appear beside it for about two minutes: [QA92100 Anywhere But Here] (4,650 XP + 1g 27s 88c at the hand-in: his Embroidered Scabbard on the Elderwild overlook). It can take several Soldiers: keep killing them until he comes. Players name the Soldiers at the south-west end of the ruin, round 20,58, and one killed at the broken cart at 23.3,55.1 [G20.4,59.3 Mount Hyjal]
 At [TAR255683 Shalla'kal], about 7 units east of the ruin's middle, [QA93615 Kits and Cats] (4,500 XP: find her three kittens - Whisperfur on the way back south, Brie and Solstice in the Cradle of Tranquility) [G31.3,50.3 Mount Hyjal]
 
-[OC]|cffffffffBack to Elderwild|r  -  Sefira, the Peasant and Daythor stand within 3 units of each other: their errands are walk-and-talk. Mirt's sheep and the Veteran's scabbard come after them
+[OC]|cffffffffBack to Elderwild|r  -  Sefira, the Peasant and Daythor stand within 3 units of each other: their errands are walk-and-talk. The Veteran's scabbard comes after them
 At [TAR244517 Sefira Everbright], [QT92449] (6,200 XP) [QA90750 More Work?] (560 XP: tell the peasant the job is done) [G15.7,54.7 Mount Hyjal]
 Talk to the [TAR251320 Peasant] carrying wood by the tent, a step from Daythor (Daythor says nothing until you have) [QC90750] [G15.4,52.0 Mount Hyjal]
 At [TAR264521 Daythor Brellan], [QT90750] (560 XP) [QA95218 More of the Same] (580 XP: back to Sefira) [G15.6,52.1 Mount Hyjal]
 At [TAR244517 Sefira Everbright], [QT95218] (580 XP) [QA94832 Belle's Ring] (620 XP: show Daythor the ring) [G15.7,54.7 Mount Hyjal]
 At [TAR264521 Daythor Brellan], [QT94832] (620 XP) [QA96077 Belle's Ring] (6,200 XP at the hand-in: Michelle Belle at the Lion's Pride Inn in Elwynn Forest - the Blackrock Spire chapter) [G15.6,52.1 Mount Hyjal]
-At [TAR248419 Mirt], [QA96674 Ewe Wandered Off] (2,900 XP: 6 Escaped Sheep; he offers it only after Blight No More is handed in) [G15.9,52.7 Mount Hyjal]
-Capture 6 [TAR265962 Escaped Sheep] (level 5, friendly; 29 spawns at x9-16 y46-55, thickest round 13.3,50.9): click a sheep and it follows you, several at a time. Walk them into the fenced field beside Mirt (15.9,52.6), round the fence and not over the log or the pumpkins, and let them catch up before you step in [QC96674] [G13.3,50.9 Mount Hyjal]
-At [TAR248419 Mirt], [QT96674] (2,900 XP) [G15.9,52.7 Mount Hyjal]
 At the Embroidered Scabbard on the overlook, about 7 units west, between the rear columns just before the platform (its marker is small), [QT92100] (4,650 XP + 1g 27s 88c) [QA96550 Battle Recall] (1,550 XP: use the scabbard to call the Veteran and hear his story) [G8.8,46.5 Mount Hyjal]
 Use the Embroidered Scabbard from your bags and talk the Veteran's story through to the end (if he fades, use the scabbard again); at [TAR255038 Veteran of the Third War], [QT96550] (1,550 XP) [QA93510 Wake Memories] (6,200 XP at the hand-in: the Weathered Anchor at Lake Everstill in Redridge - the Blackrock Spire chapter). A dwarf is offered Wake Memories only; his other quest, Lifted by Legacy, goes to other races [G8.8,46.5 Mount Hyjal]
 

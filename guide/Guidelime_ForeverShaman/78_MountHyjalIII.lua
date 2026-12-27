@@ -42,6 +42,9 @@ At the [TAR265375 Veteran of the Third War], [QT93567] (3,100 XP + 45s) [G27.5,5
 At [TAR244517 Sefira Everbright] in Elderwild, [QA92591 Final Death] (6,400 XP, requires level 57: use the Survivor's Torch on the Bone Pile, then take the Reanimator's Amulet) [G15.7,54.7 Mount Hyjal]
 Use the [UI274411 Survivor's Torch] from your bags at the Bone Pile (27.5,57.7): a level-60 enemy rises, by the data a [TAR260148 Scourge Reanimator] - kill it for the Reanimator's Amulet [QC92591] (~91% - one or two kills) [G27.5,57.7 Mount Hyjal]
 At [TAR244517 Sefira Everbright], [QT92591] (6,400 XP) [QA91688 To the Summit of Eternity] (640 XP at the hand-in: Thisalee Crow at the summit; it needs Blight No More from chapter 71 handed in as well) [G15.7,54.7 Mount Hyjal]
+[O]Only if he offers it now: at [TAR248419 Mirt], a few steps from Sefira, [QA96674 Ewe Wandered Off] (2,900 XP: 6 Escaped Sheep). The players who got it had Blight No More, Final Death and one more quest handed in, so he may offer nothing: then skip the two lines below [G15.9,52.7 Mount Hyjal]
+[O]With Ewe Wandered Off: capture 6 [TAR265962 Escaped Sheep] (level 5, friendly; 29 spawns at x9-16 y46-55, thickest round 13.3,50.9): click a sheep and it follows you, several at a time. Walk them into the fenced field beside Mirt (15.9,52.6), round the fence and not over the log or the pumpkins, and let them catch up before you step in [QC96674] [G13.3,50.9 Mount Hyjal]
+[O]With the sheep in the field: at [TAR248419 Mirt], [QT96674] (2,900 XP) [G15.9,52.7 Mount Hyjal]
 
 [OC]|cffffffffBack east to the summit|r  -  about 45 units east to Renalard, back past the Cradle and along the south edge of Dae'gun (the road is |cffffcc00unverified|r), then 9 units on to the camp
 At [TAR259695 Renalard], [QT96971] (4,800 XP + 1g 38s) [G60.0,49.4 Mount Hyjal]
