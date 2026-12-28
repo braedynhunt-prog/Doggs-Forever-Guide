@@ -13,7 +13,7 @@ Guidelime.registerGuide([[
 [OC]|cffffcc00?|r The Medallion of Faith (5122) and Aurius' Reckoning (5125) - give Aurius the medallion from chapter 73; he then comes into the fight against the Baron, and Aurius' Reckoning is taken from him after it (a Wowhead comment of 28 Nov; a reply of 23 Dec says it also works when another player of the group gave him the medallion) - |cff66ff66normal|r. No XP for 5122, 9,950 XP for 5125
 [OC]|cffffcc00?|r Above and Beyond (5263) - the Head of Baron Rivendare; only if chapter 73 gave you the Head of Balnazzar and the quest behind it - |cffffcc00grind/luck|r: one kill only, then abandon (Wowhead 6.62% over all kills, quest or not). 8,300 XP + 2g 49s at the Duke, then Lord Maxwell Tyrosus and The Argent Hold (16,550 XP + 4g 68s)
 [OC]|cffffcc00?|r No Above and Beyond yet (no Head of Balnazzar in chapter 73): a second try at the head, only if this group also clears the live side to Grand Crusader Dathrohan and The Archivist is handed in. With the head, The Truth Comes Crashing Down is handed in after the run and Above and Beyond is taken for chapter 80's Stratholme trip. No extra run for it
-[OC]|cffffcc00?|r Only if chapter 73 handed in The Flesh Does Not Lie: The Active Agent (5213) - the Scourge Data from the ziggurats - |cff66ff66normal|r. 6,600 XP at Betina
+[OC]|cffffcc00?|r Only if chapter 73 handed in The Flesh Does Not Lie: The Active Agent (5213) - the Scourge Data from the ziggurats - |cff66ff66normal|r. 6,600 XP at Betina. With 20 samples only after this run, The Active Agent is taken at Betina afterwards for chapter 80's Stratholme trip
 [OC]|cffffcc00?|r Still open from chapter 73, if they apply: The Flesh Does Not Lie (5212, |cffffcc00grind/luck|r), Houses of the Holy (5243, the Supply Crates)
 |cFFFF0000GROUP 5|r Meet the group at the Meeting Stone and enter Stratholme by the main gate (the DB has the Meeting Stone and Anthion Harmon at 26.1,11.1-11.3; the gate itself is not in the data) [G26.1,11.1 Eastern Plaguelands]
 [O]Only without Above and Beyond, with The Archivist handed in, and only if the group also clears the live side: kill [TAR10812 Grand Crusader Dathrohan] (62 elite) and loot the [CI13250,1 Head of Balnazzar] (Classic players report it drops once The Archivist is handed in; one kill only) [G26.1,11.1 Eastern Plaguelands]
@@ -26,9 +26,9 @@ Kill [TAR10440 Baron Rivendare] (62 elite) in the Slaughterhouse for the Head of
 At [TAR10917 Aurius] after the Baron fight, [QA5125 Aurius' Reckoning] [QT5125] (9,950 XP; he comes into the Baron fight and offers it once the Baron is dead - a Wowhead comment of 28 Nov)
 [O]No Head of Baron Rivendare: abandon Above and Beyond [QS5263] and skip the Duke, Tyrosus and Argent Hold lines below. No re-run [G26.1,11.1 Eastern Plaguelands]
 [O]Aurius gave no Aurius' Reckoning after the fight: abandon The Medallion of Faith if it is still in your log [QS5122]. No re-run [G26.1,11.1 Eastern Plaguelands]
-[O]Fewer than 20 Plagued Flesh Samples after the run: abandon The Flesh Does Not Lie [QS5212] and skip the Betina line below [G26.1,11.1 Eastern Plaguelands]
-[O]No Scourge Data: abandon The Active Agent [QS5213] and skip its Betina line below [G26.1,11.1 Eastern Plaguelands]
-[O]Fewer than 5 Stratholme Holy Water: abandon Houses of the Holy [QS5243] and skip its Leonid line below [G26.1,11.1 Eastern Plaguelands]
+[OC]Fewer than 20 Plagued Flesh Samples after the run: keep The Flesh Does Not Lie and the samples. Chapter 80's Stratholme trip tries once more and abandons it there. Skip the Betina flesh line below. No re-run
+[OC]The Active Agent in your log and no Scourge Data: keep it for chapter 80's Stratholme trip and skip its Betina line below
+[OC]Fewer than 5 Stratholme Holy Water: keep Houses of the Holy and the water you hold for chapter 80's Stratholme trip and skip its Leonid line below
 
 [OC]|cffffffffBack to Light's Hope|r  -  out by the main gate and back south-east the way you came, about 60 units
 [O]Only with the Head of Baron Rivendare: at [TAR11039 Duke Nicholas Zverenhoff], [QT5263] (8,300 XP + 2g 49s) [QA5264 Lord Maxwell Tyrosus] (6,600 XP at the hand-in: speak with him in the chapel; requires level 55) [G71.6,50.1 Eastern Plaguelands]
@@ -36,8 +36,8 @@ At [TAR10917 Aurius] after the Baron fight, [QA5125 Aurius' Reckoning] [QT5125] 
 [O]Only with The Argent Hold: at The Argent Hold beside Lord Maxwell Tyrosus, [QT5265] (9,950 XP + 2g 70s) [G72.0,48.4 Eastern Plaguelands]
 [O]Only with the Head of Balnazzar from this run: right-click the [UI13250 Head of Balnazzar]: [QA5262 The Truth Comes Crashing Down] (requires level 55) [G71.6,50.1 Eastern Plaguelands]
 [O]Only with The Truth Comes Crashing Down from this run: at [TAR11039 Duke Nicholas Zverenhoff], [QT5262] (8,300 XP + 2g 49s) [QA5263 Above and Beyond] (8,300 XP at the hand-in: the Head of Baron Rivendare, on chapter 80's Stratholme trip) [G71.6,50.1 Eastern Plaguelands]
-[O]Only with 20 Plagued Flesh Samples: at [TAR11035 Betina Bigglezink], [QT5212] (6,600 XP + 2g 88s) [G71.7,49.9 Eastern Plaguelands]
 [O]Only with the Scourge Data: at [TAR11035 Betina Bigglezink], [QT5213] (6,600 XP) [G71.7,49.9 Eastern Plaguelands]
+[O]Only with 20 Plagued Flesh Samples: at [TAR11035 Betina Bigglezink], [QT5212] (6,600 XP + 2g 88s) [QA5213 The Active Agent] (6,600 XP at the hand-in: the Scourge Data from a ziggurat, on chapter 80's Stratholme trip; requires level 55) [G71.7,49.9 Eastern Plaguelands]
 [O]Only with the Holy Water: at [TAR11036 Leonid Barthalomew the Revered], [QT5243] (6,600 XP + 1g 80s) [G71.9,48.3 Eastern Plaguelands]
 
 Walk to [TAR12617 Khaelyn Steelwing], the Light's Hope Chapel flight master: the next chapter starts here [G71.8,49.6 Eastern Plaguelands]
