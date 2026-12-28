@@ -29,6 +29,7 @@ At [TAR10917 Aurius] after the Baron fight, [QA5125 Aurius' Reckoning] [QT5125] 
 [OC]Fewer than 20 Plagued Flesh Samples after the run: keep The Flesh Does Not Lie and the samples. Chapter 80's Stratholme trip tries once more and abandons it there. Skip the Betina flesh line below. No re-run
 [OC]The Active Agent in your log and no Scourge Data: keep it for chapter 80's Stratholme trip and skip its Betina line below
 [OC]Fewer than 5 Stratholme Holy Water: keep Houses of the Holy and the water you hold for chapter 80's Stratholme trip and skip its Leonid line below
+[OC]Medallion of Faith still in your bags after the run (Aurius not met): keep it for chapter 80's Stratholme trip and tick off both Aurius lines by hand
 
 [OC]|cffffffffBack to Light's Hope|r  -  out by the main gate and back south-east the way you came, about 60 units
 [O]Only with the Head of Baron Rivendare: at [TAR11039 Duke Nicholas Zverenhoff], [QT5263] (8,300 XP + 2g 49s) [QA5264 Lord Maxwell Tyrosus] (6,600 XP at the hand-in: speak with him in the chapel; requires level 55) [G71.6,50.1 Eastern Plaguelands]

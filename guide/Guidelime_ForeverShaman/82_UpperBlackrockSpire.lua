@@ -69,6 +69,7 @@ Doomrigger's Clasp: after Drakkisath is dead, leave his hall by the side passage
 
 [OC]|cffffffffBack east|r  -  out of the spire and down through Blackrock Mountain to its Burning Steppes gate (Classic, |cffffcc00unverified|r), then east to Flame Crest (about 36 units) and on to Morgan's Vigil (about 48 units)
 [O]Only with Egg Freezing done: at [TAR10267 Tinkee Steamboil], [QT4734] (8,300 XP + 1g 80s; the reward, the Eggscilloscope, is the tool of Egg Collection, which is not in the guide: sell or destroy it) [G65.2,24.0 Burning Steppes]
+[O]Only if En-Ay-Es-Tee-Why is still in your log with 15 Spire Spider Eggs in your bags (chapter 72's Kibler stop skipped): at [TAR10260 Kibler] at Flame Crest, [QT4862] (6,400 XP + 90s) [G65.9,21.9 Burning Steppes]
 [O]Only with a Caged Worg Pup: at [TAR10260 Kibler] at Flame Crest, [QT4729] (6,400 XP + 90s) [G65.9,21.9 Burning Steppes]
 [O]Only with Mother Smolderweb's poison still on you: at [TAR9563 Ragged John] at Flame Crest, [QT4866] (9,950 XP + 1g 80s) [G65.0,23.8 Burning Steppes]
 Ride east to Morgan's Vigil; at [TAR9560 Marshal Maxwell], [QT5081] (8,300 XP + 1g 80s; only with Maxwell's Mission) [G84.7,69.0 Burning Steppes]
