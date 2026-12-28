@@ -18,7 +18,6 @@ questnpc  37_SwampOfSorrows.lua:21  [QA1392] Noboru the Cudgel: starter in the D
 questnpc  39c_Alterac.lua:24  [QA522] Assassin's Contract: starter in the DB is item 3668; line has [TAR2434 Shadowy Assassin] (fine if the TAR is just the nearby NPC)
 questnpc  43_KroldokStronghold.lua:37  [QA94980] Krol'dok Moulding: starter in the DB is item 267138; line has [TAR259256 Tunk] (fine if the TAR is just the nearby NPC)
 questnpc  52_SearingGorge.lua:92  [QA4451] The Key to Freedom: starter in the DB is item 11818; line has [TAR5844 Dark Iron Slaver] (fine if the TAR is just the nearby NPC)
-questnpc  81_ShapersTerrace.lua:10  [QA95790] Digestible Research: DB lists no starter at all; line has [TAR8256 Curator Thorius]
 tar  05_Westfall.lua:45  Defias Trapper [G44.0,33.0] is 4.6 from the nearest spawn 46.4,36.9
 tar  05_Westfall.lua:72  Odd Child [G41.2,79.0] is 6.4 from the nearest spawn 42.8,72.8
 tar  05_Westfall.lua:81  Murloc Oracle [G28.0,65.0] is 3.8 from the nearest spawn 27.7,68.8
@@ -62,12 +61,13 @@ tar  70_BlackmawHold.lua:47  Varrox Bleakhoof (247234) has no spawn in Azshara (
 tar  72_LowerBlackrockSpire.lua:47  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  72_LowerBlackrockSpire.lua:56  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  72_LowerBlackrockSpire.lua:69  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
-tar  74_StratholmeUndead.lua:20  Ezra Grimm (11058) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
+tar  74_StratholmeUndead.lua:19  Grand Crusader Dathrohan (10812) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:12  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:14  Knot Thimblejack (14338) has no spawn in Feralas (no spawn data in the DB at all)
 tar  76_DireMaulNorth.lua:16  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
 tar  77_DireMaulWest.lua:28  Lorekeeper Javon (14381) has no spawn in Feralas (no spawn data in the DB at all)
 tar  77_DireMaulWest.lua:35  Captain Kromcrush (14325) has no spawn in Feralas (no spawn data in the DB at all)
+tar  80_ScholomanceII.lua:22  Baron Rivendare (10440) has no spawn in Eastern Plaguelands (no spawn data in the DB at all)
 tar  82_UpperBlackrockSpire.lua:43  Warosh (10799) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  82_UpperBlackrockSpire.lua:44  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  82_UpperBlackrockSpire.lua:47  Bijou (10257) has no spawn in Burning Steppes (no spawn data in the DB at all)
