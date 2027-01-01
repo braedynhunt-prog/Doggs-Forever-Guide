@@ -1,6 +1,7 @@
 """31 Dec 2026: tables for the 31 Dec section of docs/bis-60-2026-12-21.md, from the search on simulator v1.0.181.
 
     python -I weights/bis60/report181.py      -> results-v1.0.181/tables_181.md and a printout
+    python -I weights/bis60/report181.py pre  -> results-v1.0.181/tables_181_pre.md, the full-chain pre-raid lists
 
 For each list (pre3 and raid, both builds) it reads results-v1.0.181/<mode>/final_<build>.json, weights_<build>.json
 and packs_<build>.json, sims the list of 21 or 23 Dec (results-v1.0.115/<mode>/enchants_<build>.json) on v1.0.181
@@ -23,6 +24,8 @@ SLOT_NAMES = {"main_hand": "Two-hander", "head": "Head", "neck": "Neck", "should
               "finger": "Rings", "trinket": "Trinkets", "ranged": "Totem"}
 TITLES = {("pre3", "A"): "Pre-raid, chain stopped after stage 3, build A (your sheet's talents)",
           ("pre3", "B"): "Pre-raid, chain stopped after stage 3, build B (the simulator's standard talents)",
+          ("pre", "A"): "Pre-raid, the whole chain, build A (your sheet's talents)",
+          ("pre", "B"): "Pre-raid, the whole chain, build B (the simulator's standard talents)",
           ("raid", "A"): "Raid, build A (your sheet's talents)",
           ("raid", "B"): "Raid, build B (the simulator's standard talents)"}
 
@@ -40,9 +43,10 @@ def main():
     bis181.use()
     out = []
     summary = []
-    for mode in ("pre3", "raid"):
+    modes = sys.argv[1:] or ["pre3", "raid"]
+    for mode in modes:
         for build in ("A", "B"):
-            bis.set_mode("pre" if mode == "pre3" else "raid")
+            bis.set_mode("raid" if mode == "raid" else "pre")
             folder = bis.BASE / mode
             bis.OUT = folder
             fin = J(folder / f"final_{build}.json")
@@ -76,7 +80,16 @@ def main():
             f = folder / f"packs_{build}.json"
             if f.exists():
                 p = J(f)
-                top = p["rows"][0] if p["rows"] else None
+                for e in p.get("hand_ins", []):     # the full-chain list: each hand-in tried as a whole
+                    best = e["rows"][0] if e["rows"] else None
+                    if e.get("swapped"):
+                        out.append(f"Hand-in {e['hand_in']} ({', '.join(e['slots'])}) as a whole: {' + '.join(e['swapped'])} replaced "
+                                   f"{' + '.join(e['worn'])} ({e['check']['delta']:+.1f} +-{e['check']['ci95']:.1f} at 50,000 fights).")
+                    elif best:
+                        out.append(f"Hand-in {e['hand_in']} ({', '.join(e['slots'])}) as a whole: nothing beats {' + '.join(e['worn'])} beyond the "
+                                   f"error; the best other combination is {' + '.join(best['pieces'])} at {best['delta']:+.1f} (+-{best['ci95']:.1f}).")
+                    out.append("")
+                top = p["rows"][0] if p.get("rows") else None
                 if p.get("swapped"):
                     out.append(f"Gloves and belt as a pair: {p['swapped'][0]} + {p['swapped'][1]} replaced {p['worn'][0]} + {p['worn'][1]} "
                                f"({p['check']['delta']:+.1f} +-{p['check']['ci95']:.1f} at 50,000 fights).")
@@ -99,7 +112,8 @@ def main():
     for t, a, b, d, ci in summary:
         head.append(f"| {t} | {a:,.1f} | {b:,.1f} | {d:+.1f} (+-{ci:.1f}) |")
     text = NL.join(head + [""] + out) + NL
-    with open(bis.BASE / "tables_181.md", "w", encoding="utf-8", newline=NL) as fh:
+    name = "tables_181.md" if modes == ["pre3", "raid"] else "tables_181_" + "_".join(modes) + ".md"
+    with open(bis.BASE / name, "w", encoding="utf-8", newline=NL) as fh:
         fh.write(text)
     print(text)
 

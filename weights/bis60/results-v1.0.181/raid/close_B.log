@@ -1,0 +1,11 @@
+raid B: the list   1140.1 +- 0.6 at n=50000; rows above -1.5 in the final table:
+    +0.4 +-0.8  Astral Veil for Eskhandar's Pelt (back); the table had +1.0
+    -0.1 +-0.8  Cleansed Vilebranch Medallion for Darkmoon Card: Maelstrom (trinket1); the table had -0.1
+    -1.4 +-0.8  Cleansed Vilebranch Medallion for Heart of Wyrmthalak (trinket2); the table had -0.1
+    -0.3 +-0.8  Highborne Research Tablet for Darkmoon Card: Maelstrom (trinket1); the table had -0.6
+    -1.5 +-0.8  Highborne Research Tablet for Heart of Wyrmthalak (trinket2); the table had -0.6
+    -0.9 +-0.8  Adaptive Combat Assistant for Darkmoon Card: Maelstrom (trinket1); the table had -0.7
+    -3.1 +-0.8  Adaptive Combat Assistant for Heart of Wyrmthalak (trinket2); the table had -0.7
+    +2.1 +-0.8  Totem of the Storm for Totem of the Maelstrom (ranged); the table had +0.5
+    +1.4 +-0.8  Totem of Rage for Totem of the Maelstrom (ranged); the table had -0.3
+   beats the list beyond the error: Totem of the Storm for Totem of the Maelstrom +2.1; Totem of Rage for Totem of the Maelstrom +1.4

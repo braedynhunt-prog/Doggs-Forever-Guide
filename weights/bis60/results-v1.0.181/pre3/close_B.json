@@ -1,0 +1,55 @@
+{
+ "list_dps": 989.1273975002639,
+ "n": 50000,
+ "margin": 1.5,
+ "rows": [
+  {
+   "slot": "wrist",
+   "item": "Tranquil Wristguards",
+   "instead_of": "Bands of The Five Thunders",
+   "at_12500": -0.2,
+   "delta": -0.2,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket1",
+   "item": "Highborne Research Tablet",
+   "instead_of": "Darkmoon Card: Maelstrom",
+   "at_12500": -1.2,
+   "delta": -0.2,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket2",
+   "item": "Highborne Research Tablet",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -1.2,
+   "delta": -1.9,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of the Storm",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": 0.6,
+   "delta": 1.4,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of Rage",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": -0.1,
+   "delta": 0.7,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Burning Totem",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": -1.3,
+   "delta": -0.8,
+   "ci95": 0.7
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "list_dps": 898.2246716233321,
+ "n": 50000,
+ "margin": 1.5,
+ "rows": [
+  {
+   "slot": "wrist",
+   "item": "Tranquil Wristguards",
+   "instead_of": "Bands of The Five Thunders",
+   "at_12500": 1.1,
+   "delta": 0.9,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Engraved Band",
+   "instead_of": "Channeler's Ring",
+   "at_12500": 0.1,
+   "delta": -11.4,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Engraved Band",
+   "instead_of": "Magni's Will",
+   "at_12500": 0.1,
+   "delta": -0.3,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Don Mauricio's Band of Domination",
+   "instead_of": "Channeler's Ring",
+   "at_12500": -0.2,
+   "delta": -11.3,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Don Mauricio's Band of Domination",
+   "instead_of": "Magni's Will",
+   "at_12500": -0.2,
+   "delta": -0.2,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Painweaver Band",
+   "instead_of": "Channeler's Ring",
+   "at_12500": -0.8,
+   "delta": -11.9,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Painweaver Band",
+   "instead_of": "Magni's Will",
+   "at_12500": -0.8,
+   "delta": -0.8,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket1",
+   "item": "Darkmoon Card: Maelstrom",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -0.3,
+   "delta": -1.0,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket2",
+   "item": "Darkmoon Card: Maelstrom",
+   "instead_of": "Highborne Research Tablet",
+   "at_12500": -0.3,
+   "delta": 0.6,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Burning Totem",
+   "instead_of": "Totem of the Storm",
+   "at_12500": 1.4,
+   "delta": 2.3,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of Rage",
+   "instead_of": "Totem of the Storm",
+   "at_12500": -1.4,
+   "delta": -1.4,
+   "ci95": 0.7
+  }
+ ]
+}

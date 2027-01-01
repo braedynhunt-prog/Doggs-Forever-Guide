@@ -17,12 +17,17 @@ bis.py itself is not changed; this script points it at v1.0.181 and changes thes
   pre3    the pre-raid search is run for the Tier 0.5 chain as he plays it since 23 Dec: stopped after stage 3.
           It is bis.py's "pre" mode (raid drops out, one round) started from the stop-after-stage-3 list of
           23 Dec (results-v1.0.115/pre3/enchants_<build>.json) and written to results-v1.0.181/pre3/.
-          bis.py prints that start as "9dec-final". The full-chain pre-raid list of 21 Dec is not searched again.
+          bis.py prints that start as "9dec-final".
+  pre     added later on 31 Dec, on his yes: the full-chain pre-raid list (all five stages) searched again.
+          bis.py's "pre" mode started from the finished list of 21 Dec (results-v1.0.115/pre/enchants_<build>.json),
+          written to results-v1.0.181/pre/. All Five Thunders pieces are candidates and the one-pack rule holds for
+          every hand-in. A 21 Dec list that mixes packs in one hand-in (the standard build's) is first put into
+          one pack, whichever sims best. Its "packs" step tries the pieces of hand-ins 2, 3 and 4 together.
   raid    the first screening and the search start from the finished raid list of 21 Dec, not from the simulator's
           default set. bis.py prints that start as "default". The other three starts are as on 21 Dec: the best of
           each slot, this run's pre-raid list (pre3; bis.py prints "the 9 Dec finished set"), and the six tier
           pieces on the 21 Dec list.
-  chain   in both modes the Five Thunders pieces of stages 4 and 5 (shoulders, feet, legs, chest, head, all three
+  chain   in pre3 and raid the Five Thunders pieces of stages 4 and 5 (shoulders, feet, legs, chest, head, all three
           packs) are out of the pools, and a set may not wear gloves and a belt of two different packs (one
           hand-in gives one pack; found 23 Dec). Because the screening skips a piece that breaks that rule beside
           the worn one, the "packs" step tries gloves and belt as a pair.
@@ -48,6 +53,7 @@ TAG = "v1.0.181"
 NL = chr(10)
 LISTS = HERE / "results-v1.0.115"          # the finished lists of 21 and 23 Dec
 PRE3 = False                               # set by main() when the mode on the command line is pre3
+FULL = False                               # set by main() when the mode is pre: the whole chain, five stages
 SEED_CHECK = 20261231
 
 FIVE_THUNDERS = "The Five Thunders"
@@ -117,6 +123,8 @@ def stages_4_5():
 
 def load_pools():
     pools = _orig_load_pools()
+    if FULL:
+        return pools
     gone = stages_4_5()
     for g in bis.GROUP_ORDER:
         for which in ("pool", "left_out"):
@@ -135,6 +143,43 @@ def finished(mode, build):
     if missing:
         raise SystemExit(f"{mode} list of build {build}: ids not in the {TAG} database: {missing}")
     return {slot: dict(spec) for slot, spec in gear.items()}
+
+
+def chain_pieces():
+    """{hand-in: {slot: {pack: item id}}} of the Five Thunders set."""
+    out = {}
+    for i in bis.db()["items"]:
+        if i.get("setName") == FIVE_THUNDERS:
+            out.setdefault(HAND_IN[i["type"]], {}).setdefault(bis.GROUPS[i["type"]], {})[pack_of(i["id"])] = i["id"]
+    return out
+
+
+def one_pack(build, gear, n=12500):
+    """A list that wears two packs in one hand-in: the worn set pieces of that hand-in all from one pack, the pack
+    that sims best."""
+    items = bis.db()["_items"]
+    for h, groups in sorted(chain_pieces().items()):
+        worn = [g for g in groups if items[gear[g]["id"]].get("setName") == FIVE_THUNDERS]
+        if len({pack_of(gear[g]["id"]) for g in worn}) <= 1:
+            continue
+        best = None
+        for p in (0, 1, 2):
+            g2 = dict(gear)
+            for g in worn:
+                g2[g] = bis.spec_of(dict(id=groups[g][p], suffix=0), g, gear)
+            r = bis.sim(build, g2, n)
+            print(f"start list, hand-in {h} in one pack: " + " + ".join(bis.name_of(g2[g]) for g in worn) + f"  {bis.fmt(r)}")
+            if best is None or r["dps"] > best[0]:
+                best = (r["dps"], g2)
+        gear = best[1]
+    return gear
+
+
+def first(build, pools):
+    gear = finished(run_mode(), build)
+    if FULL and not valid(gear):
+        gear = one_pack(build, gear)
+    return gear
 
 
 def pre_raid_list(build):
@@ -166,7 +211,7 @@ def use():
     bis.valid = valid
     bis.set_mode = set_mode
     bis.load_pools = load_pools
-    bis.first_gear = lambda build, pools: finished(run_mode(), build)
+    bis.first_gear = first
     bis.prev_final = pre_raid_list
     bis.set_mode("raid")
 
@@ -290,14 +335,77 @@ def packs(build, n=12500, n_check=50000, top=4):
     bis.save(f"packs_{build}.json", out)
 
 
+def packs_chain(build, n=12500, n_check=50000):
+    """The full-chain list: the pieces of one hand-in tried together, for hand-ins 2 (gloves, belt), 3 (shoulders,
+    legs, feet) and 4 (head, chest). Candidates a slot: the best pieces outside the set from the screening (three,
+    two for hand-in 3), the three pack pieces and the worn one. The best combination of a hand-in is simmed again
+    on another seed with 50,000 fights and swapped in when it wins by more than the error."""
+    enc = bis.load(f"enchants_{build}.json")
+    gear = enc["gear"]
+    scr = bis.latest(build, "screen")
+    allow = bis.allowed_ids(bis.load_pools())
+    items = bis.db()["_items"]
+    chain = chain_pieces()
+    out, changed = dict(hand_ins=[]), False
+    for h in (2, 3, 4):
+        groups = sorted(chain[h], key=bis.GROUP_ORDER.index)
+        top = 2 if len(groups) > 2 else 3
+        cands = {}
+        for g in groups:
+            rows = [x for x in scr["slots"][g] if x["which"] == "pool" and x["cls"] != "raid"
+                    and (x["id"], x.get("suffix", 0)) in allow[g] and items[x["id"]].get("setName") != FIVE_THUNDERS][:top]
+            c = [dict(id=x["id"], suffix=x.get("suffix", 0)) for x in rows] + [dict(id=chain[h][g][p], suffix=0) for p in (0, 1, 2)]
+            worn = dict(id=gear[g]["id"], suffix=gear[g].get("randomSuffix", 0))
+            if worn not in c:
+                c.append(worn)
+            cands[g] = c
+        base = bis.sim(build, gear, n)
+        rows = []
+        for combo in itertools.product(*[cands[g] for g in groups]):
+            g2 = dict(gear)
+            for g, c in zip(groups, combo):
+                g2[g] = bis.spec_of(c, g, gear)
+            if not bis.valid(g2) or all(g2[g] == gear[g] for g in groups):
+                continue
+            r = bis.sim(build, g2, n)
+            rows.append(dict(pieces=[bis.name_of(g2[g]) for g in groups], delta=r["dps"] - base["dps"],
+                             ci95=1.96 * math.hypot(r["se"], base["se"]), gear=g2))
+        rows.sort(key=lambda x: -x["delta"])
+        print(f"build {build} [pre] hand-in {h} ({', '.join(groups)}), set before: {bis.fmt(base)}")
+        print("   worn: " + " + ".join(bis.name_of(gear[g]) for g in groups) + f"; {len(rows)} other combinations")
+        for x in rows[:8]:
+            print(f"   {x['delta']:+7.1f} +-{x['ci95']:3.1f}  " + " + ".join(x["pieces"]))
+        entry = dict(hand_in=h, slots=groups, worn=[bis.name_of(gear[g]) for g in groups],
+                     rows=[dict(pieces=x["pieces"], delta=round(x["delta"], 1), ci95=round(x["ci95"], 1)) for x in rows],
+                     swapped=None)
+        if rows and rows[0]["delta"] > rows[0]["ci95"]:
+            b2 = bis.sim(build, gear, n_check, seed=SEED_CHECK)
+            r2 = bis.sim(build, rows[0]["gear"], n_check, seed=SEED_CHECK)
+            d2, ci2 = r2["dps"] - b2["dps"], 1.96 * math.hypot(r2["se"], b2["se"])
+            print(f"   best combination on the check seed at n={n_check}: {d2:+.1f} +-{ci2:.1f}")
+            entry["check"] = dict(delta=round(d2, 1), ci95=round(ci2, 1))
+            if d2 > ci2:
+                print("   swapped in: " + " + ".join(rows[0]["pieces"]))
+                entry["swapped"] = rows[0]["pieces"]
+                gear, changed = rows[0]["gear"], True
+        if not entry["swapped"]:
+            print("   nothing beats the worn pieces beyond the error")
+        out["hand_ins"].append(entry)
+    if changed:
+        r = bis.sim(build, gear, 8000)
+        enc.update(gear=gear, dps=r["dps"], se=r["se"])
+        bis.save(f"enchants_{build}.json", enc)
+    bis.save(f"packs_{build}.json", out)
+
+
 def main():
-    global PRE3
+    global PRE3, FULL
     a = sys.argv[1:]
     if not a:
         raise SystemExit(__doc__)
     if len(a) >= 3:
         if a[2] == "pre":
-            raise SystemExit("the full-chain pre mode is not run on this version: use pre3")
+            FULL = True
         if a[2] == "pre3":
             PRE3 = True
             sys.argv[3] = "pre"
@@ -313,7 +421,7 @@ def main():
         reqcheck.main()
     elif a[0] == "packs":
         bis.set_mode(sys.argv[3])
-        packs(a[1])
+        (packs_chain if FULL else packs)(a[1])
     else:
         bis.main()
 

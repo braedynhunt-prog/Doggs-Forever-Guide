@@ -1,0 +1,111 @@
+{
+ "list_dps": 996.2516199765488,
+ "n": 50000,
+ "margin": 1.5,
+ "rows": [
+  {
+   "slot": "legs",
+   "item": "Pristine Scorpid Leggings",
+   "instead_of": "Ironfeather Leggings",
+   "at_12500": 0.6,
+   "delta": 0.2,
+   "ci95": 0.7
+  },
+  {
+   "slot": "feet",
+   "item": "Spiritcaller Treads",
+   "instead_of": "Slippers of The Five Thunders",
+   "at_12500": 0.8,
+   "delta": 0.6,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Cutthroat's Signet",
+   "instead_of": "Channeler's Ring",
+   "at_12500": 0.3,
+   "delta": -4.8,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Cutthroat's Signet",
+   "instead_of": "Ring of Demonic Guile",
+   "at_12500": 0.3,
+   "delta": -0.3,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Rune Band of Wizardry",
+   "instead_of": "Channeler's Ring",
+   "at_12500": 0.1,
+   "delta": -4.7,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Rune Band of Wizardry",
+   "instead_of": "Ring of Demonic Guile",
+   "at_12500": 0.1,
+   "delta": -0.2,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger1",
+   "item": "Blackstone Ring",
+   "instead_of": "Channeler's Ring",
+   "at_12500": -0.2,
+   "delta": -5.1,
+   "ci95": 0.7
+  },
+  {
+   "slot": "finger2",
+   "item": "Blackstone Ring",
+   "instead_of": "Ring of Demonic Guile",
+   "at_12500": -0.2,
+   "delta": -0.5,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket1",
+   "item": "Darkmoon Card: Maelstrom",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -1.0,
+   "delta": -1.4,
+   "ci95": 0.7
+  },
+  {
+   "slot": "trinket2",
+   "item": "Darkmoon Card: Maelstrom",
+   "instead_of": "Highborne Research Tablet",
+   "at_12500": -1.0,
+   "delta": -0.6,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of the Storm",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": 1.0,
+   "delta": 1.7,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of Rage",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": 0.6,
+   "delta": 1.3,
+   "ci95": 0.7
+  },
+  {
+   "slot": "ranged",
+   "item": "Burning Totem",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": -0.0,
+   "delta": -0.5,
+   "ci95": 0.7
+  }
+ ]
+}

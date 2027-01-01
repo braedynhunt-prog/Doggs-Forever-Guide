@@ -1,0 +1,79 @@
+{
+ "list_dps": 1140.148016315193,
+ "n": 50000,
+ "margin": 1.5,
+ "rows": [
+  {
+   "slot": "back",
+   "item": "Astral Veil",
+   "instead_of": "Eskhandar's Pelt",
+   "at_12500": 1.0,
+   "delta": 0.4,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket1",
+   "item": "Cleansed Vilebranch Medallion",
+   "instead_of": "Darkmoon Card: Maelstrom",
+   "at_12500": -0.1,
+   "delta": -0.1,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket2",
+   "item": "Cleansed Vilebranch Medallion",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -0.1,
+   "delta": -1.4,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket1",
+   "item": "Highborne Research Tablet",
+   "instead_of": "Darkmoon Card: Maelstrom",
+   "at_12500": -0.6,
+   "delta": -0.3,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket2",
+   "item": "Highborne Research Tablet",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -0.6,
+   "delta": -1.5,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket1",
+   "item": "Adaptive Combat Assistant",
+   "instead_of": "Darkmoon Card: Maelstrom",
+   "at_12500": -0.7,
+   "delta": -0.9,
+   "ci95": 0.8
+  },
+  {
+   "slot": "trinket2",
+   "item": "Adaptive Combat Assistant",
+   "instead_of": "Heart of Wyrmthalak",
+   "at_12500": -0.7,
+   "delta": -3.1,
+   "ci95": 0.8
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of the Storm",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": 0.5,
+   "delta": 2.1,
+   "ci95": 0.8
+  },
+  {
+   "slot": "ranged",
+   "item": "Totem of Rage",
+   "instead_of": "Totem of the Maelstrom",
+   "at_12500": -0.3,
+   "delta": 1.4,
+   "ci95": 0.8
+  }
+ ]
+}

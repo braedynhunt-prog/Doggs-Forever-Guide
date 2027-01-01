@@ -1,0 +1,13 @@
+pre3 A: the list    898.2 +- 0.5 at n=50000; rows above -1.5 in the final table:
+    +0.9 +-0.7  Tranquil Wristguards for Bands of The Five Thunders (wrist); the table had +1.1
+   -11.4 +-0.7  Engraved Band for Channeler's Ring (finger1); the table had +0.1
+    -0.3 +-0.7  Engraved Band for Magni's Will (finger2); the table had +0.1
+   -11.3 +-0.7  Don Mauricio's Band of Domination for Channeler's Ring (finger1); the table had -0.2
+    -0.2 +-0.7  Don Mauricio's Band of Domination for Magni's Will (finger2); the table had -0.2
+   -11.9 +-0.7  Painweaver Band for Channeler's Ring (finger1); the table had -0.8
+    -0.8 +-0.7  Painweaver Band for Magni's Will (finger2); the table had -0.8
+    -1.0 +-0.7  Darkmoon Card: Maelstrom for Heart of Wyrmthalak (trinket1); the table had -0.3
+    +0.6 +-0.7  Darkmoon Card: Maelstrom for Highborne Research Tablet (trinket2); the table had -0.3
+    +2.3 +-0.7  Burning Totem for Totem of the Storm (ranged); the table had +1.4
+    -1.4 +-0.7  Totem of Rage for Totem of the Storm (ranged); the table had -1.4
+   beats the list beyond the error: Tranquil Wristguards for Bands of The Five Thunders +0.9; Burning Totem for Totem of the Storm +2.3

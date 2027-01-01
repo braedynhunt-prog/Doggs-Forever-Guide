@@ -1,0 +1,1043 @@
+{
+ "hand_ins": [
+  {
+   "hand_in": 2,
+   "slots": [
+    "hands",
+    "waist"
+   ],
+   "worn": [
+    "Fists of The Five Thunders",
+    "Girdle of The Five Thunders"
+   ],
+   "rows": [
+    {
+     "pieces": [
+      "Gauntlets of The Five Thunders",
+      "Cord of The Five Thunders"
+     ],
+     "delta": -4.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Girdle of The Five Thunders"
+     ],
+     "delta": -8.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Girdle of The Five Thunders"
+     ],
+     "delta": -9.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Fists of The Five Thunders",
+      "Ban'thok Sash"
+     ],
+     "delta": -10.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Fists of The Five Thunders",
+      "Marksman's Girdle"
+     ],
+     "delta": -10.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Fists of The Five Thunders",
+      "Clutch of Andros"
+     ],
+     "delta": -10.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Girdle of The Five Thunders"
+     ],
+     "delta": -10.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Ban'thok Sash"
+     ],
+     "delta": -11.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Marksman's Girdle"
+     ],
+     "delta": -11.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Clutch of Andros"
+     ],
+     "delta": -11.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Ban'thok Sash"
+     ],
+     "delta": -13.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Marksman's Girdle"
+     ],
+     "delta": -13.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Clutch of Andros"
+     ],
+     "delta": -13.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Clutch of Andros"
+     ],
+     "delta": -13.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Ban'thok Sash"
+     ],
+     "delta": -13.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Marksman's Girdle"
+     ],
+     "delta": -14.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Cord of The Five Thunders"
+     ],
+     "delta": -17.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Cord of The Five Thunders"
+     ],
+     "delta": -18.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gauntlets of The Five Thunders",
+      "Ban'thok Sash"
+     ],
+     "delta": -18.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gauntlets of The Five Thunders",
+      "Clutch of Andros"
+     ],
+     "delta": -19.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Cord of The Five Thunders"
+     ],
+     "delta": -19.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gauntlets of The Five Thunders",
+      "Marksman's Girdle"
+     ],
+     "delta": -20.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Grasp of The Five Thunders",
+      "Ban'thok Sash"
+     ],
+     "delta": -21.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Grasp of The Five Thunders",
+      "Marksman's Girdle"
+     ],
+     "delta": -21.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Grasp of The Five Thunders",
+      "Clutch of Andros"
+     ],
+     "delta": -21.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Bloodmail Gauntlets",
+      "Sash of The Five Thunders"
+     ],
+     "delta": -22.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Gordok's Gauntlets",
+      "Sash of The Five Thunders"
+     ],
+     "delta": -24.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Stonerender Gauntlets",
+      "Sash of The Five Thunders"
+     ],
+     "delta": -24.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Grasp of The Five Thunders",
+      "Sash of The Five Thunders"
+     ],
+     "delta": -25.4,
+     "ci95": 1.4
+    }
+   ],
+   "swapped": null
+  },
+  {
+   "hand_in": 3,
+   "slots": [
+    "shoulder",
+    "legs",
+    "feet"
+   ],
+   "worn": [
+    "Spaulders of The Five Thunders",
+    "Pristine Scorpid Leggings",
+    "Treads of The Five Thunders"
+   ],
+   "rows": [
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": 0.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Ironfeather Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -1.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Ironfeather Leggings",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -1.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Legplates of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -2.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Pristine Scorpid Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -3.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Pristine Scorpid Leggings",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -4.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Ironfeather Leggings",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -5.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Pristine Scorpid Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -5.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Ironfeather Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -5.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Legplates of The Five Thunders",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -6.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Pristine Scorpid Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -6.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Ironfeather Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -7.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Ironfeather Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -7.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Legplates of The Five Thunders",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -8.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -8.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Ironfeather Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -9.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Pristine Scorpid Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -10.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Pristine Scorpid Leggings",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -10.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spaulders of The Five Thunders",
+      "Legplates of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -10.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -10.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Ironfeather Leggings",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -12.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Ironfeather Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -12.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Pristine Scorpid Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -12.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Pristine Scorpid Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -12.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Ironfeather Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -12.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Legplates of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -12.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Legplates of The Five Thunders",
+      "Treads of The Five Thunders"
+     ],
+     "delta": -12.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -13.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Ironfeather Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -13.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -13.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Ironfeather Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -14.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Ironfeather Leggings",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -14.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Kilt of The Five Thunders",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -14.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Legplates of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -14.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Ironfeather Leggings",
+      "Spiritcaller Treads"
+     ],
+     "delta": -15.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Pristine Scorpid Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -16.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Ironfeather Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -18.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Kilt of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -18.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -19.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Kilt of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -19.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Kilt of The Five Thunders",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -19.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -20.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Kilt of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -20.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Ironfeather Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -21.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Legplates of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -21.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Leggings of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -21.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Ironfeather Leggings",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -21.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Leggings of The Five Thunders",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -21.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Pristine Scorpid Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -22.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Spiritcaller Spaulders",
+      "Leggings of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -23.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Ironfeather Leggings",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -24.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Leggings of The Five Thunders",
+      "Spiritcaller Treads"
+     ],
+     "delta": -24.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Kilt of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -27.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Kilt of The Five Thunders",
+      "Slippers of The Five Thunders"
+     ],
+     "delta": -27.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Leggings of The Five Thunders",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -27.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Pauldrons of The Five Thunders",
+      "Kilt of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -28.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of the Timbermaw",
+      "Leggings of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -29.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Leggings of The Five Thunders",
+      "Masterwork Boots of the Gorilla"
+     ],
+     "delta": -33.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Mantle of The Five Thunders",
+      "Leggings of The Five Thunders",
+      "Greaves of The Five Thunders"
+     ],
+     "delta": -37.3,
+     "ci95": 1.4
+    }
+   ],
+   "swapped": null
+  },
+  {
+   "hand_in": 4,
+   "slots": [
+    "head",
+    "chest"
+   ],
+   "worn": [
+    "Black Dragonscale Helm",
+    "Chain of The Five Thunders"
+   ],
+   "rows": [
+    {
+     "pieces": [
+      "Face of The Five Thunders",
+      "Timbermaw Tunic"
+     ],
+     "delta": -0.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Coif of The Five Thunders",
+      "Timbermaw Tunic"
+     ],
+     "delta": -3.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Face of The Five Thunders",
+      "Chain of The Five Thunders"
+     ],
+     "delta": -3.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Black Dragonscale Helm",
+      "Timbermaw Tunic"
+     ],
+     "delta": -4.5,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Face of The Five Thunders",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -4.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Chain of The Five Thunders"
+     ],
+     "delta": -5.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Face of The Five Thunders",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -5.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Coif of The Five Thunders",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -7.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Coif of The Five Thunders",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -7.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Black Dragonscale Helm",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -7.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Black Dragonscale Helm",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -8.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Crown of The Five Thunders",
+      "Timbermaw Tunic"
+     ],
+     "delta": -9.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Black Dragonscale Helm",
+      "Tunic of The Five Thunders"
+     ],
+     "delta": -9.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Timbermaw Tunic"
+     ],
+     "delta": -9.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Chain of The Five Thunders"
+     ],
+     "delta": -9.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Black Dragonscale Helm",
+      "Vest of The Five Thunders"
+     ],
+     "delta": -12.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Crown of The Five Thunders",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -12.8,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -12.9,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Coif of The Five Thunders",
+      "Vest of The Five Thunders"
+     ],
+     "delta": -13.0,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Crown of The Five Thunders",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -13.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Timbermaw Tunic"
+     ],
+     "delta": -14.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -14.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Tunic of The Five Thunders"
+     ],
+     "delta": -14.7,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Cap of the Scarlet Savant",
+      "Vest of The Five Thunders"
+     ],
+     "delta": -17.4,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Onyxia Scale Breastplate"
+     ],
+     "delta": -17.6,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Tunic of The Five Thunders"
+     ],
+     "delta": -18.3,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Savage Gladiator Chain"
+     ],
+     "delta": -19.2,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Crown of The Five Thunders",
+      "Tunic of The Five Thunders"
+     ],
+     "delta": -20.1,
+     "ci95": 1.4
+    },
+    {
+     "pieces": [
+      "Outlaw's Collar",
+      "Vest of The Five Thunders"
+     ],
+     "delta": -21.7,
+     "ci95": 1.4
+    }
+   ],
+   "swapped": null
+  }
+ ]
+}
