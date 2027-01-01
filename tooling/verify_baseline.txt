@@ -52,11 +52,16 @@ tar  52_SearingGorge.lua:63  Archaedas (2748) has no spawn in Badlands (no spawn
 tar  53_TanarisII.lua:40  Tooga [G66.6,25.7] is 50.9 from the nearest spawn 29.5,60.5
 tar  63_BurningSteppesBRD.lua:73  Overmaster Pyron (9026) has no spawn in Burning Steppes (spawns in zones ['10074'])
 tar  63_BurningSteppesBRD.lua:84  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
+tar  68_MountHyjalI.lua:49  Felflick [G48.6,73.5] is 3.7 from the nearest spawn 49.3,77.1
+tar  68_MountHyjalI.lua:51  Felflick [G48.6,73.5] is 3.7 from the nearest spawn 49.3,77.1
+tar  68_MountHyjalI.lua:54  Felflick [G48.6,73.5] is 3.7 from the nearest spawn 49.3,77.1
+tar  68_MountHyjalI.lua:60  Felflick [G48.6,73.5] is 3.7 from the nearest spawn 49.3,77.1
 tar  69_BlackrockDepthsII.lua:36  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  69_BlackrockDepthsII.lua:47  General Angerforge (9033) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  69_BlackrockDepthsII.lua:48  Golem Lord Argelmach (8983) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  69_BlackrockDepthsII.lua:64  Marshal Windsor (9023) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  70_BlackmawHold.lua:47  Varrox Bleakhoof (247234) has no spawn in Azshara (no spawn data in the DB at all)
+tar  71_MountHyjalII.lua:62  Deadwood Warden [G28.2,59.4] is 3.8 from the nearest spawn 31.2,57.1
 tar  72_LowerBlackrockSpire.lua:47  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  72_LowerBlackrockSpire.lua:56  War Master Voone (9237) has no spawn in Burning Steppes (no spawn data in the DB at all)
 tar  72_LowerBlackrockSpire.lua:69  Scarshield Infiltrator (10299) has no spawn in Burning Steppes (no spawn data in the DB at all)

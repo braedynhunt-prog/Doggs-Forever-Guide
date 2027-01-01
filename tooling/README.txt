@@ -313,5 +313,6 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        fields. 1.1.17 is in git history. Record: docs/audit-2026-12-31.md.
   baselines            check_guide 27 -> 26 rows (the Ends Meet row of 78:39, removed by hand); verify 94 -> 93 rows (the
                        name row of 19:62, removed by hand). Five new verify rows are open, not in the baseline: Felflick
-                       68:49, 51, 54, 60 and the Deadwood Warden 71:62 (their spawn points moved).
+                       68:49, 51, 54, 60 and the Deadwood Warden 71:62 (their spawn points moved). Later the same evening, on
+                       his choice "Accept as they are": the five rows added to the verify baseline by hand (93 -> 98 rows).
   guidelib.py          ALTERNATES: 78b_SixtyCleanup.lua is standalone (value False), the level-60 clean-up of one quest log.
