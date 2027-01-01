@@ -296,7 +296,11 @@ ALTERNATES = {'11s_DarkshoreShort.lua': '11_Darkshore.lua',   # alternate chapte
               '67b_ShortcutToHyjal.lua': False,
               # 21 Dec 2026: standalone Skinning chapter (250 to 300 in north Felwood and round Everlook), opened by hand;
               # it holds no quest and every step holds on the skill. On no chain (docs/audit-2026-12-21.md).
-              '84_SkinningTo300.lua': False}
+              '84_SkinningTo300.lua': False,
+              # 31 Dec 2026: standalone clean-up of one quest log at level 60, reached in chapter 78: five abandons,
+              # the Kibler hand-in and four Mount Hyjal hand-ins (its lines repeat chapters 78, 82 and 83).
+              # On no chain (docs/audit-2026-12-31.md).
+              '78b_SixtyCleanup.lua': False}
 CHAIN_RACE = {}
 def _bn(f): return os.path.basename(f)
 CHAINS = {'Human': lambda f: not _bn(f).startswith('01') and _bn(f) not in ALTERNATES,
