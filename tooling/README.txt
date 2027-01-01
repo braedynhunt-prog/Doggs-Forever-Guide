@@ -301,3 +301,17 @@ The stat-weight model and item scorer live in ..\weights\ (see its README).
                        in git history. Record: docs/audit-2026-12-27.md, fourth part.
   baselines            verify: the Rapid Escape row of 67:95 is gone (the DB now names the Argent Medic as finisher), removed
                        by hand.
+
+31 Dec 2026 - QuestieDB 1.1.20 and the standalone chapter 78b
+  qdb                  refreshed to QuestieDB Forever 1.1.20 (release v1.1.20 of github.com/Questie/QuestieDB, published 31 Dec
+                       07:11 UTC, QuestieDB-1.1.20-Forever.zip 8,489,579 bytes, pulled 31 Dec 22:42 local; the same version as
+                       the QuestieDB in his AddOns folder, TOC byte-equal). Contract 7 -> 8, row layouts unchanged (36 / 15 / 7 /
+                       16 columns). Quests +33 (6,185), 130 rows changed; npc +11 (15,681), 1,066 changed; object +34 -4
+                       (7,604), 192 changed; item +113 (24,320), 1,605 changed. Guide quests: Ends Meet 93567 now names Praise
+                       93551 as an any-of prerequisite and Barkskin Breakout 91698 gains Balance Through Strength 93952 (both
+                       as the chapters have it); no starter, ender or required-level change; 40 guide quests changed in other
+                       fields. 1.1.17 is in git history. Record: docs/audit-2026-12-31.md.
+  baselines            check_guide 27 -> 26 rows (the Ends Meet row of 78:39, removed by hand); verify 94 -> 93 rows (the
+                       name row of 19:62, removed by hand). Five new verify rows are open, not in the baseline: Felflick
+                       68:49, 51, 54, 60 and the Deadwood Warden 71:62 (their spawn points moved).
+  guidelib.py          ALTERNATES: 78b_SixtyCleanup.lua is standalone (value False), the level-60 clean-up of one quest log.
