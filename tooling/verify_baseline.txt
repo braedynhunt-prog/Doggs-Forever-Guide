@@ -26,7 +26,6 @@ tar  06_Redridge.lua:50  Redridge Brute [G23.9,33.0] is 4.9 from the nearest spa
 tar  06_Redridge.lua:53  Murloc Flesheater [G46.9,61.0] is 3.4 from the nearest spawn 50.2,61.7
 tar  13w_CallOfWater.lua:38  Minor Manifestation of Water (5895) has no spawn in Westfall (spawns in zones ['130'])
 tar  17_Duskwood2.lua:23  Rabid Dire Wolf [G27.7,31.1] is 5.7 from the nearest spawn 33.1,29.4
-tar  19_Wetlands2.lua:62  [TAR271481] is "Renegade Fire Elemental" in the DB, line says "Captive Fire Elemental"
 tar  24_Gnomeregan.lua:63  Kernobee (7850) has no spawn in Dun Morogh (no spawn data in the DB at all)
 tar  26_RazorfenKraul.lua:59  Willix the Importer (4508) has no spawn in The Barrens (no spawn data in the DB at all)
 tar  28_CityOfDalaran.lua:19  Seeking Remnant (247003) has no spawn in Alterac Mountains (no spawn data in the DB at all)
