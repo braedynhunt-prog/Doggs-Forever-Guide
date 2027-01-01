@@ -1,0 +1,126 @@
+build B finished set:   1140.1 +- 0.6 dps at n=50000; without consumables    918.7 +- 1.1
+
+main_hand: Wyr'raendor, the Rotcleaver [Enchant Weapon - Crusader]
+   runners     -5.7 +-1.7  Abysswalker Greathammer (ilvl 70) [raid] Gharalis the Abyssal, Hyjal Summit
+   runners    -10.8 +-1.7  Worldspine Maul (ilvl 70) [raid] Valdrus Blackthorne, Hyjal Summit
+   runners    -21.8 +-1.6  Blackmaw Chopper (ilvl 70) [raid] Elder Tangleclaw, The Barrow Deeps
+   nonraid    -37.4 +-1.7  The Blackrock Slicer (ilvl 58) [dungeon] Spirestone Battle Lord, Blackrock Spire
+   nonraid    -40.6 +-1.6  Brain Hacker (ilvl 60) [world] World Drop, ?
+   left_out    -7.4 +-1.7  Premier High Warlord's Destroyer (ilvl 68) [out] PvP or reputation reward
+   left_out    -7.4 +-1.7  Premier Grand Marshal's Demolisher (ilvl 68) [out] PvP or reputation reward
+
+head: Thaloruun, Crown of the Wild King [Arcanum of Rapidity]
+   runners    -12.2 +-1.7  Black Dragonscale Helm (ilvl 61) [crafted] crafted, Leatherworking
+   runners    -12.6 +-1.7  Tempestwing Circlet (ilvl 70) [raid] Sylvestris Dusksong, Hyjal Summit
+   runners    -14.4 +-1.7  Spiritcaller Crown (ilvl 70) [raid] Onyxia, Onyxia's Lair
+   nonraid    -18.5 +-1.7  Cap of the Scarlet Savant (ilvl 62) [quest] quest Cap of the Scarlet Savant (5063)
+   nonraid    -20.6 +-1.7  Eye of Rend (ilvl 63) [dungeon] Warchief Rend Blackhand, Blackrock Spire
+   left_out   -23.3 +-1.7  Premier Warlord's Linked Helm (ilvl 68) [out] PvP or reputation reward
+   left_out   -23.3 +-1.7  Premier Field Marshal's Flatmail Helm (ilvl 68) [out] PvP or reputation reward
+
+neck: Locket of Forbidden Love [Enchant Necklace - Strength]
+   runners     -3.4 +-1.7  Gorget of Remorse (ilvl 72) [raid] Nythus the Dreambound, Hyjal Summit
+   runners     -7.1 +-1.7  Seed of Unreason (ilvl 65) [raid] Ancient of Decay, Hyjal Summit
+   runners    -11.2 +-1.7  Riptide Pendant (ilvl 68) [raid] Well of Sorrow, The Barrow Deeps
+   nonraid    -13.8 +-1.7  Mark of Fordring (ilvl 63) [quest] quest In Dreams (5944)
+   nonraid    -15.8 +-1.7  Tempest Talisman (ilvl 58) [dungeon] Hydrospawn, Dire Maul
+   left_out   -23.8 +-1.7  Seal of the Expedition (ilvl 63) [out] PvP or reputation reward
+   left_out   -23.8 +-1.7  Darkspear Warding Pendant (ilvl 63) [out] PvP or reputation reward
+
+shoulder: Spiritcaller Spaulders
+   runners     -3.6 +-1.7  Spiritcaller Spaulders (ilvl 60) [crafted] crafted, Leatherworking
+   runners    -21.9 +-1.7  Mantle of Malignant Ascension (ilvl 72) [raid] Valdrus Blackthorne, Hyjal Summit
+   runners    -22.5 +-1.7  Spritewing Mantle (ilvl 68) [raid] Vaelorian, Hyjal Summit
+   nonraid    -26.9 +-1.7  Mantle of the Timbermaw (ilvl 61) [crafted] crafted, Tailoring
+   nonraid    -28.0 +-1.7  Shroud of the Nathrezim (ilvl 63) [dungeon] Balnazzar, Stratholme
+   left_out   -29.0 +-1.7  Theramore Shoulderguards (ilvl 65) [out] PvP or reputation reward
+   left_out   -29.0 +-1.7  Darkspear Shoulderguards (ilvl 65) [out] PvP or reputation reward
+
+back: Eskhandar's Pelt [Enchant Cloak - Agility]
+   runners     +1.0 +-1.7  Astral Veil (ilvl 68) [raid] Vaelorian, Hyjal Summit
+   runners     -1.8 +-1.7  Omenfur Pelt (ilvl 65) [raid] Elder Tangleclaw, The Barrow Deeps
+   runners     -1.8 +-1.7  Cloak of the Unerring (ilvl 70) [raid] Tracker Stillwind, Hyjal Summit
+   nonraid     -2.8 +-1.7  Arcanoweave Cloak (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   nonraid     -6.1 +-1.7  Howler's Furs (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   left_out   -18.7 +-1.7  Sergeant Major's Cape (ilvl 60) [out] PvP or reputation reward
+   left_out   -18.7 +-1.7  Premier Sergeant's Cloak (ilvl 60) [out] PvP or reputation reward
+
+chest: Spiritcaller Armor [Enchant Chest - Greater Stats]
+   runners    -14.4 +-1.7  Vest of the Lightless Sky (ilvl 65) [raid] Bandalar, Summit Guardian, Hyjal Summit
+   runners    -15.4 +-1.7  Chain of the Dark Elder (ilvl 68) [raid] Elder Minderel, Hyjal Summit
+   runners    -15.8 +-1.7  Breastplate of the Drowned Moon (ilvl 68) [raid] Well of Sorrow, The Barrow Deeps
+   nonraid    -19.3 +-1.7  Timbermaw Tunic (ilvl 61) [crafted] crafted, Leatherworking
+   nonraid    -21.7 +-1.7  Onyxia Scale Breastplate (ilvl 62) [crafted] crafted, Leatherworking
+   left_out   -27.7 +-1.7  Premier Warlord's Mail Armor (ilvl 70) [out] PvP or reputation reward
+   left_out   -27.7 +-1.7  Premier Field Marshal's Scalemail Armor (ilvl 70) [out] PvP or reputation reward
+
+wrist: Destructive Bindings [Enchant Bracer - Greater Spellpower]
+   runners     -5.2 +-1.7  Nightwarden Bindings (ilvl 72) [raid] Cache of the Warden, The Barrow Deeps
+   runners     -6.2 +-1.7  Kindred Bands (ilvl 75) [raid] Sylvestris Dusksong, Hyjal Summit
+   runners     -9.2 +-1.7  Dreamsap Wristguards (ilvl 68) [raid] Elder Minderel, Hyjal Summit
+   nonraid    -15.7 +-1.7  Slashclaw Bracers (ilvl 60) [dungeon] Halycon, Blackrock Spire
+   nonraid    -16.0 +-1.7  Blackmist Armguards (ilvl 63) [dungeon] The Beast, Blackrock Spire
+   left_out   -23.0 +-1.7  Windtalker's Wristguards (ilvl 65) [out] Warsong Gulch reputation vendor
+   left_out   -24.5 +-1.7  Forest Stalker's Bracers (ilvl 65) [out] Warsong Gulch reputation vendor
+
+hands: Spiritcaller Grips [Enchant Gloves - Superior Strength]
+   runners     -4.3 +-1.7  Spiritcaller Grips (ilvl 60) [crafted] crafted, Leatherworking
+   runners    -10.5 +-1.7  Songwood Grasps (ilvl 70) [raid] Del'lynar's Effects, The Barrow Deeps
+   runners    -15.0 +-1.7  Legionmaster's Handgrips (ilvl 72) [raid] Umbrinoth, The Barrow Deeps
+   nonraid    -21.4 +-1.7  Skyfury Gauntlets (ilvl 62) [quest] quest The Darkreaver Menace (97169)
+   nonraid    -23.2 +-1.7  Gauntlets of The Five Thunders (ilvl 55) [vendor-gold] Deliana, Ironforge (gold)
+   left_out   -35.4 +-1.7  Theramore Handwraps (ilvl 65) [out] PvP or reputation reward
+   left_out   -35.4 +-1.7  Raider Handwraps (ilvl 65) [out] PvP or reputation reward
+
+waist: Moonsplitter Cord
+   runners     -6.4 +-1.7  Warbelt of the Wildlord (ilvl 75) [raid] Elder Tangleclaw, The Barrow Deeps
+   runners     -7.9 +-1.7  Winterhide Cinch (ilvl 65) [raid] Chillhowl, The Barrow Deeps
+   runners     -8.3 +-1.7  Lover's Guile (ilvl 70) [raid] Darlissa, The Barrow Deeps
+   nonraid    -11.2 +-1.7  Girdle of The Five Thunders (ilvl 65) [vendor-gold] Deliana, Ironforge (gold)
+   nonraid    -14.8 +-1.7  Clutch of Andros (ilvl 61) [dungeon] Kirtonos the Herald, Scholomance
+   left_out   -23.4 +-1.7  Highlander's Mail Girdle (ilvl 63) [out] PvP or reputation reward
+   left_out   -23.4 +-1.7  Highlander's Lizardhide Girdle (ilvl 63) [out] PvP or reputation reward
+
+legs: Spiritcaller Leggings [Arcanum of Rapidity]
+   runners     -4.3 +-1.7  Spiritcaller Leggings (ilvl 60) [crafted] crafted, Leatherworking
+   runners    -12.3 +-1.7  Miststalker Leggings (ilvl 65) [raid] Old Gloomlurker, Hyjal Summit
+   runners    -17.2 +-1.7  Leggings of Ancient Council (ilvl 70) [raid] Council of Thorns, Hyjal Summit
+   nonraid    -17.5 +-1.7  Ironfeather Leggings (ilvl 61) [crafted] crafted, Leatherworking
+   nonraid    -18.1 +-1.7  Pristine Scorpid Leggings (ilvl 61) [crafted] crafted, Leatherworking
+   left_out   -19.3 +-1.7  Outrider's Lizardhide Pants (ilvl 65) [out] PvP or reputation reward
+   left_out   -19.3 +-1.7  Sentinel's Lizardhide Pants (ilvl 65) [out] PvP or reputation reward
+
+feet: Spiritcaller Treads [Mystic Rugged Armor Kit]
+   runners     -3.1 +-1.7  Spiritcaller Treads (ilvl 60) [crafted] crafted, Leatherworking
+   runners    -20.7 +-1.7  Boots of Emerald Lightning (ilvl 72) [raid] Nythus the Dreambound, Hyjal Summit
+   runners    -20.7 +-1.7  Blackthorne Boots (ilvl 75) [raid] Elder Minderel, Hyjal Summit
+   nonraid    -25.5 +-1.7  Bloodmail Boots (ilvl 61) [dungeon] Instructor Malicia, Scholomance; Doctor Theolen Krastinov, Scholomance
+   nonraid    -29.7 +-1.7  Masterwork Boots of the Gorilla (ilvl 63) [world] World Drop, ?
+   left_out   -26.4 +-1.7  Premier Centurion's Mail Boots (ilvl 68) [out] PvP or reputation reward
+   left_out   -26.4 +-1.7  Premier Knight-Champion's Scalemail Boots (ilvl 68) [out] PvP or reputation reward
+
+finger: Ring of Violet Diamonds + Band of Fallen Ambition
+   runners     -6.1 +-1.7  Loop of Lingering Echoes (ilvl 68) [raid] Gharalis the Abyssal, Hyjal Summit
+   runners     -8.8 +-1.7  Ring of Last Light (ilvl 65) [raid] Anara Chillwind, Hyjal Summit
+   runners    -11.1 +-1.7  The Uncertain Circle (ilvl 70) [raid] Del'lynar's Effects, The Barrow Deeps
+   nonraid    -13.7 +-1.7  Channeler's Ring (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   nonraid    -15.5 +-1.7  Magni's Will (ilvl 60) [quest] quest The Princess's Surprise (4363)
+   left_out   -11.0 +-1.7  Don Julio's Band (ilvl 60) [out] Alterac Valley reputation vendor
+   left_out   -13.3 +-1.7  Warden's Signet of Brilliance (ilvl 70) [out] PvP or reputation reward
+
+trinket: Darkmoon Card: Maelstrom + Heart of Wyrmthalak
+   runners     -0.1 +-1.7  Cleansed Vilebranch Medallion (ilvl 51) [quest] quest Saving Sharpbeak (2994)
+   runners     -1.6 +-1.7  Counterattack Lodestone (ilvl 63) [dungeon] Tribute, Dire Maul
+   runners     -2.0 +-1.7  Hand of Justice (ilvl 58) [dungeon] Emperor Dagran Thaurissan, Blackrock Depths
+   nonraid     -0.6 +-1.7  Highborne Research Tablet (ilvl 55) [quest] quest Your Final Reward (89053)
+   nonraid     -0.7 +-1.7  Adaptive Combat Assistant (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   left_out    -8.2 +-1.7  Rune of Perfection (ilvl 45) [out] Warsong Gulch reputation vendor
+   left_out   -15.1 +-1.7  Frostwolf Insignia Rank 1 (ilvl 60) [out] PvP or reputation reward
+
+ranged: Totem of the Maelstrom
+   runners     +0.5 +-1.7  Totem of the Storm (ilvl 65) [world] World Drop, ?
+   runners     -0.3 +-1.7  Totem of Rage (ilvl 57) [dungeon] Magmus, Blackrock Depths
+   runners     -2.4 +-1.7  Burning Totem (ilvl 65) [vendor-reals] Pix Xizzix, Stranglethorn (Tarnished Undermine Reals)
+   nonraid     -4.1 +-1.7  Totem of Tides (ilvl 62) [dungeon] Isalien, Dire Maul
+   nonraid     -4.1 +-1.7  Totem of Sustaining (ilvl 65) [dungeon] Instructor Malicia, Scholomance; Doctor Theolen Krastinov, Scholomance
+   NOTE without consumables Totem of the Storm is ahead by +2.7

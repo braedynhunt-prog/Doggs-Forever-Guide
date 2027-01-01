@@ -1,0 +1,1007 @@
+{
+ "v1.0.115 pre A": 936.924933741507,
+ "v1.0.115 pre B": 1034.1227540789746,
+ "v1.0.115 raid A": 1075.6875072559653,
+ "v1.0.115 raid B": 1165.4882433486484,
+ "v1.0.181 pre A": {
+  "base": 903.7296032458696,
+  "se": 0.258238997813547,
+  "totem": [
+   [
+    2.97,
+    0.71,
+    "Burning Totem"
+   ],
+   [
+    1.3,
+    0.72,
+    "Totem of the Storm"
+   ],
+   [
+    -0.02,
+    0.71,
+    "Totem of Rage"
+   ],
+   [
+    -2.49,
+    0.71,
+    "Totem of Thunder"
+   ],
+   [
+    -2.6,
+    0.71,
+    "Totem of Sustaining"
+   ]
+  ],
+  "enchant": [
+   [
+    1.43,
+    0.73,
+    "Enchant Weapon - Crusader"
+   ],
+   [
+    -2.74,
+    0.72,
+    "Enchant 2H Weapon - Mighty Spell Power"
+   ],
+   [
+    -3.57,
+    0.72,
+    "Enchant Weapon - Fiery Weapon"
+   ],
+   [
+    -4.96,
+    0.71,
+    "Weapon Counterweight"
+   ],
+   [
+    -7.25,
+    0.72,
+    "Enchant 2H Weapon - Strength"
+   ],
+   [
+    -8.48,
+    0.71,
+    "Enchant 2H Weapon - Mighty Healing Power"
+   ],
+   [
+    -9.58,
+    0.71,
+    "Enchant Weapon - Spell Power"
+   ],
+   [
+    -10.51,
+    0.71,
+    "Enchant Weapon - Revelation"
+   ],
+   [
+    -11.12,
+    0.71,
+    "Enchant Weapon - Lifestealing"
+   ],
+   [
+    -11.45,
+    0.71,
+    "Enchant 2H Weapon - Superior Impact"
+   ],
+   [
+    -11.54,
+    0.71,
+    "Enchant 2H Weapon - Lesser Strength"
+   ],
+   [
+    -12.59,
+    0.71,
+    "Enchant Weapon - Healing Power"
+   ],
+   [
+    -12.86,
+    0.71,
+    "Enchant 2H Weapon - Greater Impact"
+   ],
+   [
+    -13.56,
+    0.71,
+    "Enchant 2H Weapon - Impact"
+   ],
+   [
+    -14.26,
+    0.71,
+    "Enchant 2H Weapon - Lesser Impact"
+   ],
+   [
+    -14.26,
+    0.71,
+    "Enchant Weapon - Superior Striking"
+   ],
+   [
+    -14.95,
+    0.71,
+    "Enchant 2H Weapon - Major Intellect"
+   ],
+   [
+    -14.97,
+    0.71,
+    "Enchant 2H Weapon - Minor Impact"
+   ],
+   [
+    -14.97,
+    0.71,
+    "Enchant Weapon - Greater Striking"
+   ],
+   [
+    -15.06,
+    0.71,
+    "Enchant 2H Weapon - Lesser Agility"
+   ],
+   [
+    -15.67,
+    0.71,
+    "Enchant Weapon - Striking"
+   ],
+   [
+    -16.04,
+    0.71,
+    "Enchant 2H Weapon - Lesser Intellect"
+   ],
+   [
+    -16.38,
+    0.71,
+    "Enchant Weapon - Lesser Striking"
+   ],
+   [
+    -16.58,
+    0.71,
+    "Enchant: Fiery Blaze"
+   ],
+   [
+    -17.08,
+    0.71,
+    "Enchant Weapon - Minor Striking"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Weapon Chain"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Enchant Weapon - Minor Beastslayer"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Enchant Weapon - Lesser Beastslayer"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Enchant Weapon - Lesser Elemental Slayer"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Enchant Weapon - Demonslaying"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Enchant Weapon - Unholy Weapon"
+   ],
+   [
+    -17.78,
+    0.71,
+    "Eternium Fishing Line"
+   ],
+   [
+    -17.91,
+    0.71,
+    "Enchant 2H Weapon - Lesser Spirit"
+   ],
+   [
+    -17.93,
+    0.71,
+    "Enchant Weapon - Recovery"
+   ],
+   [
+    -18.0,
+    0.71,
+    "Enchant 2H Weapon - Major Spirit"
+   ],
+   [
+    -18.16,
+    0.71,
+    "Enchant Weapon - Icy Chill"
+   ],
+   [
+    -18.22,
+    0.71,
+    "Enchant Weapon - Insight"
+   ]
+  ],
+  "imbue": [
+   [
+    -5.73,
+    0.71,
+    "dense_sharpening_stone"
+   ],
+   [
+    -6.88,
+    0.71,
+    "shadow_oil"
+   ],
+   [
+    -8.33,
+    0.71,
+    "frost_oil"
+   ],
+   [
+    -11.23,
+    0.71,
+    "dense_weightstone"
+   ]
+  ],
+  "together": {
+   "dps": 909.0283569179132,
+   "base": 903.7292949543094,
+   "delta": 5.29906196360389,
+   "ci": 0.7271741180446437,
+   "what": "Burning Totem, The Blackrock Slicer + Enchant Weapon - Crusader"
+  }
+ },
+ "v1.0.181 pre B": {
+  "base": 994.8601629558846,
+  "se": 0.2583050749633524,
+  "totem": [
+   [
+    1.92,
+    0.72,
+    "Totem of the Storm"
+   ],
+   [
+    1.56,
+    0.71,
+    "Totem of Rage"
+   ],
+   [
+    0.34,
+    0.72,
+    "Burning Totem"
+   ],
+   [
+    -1.82,
+    0.71,
+    "Totem of Thunder"
+   ],
+   [
+    -2.73,
+    0.71,
+    "Totem of Sustaining"
+   ]
+  ],
+  "enchant": [
+   [
+    -1.38,
+    0.73,
+    "Enchant Weapon - Crusader"
+   ],
+   [
+    -3.24,
+    0.72,
+    "Enchant 2H Weapon - Mighty Spell Power"
+   ],
+   [
+    -6.9,
+    0.72,
+    "Enchant Weapon - Fiery Weapon"
+   ],
+   [
+    -7.62,
+    0.71,
+    "Enchant Weapon - Revelation"
+   ],
+   [
+    -8.3,
+    0.72,
+    "Weapon Counterweight"
+   ],
+   [
+    -10.05,
+    0.71,
+    "Enchant 2H Weapon - Mighty Healing Power"
+   ],
+   [
+    -10.63,
+    0.72,
+    "Enchant 2H Weapon - Strength"
+   ],
+   [
+    -11.34,
+    0.71,
+    "Enchant Weapon - Spell Power"
+   ],
+   [
+    -13.84,
+    0.71,
+    "Enchant Weapon - Lifestealing"
+   ],
+   [
+    -14.79,
+    0.71,
+    "Enchant 2H Weapon - Superior Impact"
+   ],
+   [
+    -14.88,
+    0.71,
+    "Enchant 2H Weapon - Lesser Strength"
+   ],
+   [
+    -14.91,
+    0.71,
+    "Enchant Weapon - Healing Power"
+   ],
+   [
+    -16.18,
+    0.71,
+    "Enchant 2H Weapon - Greater Impact"
+   ],
+   [
+    -16.88,
+    0.71,
+    "Enchant 2H Weapon - Impact"
+   ],
+   [
+    -17.58,
+    0.71,
+    "Enchant 2H Weapon - Lesser Impact"
+   ],
+   [
+    -17.58,
+    0.71,
+    "Enchant Weapon - Superior Striking"
+   ],
+   [
+    -17.58,
+    0.71,
+    "Enchant 2H Weapon - Major Intellect"
+   ],
+   [
+    -18.27,
+    0.71,
+    "Enchant 2H Weapon - Minor Impact"
+   ],
+   [
+    -18.27,
+    0.71,
+    "Enchant Weapon - Greater Striking"
+   ],
+   [
+    -18.54,
+    0.71,
+    "Enchant 2H Weapon - Lesser Agility"
+   ],
+   [
+    -18.97,
+    0.71,
+    "Enchant Weapon - Striking"
+   ],
+   [
+    -19.06,
+    0.71,
+    "Enchant 2H Weapon - Lesser Intellect"
+   ],
+   [
+    -19.21,
+    0.71,
+    "Enchant: Fiery Blaze"
+   ],
+   [
+    -19.67,
+    0.71,
+    "Enchant Weapon - Lesser Striking"
+   ],
+   [
+    -20.37,
+    0.71,
+    "Enchant Weapon - Minor Striking"
+   ],
+   [
+    -20.44,
+    0.71,
+    "Enchant Weapon - Insight"
+   ],
+   [
+    -20.69,
+    0.71,
+    "Enchant Weapon - Icy Chill"
+   ],
+   [
+    -20.72,
+    0.71,
+    "Enchant Weapon - Recovery"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Weapon Chain"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Enchant Weapon - Minor Beastslayer"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Enchant Weapon - Lesser Beastslayer"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Enchant Weapon - Lesser Elemental Slayer"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Enchant Weapon - Demonslaying"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Enchant Weapon - Unholy Weapon"
+   ],
+   [
+    -21.07,
+    0.71,
+    "Eternium Fishing Line"
+   ],
+   [
+    -21.13,
+    0.71,
+    "Enchant 2H Weapon - Lesser Spirit"
+   ],
+   [
+    -21.16,
+    0.71,
+    "Enchant 2H Weapon - Major Spirit"
+   ]
+  ],
+  "imbue": [
+   [
+    -5.05,
+    0.72,
+    "dense_sharpening_stone"
+   ],
+   [
+    -6.07,
+    0.71,
+    "shadow_oil"
+   ],
+   [
+    -7.39,
+    0.71,
+    "frost_oil"
+   ],
+   [
+    -10.52,
+    0.71,
+    "dense_weightstone"
+   ]
+  ],
+  "together": {
+   "dps": 996.7950783550866,
+   "base": 994.8635065190406,
+   "delta": 1.9315718360460323,
+   "ci": 0.7155651295043526,
+   "what": "Totem of the Storm"
+  }
+ },
+ "v1.0.181 raid A": {
+  "base": 1053.4759932122702,
+  "se": 0.28776711200338073,
+  "totem": [
+   [
+    -0.46,
+    0.8,
+    "Burning Totem"
+   ],
+   [
+    -2.47,
+    0.8,
+    "Totem of the Storm"
+   ],
+   [
+    -3.99,
+    0.8,
+    "Totem of Rage"
+   ],
+   [
+    -4.02,
+    0.8,
+    "Totem of the Maelstrom"
+   ],
+   [
+    -5.63,
+    0.8,
+    "Totem of Sustaining"
+   ],
+   [
+    -6.37,
+    0.8,
+    "Totem of Thunder"
+   ],
+   [
+    -6.94,
+    0.8,
+    "Totem of The Undergrove"
+   ]
+  ],
+  "enchant": [
+   [
+    -6.01,
+    0.78,
+    "Enchant 2H Weapon - Spellblasting"
+   ],
+   [
+    -6.94,
+    0.78,
+    "Weapon Counterweight"
+   ],
+   [
+    -8.75,
+    0.78,
+    "Enchant Weapon - Fiery Weapon"
+   ],
+   [
+    -8.77,
+    0.78,
+    "Enchant 2H Weapon - Mighty Spell Power"
+   ],
+   [
+    -11.21,
+    0.79,
+    "Enchant 2H Weapon - Strength"
+   ],
+   [
+    -14.46,
+    0.78,
+    "Enchant Weapon - Revelation"
+   ],
+   [
+    -14.57,
+    0.78,
+    "Enchant 2H Weapon - Mighty Healing Power"
+   ],
+   [
+    -15.67,
+    0.78,
+    "Enchant Weapon - Spell Power"
+   ],
+   [
+    -16.07,
+    0.78,
+    "Enchant 2H Weapon - Superior Impact"
+   ],
+   [
+    -16.21,
+    0.78,
+    "Enchant 2H Weapon - Lesser Strength"
+   ],
+   [
+    -16.86,
+    0.78,
+    "Enchant Weapon - Lifestealing"
+   ],
+   [
+    -17.82,
+    0.78,
+    "Enchant 2H Weapon - Greater Impact"
+   ],
+   [
+    -18.7,
+    0.78,
+    "Enchant 2H Weapon - Impact"
+   ],
+   [
+    -18.71,
+    0.78,
+    "Enchant Weapon - Healing Power"
+   ],
+   [
+    -19.57,
+    0.78,
+    "Enchant 2H Weapon - Lesser Impact"
+   ],
+   [
+    -19.57,
+    0.78,
+    "Enchant Weapon - Superior Striking"
+   ],
+   [
+    -20.3,
+    0.78,
+    "Enchant 2H Weapon - Major Intellect"
+   ],
+   [
+    -20.45,
+    0.78,
+    "Enchant 2H Weapon - Minor Impact"
+   ],
+   [
+    -20.45,
+    0.78,
+    "Enchant Weapon - Greater Striking"
+   ],
+   [
+    -21.1,
+    0.78,
+    "Enchant 2H Weapon - Lesser Agility"
+   ],
+   [
+    -21.32,
+    0.78,
+    "Enchant Weapon - Striking"
+   ],
+   [
+    -21.85,
+    0.78,
+    "Enchant 2H Weapon - Lesser Intellect"
+   ],
+   [
+    -22.2,
+    0.78,
+    "Enchant Weapon - Lesser Striking"
+   ],
+   [
+    -22.63,
+    0.78,
+    "Enchant: Fiery Blaze"
+   ],
+   [
+    -23.07,
+    0.78,
+    "Enchant Weapon - Minor Striking"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Weapon Chain"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Minor Beastslayer"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Lesser Beastslayer"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Lesser Elemental Slayer"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Demonslaying"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Unholy Weapon"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Eternium Fishing Line"
+   ],
+   [
+    -23.95,
+    0.78,
+    "Enchant Weapon - Recovery"
+   ],
+   [
+    -23.97,
+    0.78,
+    "Enchant 2H Weapon - Lesser Spirit"
+   ],
+   [
+    -24.03,
+    0.78,
+    "Enchant Weapon - Insight"
+   ],
+   [
+    -24.04,
+    0.78,
+    "Enchant Weapon - Icy Chill"
+   ],
+   [
+    -24.06,
+    0.78,
+    "Enchant 2H Weapon - Major Spirit"
+   ]
+  ],
+  "imbue": [
+   [
+    -5.62,
+    0.8,
+    "dense_sharpening_stone"
+   ],
+   [
+    -7.49,
+    0.8,
+    "shadow_oil"
+   ],
+   [
+    -8.95,
+    0.8,
+    "frost_oil"
+   ],
+   [
+    -12.49,
+    0.79,
+    "dense_weightstone"
+   ]
+  ]
+ },
+ "v1.0.181 raid B": {
+  "base": 1132.2829338444549,
+  "se": 0.2878186587093696,
+  "totem": [
+   [
+    0.99,
+    0.8,
+    "Totem of the Storm"
+   ],
+   [
+    0.45,
+    0.8,
+    "Totem of Rage"
+   ],
+   [
+    -2.42,
+    0.79,
+    "Burning Totem"
+   ],
+   [
+    -2.77,
+    0.8,
+    "Totem of Thunder"
+   ],
+   [
+    -3.62,
+    0.8,
+    "Totem of Sustaining"
+   ],
+   [
+    -3.62,
+    0.8,
+    "Totem of The Undergrove"
+   ],
+   [
+    -5.65,
+    0.79,
+    "Totem of Elders"
+   ]
+  ],
+  "enchant": [
+   [
+    2.14,
+    0.81,
+    "Enchant Weapon - Crusader"
+   ],
+   [
+    -3.24,
+    0.8,
+    "Enchant 2H Weapon - Mighty Spell Power"
+   ],
+   [
+    -4.61,
+    0.8,
+    "Weapon Counterweight"
+   ],
+   [
+    -6.7,
+    0.8,
+    "Enchant Weapon - Fiery Weapon"
+   ],
+   [
+    -6.85,
+    0.79,
+    "Enchant Weapon - Revelation"
+   ],
+   [
+    -8.91,
+    0.8,
+    "Enchant 2H Weapon - Strength"
+   ],
+   [
+    -10.04,
+    0.8,
+    "Enchant 2H Weapon - Mighty Healing Power"
+   ],
+   [
+    -11.34,
+    0.8,
+    "Enchant Weapon - Spell Power"
+   ],
+   [
+    -13.26,
+    0.8,
+    "Enchant 2H Weapon - Superior Impact"
+   ],
+   [
+    -13.84,
+    0.8,
+    "Enchant Weapon - Lifestealing"
+   ],
+   [
+    -13.86,
+    0.8,
+    "Enchant 2H Weapon - Lesser Strength"
+   ],
+   [
+    -14.9,
+    0.79,
+    "Enchant Weapon - Healing Power"
+   ],
+   [
+    -14.99,
+    0.8,
+    "Enchant 2H Weapon - Greater Impact"
+   ],
+   [
+    -15.86,
+    0.8,
+    "Enchant 2H Weapon - Impact"
+   ],
+   [
+    -16.72,
+    0.8,
+    "Enchant 2H Weapon - Lesser Impact"
+   ],
+   [
+    -16.72,
+    0.8,
+    "Enchant Weapon - Superior Striking"
+   ],
+   [
+    -16.99,
+    0.79,
+    "Enchant 2H Weapon - Major Intellect"
+   ],
+   [
+    -17.59,
+    0.8,
+    "Enchant 2H Weapon - Minor Impact"
+   ],
+   [
+    -17.59,
+    0.8,
+    "Enchant Weapon - Greater Striking"
+   ],
+   [
+    -18.25,
+    0.79,
+    "Enchant 2H Weapon - Lesser Agility"
+   ],
+   [
+    -18.45,
+    0.79,
+    "Enchant Weapon - Striking"
+   ],
+   [
+    -18.95,
+    0.79,
+    "Enchant 2H Weapon - Lesser Intellect"
+   ],
+   [
+    -19.32,
+    0.79,
+    "Enchant Weapon - Lesser Striking"
+   ],
+   [
+    -19.72,
+    0.79,
+    "Enchant: Fiery Blaze"
+   ],
+   [
+    -20.19,
+    0.79,
+    "Enchant Weapon - Minor Striking"
+   ],
+   [
+    -21.03,
+    0.79,
+    "Enchant 2H Weapon - Major Spirit"
+   ],
+   [
+    -21.03,
+    0.79,
+    "Enchant 2H Weapon - Lesser Spirit"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Weapon Chain"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Enchant Weapon - Minor Beastslayer"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Enchant Weapon - Lesser Beastslayer"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Enchant Weapon - Lesser Elemental Slayer"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Enchant Weapon - Demonslaying"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Enchant Weapon - Unholy Weapon"
+   ],
+   [
+    -21.05,
+    0.79,
+    "Eternium Fishing Line"
+   ],
+   [
+    -21.13,
+    0.79,
+    "Enchant Weapon - Insight"
+   ],
+   [
+    -21.24,
+    0.79,
+    "Enchant Weapon - Recovery"
+   ],
+   [
+    -21.4,
+    0.79,
+    "Enchant Weapon - Icy Chill"
+   ]
+  ],
+  "imbue": [
+   [
+    -5.69,
+    0.8,
+    "dense_sharpening_stone"
+   ],
+   [
+    -7.7,
+    0.79,
+    "shadow_oil"
+   ],
+   [
+    -8.72,
+    0.79,
+    "frost_oil"
+   ],
+   [
+    -12.48,
+    0.79,
+    "dense_weightstone"
+   ]
+  ],
+  "together": {
+   "dps": 1136.43669208644,
+   "base": 1132.2799192974542,
+   "delta": 4.156772788985791,
+   "ci": 0.8154550758670608,
+   "what": "Totem of the Storm, Wyr'raendor, the Rotcleaver + Enchant Weapon - Crusader"
+  }
+ }
+}

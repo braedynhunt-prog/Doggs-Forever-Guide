@@ -1,0 +1,261 @@
+{
+ "worn": [
+  "Spiritcaller Grips",
+  "Moonsplitter Cord"
+ ],
+ "rows": [
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Moonsplitter Cord",
+   "delta": -4.3,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -6.4,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Winterhide Cinch",
+   "delta": -7.9,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Lover's Guile",
+   "delta": -8.3,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Winterhide Cinch",
+   "delta": -8.6,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Moonsplitter Cord",
+   "delta": -10.5,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -11.1,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -11.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Lover's Guile",
+   "delta": -11.7,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Winterhide Cinch",
+   "delta": -12.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -13.3,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Moonsplitter Cord",
+   "delta": -15.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -16.3,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -20.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Cord of The Five Thunders",
+   "delta": -21.8,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Winterhide Cinch",
+   "delta": -21.9,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Cord of The Five Thunders",
+   "delta": -21.9,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -22.1,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Lover's Guile",
+   "delta": -22.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Moonsplitter Cord",
+   "delta": -23.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Lover's Guile",
+   "delta": -24.9,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Cord of The Five Thunders",
+   "delta": -26.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -26.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Songwood Grasps",
+   "waist": "Sash of The Five Thunders",
+   "delta": -27.7,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Sash of The Five Thunders",
+   "delta": -28.3,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -29.7,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Moonsplitter Cord",
+   "delta": -30.5,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Lover's Guile",
+   "delta": -30.8,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -31.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Spiritcaller Grips",
+   "waist": "Sash of The Five Thunders",
+   "delta": -32.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Cord of The Five Thunders",
+   "delta": -35.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -36.8,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -37.5,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Lover's Guile",
+   "delta": -38.9,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Legionmaster's Handgrips",
+   "waist": "Sash of The Five Thunders",
+   "delta": -41.0,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -42.2,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Moonsplitter Cord",
+   "delta": -43.4,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Cord of The Five Thunders",
+   "delta": -44.5,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Warbelt of the Wildlord",
+   "delta": -49.1,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -50.7,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Lover's Guile",
+   "delta": -50.8,
+   "ci95": 1.7
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Sash of The Five Thunders",
+   "delta": -70.1,
+   "ci95": 1.7
+  }
+ ],
+ "swapped": null
+}

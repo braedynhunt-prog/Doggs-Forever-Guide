@@ -1,0 +1,29 @@
+pre-raid start: the 9 Dec finished set
+
+== build A [raid], start default:   1053.4 +- 1.1
+   end:   1053.4 +- 1.1
+
+== build A [raid], start greedy:   1045.4 +- 1.1
+   end:   1045.4 +- 1.1
+
+== build A [raid], start pre-raid:    898.9 +- 1.0
+   pass 1 main_hand  -> Wyr'raendor, the Rotcleaver      932.9 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King      945.4 +- 1.1
+   pass 1 neck       -> Locket of Forbidden Love      957.7 +- 1.0
+   pass 1 shoulder   -> Spiritcaller Spaulders      973.1 +- 1.1
+   pass 1 back       -> Drape of the Black March      978.2 +- 1.1
+   pass 1 chest      -> Chain of the Dark Elder      979.9 +- 1.1
+   pass 1 wrist      -> Destructive Bindings      984.1 +- 1.1
+   pass 1 hands      -> Talons of the Iron Raven     1000.0 +- 1.1
+   pass 1 waist      -> Winterhide Cinch     1018.6 +- 1.1
+   pass 1 legs       -> Miststalker Leggings     1023.1 +- 1.1
+   pass 1 feet       -> Spiritcaller Treads     1026.0 +- 1.1
+   pass 1 finger     -> Loop of Lingering Echoes + Ring of Last Light     1038.4 +- 1.1
+   pass 1 ranged     -> Totem of Elders     1041.0 +- 1.1
+   end:   1041.0 +- 1.1
+
+== build A [raid], start spiritcaller-6:   1035.9 +- 1.1
+   pass 1 head       -> Thaloruun, Crown of the Wild King     1052.3 +- 1.2
+   end:   1052.3 +- 1.2
+
+best start for build A: default  1053.4

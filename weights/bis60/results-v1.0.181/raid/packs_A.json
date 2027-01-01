@@ -1,0 +1,261 @@
+{
+ "worn": [
+  "Talons of the Iron Raven",
+  "Winterhide Cinch"
+ ],
+ "rows": [
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Belt of Faded Steps",
+   "delta": -1.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Winterhide Cinch",
+   "delta": -1.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -3.9,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Belt of the Archmage",
+   "delta": -4.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Winterhide Cinch",
+   "delta": -5.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Winterhide Cinch",
+   "delta": -6.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Cord of The Five Thunders",
+   "delta": -7.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Belt of Faded Steps",
+   "delta": -9.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -11.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -12.2,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Belt of the Archmage",
+   "delta": -12.5,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -12.7,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Belt of Faded Steps",
+   "delta": -12.9,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Talons of the Iron Raven",
+   "waist": "Sash of The Five Thunders",
+   "delta": -13.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Belt of Faded Steps",
+   "delta": -13.7,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Cord of The Five Thunders",
+   "delta": -15.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -15.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Belt of the Archmage",
+   "delta": -15.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Belt of the Archmage",
+   "delta": -16.3,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -16.8,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Cord of The Five Thunders",
+   "delta": -18.8,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Belt of Faded Steps",
+   "delta": -19.2,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Cord of The Five Thunders",
+   "delta": -19.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Sash of The Five Thunders",
+   "delta": -20.8,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Starbreaker Gauntlets",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -20.9,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -21.6,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -22.3,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": -22.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -24.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Winterhide Cinch",
+   "delta": -24.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -24.1,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gloves of Distant Self",
+   "waist": "Sash of The Five Thunders",
+   "delta": -24.9,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grips of Tortured Worlds",
+   "waist": "Sash of The Five Thunders",
+   "delta": -25.3,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Belt of Faded Steps",
+   "delta": -29.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -30.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Belt of Faded Steps",
+   "delta": -31.7,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": -32.0,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -32.1,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Girdle of Soothing Winds",
+   "delta": -34.3,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": -34.4,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Cord of The Five Thunders",
+   "delta": -35.1,
+   "ci95": 1.6
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Sash of The Five Thunders",
+   "delta": -43.4,
+   "ci95": 1.6
+  }
+ ],
+ "swapped": null
+}

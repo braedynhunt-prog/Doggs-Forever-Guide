@@ -1,0 +1,261 @@
+{
+ "worn": [
+  "Fists of The Five Thunders",
+  "Girdle of The Five Thunders"
+ ],
+ "rows": [
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": 0.5,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -3.1,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Cord of The Five Thunders",
+   "delta": -3.1,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Clutch of Andros",
+   "delta": -3.9,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -4.2,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Ban'thok Sash",
+   "delta": -4.6,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -4.9,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Girdle of The Five Thunders",
+   "delta": -5.1,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Clutch of Andros",
+   "delta": -6.0,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": -6.6,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Ban'thok Sash",
+   "delta": -6.7,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Fists of The Five Thunders",
+   "waist": "Marksman's Girdle",
+   "delta": -6.9,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Clutch of Andros",
+   "delta": -7.2,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Ban'thok Sash",
+   "delta": -7.9,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Clutch of Andros",
+   "delta": -8.1,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Clutch of Andros",
+   "delta": -8.1,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Ban'thok Sash",
+   "delta": -8.2,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Belt of the Archmage",
+   "delta": -8.7,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Ban'thok Sash",
+   "delta": -8.8,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Marksman's Girdle",
+   "delta": -9.1,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Belt of the Archmage",
+   "delta": -9.9,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Marksman's Girdle",
+   "delta": -10.3,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Belt of the Archmage",
+   "delta": -10.5,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Belt of the Archmage",
+   "delta": -10.7,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Marksman's Girdle",
+   "delta": -11.2,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Marksman's Girdle",
+   "delta": -11.4,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Cord of The Five Thunders",
+   "delta": -12.4,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Clutch of Andros",
+   "delta": -13.3,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Ban'thok Sash",
+   "delta": -13.3,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Cord of The Five Thunders",
+   "delta": -13.6,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Cord of The Five Thunders",
+   "delta": -14.5,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Cord of The Five Thunders",
+   "delta": -14.7,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Clutch of Andros",
+   "delta": -15.7,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Ban'thok Sash",
+   "delta": -16.2,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gauntlets of The Five Thunders",
+   "waist": "Marksman's Girdle",
+   "delta": -16.2,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Bloodmail Gauntlets",
+   "waist": "Sash of The Five Thunders",
+   "delta": -18.0,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Belt of the Archmage",
+   "delta": -18.5,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Marksman's Girdle",
+   "delta": -19.0,
+   "ci95": 1.4
+  },
+  {
+   "hands": "Gordok's Gauntlets",
+   "waist": "Sash of The Five Thunders",
+   "delta": -19.2,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Gordok's Gloves",
+   "waist": "Sash of The Five Thunders",
+   "delta": -20.3,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Brightspark Gloves",
+   "waist": "Sash of The Five Thunders",
+   "delta": -20.5,
+   "ci95": 1.5
+  },
+  {
+   "hands": "Grasp of The Five Thunders",
+   "waist": "Sash of The Five Thunders",
+   "delta": -27.8,
+   "ci95": 1.4
+  }
+ ],
+ "swapped": null
+}
