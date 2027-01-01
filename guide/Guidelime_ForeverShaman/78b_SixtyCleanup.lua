@@ -1,8 +1,8 @@
 Guidelime.registerGuide([[
 [N 60 Clean-up]
-[D Forever Shaman 30-60 (Braedyn)\\Shaman only, picked by hand, on no chain: the clean-up of one quest log at level 60. Five quests are abandoned, the Spire Spider Eggs go to Kibler at Flame Crest, and four finished Mount Hyjal quests are handed in: Johun, the Veteran of the Third War, Kaylaena and Ketharas. It replaces the rest of chapter 78.]
+[D Forever Shaman 30-60 (Braedyn)\\Shaman only, picked by hand, on no chain: the clean-up of one quest log at level 60. Five quests are abandoned, the Spire Spider Eggs go to Kibler at Flame Crest, and four finished Mount Hyjal quests are handed in: Johun, the Veteran of the Third War, Kaylaena and Ketharas. On the way An Earnest Proposition is taken at Deliana in Ironforge and its 15 Winterspring Blood Samples are farmed north of Everlook; chapter 83 holds the hand-in. It replaces the rest of chapter 78.]
 [GA Alliance]
-[OC]|cffffffffLevel check|r  -  this chapter wants level 60 and fights nothing. At 60 quest XP no longer counts: the hand-ins pay gold. Its two legs stand alone: the Burning Steppes leg starts at the gryphons in Ironforge, the Mount Hyjal leg at Maethrya in Everlook - standing in Everlook, tick the Burning Steppes lines off by hand and ride that leg later
+[OC]|cffffffffLevel check|r  -  this chapter wants level 60. Its one fight is the Blood Sample farm north of Everlook: Frostsabers (56-57), Elder Shardtooths (57-58) and Frostsaber Stalkers (59-60), all normal. At 60 quest XP no longer counts: the hand-ins pay gold. Its two legs stand alone: the Burning Steppes leg starts at the Deeprun Tram in Stormwind (standing in Ironforge, tick the tram line off by hand), the Mount Hyjal leg at Everlook - standing in Everlook, tick the earlier lines off by hand and ride that leg later
 
 [OC]|cffffffffThe drops|r  -  anywhere, in the quest log
 [A Shaman] |cffffcc00Abandon|r Ashes of the Legion Ascent in the quest log [QS92335 Ashes of the Legion Ascent] - Azgalor's Ashes were never looted; it gates nothing ahead. Then tick this step by hand
@@ -11,16 +11,21 @@ Guidelime.registerGuide([[
 [A Shaman] |cffffcc00Abandon|r Bijou's Belongings in the quest log [QS5001 Bijou's Belongings] - the box was not found; Message to Maxwell and Maxwell's Mission go with it. Then tick this step by hand
 [A Shaman] |cffffcc00Abandon|r Mother's Milk in the quest log [QS4866 Mother's Milk] - never poisoned; it gates nothing ahead. Then tick this step by hand
 [OC]|cffffcc00Destroy:|r the Tuft of Fox Fur and the Empty Worg Pup Cage, if abandoning did not take them, and the Gordok Shackle Key (Free Knot is done; the ogres of Dire Maul North drop it again)
-[OC]|cffffcc00Keep:|r Warosh's Mojo and Warosh's Scroll (Urok Doomhowl: Warosh takes the Mojo inside the lower spire, chapter 82), the Unadorned Seal of Ascension (chapter 82), the Stratholme Holy Water and the Medallion of Faith (chapter 80)
+[OC]|cffffcc00Keep:|r Warosh's Mojo and Warosh's Scroll (Urok Doomhowl: Warosh takes the Mojo inside the lower spire, chapter 82), the Unadorned Seal of Ascension (chapter 82), the Stratholme Holy Water and the Medallion of Faith (chapter 80), the Bindings of Elements (chapter 83)
+
+[OC]|cffffffffIronforge: Deliana|r  -  the first quest of the Tier 0.5 chain of chapter 83, taken now that the Bindings of Elements are in your bags
+[A Shaman] Deeprun Tram in the Dwarven District to Ironforge [G73.8,49.2 Stormwind City]
+[A Shaman] At [TAR230319 Deliana], [QA97447 An Earnest Proposition] (at the hand-in: 15 Winterspring Blood Samples and the Bindings of Elements) [G43.6,52.7 Ironforge]
 
 [OC]|cffffffffThe Burning Steppes: Kibler|r  -  Flame Crest is about 48 units north-west of Morgan's Vigil
 At [TAR1573 Gryth Thurden], |cFFfff8a3Fly to [F Morgan's Vigil]|r [G55.5,47.7 Ironforge]
 En-Ay-Es-Tee-Why (15 Spire Spider Eggs in your bags): at [TAR10260 Kibler] at Flame Crest, [QT4862] (whether he still takes them is |cffffcc00unverified|r) [G65.9,21.9 Burning Steppes]
 Ride back east to Morgan's Vigil; at [TAR2299 Borgus Stoutarm], |cFFfff8a3Fly to [F Menethil Harbor]|r [G84.3,68.3 Burning Steppes]
 
-[OC]|cffffffffTo Mount Hyjal|r  -  the Auberdine boat, the flight to Everlook, the flight to the Summit of Eternity
+[OC]|cffffffffTo Mount Hyjal|r  -  the Auberdine boat, the flight to Everlook, the Blood Samples north of town, the flight to the Summit of Eternity
 Take the boat to Auberdine from the Menethil dock (the sign on the pier names the destination; dock times |cffffcc00unverified|r) [G8.3,59.1 Wetlands]
 At flight master [TAR3841 Caylais Moonfeather], |cFFfff8a3Fly to [F Everlook]|r (the game routes it; through which flight points is |cffffcc00unverified|r) [G36.3,45.6 Darkshore]
+[A Shaman] About 23 units north of Everlook, x54-60 y12-18, kill [TAR7431 Frostsaber] (20%), [TAR7445 Elder Shardtooth] (18%) and [TAR7432 Frostsaber Stalker] (16%), 36 spawns, or the Shardtooth Maulers (21%; 55 spawns at x52-69 y26-54) for 15 [CI21928,15 Winterspring Blood Sample] (~16-21% - budget ~85 kills; Wowhead counts every kill, with or without the quest; the Cubs and Huntresses there give 14-15%) [G56.9,14.0 Winterspring]
 At [TAR11138 Maethrya], |cFFfff8a3Fly to [F Summit of Eternity]|r (the client tables route it through the Tainted Foothills, 330c + 510c - the routing is |cffffcc00unverified|r) [G62.3,36.6 Winterspring]
 
 [OC]|cffffffffWest: Johun and the Veteran|r  -  about 28 units west along the south edge of Dae'gun (y 46-49), past Renalard at 60.0,49.4, to the Cradle of Tranquility (the road is |cffffcc00unverified|r); the Veteran stands about 21 units south-west of Johun, by the broken cannon. Wildbreath Chimaeroks (58-59, normal) roam the whole zone
