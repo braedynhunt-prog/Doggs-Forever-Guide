@@ -300,7 +300,11 @@ ALTERNATES = {'11s_DarkshoreShort.lua': '11_Darkshore.lua',   # alternate chapte
               # 31 Dec 2026: standalone clean-up of one quest log at level 60, reached in chapter 78: five abandons,
               # the Kibler hand-in and four Mount Hyjal hand-ins (its lines repeat chapters 78, 82 and 83).
               # On no chain (docs/audit-2026-12-31.md).
-              '78b_SixtyCleanup.lua': False}
+              '78b_SixtyCleanup.lua': False,
+              # 1 Jan 2027: standalone attunement chapter for a shaman at 60 who skips the quests of chapters 79-82:
+              # General Drakkisath's Demise and the Drakefire Amulet on one upper spire run (its lines repeat
+              # chapter 82's). On no chain (docs/audit-2027-01-01.md).
+              '82b_SixtyAttunement.lua': False}
 CHAIN_RACE = {}
 def _bn(f): return os.path.basename(f)
 CHAINS = {'Human': lambda f: not _bn(f).startswith('01') and _bn(f) not in ALTERNATES,
